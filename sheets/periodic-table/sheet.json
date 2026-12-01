@@ -1,0 +1,2067 @@
+{
+  "schemaVersion": 1,
+  "title": "Periodic Table",
+  "description": "All 118 elements, by period, in order of atomic number: each one's name, symbol and atomic number, with a plain-English description of what it is and what it's used for.",
+  "sections": [
+    {
+      "id": "period-1",
+      "title": "Period 1 (1–2)",
+      "entries": [
+        {
+          "id": "hydrogen",
+          "label": "Hydrogen",
+          "answer": [
+            {
+              "text": "H"
+            },
+            {
+              "text": "Atomic number 1"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The lightest and most common substance in the universe. It's an invisible gas that burns easily, and the Sun shines by fusing it into helium. Two hydrogen atoms join one oxygen atom to make water."
+            }
+          ]
+        },
+        {
+          "id": "helium",
+          "label": "Helium",
+          "answer": [
+            {
+              "text": "He"
+            },
+            {
+              "text": "Atomic number 2"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A very light gas that doesn't react with anything. It makes party balloons and airships float, and cools the magnets in hospital MRI scanners. Breathing it makes your voice sound squeaky."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-2",
+      "title": "Period 2 (3–10)",
+      "entries": [
+        {
+          "id": "lithium",
+          "label": "Lithium",
+          "answer": [
+            {
+              "text": "Li"
+            },
+            {
+              "text": "Atomic number 3"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The lightest metal, soft enough to cut with a knife. It's in the rechargeable batteries of phones, laptops and electric cars, and in some medicines that steady people's moods."
+            }
+          ]
+        },
+        {
+          "id": "beryllium",
+          "label": "Beryllium",
+          "answer": [
+            {
+              "text": "Be"
+            },
+            {
+              "text": "Atomic number 4"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A light, stiff, grey metal. It's used in parts for spacecraft, satellites and X-ray machines. Its dust is poisonous to breathe. Emeralds are a form of a beryllium mineral."
+            }
+          ]
+        },
+        {
+          "id": "boron",
+          "label": "Boron",
+          "answer": [
+            {
+              "text": "B"
+            },
+            {
+              "text": "Atomic number 5"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, dark solid that's neither a true metal nor a non-metal. It's in heat-proof glass for ovenware, in borax used for cleaning, and plants need a little of it to grow."
+            }
+          ]
+        },
+        {
+          "id": "carbon",
+          "label": "Carbon",
+          "answer": [
+            {
+              "text": "C"
+            },
+            {
+              "text": "Atomic number 6"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The basis of all known life: every living thing is built around it. It comes as soft graphite in pencils, as hard diamond, and as soot and charcoal. Burning it gives carbon dioxide."
+            }
+          ]
+        },
+        {
+          "id": "nitrogen",
+          "label": "Nitrogen",
+          "answer": [
+            {
+              "text": "N"
+            },
+            {
+              "text": "Atomic number 7"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An invisible gas that makes up about four-fifths of the air we breathe. Plants need it to grow, so it's the main part of most fertilisers. Liquid nitrogen is so cold it freezes things instantly."
+            }
+          ]
+        },
+        {
+          "id": "oxygen",
+          "label": "Oxygen",
+          "answer": [
+            {
+              "text": "O"
+            },
+            {
+              "text": "Atomic number 8"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The gas in the air that people and animals need to breathe, about a fifth of it. Things need it to burn. It's also in water, and it's the most common element in the Earth's crust."
+            }
+          ]
+        },
+        {
+          "id": "fluorine",
+          "label": "Fluorine",
+          "answer": [
+            {
+              "text": "F"
+            },
+            {
+              "text": "Atomic number 9"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A pale yellow gas that reacts more fiercely than any other element. Small amounts, as fluoride, are added to toothpaste and some tap water to protect teeth. It's also in non-stick pan coatings."
+            }
+          ]
+        },
+        {
+          "id": "neon",
+          "label": "Neon",
+          "answer": [
+            {
+              "text": "Ne"
+            },
+            {
+              "text": "Atomic number 10"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A gas that doesn't react with anything. It glows bright red-orange when electricity passes through it, which is how classic neon signs work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-3",
+      "title": "Period 3 (11–18)",
+      "entries": [
+        {
+          "id": "sodium",
+          "label": "Sodium",
+          "answer": [
+            {
+              "text": "Na"
+            },
+            {
+              "text": "Atomic number 11"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal that reacts violently with water. Joined with chlorine, it makes ordinary table salt. Our nerves need it to work. Old orange street lights used sodium vapour."
+            }
+          ]
+        },
+        {
+          "id": "magnesium",
+          "label": "Magnesium",
+          "answer": [
+            {
+              "text": "Mg"
+            },
+            {
+              "text": "Atomic number 12"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A light, silvery metal that burns with a blinding white flame, used in flares and fireworks. It's mixed into light, strong alloys for cars and bikes, and our bodies need it for muscles and nerves."
+            }
+          ]
+        },
+        {
+          "id": "aluminium",
+          "label": "Aluminium",
+          "alt": [
+            "Aluminum"
+          ],
+          "answer": [
+            {
+              "text": "Al"
+            },
+            {
+              "text": "Atomic number 13"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A light, silvery metal that doesn't rust. It's used for drinks cans, kitchen foil, window frames and aircraft. It's the most common metal in the Earth's crust, and it's easy to recycle."
+            }
+          ]
+        },
+        {
+          "id": "silicon",
+          "label": "Silicon",
+          "answer": [
+            {
+              "text": "Si"
+            },
+            {
+              "text": "Atomic number 14"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, shiny grey solid found in sand and most rocks. Computer chips and solar panels are made from very pure silicon. It's also the base of glass and of silicone sealants."
+            }
+          ]
+        },
+        {
+          "id": "phosphorus",
+          "label": "Phosphorus",
+          "answer": [
+            {
+              "text": "P"
+            },
+            {
+              "text": "Atomic number 15"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A non-metal that comes in white, red and black forms. White phosphorus catches fire in air by itself; red phosphorus is on the side of matchboxes. It's in our bones, our DNA and in fertilisers."
+            }
+          ]
+        },
+        {
+          "id": "sulfur",
+          "label": "Sulfur",
+          "alt": [
+            "Sulphur"
+          ],
+          "answer": [
+            {
+              "text": "S"
+            },
+            {
+              "text": "Atomic number 16"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A bright yellow solid that smells of rotten eggs when it forms certain compounds. It's found near volcanoes, and used to make matches, gunpowder, rubber tyres and sulfuric acid."
+            }
+          ]
+        },
+        {
+          "id": "chlorine",
+          "label": "Chlorine",
+          "answer": [
+            {
+              "text": "Cl"
+            },
+            {
+              "text": "Atomic number 17"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A green-yellow, poisonous gas with a sharp smell. Small amounts kill germs in swimming pools and tap water, and it's in household bleach. With sodium, it makes table salt."
+            }
+          ]
+        },
+        {
+          "id": "argon",
+          "label": "Argon",
+          "answer": [
+            {
+              "text": "Ar"
+            },
+            {
+              "text": "Atomic number 18"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A gas that doesn't react with anything, making up about 1% of the air. It fills ordinary light bulbs and shields metal from the air during welding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-4",
+      "title": "Period 4 (19–36)",
+      "entries": [
+        {
+          "id": "potassium",
+          "label": "Potassium",
+          "answer": [
+            {
+              "text": "K"
+            },
+            {
+              "text": "Atomic number 19"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft metal that reacts so strongly with water it bursts into lilac flames. Our nerves and heart need it, and bananas are known for having lots. It's a main part of fertilisers."
+            }
+          ]
+        },
+        {
+          "id": "calcium",
+          "label": "Calcium",
+          "answer": [
+            {
+              "text": "Ca"
+            },
+            {
+              "text": "Atomic number 20"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A metal that our bones and teeth are made from, so we get it from milk and cheese. It's in chalk, limestone, marble and seashells, and in the cement that holds buildings together."
+            }
+          ]
+        },
+        {
+          "id": "scandium",
+          "label": "Scandium",
+          "answer": [
+            {
+              "text": "Sc"
+            },
+            {
+              "text": "Atomic number 21"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A light, silvery metal. A little of it makes aluminium much stronger, for parts of aircraft, bike frames and baseball bats. It's also used in very bright stadium lamps."
+            }
+          ]
+        },
+        {
+          "id": "titanium",
+          "label": "Titanium",
+          "answer": [
+            {
+              "text": "Ti"
+            },
+            {
+              "text": "Atomic number 22"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A strong, light metal that doesn't rust. It's used in aircraft, hip replacements and dental implants, as the body accepts it. Its white oxide colours paint, toothpaste and sunscreen."
+            }
+          ]
+        },
+        {
+          "id": "vanadium",
+          "label": "Vanadium",
+          "answer": [
+            {
+              "text": "V"
+            },
+            {
+              "text": "Atomic number 23"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, silvery metal mostly mixed into steel to make it tougher, for tools such as spanners and for springs. It's also used in some large batteries that store power for the grid."
+            }
+          ]
+        },
+        {
+          "id": "chromium",
+          "label": "Chromium",
+          "answer": [
+            {
+              "text": "Cr"
+            },
+            {
+              "text": "Atomic number 24"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, shiny metal. It's plated onto taps and car trim for a mirror finish, and it's what makes stainless steel stainless. It gives rubies their red and emeralds their green."
+            }
+          ]
+        },
+        {
+          "id": "manganese",
+          "label": "Manganese",
+          "answer": [
+            {
+              "text": "Mn"
+            },
+            {
+              "text": "Atomic number 25"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, brittle grey metal. It's mostly used to make steel stronger, and it's in ordinary batteries. Our bodies need a tiny amount to stay healthy."
+            }
+          ]
+        },
+        {
+          "id": "iron",
+          "label": "Iron",
+          "answer": [
+            {
+              "text": "Fe"
+            },
+            {
+              "text": "Atomic number 26"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The most-used metal in the world: steel is mostly iron. It rusts in damp air. Our blood uses it to carry oxygen, and the Earth's core is mostly iron. A magnet sticks to it."
+            }
+          ]
+        },
+        {
+          "id": "cobalt",
+          "label": "Cobalt",
+          "answer": [
+            {
+              "text": "Co"
+            },
+            {
+              "text": "Atomic number 27"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, silvery-blue metal used in rechargeable batteries, strong magnets and jet engine parts. It has given glass and pottery a deep blue colour for thousands of years. Vitamin B12 contains it."
+            }
+          ]
+        },
+        {
+          "id": "nickel",
+          "label": "Nickel",
+          "answer": [
+            {
+              "text": "Ni"
+            },
+            {
+              "text": "Atomic number 28"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A silvery metal that doesn't rust easily. It's used in coins, stainless steel and rechargeable batteries. Some people get a rash from jewellery that contains it."
+            }
+          ]
+        },
+        {
+          "id": "copper",
+          "label": "Copper",
+          "answer": [
+            {
+              "text": "Cu"
+            },
+            {
+              "text": "Atomic number 29"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A reddish-orange metal that carries electricity and heat very well, so it's in almost all electrical wiring and many water pipes. It turns green as it weathers, like the Statue of Liberty."
+            }
+          ]
+        },
+        {
+          "id": "zinc",
+          "label": "Zinc",
+          "answer": [
+            {
+              "text": "Zn"
+            },
+            {
+              "text": "Atomic number 30"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A bluish-grey metal coated onto steel to stop it rusting, called galvanising. It's mixed with copper to make brass, and it's in sunscreen and some batteries. We need a little in our food."
+            }
+          ]
+        },
+        {
+          "id": "gallium",
+          "label": "Gallium",
+          "answer": [
+            {
+              "text": "Ga"
+            },
+            {
+              "text": "Atomic number 31"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal that melts in your hand, at about 30 °C. It's used in LEDs, lasers and the chips in phones and solar panels."
+            }
+          ]
+        },
+        {
+          "id": "germanium",
+          "label": "Germanium",
+          "answer": [
+            {
+              "text": "Ge"
+            },
+            {
+              "text": "Atomic number 32"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A shiny, grey-white solid that's partly metal-like. It was in the first transistors, and it's still used in fibre-optic cables, night-vision lenses and some solar cells."
+            }
+          ]
+        },
+        {
+          "id": "arsenic",
+          "label": "Arsenic",
+          "answer": [
+            {
+              "text": "As"
+            },
+            {
+              "text": "Atomic number 33"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A grey solid, famous as a poison in old murder stories. Small amounts are used in some computer chips. It can occur naturally in well water in some parts of the world."
+            }
+          ]
+        },
+        {
+          "id": "selenium",
+          "label": "Selenium",
+          "answer": [
+            {
+              "text": "Se"
+            },
+            {
+              "text": "Atomic number 34"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A non-metal that conducts electricity better in light than in the dark, which made it useful in early photocopiers and light meters. Our bodies need a tiny amount, from foods such as Brazil nuts."
+            }
+          ]
+        },
+        {
+          "id": "bromine",
+          "label": "Bromine",
+          "answer": [
+            {
+              "text": "Br"
+            },
+            {
+              "text": "Atomic number 35"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of only two elements that are liquid at room temperature: a dark red-brown liquid with choking fumes. It's used in fire retardants and to clean hot tubs and spas."
+            }
+          ]
+        },
+        {
+          "id": "krypton",
+          "label": "Krypton",
+          "answer": [
+            {
+              "text": "Kr"
+            },
+            {
+              "text": "Atomic number 36"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A gas that doesn't react with anything, and is rare in the air. It's used in some bright lamps, such as airport runway lights, and in some double glazing to keep heat in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-5",
+      "title": "Period 5 (37–54)",
+      "entries": [
+        {
+          "id": "rubidium",
+          "label": "Rubidium",
+          "answer": [
+            {
+              "text": "Rb"
+            },
+            {
+              "text": "Atomic number 37"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A very soft metal that bursts into flames in air and reacts violently with water. It's used in very precise atomic clocks, such as those in some GPS satellites."
+            }
+          ]
+        },
+        {
+          "id": "strontium",
+          "label": "Strontium",
+          "answer": [
+            {
+              "text": "Sr"
+            },
+            {
+              "text": "Atomic number 38"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal that burns with a bright crimson flame, so it gives fireworks and red flares their colour. It's also in some toothpastes for sensitive teeth."
+            }
+          ]
+        },
+        {
+          "id": "yttrium",
+          "label": "Yttrium",
+          "answer": [
+            {
+              "text": "Y"
+            },
+            {
+              "text": "Atomic number 39"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A silvery metal used in the red colour of old TV screens, in white LEDs and in lasers. It was named after Ytterby, a village in Sweden."
+            }
+          ]
+        },
+        {
+          "id": "zirconium",
+          "label": "Zirconium",
+          "answer": [
+            {
+              "text": "Zr"
+            },
+            {
+              "text": "Atomic number 40"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A strong metal that resists heat and rust. It encases the fuel in nuclear reactors. Cubic zirconia, a cheap sparkling diamond substitute, is made from it."
+            }
+          ]
+        },
+        {
+          "id": "niobium",
+          "label": "Niobium",
+          "answer": [
+            {
+              "text": "Nb"
+            },
+            {
+              "text": "Atomic number 41"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, grey metal added to steel for pipelines and car bodies. Mixed with titanium, it makes the superconducting magnets in MRI scanners and particle accelerators."
+            }
+          ]
+        },
+        {
+          "id": "molybdenum",
+          "label": "Molybdenum",
+          "answer": [
+            {
+              "text": "Mo"
+            },
+            {
+              "text": "Atomic number 42"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, silvery metal with a very high melting point. It's added to steel for tools, engine parts and armour plate, and it's in some engine oils. Plants and people need a trace."
+            }
+          ]
+        },
+        {
+          "id": "technetium",
+          "label": "Technetium",
+          "answer": [
+            {
+              "text": "Tc"
+            },
+            {
+              "text": "Atomic number 43"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The lightest element with no stable form: all of it is radioactive. It was the first element made by people. Hospitals use it in scans to show how organs and bones are working."
+            }
+          ]
+        },
+        {
+          "id": "ruthenium",
+          "label": "Ruthenium",
+          "answer": [
+            {
+              "text": "Ru"
+            },
+            {
+              "text": "Atomic number 44"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, rare, silvery metal related to platinum. It's used to make electrical contacts last, in computer hard drives, and to harden platinum jewellery."
+            }
+          ]
+        },
+        {
+          "id": "rhodium",
+          "label": "Rhodium",
+          "answer": [
+            {
+              "text": "Rh"
+            },
+            {
+              "text": "Atomic number 45"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare, shiny, silvery metal and one of the most expensive. It's in car catalytic converters that clean exhaust fumes, and it's plated onto white-gold jewellery to make it gleam."
+            }
+          ]
+        },
+        {
+          "id": "palladium",
+          "label": "Palladium",
+          "answer": [
+            {
+              "text": "Pd"
+            },
+            {
+              "text": "Atomic number 46"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare, silvery-white metal. Most of it goes into car catalytic converters. It's also used in electronics, dental fillings and white-gold jewellery."
+            }
+          ]
+        },
+        {
+          "id": "silver",
+          "label": "Silver",
+          "answer": [
+            {
+              "text": "Ag"
+            },
+            {
+              "text": "Atomic number 47"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A shiny, precious metal used in jewellery, cutlery, coins and mirrors. It carries electricity better than any other metal, and it kills germs, so it's in some wound dressings. It tarnishes black."
+            }
+          ]
+        },
+        {
+          "id": "cadmium",
+          "label": "Cadmium",
+          "answer": [
+            {
+              "text": "Cd"
+            },
+            {
+              "text": "Atomic number 48"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, bluish metal that's poisonous. It was used in rechargeable batteries and bright yellow and red paints, but it's now mostly being replaced because it harms health."
+            }
+          ]
+        },
+        {
+          "id": "indium",
+          "label": "Indium",
+          "answer": [
+            {
+              "text": "In"
+            },
+            {
+              "text": "Atomic number 49"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A very soft, silvery metal that squeaks when bent. A see-through form of it coats the touchscreens and flat screens of phones, TVs and computers so they can carry electricity."
+            }
+          ]
+        },
+        {
+          "id": "tin",
+          "label": "Tin",
+          "answer": [
+            {
+              "text": "Sn"
+            },
+            {
+              "text": "Atomic number 50"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal that doesn't rust. It coats steel food cans to stop them rusting, which is why they're called tins. It's in solder for electronics, and mixed with copper it makes bronze."
+            }
+          ]
+        },
+        {
+          "id": "antimony",
+          "label": "Antimony",
+          "answer": [
+            {
+              "text": "Sb"
+            },
+            {
+              "text": "Atomic number 51"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A brittle, silvery-grey solid. It's mainly used to make plastics and fabrics flame-resistant, and to harden lead in car batteries. Ancient Egyptians used a form of it as black eye make-up."
+            }
+          ]
+        },
+        {
+          "id": "tellurium",
+          "label": "Tellurium",
+          "answer": [
+            {
+              "text": "Te"
+            },
+            {
+              "text": "Atomic number 52"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare, brittle, silvery solid. It's used in some solar panels, in rewritable discs and to make steel and copper easier to machine. Breathing it in gives you garlic breath."
+            }
+          ]
+        },
+        {
+          "id": "iodine",
+          "label": "Iodine",
+          "answer": [
+            {
+              "text": "I"
+            },
+            {
+              "text": "Atomic number 53"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shiny, dark grey-purple crystals that turn into a violet vapour when warmed. It's dabbed on cuts to kill germs, and added to table salt because our thyroid gland needs it."
+            }
+          ]
+        },
+        {
+          "id": "xenon",
+          "label": "Xenon",
+          "answer": [
+            {
+              "text": "Xe"
+            },
+            {
+              "text": "Atomic number 54"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare gas that doesn't react easily. It glows bright blue-white in some car headlights, camera flashes and cinema projectors. It can be used as an anaesthetic, and some spacecraft engines use it as fuel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-6",
+      "title": "Period 6 (55–86)",
+      "entries": [
+        {
+          "id": "caesium",
+          "label": "Caesium",
+          "alt": [
+            "Cesium"
+          ],
+          "answer": [
+            {
+              "text": "Cs"
+            },
+            {
+              "text": "Atomic number 55"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, golden metal that melts on a warm day and explodes in water. The world's time is set by caesium atomic clocks: the second is defined by how caesium atoms vibrate."
+            }
+          ]
+        },
+        {
+          "id": "barium",
+          "label": "Barium",
+          "answer": [
+            {
+              "text": "Ba"
+            },
+            {
+              "text": "Atomic number 56"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal. Patients drink a barium 'meal' so their gut shows up on X-rays. It gives fireworks a green colour, and it's used in drilling for oil."
+            }
+          ]
+        },
+        {
+          "id": "lanthanum",
+          "label": "Lanthanum",
+          "answer": [
+            {
+              "text": "La"
+            },
+            {
+              "text": "Atomic number 57"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery metal that starts the lanthanide series, sometimes called the rare earths. It's used in camera lenses, in the batteries of hybrid cars and in petrol refining."
+            }
+          ]
+        },
+        {
+          "id": "cerium",
+          "label": "Cerium",
+          "answer": [
+            {
+              "text": "Ce"
+            },
+            {
+              "text": "Atomic number 58"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The most common rare earth metal. It's the spark in lighter flints, it's used to polish glass, and it helps catalytic converters clean car exhaust."
+            }
+          ]
+        },
+        {
+          "id": "praseodymium",
+          "label": "Praseodymium",
+          "answer": [
+            {
+              "text": "Pr"
+            },
+            {
+              "text": "Atomic number 59"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery rare earth metal. It's used in strong magnets, in aircraft engine alloys, and to make the yellow-green glass in welders' goggles."
+            }
+          ]
+        },
+        {
+          "id": "neodymium",
+          "label": "Neodymium",
+          "answer": [
+            {
+              "text": "Nd"
+            },
+            {
+              "text": "Atomic number 60"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal that makes the strongest permanent magnets. They're in headphones, phone speakers, electric car motors and wind turbines."
+            }
+          ]
+        },
+        {
+          "id": "promethium",
+          "label": "Promethium",
+          "answer": [
+            {
+              "text": "Pm"
+            },
+            {
+              "text": "Atomic number 61"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal that's almost absent from nature. It was once used in glow-in-the-dark watch dials, and in tiny nuclear batteries for pacemakers and spacecraft."
+            }
+          ]
+        },
+        {
+          "id": "samarium",
+          "label": "Samarium",
+          "answer": [
+            {
+              "text": "Sm"
+            },
+            {
+              "text": "Atomic number 62"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal used in strong magnets that keep working when hot, for example in guitar pickups and aircraft. It's also used in a cancer treatment for bones."
+            }
+          ]
+        },
+        {
+          "id": "europium",
+          "label": "Europium",
+          "answer": [
+            {
+              "text": "Eu"
+            },
+            {
+              "text": "Atomic number 63"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal that glows red or blue under ultraviolet light. That makes it useful in screens and energy-saving lamps, and in euro banknotes to show they're genuine."
+            }
+          ]
+        },
+        {
+          "id": "gadolinium",
+          "label": "Gadolinium",
+          "answer": [
+            {
+              "text": "Gd"
+            },
+            {
+              "text": "Atomic number 64"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal that's strongly magnetic when cold. It's injected before some MRI scans so the pictures are clearer, and it's used in nuclear reactors to soak up neutrons."
+            }
+          ]
+        },
+        {
+          "id": "terbium",
+          "label": "Terbium",
+          "answer": [
+            {
+              "text": "Tb"
+            },
+            {
+              "text": "Atomic number 65"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal that glows green. It's used in screens and energy-saving lamps, and in magnets for electric car motors and wind turbines."
+            }
+          ]
+        },
+        {
+          "id": "dysprosium",
+          "label": "Dysprosium",
+          "answer": [
+            {
+              "text": "Dy"
+            },
+            {
+              "text": "Atomic number 66"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal added to neodymium magnets so they keep their strength when hot, as in electric car motors and wind turbines. The name comes from Greek for 'hard to get'."
+            }
+          ]
+        },
+        {
+          "id": "holmium",
+          "label": "Holmium",
+          "answer": [
+            {
+              "text": "Ho"
+            },
+            {
+              "text": "Atomic number 67"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal with the strongest magnetic pull of any element. It's used in medical lasers, such as those that break up kidney stones."
+            }
+          ]
+        },
+        {
+          "id": "erbium",
+          "label": "Erbium",
+          "answer": [
+            {
+              "text": "Er"
+            },
+            {
+              "text": "Atomic number 68"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare earth metal that gives glass a pink tint. It boosts the light signals in the fibre-optic cables that carry the internet, and it's used in skin and dental lasers."
+            }
+          ]
+        },
+        {
+          "id": "thulium",
+          "label": "Thulium",
+          "answer": [
+            {
+              "text": "Tm"
+            },
+            {
+              "text": "Atomic number 69"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of the rarest of the rare earth metals. It's used in some portable X-ray machines and surgical lasers, and in euro banknotes, where it glows blue under UV light."
+            }
+          ]
+        },
+        {
+          "id": "ytterbium",
+          "label": "Ytterbium",
+          "answer": [
+            {
+              "text": "Yb"
+            },
+            {
+              "text": "Atomic number 70"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, silvery rare earth metal used in some of the world's most precise atomic clocks, and in lasers. Like several other elements, it's named after the Swedish village of Ytterby."
+            }
+          ]
+        },
+        {
+          "id": "lutetium",
+          "label": "Lutetium",
+          "answer": [
+            {
+              "text": "Lu"
+            },
+            {
+              "text": "Atomic number 71"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The last and one of the rarest and priciest rare earth metals. It's used in PET medical scanners and, in radioactive form, in a treatment for some cancers."
+            }
+          ]
+        },
+        {
+          "id": "hafnium",
+          "label": "Hafnium",
+          "answer": [
+            {
+              "text": "Hf"
+            },
+            {
+              "text": "Atomic number 72"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A shiny metal that soaks up neutrons, so it's used in the rods that control nuclear reactors. It's also in computer chips and the hottest parts of jet engines."
+            }
+          ]
+        },
+        {
+          "id": "tantalum",
+          "label": "Tantalum",
+          "answer": [
+            {
+              "text": "Ta"
+            },
+            {
+              "text": "Atomic number 73"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hard, blue-grey metal that resists rust. Tiny tantalum parts store charge in phones and laptops, and the body accepts it well, so it's used in implants."
+            }
+          ]
+        },
+        {
+          "id": "tungsten",
+          "label": "Tungsten",
+          "answer": [
+            {
+              "text": "W"
+            },
+            {
+              "text": "Atomic number 74"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The metal with the highest melting point, over 3,400 °C, so it was used for the glowing filament in old light bulbs. It's very dense and hard, so it's in drill bits and darts."
+            }
+          ]
+        },
+        {
+          "id": "rhenium",
+          "label": "Rhenium",
+          "answer": [
+            {
+              "text": "Re"
+            },
+            {
+              "text": "Atomic number 75"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of the rarest metals in the Earth's crust. It can stand huge heat, so it's mixed into the hottest parts of jet engines, and it's used to make high-octane petrol."
+            }
+          ]
+        },
+        {
+          "id": "osmium",
+          "label": "Osmium",
+          "answer": [
+            {
+              "text": "Os"
+            },
+            {
+              "text": "Atomic number 76"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The densest natural element: a lump the size of a tennis ball would weigh about 3.5 kilograms. It's very hard and was used in fountain pen tips and record player needles."
+            }
+          ]
+        },
+        {
+          "id": "iridium",
+          "label": "Iridium",
+          "answer": [
+            {
+              "text": "Ir"
+            },
+            {
+              "text": "Atomic number 77"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of the rarest and most rust-proof metals. It's in long-life spark plugs and pen tips. A thin layer of it in rocks worldwide supports the idea that an asteroid killed the dinosaurs."
+            }
+          ]
+        },
+        {
+          "id": "platinum",
+          "label": "Platinum",
+          "answer": [
+            {
+              "text": "Pt"
+            },
+            {
+              "text": "Atomic number 78"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A precious, silvery-white metal that doesn't tarnish. It's used in jewellery, car catalytic converters, some cancer drugs and lab equipment."
+            }
+          ]
+        },
+        {
+          "id": "gold",
+          "label": "Gold",
+          "answer": [
+            {
+              "text": "Au"
+            },
+            {
+              "text": "Atomic number 79"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, yellow precious metal that never rusts or tarnishes. It's been prized for jewellery and coins for thousands of years. It's also in electronics, as it carries electricity well and never corrodes."
+            }
+          ]
+        },
+        {
+          "id": "mercury",
+          "label": "Mercury",
+          "alt": [
+            "Quicksilver"
+          ],
+          "answer": [
+            {
+              "text": "Hg"
+            },
+            {
+              "text": "Atomic number 80"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The only metal that's liquid at room temperature: a shiny silver liquid, also called quicksilver. It was used in thermometers and some dental fillings, but it's poisonous, so it's being phased out."
+            }
+          ]
+        },
+        {
+          "id": "thallium",
+          "label": "Thallium",
+          "answer": [
+            {
+              "text": "Tl"
+            },
+            {
+              "text": "Atomic number 81"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A soft, grey metal that's very poisonous, once used as rat poison. Today it's mostly used, in small radioactive doses, in heart scans, and in some special glass."
+            }
+          ]
+        },
+        {
+          "id": "lead",
+          "label": "Lead",
+          "answer": [
+            {
+              "text": "Pb"
+            },
+            {
+              "text": "Atomic number 82"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A heavy, soft, grey metal. It was used in water pipes, paint and petrol until people realised it's poisonous. It's still in car batteries and in X-ray shields."
+            }
+          ]
+        },
+        {
+          "id": "bismuth",
+          "label": "Bismuth",
+          "answer": [
+            {
+              "text": "Bi"
+            },
+            {
+              "text": "Atomic number 83"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A heavy, pinkish-silver metal that grows striking rainbow-coloured crystals. It's in medicines for upset stomachs, and it's used instead of lead in some fishing weights and shot."
+            }
+          ]
+        },
+        {
+          "id": "polonium",
+          "label": "Polonium",
+          "answer": [
+            {
+              "text": "Po"
+            },
+            {
+              "text": "Atomic number 84"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare, very radioactive and highly poisonous metal. It was discovered by Marie and Pierre Curie, and named after Poland, Marie's home country."
+            }
+          ]
+        },
+        {
+          "id": "astatine",
+          "label": "Astatine",
+          "answer": [
+            {
+              "text": "At"
+            },
+            {
+              "text": "Atomic number 85"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of the rarest natural elements: at any moment there's well under a gram in the whole Earth's crust, as it's very radioactive and soon decays. It's being tested as a cancer treatment."
+            }
+          ]
+        },
+        {
+          "id": "radon",
+          "label": "Radon",
+          "answer": [
+            {
+              "text": "Rn"
+            },
+            {
+              "text": "Atomic number 86"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive gas you can't see or smell, given off naturally by some rocks and soils. It can build up in houses and is a cause of lung cancer, so some homes test for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period-7",
+      "title": "Period 7 (87–118)",
+      "entries": [
+        {
+          "id": "francium",
+          "label": "Francium",
+          "answer": [
+            {
+              "text": "Fr"
+            },
+            {
+              "text": "Atomic number 87"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A very rare, radioactive metal: there's thought to be well under a kilogram in the whole Earth's crust at once. Too little has ever been made to see it. It's named after France."
+            }
+          ]
+        },
+        {
+          "id": "radium",
+          "label": "Radium",
+          "answer": [
+            {
+              "text": "Ra"
+            },
+            {
+              "text": "Atomic number 88"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal discovered by Marie and Pierre Curie. It glows faintly, and was once painted on watch dials, which made the workers who painted them ill. It's now used in a treatment for some cancers."
+            }
+          ]
+        },
+        {
+          "id": "actinium",
+          "label": "Actinium",
+          "answer": [
+            {
+              "text": "Ac"
+            },
+            {
+              "text": "Atomic number 89"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal that glows pale blue in the dark. It starts the actinide series, and it's being used in new treatments that target cancer cells."
+            }
+          ]
+        },
+        {
+          "id": "thorium",
+          "label": "Thorium",
+          "answer": [
+            {
+              "text": "Th"
+            },
+            {
+              "text": "Atomic number 90"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A mildly radioactive, silvery metal that's fairly common in rocks. It was used in camping gas lantern mantles, and it may one day fuel nuclear power stations. It's named after Thor."
+            }
+          ]
+        },
+        {
+          "id": "protactinium",
+          "label": "Protactinium",
+          "answer": [
+            {
+              "text": "Pa"
+            },
+            {
+              "text": "Atomic number 91"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A rare, radioactive, silvery metal found in tiny amounts in uranium ore. It's poisonous and has almost no uses outside scientific research."
+            }
+          ]
+        },
+        {
+          "id": "uranium",
+          "label": "Uranium",
+          "answer": [
+            {
+              "text": "U"
+            },
+            {
+              "text": "Atomic number 92"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A heavy, radioactive metal found in rocks. It's the main fuel for nuclear power stations, and was used in the first atomic bombs. It's named after the planet Uranus."
+            }
+          ]
+        },
+        {
+          "id": "neptunium",
+          "label": "Neptunium",
+          "answer": [
+            {
+              "text": "Np"
+            },
+            {
+              "text": "Atomic number 93"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in nuclear reactors. It was the first element heavier than uranium to be made, and is named after Neptune, the planet after Uranus."
+            }
+          ]
+        },
+        {
+          "id": "plutonium",
+          "label": "Plutonium",
+          "answer": [
+            {
+              "text": "Pu"
+            },
+            {
+              "text": "Atomic number 94"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in nuclear reactors. It's used in nuclear weapons and some reactor fuel. A form of it powers spacecraft that travel too far from the Sun for solar panels."
+            }
+          ]
+        },
+        {
+          "id": "americium",
+          "label": "Americium",
+          "answer": [
+            {
+              "text": "Am"
+            },
+            {
+              "text": "Atomic number 95"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in nuclear reactors. A tiny amount is in many household smoke alarms: it helps them sense smoke. It's named after the Americas."
+            }
+          ]
+        },
+        {
+          "id": "curium",
+          "label": "Curium",
+          "answer": [
+            {
+              "text": "Cm"
+            },
+            {
+              "text": "Atomic number 96"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in nuclear reactors and named after Marie and Pierre Curie. It's been used on Mars rovers to work out what rocks are made of."
+            }
+          ]
+        },
+        {
+          "id": "berkelium",
+          "label": "Berkelium",
+          "answer": [
+            {
+              "text": "Bk"
+            },
+            {
+              "text": "Atomic number 97"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in tiny amounts in special reactors. Its only use is in research, including as a starting point for making even heavier elements. It's named after Berkeley in California."
+            }
+          ]
+        },
+        {
+          "id": "californium",
+          "label": "Californium",
+          "answer": [
+            {
+              "text": "Cf"
+            },
+            {
+              "text": "Atomic number 98"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal made in reactors and named after California. It gives off neutrons, which are used to start up nuclear reactors and to find gold, oil and hidden explosives."
+            }
+          ]
+        },
+        {
+          "id": "einsteinium",
+          "label": "Einsteinium",
+          "answer": [
+            {
+              "text": "Es"
+            },
+            {
+              "text": "Atomic number 99"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal first found in the debris of the first hydrogen bomb test, in 1952. Only tiny amounts have ever been made. It's named after Albert Einstein."
+            }
+          ]
+        },
+        {
+          "id": "fermium",
+          "label": "Fermium",
+          "answer": [
+            {
+              "text": "Fm"
+            },
+            {
+              "text": "Atomic number 100"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive metal also first found in hydrogen bomb debris, and named after the physicist Enrico Fermi. Only tiny traces have ever been made, so it's used only in research."
+            }
+          ]
+        },
+        {
+          "id": "mendelevium",
+          "label": "Mendelevium",
+          "answer": [
+            {
+              "text": "Md"
+            },
+            {
+              "text": "Atomic number 101"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive element made a few atoms at a time in a lab. It's named after Dmitri Mendeleev, the Russian chemist who drew up the first periodic table."
+            }
+          ]
+        },
+        {
+          "id": "nobelium",
+          "label": "Nobelium",
+          "answer": [
+            {
+              "text": "No"
+            },
+            {
+              "text": "Atomic number 102"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive element made only a few atoms at a time, by smashing lighter atoms together. It's named after Alfred Nobel, who founded the Nobel Prizes."
+            }
+          ]
+        },
+        {
+          "id": "lawrencium",
+          "label": "Lawrencium",
+          "answer": [
+            {
+              "text": "Lr"
+            },
+            {
+              "text": "Atomic number 103"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A radioactive element made only a few atoms at a time, with no use outside research. It's named after Ernest Lawrence, who invented the cyclotron, a type of particle accelerator."
+            }
+          ]
+        },
+        {
+          "id": "rutherfordium",
+          "label": "Rutherfordium",
+          "answer": [
+            {
+              "text": "Rf"
+            },
+            {
+              "text": "Atomic number 104"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A very short-lived, man-made element, made a few atoms at a time. It's named after Ernest Rutherford, who discovered that atoms have a tiny nucleus at their centre."
+            }
+          ]
+        },
+        {
+          "id": "dubnium",
+          "label": "Dubnium",
+          "answer": [
+            {
+              "text": "Db"
+            },
+            {
+              "text": "Atomic number 105"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only hours at most before it decays. It's named after Dubna, the town near Moscow where an important nuclear research lab is."
+            }
+          ]
+        },
+        {
+          "id": "seaborgium",
+          "label": "Seaborgium",
+          "answer": [
+            {
+              "text": "Sg"
+            },
+            {
+              "text": "Atomic number 106"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only minutes or less. It's named after Glenn Seaborg, who helped discover ten elements, and it was named while he was still alive."
+            }
+          ]
+        },
+        {
+          "id": "bohrium",
+          "label": "Bohrium",
+          "answer": [
+            {
+              "text": "Bh"
+            },
+            {
+              "text": "Atomic number 107"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds to minutes before decaying. It's named after Niels Bohr, who worked out how electrons are arranged around an atom."
+            }
+          ]
+        },
+        {
+          "id": "hassium",
+          "label": "Hassium",
+          "answer": [
+            {
+              "text": "Hs"
+            },
+            {
+              "text": "Atomic number 108"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element made a few atoms at a time, in Darmstadt in Germany. It's named after Hesse, the German state where the lab is."
+            }
+          ]
+        },
+        {
+          "id": "meitnerium",
+          "label": "Meitnerium",
+          "answer": [
+            {
+              "text": "Mt"
+            },
+            {
+              "text": "Atomic number 109"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds. It's named after Lise Meitner, who helped explain how atoms split in nuclear fission."
+            }
+          ]
+        },
+        {
+          "id": "darmstadtium",
+          "label": "Darmstadtium",
+          "answer": [
+            {
+              "text": "Ds"
+            },
+            {
+              "text": "Atomic number 110"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds. It's named after Darmstadt, the German city whose lab first made it."
+            }
+          ]
+        },
+        {
+          "id": "roentgenium",
+          "label": "Roentgenium",
+          "answer": [
+            {
+              "text": "Rg"
+            },
+            {
+              "text": "Atomic number 111"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds or less. It's named after Wilhelm Röntgen, who discovered X-rays."
+            }
+          ]
+        },
+        {
+          "id": "copernicium",
+          "label": "Copernicium",
+          "answer": [
+            {
+              "text": "Cn"
+            },
+            {
+              "text": "Atomic number 112"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds or less. It may behave like a gas or a volatile metal. It's named after Copernicus, who said the Earth goes round the Sun."
+            }
+          ]
+        },
+        {
+          "id": "nihonium",
+          "label": "Nihonium",
+          "answer": [
+            {
+              "text": "Nh"
+            },
+            {
+              "text": "Atomic number 113"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element first made in Japan, the first element discovered in Asia. Its name comes from Nihon, a Japanese name for Japan. It lasts only seconds or less."
+            }
+          ]
+        },
+        {
+          "id": "flerovium",
+          "label": "Flerovium",
+          "answer": [
+            {
+              "text": "Fl"
+            },
+            {
+              "text": "Atomic number 114"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only seconds or less. It's named after the Flerov lab in Dubna, Russia, which is named after the physicist Georgy Flerov."
+            }
+          ]
+        },
+        {
+          "id": "moscovium",
+          "label": "Moscovium",
+          "answer": [
+            {
+              "text": "Mc"
+            },
+            {
+              "text": "Atomic number 115"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only a fraction of a second. It's named after the Moscow region of Russia, where the lab that made it is."
+            }
+          ]
+        },
+        {
+          "id": "livermorium",
+          "label": "Livermorium",
+          "answer": [
+            {
+              "text": "Lv"
+            },
+            {
+              "text": "Atomic number 116"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only a fraction of a second. It's named after the Lawrence Livermore lab in California, which helped discover it."
+            }
+          ]
+        },
+        {
+          "id": "tennessine",
+          "label": "Tennessine",
+          "answer": [
+            {
+              "text": "Ts"
+            },
+            {
+              "text": "Atomic number 117"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A man-made element that lasts only a fraction of a second. It's named after the US state of Tennessee, home of labs that helped make it."
+            }
+          ]
+        },
+        {
+          "id": "oganesson",
+          "label": "Oganesson",
+          "answer": [
+            {
+              "text": "Og"
+            },
+            {
+              "text": "Atomic number 118"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The heaviest element known, as of 2026. Only a handful of its atoms have ever been made, each lasting less than a thousandth of a second. It's named after the physicist Yuri Oganessian."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

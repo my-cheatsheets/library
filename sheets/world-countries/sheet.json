@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "title": "Capital Cities & Flags",
-  "description": "Complete reference of national capital cities grouped by continent, including countries with multiple official capitals.",
+  "title": "World Countries",
+  "description": "Every country's capital and flag, by continent, with its currency, ISO country codes and time zones.",
   "images": [
     {
       "id": "flag-algeria",
@@ -807,6 +807,17 @@
             {
               "text": "Algiers"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Algerian Dinar (DZD, د.ج.)"
+            },
+            {
+              "text": "ISO code: DZ · DZA"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time"
+            }
           ]
         },
         {
@@ -818,6 +829,17 @@
             },
             {
               "text": "Luanda"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Angolan Kwanza (AOA, Kz)"
+            },
+            {
+              "text": "ISO code: AO · AGO"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -835,6 +857,15 @@
           "detail": [
             {
               "text": "Porto-Novo is the official capital; Cotonou is the de facto seat of government."
+            },
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: BJ · BEN"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -848,6 +879,17 @@
             {
               "text": "Gaborone"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Botswanan Pula (BWP, P)"
+            },
+            {
+              "text": "ISO code: BW · BWA"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -859,6 +901,17 @@
             },
             {
               "text": "Ouagadougou"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: BF · BFA"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -876,6 +929,15 @@
           "detail": [
             {
               "text": "Gitega is the political capital; Bujumbura is the economic capital."
+            },
+            {
+              "text": "Currency: Burundian Franc (BIF, FBu)"
+            },
+            {
+              "text": "ISO code: BI · BDI"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
             }
           ]
         },
@@ -892,6 +954,17 @@
             {
               "text": "Praia"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Cape Verdean Escudo (CVE, Esc)"
+            },
+            {
+              "text": "ISO code: CV · CPV"
+            },
+            {
+              "text": "Time zone: UTC−1 Cape Verde Standard Time"
+            }
           ]
         },
         {
@@ -903,6 +976,17 @@
             },
             {
               "text": "Yaoundé"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: CM · CMR"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -919,6 +1003,17 @@
             {
               "text": "Bangui"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: CF · CAF"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
+            }
           ]
         },
         {
@@ -931,6 +1026,17 @@
             {
               "text": "N'Djamena"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: TD · TCD"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
+            }
           ]
         },
         {
@@ -942,6 +1048,17 @@
             },
             {
               "text": "Moroni"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Comorian Franc (KMF, CF)"
+            },
+            {
+              "text": "ISO code: KM · COM"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
             }
           ]
         },
@@ -961,6 +1078,17 @@
             {
               "text": "Kinshasa"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Congolese Franc (CDF, FC)"
+            },
+            {
+              "text": "ISO code: CD · COD"
+            },
+            {
+              "text": "Time zones:\nUTC+1 West Africa Time\nUTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -975,6 +1103,17 @@
             },
             {
               "text": "Brazzaville"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: CG · COG"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -995,6 +1134,15 @@
           "detail": [
             {
               "text": "Yamoussoukro is the official capital; Abidjan is the de facto seat of government."
+            },
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: CI · CIV"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -1008,6 +1156,17 @@
             {
               "text": "Djibouti"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Djiboutian Franc (DJF, Fdj)"
+            },
+            {
+              "text": "ISO code: DJ · DJI"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
+            }
           ]
         },
         {
@@ -1019,6 +1178,17 @@
             },
             {
               "text": "Cairo"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Egyptian Pound (EGP, ج.م.)"
+            },
+            {
+              "text": "ISO code: EG · EGY"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Friday in April to the last Thursday in October"
             }
           ]
         },
@@ -1036,6 +1206,15 @@
           "detail": [
             {
               "text": "Malabo is the current capital; Ciudad de la Paz is under development as the future capital."
+            },
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: GQ · GNQ"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -1048,6 +1227,17 @@
             },
             {
               "text": "Asmara"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Eritrean Nakfa (ERN, Nfk)"
+            },
+            {
+              "text": "ISO code: ER · ERI"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
             }
           ]
         },
@@ -1068,6 +1258,15 @@
           "detail": [
             {
               "text": "Mbabane is the administrative capital; Lobamba is the royal and legislative capital."
+            },
+            {
+              "text": "Currency: Swazi Lilangeni (SZL, E)"
+            },
+            {
+              "text": "ISO code: SZ · SWZ"
+            },
+            {
+              "text": "Time zone: UTC+2 South Africa Standard Time"
             }
           ]
         },
@@ -1081,6 +1280,17 @@
             {
               "text": "Addis Ababa"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Ethiopian Birr (ETB, ብር)"
+            },
+            {
+              "text": "ISO code: ET · ETH"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
+            }
           ]
         },
         {
@@ -1092,6 +1302,17 @@
             },
             {
               "text": "Libreville"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Central African CFA Franc (XAF, FCFA)"
+            },
+            {
+              "text": "ISO code: GA · GAB"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -1105,6 +1326,17 @@
             {
               "text": "Banjul"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Gambian Dalasi (GMD, D)"
+            },
+            {
+              "text": "ISO code: GM · GMB"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1116,6 +1348,17 @@
             },
             {
               "text": "Accra"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Ghanaian Cedi (GHS, GH₵)"
+            },
+            {
+              "text": "ISO code: GH · GHA"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -1129,6 +1372,17 @@
             {
               "text": "Conakry"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Guinean Franc (GNF, FG)"
+            },
+            {
+              "text": "ISO code: GN · GIN"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1140,6 +1394,17 @@
             },
             {
               "text": "Bissau"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: GW · GNB"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -1153,6 +1418,17 @@
             {
               "text": "Nairobi"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Kenyan Shilling (KES, Ksh)"
+            },
+            {
+              "text": "ISO code: KE · KEN"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
+            }
           ]
         },
         {
@@ -1164,6 +1440,17 @@
             },
             {
               "text": "Maseru"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Lesotho Loti (LSL, M); South African Rand (ZAR, R)"
+            },
+            {
+              "text": "ISO code: LS · LSO"
+            },
+            {
+              "text": "Time zone: UTC+2 South Africa Standard Time"
             }
           ]
         },
@@ -1177,6 +1464,17 @@
             {
               "text": "Monrovia"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Liberian Dollar (LRD, $)"
+            },
+            {
+              "text": "ISO code: LR · LBR"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1188,6 +1486,17 @@
             },
             {
               "text": "Tripoli"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Libyan Dinar (LYD, د.ل.)"
+            },
+            {
+              "text": "ISO code: LY · LBY"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time"
             }
           ]
         },
@@ -1201,6 +1510,17 @@
             {
               "text": "Antananarivo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Malagasy Ariary (MGA, Ar)"
+            },
+            {
+              "text": "ISO code: MG · MDG"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
+            }
           ]
         },
         {
@@ -1212,6 +1532,17 @@
             },
             {
               "text": "Lilongwe"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Malawian Kwacha (MWK, MK)"
+            },
+            {
+              "text": "ISO code: MW · MWI"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
             }
           ]
         },
@@ -1225,6 +1556,17 @@
             {
               "text": "Bamako"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: ML · MLI"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1236,6 +1578,17 @@
             },
             {
               "text": "Nouakchott"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Mauritanian Ouguiya (MRU, أ.م.)"
+            },
+            {
+              "text": "ISO code: MR · MRT"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -1249,6 +1602,17 @@
             {
               "text": "Port Louis"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Mauritian Rupee (MUR, Rs)"
+            },
+            {
+              "text": "ISO code: MU · MUS"
+            },
+            {
+              "text": "Time zone: UTC+4 Mauritius Standard Time"
+            }
           ]
         },
         {
@@ -1260,6 +1624,17 @@
             },
             {
               "text": "Rabat"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Moroccan Dirham (MAD, د.م.)"
+            },
+            {
+              "text": "ISO code: MA · MAR"
+            },
+            {
+              "text": "Time zone: UTC+1, but UTC during Ramadan"
             }
           ]
         },
@@ -1273,6 +1648,17 @@
             {
               "text": "Maputo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Mozambican Metical (MZN, MTn)"
+            },
+            {
+              "text": "ISO code: MZ · MOZ"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -1284,6 +1670,17 @@
             },
             {
               "text": "Windhoek"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Namibian Dollar (NAD, $); South African Rand (ZAR, R)"
+            },
+            {
+              "text": "ISO code: NA · NAM"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
             }
           ]
         },
@@ -1297,6 +1694,17 @@
             {
               "text": "Niamey"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: NE · NER"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
+            }
           ]
         },
         {
@@ -1308,6 +1716,17 @@
             },
             {
               "text": "Abuja"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Nigerian Naira (NGN, ₦)"
+            },
+            {
+              "text": "ISO code: NG · NGA"
+            },
+            {
+              "text": "Time zone: UTC+1 West Africa Time"
             }
           ]
         },
@@ -1321,6 +1740,17 @@
             {
               "text": "Kigali"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Rwandan Franc (RWF, RF)"
+            },
+            {
+              "text": "ISO code: RW · RWA"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -1332,6 +1762,17 @@
             },
             {
               "text": "São Tomé"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: São Tomé & Príncipe Dobra (STN, Db)"
+            },
+            {
+              "text": "ISO code: ST · STP"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -1345,6 +1786,17 @@
             {
               "text": "Dakar"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: SN · SEN"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1356,6 +1808,17 @@
             },
             {
               "text": "Victoria"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Seychellois Rupee (SCR, SR)"
+            },
+            {
+              "text": "ISO code: SC · SYC"
+            },
+            {
+              "text": "Time zone: UTC+4 Seychelles Time"
             }
           ]
         },
@@ -1369,6 +1832,17 @@
             {
               "text": "Freetown"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Sierra Leonean Leone (SLE, Le)"
+            },
+            {
+              "text": "ISO code: SL · SLE"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1380,6 +1854,17 @@
             },
             {
               "text": "Mogadishu"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Somali Shilling (SOS, S)"
+            },
+            {
+              "text": "ISO code: SO · SOM"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
             }
           ]
         },
@@ -1397,6 +1882,15 @@
           "detail": [
             {
               "text": "Pretoria is the executive capital, Cape Town is the legislative capital, and Bloemfontein is the judicial capital."
+            },
+            {
+              "text": "Currency: South African Rand (ZAR, R)"
+            },
+            {
+              "text": "ISO code: ZA · ZAF"
+            },
+            {
+              "text": "Time zone: UTC+2 South Africa Standard Time"
             }
           ]
         },
@@ -1410,6 +1904,17 @@
             {
               "text": "Juba"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: South Sudanese Pound (SSP, £)"
+            },
+            {
+              "text": "ISO code: SS · SSD"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -1421,6 +1926,17 @@
             },
             {
               "text": "Khartoum"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Sudanese Pound (SDG, ج.س.)"
+            },
+            {
+              "text": "ISO code: SD · SDN"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
             }
           ]
         },
@@ -1438,6 +1954,15 @@
           "detail": [
             {
               "text": "Dodoma is the official capital; Dar es Salaam is the de facto seat of government."
+            },
+            {
+              "text": "Currency: Tanzanian Shilling (TZS, TSh)"
+            },
+            {
+              "text": "ISO code: TZ · TZA"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
             }
           ]
         },
@@ -1451,6 +1976,17 @@
             {
               "text": "Lomé"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: West African CFA Franc (XOF, F CFA)"
+            },
+            {
+              "text": "ISO code: TG · TGO"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
+            }
           ]
         },
         {
@@ -1462,6 +1998,17 @@
             },
             {
               "text": "Tunis"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Tunisian Dinar (TND, د.ت.)"
+            },
+            {
+              "text": "ISO code: TN · TUN"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time"
             }
           ]
         },
@@ -1475,6 +2022,17 @@
             {
               "text": "Kampala"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Ugandan Shilling (UGX, USh)"
+            },
+            {
+              "text": "ISO code: UG · UGA"
+            },
+            {
+              "text": "Time zone: UTC+3 East Africa Time"
+            }
           ]
         },
         {
@@ -1487,6 +2045,17 @@
             {
               "text": "Lusaka"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Zambian Kwacha (ZMW, K)"
+            },
+            {
+              "text": "ISO code: ZM · ZMB"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
+            }
           ]
         },
         {
@@ -1498,6 +2067,17 @@
             },
             {
               "text": "Harare"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Zimbabwean Gold (ZWG, ZiG); US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: ZW · ZWE"
+            },
+            {
+              "text": "Time zone: UTC+2 Central Africa Time"
             }
           ]
         }
@@ -1517,6 +2097,17 @@
             {
               "text": "Kabul"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Afghan Afghani (AFN, ؋)"
+            },
+            {
+              "text": "ISO code: AF · AFG"
+            },
+            {
+              "text": "Time zone: UTC+4:30 Afghanistan Time"
+            }
           ]
         },
         {
@@ -1528,6 +2119,17 @@
             },
             {
               "text": "Yerevan"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Armenian Dram (AMD, ֏)"
+            },
+            {
+              "text": "ISO code: AM · ARM"
+            },
+            {
+              "text": "Time zone: UTC+4 Armenia Standard Time"
             }
           ]
         },
@@ -1541,6 +2143,17 @@
             {
               "text": "Baku"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Azerbaijani Manat (AZN, ₼)"
+            },
+            {
+              "text": "ISO code: AZ · AZE"
+            },
+            {
+              "text": "Time zone: UTC+4 Azerbaijan Standard Time"
+            }
           ]
         },
         {
@@ -1552,6 +2165,17 @@
             },
             {
               "text": "Manama"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Bahraini Dinar (BHD, د.ب.)"
+            },
+            {
+              "text": "ISO code: BH · BHR"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
             }
           ]
         },
@@ -1565,6 +2189,17 @@
             {
               "text": "Dhaka"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Bangladeshi Taka (BDT, ৳)"
+            },
+            {
+              "text": "ISO code: BD · BGD"
+            },
+            {
+              "text": "Time zone: UTC+6 Bangladesh Standard Time"
+            }
           ]
         },
         {
@@ -1576,6 +2211,17 @@
             },
             {
               "text": "Thimphu"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Bhutanese Ngultrum (BTN, Nu.); Indian Rupee (INR, ₹)"
+            },
+            {
+              "text": "ISO code: BT · BTN"
+            },
+            {
+              "text": "Time zone: UTC+6 Bhutan Time"
             }
           ]
         },
@@ -1592,6 +2238,17 @@
             {
               "text": "Bandar Seri Begawan"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Brunei Dollar (BND, $)"
+            },
+            {
+              "text": "ISO code: BN · BRN"
+            },
+            {
+              "text": "Time zone: UTC+8 Brunei Time"
+            }
           ]
         },
         {
@@ -1603,6 +2260,17 @@
             },
             {
               "text": "Phnom Penh"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Cambodian Riel (KHR, ៛)"
+            },
+            {
+              "text": "ISO code: KH · KHM"
+            },
+            {
+              "text": "Time zone: UTC+7 Indochina Time"
             }
           ]
         },
@@ -1620,6 +2288,17 @@
             {
               "text": "Beijing"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Chinese Yuan (CNY, ¥)"
+            },
+            {
+              "text": "ISO code: CN · CHN"
+            },
+            {
+              "text": "Time zones:\nUTC+6 Ürümqi Time\nUTC+8 China Standard Time"
+            }
           ]
         },
         {
@@ -1631,6 +2310,17 @@
             },
             {
               "text": "Nicosia"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: CY · CYP"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -1644,6 +2334,17 @@
             {
               "text": "Tbilisi"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Georgian Lari (GEL, ₾)"
+            },
+            {
+              "text": "ISO code: GE · GEO"
+            },
+            {
+              "text": "Time zone: UTC+4 Georgia Standard Time"
+            }
           ]
         },
         {
@@ -1655,6 +2356,17 @@
             },
             {
               "text": "New Delhi"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Indian Rupee (INR, ₹)"
+            },
+            {
+              "text": "ISO code: IN · IND"
+            },
+            {
+              "text": "Time zone: UTC+5:30 India Standard Time"
             }
           ]
         },
@@ -1672,6 +2384,15 @@
           "detail": [
             {
               "text": "Jakarta is the current capital; Nusantara is under development as the future capital."
+            },
+            {
+              "text": "Currency: Indonesian Rupiah (IDR, Rp)"
+            },
+            {
+              "text": "ISO code: ID · IDN"
+            },
+            {
+              "text": "Time zones:\nUTC+7 Western Indonesia Time\nUTC+8 Central Indonesia Time\nUTC+9 Eastern Indonesia Time"
             }
           ]
         },
@@ -1688,6 +2409,17 @@
             {
               "text": "Tehran"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Iranian Rial (IRR, ریال)"
+            },
+            {
+              "text": "ISO code: IR · IRN"
+            },
+            {
+              "text": "Time zone: UTC+3:30 Iran Standard Time"
+            }
           ]
         },
         {
@@ -1699,6 +2431,17 @@
             },
             {
               "text": "Baghdad"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Iraqi Dinar (IQD, د.ع.)"
+            },
+            {
+              "text": "ISO code: IQ · IRQ"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
             }
           ]
         },
@@ -1716,6 +2459,15 @@
           "detail": [
             {
               "text": "Disputed status; most foreign embassies are located in Tel Aviv."
+            },
+            {
+              "text": "Currency: Israeli New Shekel (ILS, ₪)"
+            },
+            {
+              "text": "ISO code: IL · ISR"
+            },
+            {
+              "text": "Time zone: UTC+2 Israel Standard Time; UTC+3 in summer (Israel Daylight Time), from the Friday before the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -1729,6 +2481,17 @@
             {
               "text": "Tokyo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Japanese Yen (JPY, ¥)"
+            },
+            {
+              "text": "ISO code: JP · JPN"
+            },
+            {
+              "text": "Time zone: UTC+9 Japan Standard Time"
+            }
           ]
         },
         {
@@ -1740,6 +2503,17 @@
             },
             {
               "text": "Amman"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Jordanian Dinar (JOD, د.أ.)"
+            },
+            {
+              "text": "ISO code: JO · JOR"
+            },
+            {
+              "text": "Time zone: UTC+3"
             }
           ]
         },
@@ -1753,6 +2527,17 @@
             {
               "text": "Astana"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Kazakhstani Tenge (KZT, ₸)"
+            },
+            {
+              "text": "ISO code: KZ · KAZ"
+            },
+            {
+              "text": "Time zone: UTC+5 Kazakhstan Time"
+            }
           ]
         },
         {
@@ -1765,6 +2550,17 @@
             {
               "text": "Kuwait City"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Kuwaiti Dinar (KWD, د.ك.)"
+            },
+            {
+              "text": "ISO code: KW · KWT"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
+            }
           ]
         },
         {
@@ -1776,6 +2572,17 @@
             },
             {
               "text": "Bishkek"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Kyrgyz Som (KGS, сом)"
+            },
+            {
+              "text": "ISO code: KG · KGZ"
+            },
+            {
+              "text": "Time zone: UTC+6 Kyrgyzstan Time"
             }
           ]
         },
@@ -1792,6 +2599,17 @@
             {
               "text": "Vientiane"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Laotian Kip (LAK, ₭)"
+            },
+            {
+              "text": "ISO code: LA · LAO"
+            },
+            {
+              "text": "Time zone: UTC+7 Indochina Time"
+            }
           ]
         },
         {
@@ -1803,6 +2621,17 @@
             },
             {
               "text": "Beirut"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Lebanese Pound (LBP, ل.ل.)"
+            },
+            {
+              "text": "ISO code: LB · LBN"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -1820,6 +2649,15 @@
           "detail": [
             {
               "text": "Kuala Lumpur is the official and royal capital; Putrajaya is the administrative and judicial capital."
+            },
+            {
+              "text": "Currency: Malaysian Ringgit (MYR, RM)"
+            },
+            {
+              "text": "ISO code: MY · MYS"
+            },
+            {
+              "text": "Time zone: UTC+8 Malaysia Time"
             }
           ]
         },
@@ -1833,6 +2671,17 @@
             {
               "text": "Malé"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Maldivian Rufiyaa (MVR, ރ.)"
+            },
+            {
+              "text": "ISO code: MV · MDV"
+            },
+            {
+              "text": "Time zone: UTC+5 Maldives Time"
+            }
           ]
         },
         {
@@ -1844,6 +2693,17 @@
             },
             {
               "text": "Ulaanbaatar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Mongolian Tugrik (MNT, ₮)"
+            },
+            {
+              "text": "ISO code: MN · MNG"
+            },
+            {
+              "text": "Time zones:\nUTC+7 Khovd Standard Time\nUTC+8 Ulaanbaatar Standard Time"
             }
           ]
         },
@@ -1860,6 +2720,17 @@
             {
               "text": "Naypyidaw"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Myanmar Kyat (MMK, K)"
+            },
+            {
+              "text": "ISO code: MM · MMR"
+            },
+            {
+              "text": "Time zone: UTC+6:30 Myanmar Time"
+            }
           ]
         },
         {
@@ -1871,6 +2742,17 @@
             },
             {
               "text": "Kathmandu"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Nepalese Rupee (NPR, नेरू)"
+            },
+            {
+              "text": "ISO code: NP · NPL"
+            },
+            {
+              "text": "Time zone: UTC+5:45 Nepal Time"
             }
           ]
         },
@@ -1887,6 +2769,17 @@
             {
               "text": "Pyongyang"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: North Korean Won (KPW, ₩)"
+            },
+            {
+              "text": "ISO code: KP · PRK"
+            },
+            {
+              "text": "Time zone: UTC+9 Korean Standard Time"
+            }
           ]
         },
         {
@@ -1899,6 +2792,17 @@
             {
               "text": "Muscat"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Omani Rial (OMR, ر.ع.)"
+            },
+            {
+              "text": "ISO code: OM · OMN"
+            },
+            {
+              "text": "Time zone: UTC+4 Gulf Standard Time"
+            }
           ]
         },
         {
@@ -1910,6 +2814,17 @@
             },
             {
               "text": "Islamabad"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Pakistani Rupee (PKR, Rs)"
+            },
+            {
+              "text": "ISO code: PK · PAK"
+            },
+            {
+              "text": "Time zone: UTC+5 Pakistan Standard Time"
             }
           ]
         },
@@ -1927,6 +2842,15 @@
           "detail": [
             {
               "text": "Jerusalem is the proclaimed capital; Ramallah serves as the administrative center."
+            },
+            {
+              "text": "Currencies: Israeli New Shekel (ILS, ₪); Jordanian Dinar (JOD, د.أ.)"
+            },
+            {
+              "text": "ISO code: PS · PSE"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), on dates set each year"
             }
           ]
         },
@@ -1940,6 +2864,17 @@
             {
               "text": "Manila"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Philippine Peso (PHP, ₱)"
+            },
+            {
+              "text": "ISO code: PH · PHL"
+            },
+            {
+              "text": "Time zone: UTC+8 Philippine Standard Time"
+            }
           ]
         },
         {
@@ -1951,6 +2886,17 @@
             },
             {
               "text": "Doha"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Qatari Riyal (QAR, ر.ق.)"
+            },
+            {
+              "text": "ISO code: QA · QAT"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
             }
           ]
         },
@@ -1967,6 +2913,17 @@
             {
               "text": "Riyadh"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Saudi Riyal (SAR, ر.س.)"
+            },
+            {
+              "text": "ISO code: SA · SAU"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
+            }
           ]
         },
         {
@@ -1978,6 +2935,17 @@
             },
             {
               "text": "Singapore"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Singapore Dollar (SGD, $)"
+            },
+            {
+              "text": "ISO code: SG · SGP"
+            },
+            {
+              "text": "Time zone: UTC+8 Singapore Standard Time"
             }
           ]
         },
@@ -1995,6 +2963,17 @@
             {
               "text": "Seoul"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: South Korean Won (KRW, ₩)"
+            },
+            {
+              "text": "ISO code: KR · KOR"
+            },
+            {
+              "text": "Time zone: UTC+9 Korean Standard Time"
+            }
           ]
         },
         {
@@ -2011,6 +2990,15 @@
           "detail": [
             {
               "text": "Sri Jayawardenepura Kotte is the legislative capital; Colombo is the executive and judicial capital."
+            },
+            {
+              "text": "Currency: Sri Lankan Rupee (LKR, රු.)"
+            },
+            {
+              "text": "ISO code: LK · LKA"
+            },
+            {
+              "text": "Time zone: UTC+5:30 India Standard Time"
             }
           ]
         },
@@ -2023,6 +3011,17 @@
             },
             {
               "text": "Damascus"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Syrian Pound (SYP, ل.س.)"
+            },
+            {
+              "text": "ISO code: SY · SYR"
+            },
+            {
+              "text": "Time zone: UTC+3"
             }
           ]
         },
@@ -2040,6 +3039,17 @@
             {
               "text": "Taipei"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: New Taiwan Dollar (TWD, $)"
+            },
+            {
+              "text": "ISO code: TW · TWN"
+            },
+            {
+              "text": "Time zone: UTC+8 Taiwan Standard Time"
+            }
           ]
         },
         {
@@ -2052,6 +3062,17 @@
             {
               "text": "Dushanbe"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Tajikistani Somoni (TJS, SM)"
+            },
+            {
+              "text": "ISO code: TJ · TJK"
+            },
+            {
+              "text": "Time zone: UTC+5 Tajikistan Time"
+            }
           ]
         },
         {
@@ -2063,6 +3084,17 @@
             },
             {
               "text": "Bangkok"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Thai Baht (THB, ฿)"
+            },
+            {
+              "text": "ISO code: TH · THA"
+            },
+            {
+              "text": "Time zone: UTC+7 Indochina Time"
             }
           ]
         },
@@ -2079,6 +3111,17 @@
             {
               "text": "Dili"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: TL · TLS"
+            },
+            {
+              "text": "Time zone: UTC+9 Timor-Leste Time"
+            }
           ]
         },
         {
@@ -2094,6 +3137,17 @@
             {
               "text": "Ankara"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Turkish Lira (TRY, ₺)"
+            },
+            {
+              "text": "ISO code: TR · TUR"
+            },
+            {
+              "text": "Time zone: UTC+3 Türkiye Standard Time"
+            }
           ]
         },
         {
@@ -2105,6 +3159,17 @@
             },
             {
               "text": "Ashgabat"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Turkmenistani Manat (TMT, m)"
+            },
+            {
+              "text": "ISO code: TM · TKM"
+            },
+            {
+              "text": "Time zone: UTC+5 Turkmenistan Standard Time"
             }
           ]
         },
@@ -2121,6 +3186,17 @@
             {
               "text": "Abu Dhabi"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: United Arab Emirates Dirham (AED, د.إ.)"
+            },
+            {
+              "text": "ISO code: AE · ARE"
+            },
+            {
+              "text": "Time zone: UTC+4 Gulf Standard Time"
+            }
           ]
         },
         {
@@ -2132,6 +3208,17 @@
             },
             {
               "text": "Tashkent"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Uzbekistani Som (UZS, soʻm)"
+            },
+            {
+              "text": "ISO code: UZ · UZB"
+            },
+            {
+              "text": "Time zone: UTC+5 Uzbekistan Standard Time"
             }
           ]
         },
@@ -2147,6 +3234,17 @@
             },
             {
               "text": "Hanoi"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Vietnamese Dong (VND, ₫)"
+            },
+            {
+              "text": "ISO code: VN · VNM"
+            },
+            {
+              "text": "Time zone: UTC+7 Indochina Time"
             }
           ]
         },
@@ -2164,6 +3262,15 @@
           "detail": [
             {
               "text": "Sana'a is the constitutional capital; Aden serves as the temporary seat of government."
+            },
+            {
+              "text": "Currency: Yemeni Rial (YER, ر.ي.)"
+            },
+            {
+              "text": "ISO code: YE · YEM"
+            },
+            {
+              "text": "Time zone: UTC+3 Arabian Standard Time"
             }
           ]
         }
@@ -2183,6 +3290,17 @@
             {
               "text": "Tirana"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Albanian Lek (ALL, Lekë)"
+            },
+            {
+              "text": "ISO code: AL · ALB"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2194,6 +3312,17 @@
             },
             {
               "text": "Andorra la Vella"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: AD · AND"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2207,6 +3336,17 @@
             {
               "text": "Vienna"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: AT · AUT"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2219,6 +3359,17 @@
             {
               "text": "Minsk"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Belarusian Rouble (BYN, Br)"
+            },
+            {
+              "text": "ISO code: BY · BLR"
+            },
+            {
+              "text": "Time zone: UTC+3 Moscow Standard Time"
+            }
           ]
         },
         {
@@ -2230,6 +3381,17 @@
             },
             {
               "text": "Brussels"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: BE · BEL"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2246,6 +3408,17 @@
             {
               "text": "Sarajevo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Bosnia-Herzegovina Convertible Mark (BAM, КМ)"
+            },
+            {
+              "text": "ISO code: BA · BIH"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2258,6 +3431,17 @@
             {
               "text": "Sofia"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: BG · BGR"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2269,6 +3453,17 @@
             },
             {
               "text": "Zagreb"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: HR · HRV"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2285,6 +3480,17 @@
             {
               "text": "Prague"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Czech Koruna (CZK, Kč)"
+            },
+            {
+              "text": "ISO code: CZ · CZE"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2296,6 +3502,17 @@
             },
             {
               "text": "Copenhagen"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Danish Krone (DKK, kr.)"
+            },
+            {
+              "text": "ISO code: DK · DNK"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2309,6 +3526,17 @@
             {
               "text": "Tallinn"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: EE · EST"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2321,6 +3549,17 @@
             {
               "text": "Helsinki"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: FI · FIN"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2332,6 +3571,17 @@
             },
             {
               "text": "Paris"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: FR · FRA"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2348,6 +3598,17 @@
             {
               "text": "Berlin"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: DE · DEU"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2359,6 +3620,17 @@
             },
             {
               "text": "Athens"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: GR · GRC"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2372,6 +3644,17 @@
             {
               "text": "Budapest"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Hungarian Forint (HUF, Ft)"
+            },
+            {
+              "text": "ISO code: HU · HUN"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2383,6 +3666,17 @@
             },
             {
               "text": "Reykjavík"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Icelandic Króna (ISK, kr.)"
+            },
+            {
+              "text": "ISO code: IS · ISL"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time"
             }
           ]
         },
@@ -2400,6 +3694,17 @@
             {
               "text": "Dublin"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: IE · IRL"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time; UTC+1 in summer (Irish Standard Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2411,6 +3716,17 @@
             },
             {
               "text": "Rome"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: IT · ITA"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2424,6 +3740,17 @@
             {
               "text": "Pristina"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: XK · XKX"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2435,6 +3762,17 @@
             },
             {
               "text": "Riga"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: LV · LVA"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2448,6 +3786,17 @@
             {
               "text": "Vaduz"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Swiss Franc (CHF, Fr.)"
+            },
+            {
+              "text": "ISO code: LI · LIE"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2459,6 +3808,17 @@
             },
             {
               "text": "Vilnius"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: LT · LTU"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2472,6 +3832,17 @@
             {
               "text": "Luxembourg"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: LU · LUX"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2483,6 +3854,17 @@
             },
             {
               "text": "Valletta"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: MT · MLT"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2496,6 +3878,17 @@
             {
               "text": "Chișinău"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Moldovan Leu (MDL, L)"
+            },
+            {
+              "text": "ISO code: MD · MDA"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2507,6 +3900,17 @@
             },
             {
               "text": "Monaco"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: MC · MCO"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2524,6 +3928,15 @@
           "detail": [
             {
               "text": "Podgorica is the official capital; Cetinje is the old royal capital."
+            },
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: ME · MNE"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2544,6 +3957,15 @@
           "detail": [
             {
               "text": "Amsterdam is the official capital; The Hague is the seat of government."
+            },
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: NL · NLD"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2557,6 +3979,17 @@
             {
               "text": "Skopje"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Macedonian Denar (MKD, ден.)"
+            },
+            {
+              "text": "ISO code: MK · MKD"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2568,6 +4001,17 @@
             },
             {
               "text": "Oslo"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Norwegian Krone (NOK, kr)"
+            },
+            {
+              "text": "ISO code: NO · NOR"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2581,6 +4025,17 @@
             {
               "text": "Warsaw"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Polish Zloty (PLN, zł)"
+            },
+            {
+              "text": "ISO code: PL · POL"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2593,6 +4048,17 @@
             {
               "text": "Lisbon"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: PT · PRT"
+            },
+            {
+              "text": "Time zones:\nUTC−1 Azores Standard Time; UTC in summer (Azores Summer Time), from the last Sunday in March to the last Sunday in October\nUTC Western European Standard Time; UTC+1 in summer (Western European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2604,6 +4070,17 @@
             },
             {
               "text": "Bucharest"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Romanian Leu (RON, lei)"
+            },
+            {
+              "text": "ISO code: RO · ROU"
+            },
+            {
+              "text": "Time zone: UTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2620,6 +4097,17 @@
             {
               "text": "Moscow"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Russian Rouble (RUB, ₽)"
+            },
+            {
+              "text": "ISO code: RU · RUS"
+            },
+            {
+              "text": "Time zones:\nUTC+2 Eastern European Standard Time\nUTC+3 Moscow Standard Time\nUTC+4 Samara Standard Time\nUTC+5 Yekaterinburg Standard Time\nUTC+6 Omsk Standard Time\nUTC+7 Krasnoyarsk Standard Time\nUTC+8 Irkutsk Standard Time\nUTC+9 Yakutsk Standard Time\nUTC+10 Vladivostok Standard Time\nUTC+11 Magadan Standard Time\nUTC+12 Kamchatka Standard Time"
+            }
           ]
         },
         {
@@ -2631,6 +4119,17 @@
             },
             {
               "text": "San Marino"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: SM · SMR"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2644,6 +4143,17 @@
             {
               "text": "Belgrade"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Serbian Dinar (RSD, дин.)"
+            },
+            {
+              "text": "ISO code: RS · SRB"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2655,6 +4165,17 @@
             },
             {
               "text": "Bratislava"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: SK · SVK"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2668,6 +4189,17 @@
             {
               "text": "Ljubljana"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: SI · SVN"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2680,6 +4212,17 @@
             {
               "text": "Madrid"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: ES · ESP"
+            },
+            {
+              "text": "Time zones:\nUTC Western European Standard Time; UTC+1 in summer (Western European Summer Time), from the last Sunday in March to the last Sunday in October\nUTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2691,6 +4234,17 @@
             },
             {
               "text": "Stockholm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Swedish Krona (SEK, kr)"
+            },
+            {
+              "text": "ISO code: SE · SWE"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2708,6 +4262,15 @@
           "detail": [
             {
               "text": "Bern serves as the de facto federal city; Switzerland has no official capital."
+            },
+            {
+              "text": "Currency: Swiss Franc (CHF, Fr.)"
+            },
+            {
+              "text": "ISO code: CH · CHE"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         },
@@ -2720,6 +4283,17 @@
             },
             {
               "text": "Kyiv"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Ukrainian Hryvnia (UAH, ₴)"
+            },
+            {
+              "text": "ISO code: UA · UKR"
+            },
+            {
+              "text": "Time zones:\nUTC+2 Eastern European Standard Time; UTC+3 in summer (Eastern European Summer Time), from the last Sunday in March to the last Sunday in October\nUTC+3 Moscow Standard Time"
             }
           ]
         },
@@ -2738,6 +4312,17 @@
             {
               "text": "London"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: British Pound (GBP, £)"
+            },
+            {
+              "text": "ISO code: GB · GBR"
+            },
+            {
+              "text": "Time zone: UTC Greenwich Mean Time; UTC+1 in summer (British Summer Time), from the last Sunday in March to the last Sunday in October"
+            }
           ]
         },
         {
@@ -2752,6 +4337,17 @@
             },
             {
               "text": "Vatican City"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Euro (EUR, €)"
+            },
+            {
+              "text": "ISO code: VA · VAT"
+            },
+            {
+              "text": "Time zone: UTC+1 Central European Standard Time; UTC+2 in summer (Central European Summer Time), from the last Sunday in March to the last Sunday in October"
             }
           ]
         }
@@ -2771,6 +4367,17 @@
             {
               "text": "Saint John's"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: AG · ATG"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -2782,6 +4389,17 @@
             },
             {
               "text": "Nassau"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Bahamian Dollar (BSD, $)"
+            },
+            {
+              "text": "ISO code: BS · BHS"
+            },
+            {
+              "text": "Time zone: UTC−5 Eastern Standard Time; UTC−4 in summer (Eastern Daylight Time), from the second Sunday in March to the first Sunday in November"
             }
           ]
         },
@@ -2795,6 +4413,17 @@
             {
               "text": "Bridgetown"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Barbadian Dollar (BBD, $)"
+            },
+            {
+              "text": "ISO code: BB · BRB"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -2806,6 +4435,17 @@
             },
             {
               "text": "Belmopan"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Belize Dollar (BZD, $)"
+            },
+            {
+              "text": "ISO code: BZ · BLZ"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
             }
           ]
         },
@@ -2819,6 +4459,17 @@
             {
               "text": "Ottawa"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Canadian Dollar (CAD, $)"
+            },
+            {
+              "text": "ISO code: CA · CAN"
+            },
+            {
+              "text": "Time zones:\nUTC−7 Mountain Standard Time; UTC−6 in summer (Mountain Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−6 Central Standard Time; UTC−5 in summer (Central Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−5 Eastern Standard Time; UTC−4 in summer (Eastern Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−4 Atlantic Standard Time; UTC−3 in summer (Atlantic Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−3:30 Newfoundland Standard Time; UTC−2:30 in summer (Newfoundland Daylight Time), from the second Sunday in March to the first Sunday in November"
+            }
           ]
         },
         {
@@ -2830,6 +4481,17 @@
             },
             {
               "text": "San José"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Costa Rican Colón (CRC, ₡)"
+            },
+            {
+              "text": "ISO code: CR · CRI"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
             }
           ]
         },
@@ -2843,6 +4505,17 @@
             {
               "text": "Havana"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Cuban Peso (CUP, $)"
+            },
+            {
+              "text": "ISO code: CU · CUB"
+            },
+            {
+              "text": "Time zone: UTC−5 Cuba Standard Time; UTC−4 in summer (Cuba Daylight Time), from the second Sunday in March to the first Sunday in November, but summer time is kept all year until November 2027"
+            }
           ]
         },
         {
@@ -2854,6 +4527,17 @@
             },
             {
               "text": "Roseau"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: DM · DMA"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
             }
           ]
         },
@@ -2867,6 +4551,17 @@
             {
               "text": "Santo Domingo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Dominican Peso (DOP, RD$)"
+            },
+            {
+              "text": "ISO code: DO · DOM"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -2878,6 +4573,17 @@
             },
             {
               "text": "San Salvador"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, $)"
+            },
+            {
+              "text": "ISO code: SV · SLV"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
             }
           ]
         },
@@ -2891,6 +4597,17 @@
             {
               "text": "Saint George's"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: GD · GRD"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -2902,6 +4619,17 @@
             },
             {
               "text": "Guatemala City"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Guatemalan Quetzal (GTQ, Q)"
+            },
+            {
+              "text": "ISO code: GT · GTM"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
             }
           ]
         },
@@ -2915,6 +4643,17 @@
             {
               "text": "Port-au-Prince"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Haitian Gourde (HTG, G); US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: HT · HTI"
+            },
+            {
+              "text": "Time zone: UTC−5 Eastern Standard Time; UTC−4 in summer (Eastern Daylight Time), from the second Sunday in March to the first Sunday in November"
+            }
           ]
         },
         {
@@ -2926,6 +4665,17 @@
             },
             {
               "text": "Tegucigalpa"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Honduran Lempira (HNL, L)"
+            },
+            {
+              "text": "ISO code: HN · HND"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
             }
           ]
         },
@@ -2939,6 +4689,17 @@
             {
               "text": "Kingston"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Jamaican Dollar (JMD, $)"
+            },
+            {
+              "text": "ISO code: JM · JAM"
+            },
+            {
+              "text": "Time zone: UTC−5 Eastern Standard Time"
+            }
           ]
         },
         {
@@ -2950,6 +4711,17 @@
             },
             {
               "text": "Mexico City"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Mexican Peso (MXN, $)"
+            },
+            {
+              "text": "ISO code: MX · MEX"
+            },
+            {
+              "text": "Time zones:\nUTC−8 Pacific Standard Time; UTC−7 in summer (Pacific Daylight Time), from the second Sunday in March to the first Sunday in November\nUTC−7 Mountain Standard Time; UTC−6 in summer (Mountain Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−6 Central Standard Time; UTC−5 in summer (Central Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−5 Eastern Standard Time"
             }
           ]
         },
@@ -2963,6 +4735,17 @@
             {
               "text": "Managua"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Nicaraguan Córdoba (NIO, C$)"
+            },
+            {
+              "text": "ISO code: NI · NIC"
+            },
+            {
+              "text": "Time zone: UTC−6 Central Standard Time"
+            }
           ]
         },
         {
@@ -2974,6 +4757,17 @@
             },
             {
               "text": "Panama City"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currencies: Panamanian Balboa (PAB, B/.); US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: PA · PAN"
+            },
+            {
+              "text": "Time zone: UTC−5 Eastern Standard Time"
             }
           ]
         },
@@ -2990,6 +4784,17 @@
             {
               "text": "Basseterre"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: KN · KNA"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -3004,6 +4809,17 @@
             },
             {
               "text": "Castries"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: LC · LCA"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
             }
           ]
         },
@@ -3020,6 +4836,17 @@
             {
               "text": "Kingstown"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: East Caribbean Dollar (XCD, $)"
+            },
+            {
+              "text": "ISO code: VC · VCT"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
+            }
           ]
         },
         {
@@ -3031,6 +4858,17 @@
             },
             {
               "text": "Port of Spain"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Trinidad & Tobago Dollar (TTD, $)"
+            },
+            {
+              "text": "ISO code: TT · TTO"
+            },
+            {
+              "text": "Time zone: UTC−4 Atlantic Standard Time"
             }
           ]
         },
@@ -3054,6 +4892,17 @@
                 "US"
               ]
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, $)"
+            },
+            {
+              "text": "ISO code: US · USA"
+            },
+            {
+              "text": "Time zones:\nUTC−10 Hawaii-Aleutian Standard Time; UTC−9 in summer (Hawaii-Aleutian Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−9 Alaska Standard Time; UTC−8 in summer (Alaska Daylight Time), from the second Sunday in March to the first Sunday in November\nUTC−8 Pacific Standard Time; UTC−7 in summer (Pacific Daylight Time), from the second Sunday in March to the first Sunday in November\nUTC−7 Mountain Standard Time; UTC−6 in summer (Mountain Daylight Time), from the second Sunday in March to the first Sunday in November, not everywhere\nUTC−6 Central Standard Time; UTC−5 in summer (Central Daylight Time), from the second Sunday in March to the first Sunday in November\nUTC−5 Eastern Standard Time; UTC−4 in summer (Eastern Daylight Time), from the second Sunday in March to the first Sunday in November"
+            }
           ]
         }
       ]
@@ -3072,6 +4921,17 @@
             {
               "text": "Buenos Aires"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Argentine Peso (ARS, $)"
+            },
+            {
+              "text": "ISO code: AR · ARG"
+            },
+            {
+              "text": "Time zone: UTC−3 Argentina Standard Time"
+            }
           ]
         },
         {
@@ -3088,6 +4948,15 @@
           "detail": [
             {
               "text": "Sucre is the constitutional and judicial capital; La Paz is the executive and legislative capital."
+            },
+            {
+              "text": "Currency: Bolivian Boliviano (BOB, Bs)"
+            },
+            {
+              "text": "ISO code: BO · BOL"
+            },
+            {
+              "text": "Time zone: UTC−4 Bolivia Time"
             }
           ]
         },
@@ -3101,6 +4970,17 @@
             {
               "text": "Brasília"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Brazilian Real (BRL, R$)"
+            },
+            {
+              "text": "ISO code: BR · BRA"
+            },
+            {
+              "text": "Time zones:\nUTC−5 Acre Standard Time\nUTC−4 Amazon Standard Time\nUTC−3 Brasilia Standard Time\nUTC−2 Fernando de Noronha Standard Time"
+            }
           ]
         },
         {
@@ -3112,6 +4992,17 @@
             },
             {
               "text": "Santiago"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Chilean Peso (CLP, $)"
+            },
+            {
+              "text": "ISO code: CL · CHL"
+            },
+            {
+              "text": "Time zones:\nUTC−6 Easter Island Standard Time; UTC−5 in summer (Easter Island Summer Time), from midnight on the first Saturday in September to midnight on the first Saturday in April\nUTC−4 Chile Standard Time; UTC−3 in summer (Chile Summer Time), from midnight on the first Saturday in September to midnight on the first Saturday in April\nUTC−3 Chile Standard Time"
             }
           ]
         },
@@ -3125,6 +5016,17 @@
             {
               "text": "Bogotá"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Colombian Peso (COP, $)"
+            },
+            {
+              "text": "ISO code: CO · COL"
+            },
+            {
+              "text": "Time zone: UTC−5 Colombia Standard Time"
+            }
           ]
         },
         {
@@ -3136,6 +5038,17 @@
             },
             {
               "text": "Quito"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, $)"
+            },
+            {
+              "text": "ISO code: EC · ECU"
+            },
+            {
+              "text": "Time zones:\nUTC−6 Galapagos Time\nUTC−5 Ecuador Time"
             }
           ]
         },
@@ -3149,6 +5062,17 @@
             {
               "text": "Georgetown"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Guyanaese Dollar (GYD, $)"
+            },
+            {
+              "text": "ISO code: GY · GUY"
+            },
+            {
+              "text": "Time zone: UTC−4 Guyana Time"
+            }
           ]
         },
         {
@@ -3160,6 +5084,17 @@
             },
             {
               "text": "Asunción"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Paraguayan Guarani (PYG, ₲)"
+            },
+            {
+              "text": "ISO code: PY · PRY"
+            },
+            {
+              "text": "Time zone: UTC−3 Paraguay Standard Time"
             }
           ]
         },
@@ -3173,6 +5108,17 @@
             {
               "text": "Lima"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Peruvian Sol (PEN, S/)"
+            },
+            {
+              "text": "ISO code: PE · PER"
+            },
+            {
+              "text": "Time zone: UTC−5 Peru Standard Time"
+            }
           ]
         },
         {
@@ -3184,6 +5130,17 @@
             },
             {
               "text": "Paramaribo"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Surinamese Dollar (SRD, $)"
+            },
+            {
+              "text": "ISO code: SR · SUR"
+            },
+            {
+              "text": "Time zone: UTC−3 Suriname Time"
             }
           ]
         },
@@ -3197,6 +5154,17 @@
             {
               "text": "Montevideo"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Uruguayan Peso (UYU, $)"
+            },
+            {
+              "text": "ISO code: UY · URY"
+            },
+            {
+              "text": "Time zone: UTC−3 Uruguay Standard Time"
+            }
           ]
         },
         {
@@ -3208,6 +5176,17 @@
             },
             {
               "text": "Caracas"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Venezuelan Bolívar (VES, Bs.S)"
+            },
+            {
+              "text": "ISO code: VE · VEN"
+            },
+            {
+              "text": "Time zone: UTC−4 Venezuela Time"
             }
           ]
         }
@@ -3227,6 +5206,17 @@
             {
               "text": "Canberra"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Australian Dollar (AUD, $)"
+            },
+            {
+              "text": "ISO code: AU · AUS"
+            },
+            {
+              "text": "Time zones:\nUTC+8 Australian Western Standard Time\nUTC+8:45 Australian Central Western Standard Time\nUTC+9:30 Australian Central Standard Time; UTC+10:30 in summer (Australian Central Daylight Time), from the first Sunday in October to the first Sunday in April, not everywhere\nUTC+10 Australian Eastern Standard Time; UTC+11 in summer (Australian Eastern Daylight Time), from the first Sunday in October to the first Sunday in April, not everywhere\nUTC+10:30 Lord Howe Standard Time; UTC+11 in summer (Lord Howe Daylight Time), from the first Sunday in October to the first Sunday in April"
+            }
           ]
         },
         {
@@ -3238,6 +5228,17 @@
             },
             {
               "text": "Suva"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Fijian Dollar (FJD, $)"
+            },
+            {
+              "text": "ISO code: FJ · FJI"
+            },
+            {
+              "text": "Time zone: UTC+12 Fiji Standard Time"
             }
           ]
         },
@@ -3251,6 +5252,17 @@
             {
               "text": "South Tarawa"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Australian Dollar (AUD, $)"
+            },
+            {
+              "text": "ISO code: KI · KIR"
+            },
+            {
+              "text": "Time zones:\nUTC+12 Gilbert Islands Time\nUTC+13 Phoenix Islands Time\nUTC+14 Line Islands Time"
+            }
           ]
         },
         {
@@ -3262,6 +5274,17 @@
             },
             {
               "text": "Majuro"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, $)"
+            },
+            {
+              "text": "ISO code: MH · MHL"
+            },
+            {
+              "text": "Time zone: UTC+12 Marshall Islands Time"
             }
           ]
         },
@@ -3279,6 +5302,17 @@
             {
               "text": "Palikir"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: FM · FSM"
+            },
+            {
+              "text": "Time zones:\nUTC+10 Chuuk Time\nUTC+11 Pohnpei Time"
+            }
           ]
         },
         {
@@ -3295,6 +5329,15 @@
           "detail": [
             {
               "text": "Yaren serves as the de facto seat of government; Nauru has no official capital."
+            },
+            {
+              "text": "Currency: Australian Dollar (AUD, $)"
+            },
+            {
+              "text": "ISO code: NR · NRU"
+            },
+            {
+              "text": "Time zone: UTC+12 Nauru Time"
             }
           ]
         },
@@ -3312,6 +5355,17 @@
             {
               "text": "Wellington"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: New Zealand Dollar (NZD, $)"
+            },
+            {
+              "text": "ISO code: NZ · NZL"
+            },
+            {
+              "text": "Time zones:\nUTC+12 New Zealand Standard Time; UTC+13 in summer (New Zealand Daylight Time), from the last Sunday in September to the first Sunday in April\nUTC+12:45 Chatham Standard Time; UTC+13:45 in summer (Chatham Daylight Time), from the last Sunday in September to the first Sunday in April"
+            }
           ]
         },
         {
@@ -3323,6 +5377,17 @@
             },
             {
               "text": "Ngerulmud"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: US Dollar (USD, US$)"
+            },
+            {
+              "text": "ISO code: PW · PLW"
+            },
+            {
+              "text": "Time zone: UTC+9 Palau Time"
             }
           ]
         },
@@ -3339,6 +5404,17 @@
             {
               "text": "Port Moresby"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Papua New Guinean Kina (PGK, K)"
+            },
+            {
+              "text": "ISO code: PG · PNG"
+            },
+            {
+              "text": "Time zones:\nUTC+10 Papua New Guinea Time\nUTC+11"
+            }
           ]
         },
         {
@@ -3350,6 +5426,17 @@
             },
             {
               "text": "Apia"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Samoan Tala (WST, WS$)"
+            },
+            {
+              "text": "ISO code: WS · WSM"
+            },
+            {
+              "text": "Time zone: UTC+13 West Samoa Standard Time"
             }
           ]
         },
@@ -3363,6 +5450,17 @@
             {
               "text": "Honiara"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Solomon Islands Dollar (SBD, $)"
+            },
+            {
+              "text": "ISO code: SB · SLB"
+            },
+            {
+              "text": "Time zone: UTC+11 Solomon Islands Time"
+            }
           ]
         },
         {
@@ -3374,6 +5472,17 @@
             },
             {
               "text": "Nukuʻalofa"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Tongan Paʻanga (TOP, T$)"
+            },
+            {
+              "text": "ISO code: TO · TON"
+            },
+            {
+              "text": "Time zone: UTC+13 Tonga Standard Time"
             }
           ]
         },
@@ -3387,6 +5496,17 @@
             {
               "text": "Funafuti"
             }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Australian Dollar (AUD, $)"
+            },
+            {
+              "text": "ISO code: TV · TUV"
+            },
+            {
+              "text": "Time zone: UTC+12 Tuvalu Time"
+            }
           ]
         },
         {
@@ -3398,6 +5518,17 @@
             },
             {
               "text": "Port Vila"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Currency: Vanuatu Vatu (VUV, VT)"
+            },
+            {
+              "text": "ISO code: VU · VUT"
+            },
+            {
+              "text": "Time zone: UTC+11 Vanuatu Standard Time"
             }
           ]
         }

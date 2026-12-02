@@ -1,5 +1,14 @@
 {
   "group": "Science",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [
+    {
+      "text": "Atomic weights: IUPAC Commission on Isotopic Abundances and Atomic Weights (CIAAW), Abridged Standard Atomic Weights 2024",
+      "url": "https://www.ciaaw.org/abridged-atomic-weights.htm"
+    },
+    {
+      "text": "Mass numbers in brackets, for elements with no standard atomic weight: Wikipedia, List of chemical elements",
+      "url": "https://en.wikipedia.org/wiki/List_of_chemical_elements"
+    }
+  ]
 }

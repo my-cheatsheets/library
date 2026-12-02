@@ -8,7 +8,7 @@ Every sheet is checked by a person before the website shows it.
 |---|---|
 | [World Countries](sheets/world-countries/sheet.json) | Each of 197 countries, by continent, with its flag, capital, currency, ISO codes and time zones, including when summer time applies: the 193 UN members, the 2 UN observer states, Kosovo and Taiwan. |
 | [MacBook Pro (Apple silicon)](sheets/macbook-pro-apple-silicon/sheet.json) | Keyboard shortcuts, trackpad and Magic Mouse gestures on a MacBook Pro with an M-series chip, running macOS Tahoe 26 or later. |
-| [Periodic Table](sheets/periodic-table/sheet.json) | All 118 elements: each one's name, symbol and atomic number, with a plain-English description of what it is and what it's used for. |
+| [Periodic Table](sheets/periodic-table/sheet.json) | All 118 elements: each one's name, symbol, atomic number and atomic weight, with a plain-English description of what it is and what it's used for. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

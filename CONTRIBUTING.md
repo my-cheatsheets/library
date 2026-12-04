@@ -46,6 +46,7 @@ Open an issue saying what it should cover, and who it's for. A sheet that covers
 - **In your own words.** Don't copy descriptions from manuals, support pages or other cheat sheets. Facts, such as a keyboard shortcut or a capital city, are fine. Someone else's wording isn't.
 - **Credited.** Anything taken from elsewhere is credited in `about.json`, and its licence allows it to be shared under the sheet's licence.
 - **Useful.** The things people really look up, grouped so they're easy to find.
+- **Easy to find.** Give the sheet a few tags, under its description on the website's edit page: broad words people might search for that aren't already in its title or description, such as `chemistry` or `geography`. A sheet can have up to 10, each up to 30 characters, but a few is plenty. The library and your sheets are searched by them, on the website and in the app.
 
 Sheets about a company's products are welcome, using the product's name only to say what the sheet covers.
 

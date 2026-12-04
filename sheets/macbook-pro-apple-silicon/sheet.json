@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "title": "MacBook Pro (Apple silicon)",
   "description": "Keyboard, trackpad and Magic Mouse on a MacBook Pro with an M-series chip, running macOS Tahoe 26 or later. Checked against Apple's support pages in November 2026.",
+  "tags": ["computers", "computing", "technology"],
   "sections": [
     {
       "id": "text-navigation",

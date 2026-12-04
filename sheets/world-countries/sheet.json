@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "title": "World Countries",
   "description": "Every country's capital and flag, by continent, with its currency, ISO country codes and time zones.",
+  "tags": ["geography", "nations"],
   "images": [
     {
       "id": "flag-algeria",

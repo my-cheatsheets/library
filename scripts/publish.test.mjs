@@ -10,11 +10,12 @@ import { buildIndex, LAYOUT, versionFile, versionOf, writePublished } from "./li
 const hash = (data) => createHash("sha256").update(data).digest("hex");
 
 /** A checked sheet, as checkLibrary returns it. */
-function sheet(id, { description, images, credits = [], licence = "CC-BY-4.0", group = "Hobbies" } = {}) {
+function sheet(id, { description, tags, images, credits = [], licence = "CC-BY-4.0", group = "Hobbies" } = {}) {
   const value = {
     schemaVersion: 1,
     title: `Title ${id}`,
     ...(description ? { description } : {}),
+    ...(tags ? { tags } : {}),
     ...(images ? { images } : {}),
     sections: [
       { id: "a", title: "A", entries: [{ id: "a1" }, { id: "a2" }] },
@@ -51,10 +52,17 @@ describe("buildIndex", () => {
     ]);
   });
 
-  it("leaves out a missing description, and counts no images as 0", () => {
+  it("leaves out a missing description and tags, and counts no images as 0", () => {
     const [entry] = buildIndex([sheet("knots")]).sheets;
     assert.equal("description" in entry, false);
+    assert.equal("tags" in entry, false);
     assert.equal(entry.images, 0);
+  });
+
+  it("lists a sheet's tags after its description, for the website's and the app's searches (website spec 54)", () => {
+    const [entry] = buildIndex([sheet("knots", { description: "Useful knots.", tags: ["rope", "sailing"] })]).sheets;
+    assert.deepEqual(entry.tags, ["rope", "sailing"]);
+    assert.deepEqual(Object.keys(entry).slice(0, 4), ["id", "title", "description", "tags"]);
   });
 
   it("counts bytes, not characters", () => {

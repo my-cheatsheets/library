@@ -218,6 +218,8 @@ export function buildIndex(sheets) {
       id,
       title: sheet.title,
       ...(sheet.description === undefined ? {} : { description: sheet.description }),
+      // The sheet's tags, which the website's and the app's searches of the library match (website spec 54).
+      ...(sheet.tags === undefined ? {} : { tags: sheet.tags }),
       schemaVersion: sheet.schemaVersion,
       sections: sheet.sections.length,
       entries: sheet.sections.reduce((total, section) => total + section.entries.length, 0),

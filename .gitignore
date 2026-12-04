@@ -1,3 +1,4 @@
 validate.mjs
 _site/
 .DS_Store
+.idea/

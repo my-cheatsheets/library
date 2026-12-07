@@ -6,10 +6,11 @@ These [Claude Code](https://claude.com/claude-code) skills show how a personal c
 |---|---|---|
 | [ed-controls-cheatsheet](ed-controls-cheatsheet/SKILL.md) | An Elite Dangerous controls sheet, from the bindings the game is using, on Windows | When the bindings change |
 | [pl-squad-numbers-cheatsheet](pl-squad-numbers-cheatsheet/SKILL.md) | Premier League squad numbers, with each player's position, country, date of birth and squad registration | Before each season, and after each transfer window |
+| [festival-lineup-cheatsheet](festival-lineup-cheatsheet/SKILL.md) | A music festival's lineup: every act announced, with its style, genres, lineup, similar bands and top tracks | As more acts are announced, and when the days and stages come out |
 
 ## What they show
 
-- **Facts come from sources, never from memory.** The controls come from the game's own files. The football data comes from premierleague.com and its Fantasy Premier League data, and each player records where his came from.
+- **Facts come from sources, never from memory.** The controls come from the game's own files. The football data comes from premierleague.com and its Fantasy Premier League data, and each player records where his came from. The festival lineup comes from the festival's own site, and each act's details from Wikipedia, MusicBrainz and Deezer, with a link to each.
 - **A script builds the sheet,** so the same data always gives the same sheet, and an update changes only what it should.
 - **The website's validator checks the sheet before it's written.** The scripts fetch it from [my-cheatsheets.com/validate.mjs](https://my-cheatsheets.com/validate.mjs), so they always follow the format's current rules. If the sheet isn't valid, the last good one stays.
 - **Decisions made by eye are kept,** such as which listed player a name matches, so the next update starts from them and doesn't ask again.

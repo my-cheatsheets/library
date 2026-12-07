@@ -973,7 +973,10 @@
           ],
           "detail": [
             {
-              "text": "Sent as one unbroken run of three dots, three dashes and three dots, with no gaps between the letters."
+              "text": "Sent as one unbroken signal of three dots, three dashes and three dots, with no gaps between the letters, and with the dashes stressed so they stand out from the dots."
+            },
+            {
+              "text": "It means a ship, aircraft or other vehicle is in grave and imminent danger and needs help straight away."
             }
           ]
         },
@@ -1476,6 +1479,9 @@
           "detail": [
             {
               "text": "Said three times: \"Mayday, Mayday, Mayday\". Only when a craft, or someone on it, is threatened by serious or imminent danger and needs help straight away. It takes priority over every other transmission."
+            },
+            {
+              "text": "Pronounced like the French \"m'aider\"."
             }
           ]
         },
@@ -1514,7 +1520,7 @@
           ],
           "detail": [
             {
-              "text": "Said three times. Used mostly at sea, before a navigation or weather warning."
+              "text": "Said three times, pronounced as in French. Used mostly at sea, before an important navigation or weather warning."
             }
           ]
         }

@@ -1182,7 +1182,7 @@
           ],
           "detail": [
             {
-              "text": "Sent as one unbroken signal of three dots, three dashes and three dots, with no gaps between the letters, and with the dashes stressed so they stand out from the dots."
+              "text": "Sent as one unbroken signal of three dots, three dashes and three dots, with 1-unit gaps between its letters, not 3, and with the dashes stressed so they stand out from the dots."
             },
             {
               "text": "It means a ship, aircraft or other vehicle is in grave and imminent danger and needs help straight away."

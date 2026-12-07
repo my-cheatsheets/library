@@ -3,6 +3,318 @@
   "title": "NATO Phonetic Alphabet and Morse Code",
   "description": "The code word, radio pronunciation and Morse for every letter and digit, with Morse punctuation and signals, how Morse timing works, and the common radio procedure words.",
   "tags": ["radio", "spelling", "aviation", "military", "ham radio", "sailing", "telegraph"],
+  "images": [
+    {
+      "id": "morse-letter-a",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "·−"
+    },
+    {
+      "id": "morse-letter-b",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "−···"
+    },
+    {
+      "id": "morse-letter-c",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "−·−·"
+    },
+    {
+      "id": "morse-letter-d",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "−··"
+    },
+    {
+      "id": "morse-letter-e",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/></svg>",
+      "description": "·"
+    },
+    {
+      "id": "morse-letter-f",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "··−·"
+    },
+    {
+      "id": "morse-letter-g",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "−−·"
+    },
+    {
+      "id": "morse-letter-h",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "····"
+    },
+    {
+      "id": "morse-letter-i",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/></svg>",
+      "description": "··"
+    },
+    {
+      "id": "morse-letter-j",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "·−−−"
+    },
+    {
+      "id": "morse-letter-k",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−"
+    },
+    {
+      "id": "morse-letter-l",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "·−··"
+    },
+    {
+      "id": "morse-letter-m",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−−"
+    },
+    {
+      "id": "morse-letter-n",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/></svg>",
+      "description": "−·"
+    },
+    {
+      "id": "morse-letter-o",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−−−"
+    },
+    {
+      "id": "morse-letter-p",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "·−−·"
+    },
+    {
+      "id": "morse-letter-q",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−−·−"
+    },
+    {
+      "id": "morse-letter-r",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "·−·"
+    },
+    {
+      "id": "morse-letter-s",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/></svg>",
+      "description": "···"
+    },
+    {
+      "id": "morse-letter-t",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−"
+    },
+    {
+      "id": "morse-letter-u",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "··−"
+    },
+    {
+      "id": "morse-letter-v",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "···−"
+    },
+    {
+      "id": "morse-letter-w",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "·−−"
+    },
+    {
+      "id": "morse-letter-x",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−··−"
+    },
+    {
+      "id": "morse-letter-y",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−−"
+    },
+    {
+      "id": "morse-letter-z",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "−−··"
+    },
+    {
+      "id": "morse-digit-0",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−−−−−"
+    },
+    {
+      "id": "morse-digit-1",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "·−−−−"
+    },
+    {
+      "id": "morse-digit-2",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "··−−−"
+    },
+    {
+      "id": "morse-digit-3",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "···−−"
+    },
+    {
+      "id": "morse-digit-4",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "····−"
+    },
+    {
+      "id": "morse-digit-5",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "·····"
+    },
+    {
+      "id": "morse-digit-6",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "−····"
+    },
+    {
+      "id": "morse-digit-7",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "−−···"
+    },
+    {
+      "id": "morse-digit-8",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "−−−··"
+    },
+    {
+      "id": "morse-digit-9",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "−−−−·"
+    },
+    {
+      "id": "morse-full-stop",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "·−·−·−"
+    },
+    {
+      "id": "morse-comma",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−−··−−"
+    },
+    {
+      "id": "morse-question-mark",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "··−−··"
+    },
+    {
+      "id": "morse-apostrophe",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/><circle cx='185' cy='31.67' r='5'/></svg>",
+      "description": "·−−−−·"
+    },
+    {
+      "id": "morse-slash",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "−··−·"
+    },
+    {
+      "id": "morse-hyphen",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−····−"
+    },
+    {
+      "id": "morse-colon",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "−−−···"
+    },
+    {
+      "id": "morse-quotation-marks",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "·−··−·"
+    },
+    {
+      "id": "morse-open-bracket",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "−·−−·"
+    },
+    {
+      "id": "morse-close-bracket",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−−·−"
+    },
+    {
+      "id": "morse-equals",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−···−"
+    },
+    {
+      "id": "morse-plus",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "·−·−·"
+    },
+    {
+      "id": "morse-at-sign",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "·−−·−·"
+    },
+    {
+      "id": "morse-times",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "−··−"
+    },
+    {
+      "id": "morse-sos",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><rect x='100' y='40' width='30' height='10' rx='5'/><rect x='140' y='40' width='30' height='10' rx='5'/><circle cx='185' cy='45' r='5'/><circle cx='205' cy='45' r='5'/><circle cx='225' cy='45' r='5'/></svg>",
+      "description": "···−−−···"
+    },
+    {
+      "id": "morse-starting-signal",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='120' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−·−"
+    },
+    {
+      "id": "morse-ar",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><rect x='20' y='40' width='30' height='10' rx='5'/><circle cx='65' cy='45' r='5'/><rect x='80' y='40' width='30' height='10' rx='5'/><circle cx='125' cy='45' r='5'/></svg>",
+      "description": "·−·−·"
+    },
+    {
+      "id": "morse-k",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−"
+    },
+    {
+      "id": "morse-sk",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='120' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "···−·−"
+    },
+    {
+      "id": "morse-bt",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><rect x='100' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "−···−"
+    },
+    {
+      "id": "morse-as",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><rect x='20' y='40' width='30' height='10' rx='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><circle cx='105' cy='45' r='5'/></svg>",
+      "description": "·−···"
+    },
+    {
+      "id": "morse-understood",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/></svg>",
+      "description": "···−·"
+    },
+    {
+      "id": "morse-error",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><circle cx='105' cy='45' r='5'/><circle cx='125' cy='45' r='5'/><circle cx='145' cy='45' r='5'/></svg>",
+      "description": "········"
+    },
+    {
+      "id": "morse-cq",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='140' y='40' width='30' height='10' rx='5'/><rect x='180' y='40' width='30' height='10' rx='5'/><circle cx='225' cy='45' r='5'/><rect x='240' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "−·−· −−·−"
+    },
+    {
+      "id": "morse-example-hi",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='45' cy='38.33' r='5'/><circle cx='65' cy='38.33' r='5'/><circle cx='105' cy='38.33' r='5'/><circle cx='125' cy='38.33' r='5'/></svg>",
+      "description": "···· ··"
+    },
+    {
+      "id": "morse-example-sos",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='45' cy='38.33' r='5'/><rect x='60' y='33.33' width='30' height='10' rx='5'/><rect x='100' y='33.33' width='30' height='10' rx='5'/><rect x='140' y='33.33' width='30' height='10' rx='5'/><circle cx='185' cy='38.33' r='5'/><circle cx='205' cy='38.33' r='5'/><circle cx='225' cy='38.33' r='5'/></svg>",
+      "description": "···−−−···"
+    }
+  ],
   "sections": [
     {
       "id": "letters",
@@ -13,13 +325,10 @@
           "label": "A",
           "answer": [
             {
-              "text": "Alfa"
+              "text": "Alfa (AL-fah)"
             },
             {
-              "text": "AL-fah"
-            },
-            {
-              "text": "·−"
+              "image": "morse-letter-a"
             }
           ],
           "detail": [
@@ -33,13 +342,10 @@
           "label": "B",
           "answer": [
             {
-              "text": "Bravo"
+              "text": "Bravo (BRAH-VOH)"
             },
             {
-              "text": "BRAH-VOH"
-            },
-            {
-              "text": "−···"
+              "image": "morse-letter-b"
             }
           ],
           "detail": [
@@ -53,13 +359,10 @@
           "label": "C",
           "answer": [
             {
-              "text": "Charlie"
+              "text": "Charlie (CHAR-lee)"
             },
             {
-              "text": "CHAR-lee"
-            },
-            {
-              "text": "−·−·"
+              "image": "morse-letter-c"
             }
           ],
           "detail": [
@@ -73,13 +376,10 @@
           "label": "D",
           "answer": [
             {
-              "text": "Delta"
+              "text": "Delta (DELL-tah)"
             },
             {
-              "text": "DELL-tah"
-            },
-            {
-              "text": "−··"
+              "image": "morse-letter-d"
             }
           ]
         },
@@ -88,13 +388,10 @@
           "label": "E",
           "answer": [
             {
-              "text": "Echo"
+              "text": "Echo (ECK-oh)"
             },
             {
-              "text": "ECK-oh"
-            },
-            {
-              "text": "·"
+              "image": "morse-letter-e"
             }
           ],
           "detail": [
@@ -108,13 +405,10 @@
           "label": "F",
           "answer": [
             {
-              "text": "Foxtrot"
+              "text": "Foxtrot (FOKS-trot)"
             },
             {
-              "text": "FOKS-trot"
-            },
-            {
-              "text": "··−·"
+              "image": "morse-letter-f"
             }
           ]
         },
@@ -123,13 +417,10 @@
           "label": "G",
           "answer": [
             {
-              "text": "Golf"
+              "text": "Golf (GOLF)"
             },
             {
-              "text": "GOLF"
-            },
-            {
-              "text": "−−·"
+              "image": "morse-letter-g"
             }
           ]
         },
@@ -138,13 +429,10 @@
           "label": "H",
           "answer": [
             {
-              "text": "Hotel"
+              "text": "Hotel (ho-TELL)"
             },
             {
-              "text": "ho-TELL"
-            },
-            {
-              "text": "····"
+              "image": "morse-letter-h"
             }
           ],
           "detail": [
@@ -158,13 +446,10 @@
           "label": "I",
           "answer": [
             {
-              "text": "India"
+              "text": "India (IN-dee-ah)"
             },
             {
-              "text": "IN-dee-ah"
-            },
-            {
-              "text": "··"
+              "image": "morse-letter-i"
             }
           ]
         },
@@ -173,13 +458,10 @@
           "label": "J",
           "answer": [
             {
-              "text": "Juliett"
+              "text": "Juliett (JEW-lee-ETT)"
             },
             {
-              "text": "JEW-lee-ETT"
-            },
-            {
-              "text": "·−−−"
+              "image": "morse-letter-j"
             }
           ],
           "detail": [
@@ -193,13 +475,10 @@
           "label": "K",
           "answer": [
             {
-              "text": "Kilo"
+              "text": "Kilo (KEY-loh)"
             },
             {
-              "text": "KEY-loh"
-            },
-            {
-              "text": "−·−"
+              "image": "morse-letter-k"
             }
           ],
           "detail": [
@@ -213,13 +492,10 @@
           "label": "L",
           "answer": [
             {
-              "text": "Lima"
+              "text": "Lima (LEE-mah)"
             },
             {
-              "text": "LEE-mah"
-            },
-            {
-              "text": "·−··"
+              "image": "morse-letter-l"
             }
           ]
         },
@@ -228,13 +504,10 @@
           "label": "M",
           "answer": [
             {
-              "text": "Mike"
+              "text": "Mike (MIKE)"
             },
             {
-              "text": "MIKE"
-            },
-            {
-              "text": "−−"
+              "image": "morse-letter-m"
             }
           ]
         },
@@ -243,13 +516,10 @@
           "label": "N",
           "answer": [
             {
-              "text": "November"
+              "text": "November (no-VEM-ber)"
             },
             {
-              "text": "no-VEM-ber"
-            },
-            {
-              "text": "−·"
+              "image": "morse-letter-n"
             }
           ]
         },
@@ -258,13 +528,10 @@
           "label": "O",
           "answer": [
             {
-              "text": "Oscar"
+              "text": "Oscar (OSS-cah)"
             },
             {
-              "text": "OSS-cah"
-            },
-            {
-              "text": "−−−"
+              "image": "morse-letter-o"
             }
           ]
         },
@@ -273,13 +540,10 @@
           "label": "P",
           "answer": [
             {
-              "text": "Papa"
+              "text": "Papa (pah-PAH)"
             },
             {
-              "text": "pah-PAH"
-            },
-            {
-              "text": "·−−·"
+              "image": "morse-letter-p"
             }
           ],
           "detail": [
@@ -293,13 +557,10 @@
           "label": "Q",
           "answer": [
             {
-              "text": "Quebec"
+              "text": "Quebec (keh-BECK)"
             },
             {
-              "text": "keh-BECK"
-            },
-            {
-              "text": "−−·−"
+              "image": "morse-letter-q"
             }
           ],
           "detail": [
@@ -313,13 +574,10 @@
           "label": "R",
           "answer": [
             {
-              "text": "Romeo"
+              "text": "Romeo (ROW-me-oh)"
             },
             {
-              "text": "ROW-me-oh"
-            },
-            {
-              "text": "·−·"
+              "image": "morse-letter-r"
             }
           ]
         },
@@ -328,13 +586,10 @@
           "label": "S",
           "answer": [
             {
-              "text": "Sierra"
+              "text": "Sierra (see-AIR-rah)"
             },
             {
-              "text": "see-AIR-rah"
-            },
-            {
-              "text": "···"
+              "image": "morse-letter-s"
             }
           ],
           "detail": [
@@ -348,13 +603,10 @@
           "label": "T",
           "answer": [
             {
-              "text": "Tango"
+              "text": "Tango (TANG-go)"
             },
             {
-              "text": "TANG-go"
-            },
-            {
-              "text": "−"
+              "image": "morse-letter-t"
             }
           ],
           "detail": [
@@ -368,13 +620,10 @@
           "label": "U",
           "answer": [
             {
-              "text": "Uniform"
+              "text": "Uniform (YOU-nee-form)"
             },
             {
-              "text": "YOU-nee-form"
-            },
-            {
-              "text": "··−"
+              "image": "morse-letter-u"
             }
           ],
           "detail": [
@@ -388,13 +637,10 @@
           "label": "V",
           "answer": [
             {
-              "text": "Victor"
+              "text": "Victor (VIK-tah)"
             },
             {
-              "text": "VIK-tah"
-            },
-            {
-              "text": "···−"
+              "image": "morse-letter-v"
             }
           ]
         },
@@ -403,13 +649,10 @@
           "label": "W",
           "answer": [
             {
-              "text": "Whiskey"
+              "text": "Whiskey (WISS-key)"
             },
             {
-              "text": "WISS-key"
-            },
-            {
-              "text": "·−−"
+              "image": "morse-letter-w"
             }
           ],
           "detail": [
@@ -423,13 +666,10 @@
           "label": "X",
           "answer": [
             {
-              "text": "X-ray"
+              "text": "X-ray (ECKS-RAY)"
             },
             {
-              "text": "ECKS-RAY"
-            },
-            {
-              "text": "−··−"
+              "image": "morse-letter-x"
             }
           ],
           "detail": [
@@ -443,13 +683,10 @@
           "label": "Y",
           "answer": [
             {
-              "text": "Yankee"
+              "text": "Yankee (YANG-key)"
             },
             {
-              "text": "YANG-key"
-            },
-            {
-              "text": "−·−−"
+              "image": "morse-letter-y"
             }
           ]
         },
@@ -458,13 +695,10 @@
           "label": "Z",
           "answer": [
             {
-              "text": "Zulu"
+              "text": "Zulu (ZOO-loo)"
             },
             {
-              "text": "ZOO-loo"
-            },
-            {
-              "text": "−−··"
+              "image": "morse-letter-z"
             }
           ]
         },
@@ -496,13 +730,10 @@
           "label": "0",
           "answer": [
             {
-              "text": "Zero"
+              "text": "Zero (ZE-RO)"
             },
             {
-              "text": "ZE-RO"
-            },
-            {
-              "text": "−−−−−"
+              "image": "morse-digit-0"
             }
           ],
           "detail": [
@@ -516,13 +747,10 @@
           "label": "1",
           "answer": [
             {
-              "text": "One"
+              "text": "One (WUN)"
             },
             {
-              "text": "WUN"
-            },
-            {
-              "text": "·−−−−"
+              "image": "morse-digit-1"
             }
           ]
         },
@@ -531,13 +759,10 @@
           "label": "2",
           "answer": [
             {
-              "text": "Two"
+              "text": "Two (TOO)"
             },
             {
-              "text": "TOO"
-            },
-            {
-              "text": "··−−−"
+              "image": "morse-digit-2"
             }
           ]
         },
@@ -546,13 +771,10 @@
           "label": "3",
           "answer": [
             {
-              "text": "Three"
+              "text": "Three (TREE)"
             },
             {
-              "text": "TREE"
-            },
-            {
-              "text": "···−−"
+              "image": "morse-digit-3"
             }
           ]
         },
@@ -561,13 +783,10 @@
           "label": "4",
           "answer": [
             {
-              "text": "Four"
+              "text": "Four (FOW-er)"
             },
             {
-              "text": "FOW-er"
-            },
-            {
-              "text": "····−"
+              "image": "morse-digit-4"
             }
           ],
           "detail": [
@@ -581,13 +800,10 @@
           "label": "5",
           "answer": [
             {
-              "text": "Five"
+              "text": "Five (FIFE)"
             },
             {
-              "text": "FIFE"
-            },
-            {
-              "text": "·····"
+              "image": "morse-digit-5"
             }
           ]
         },
@@ -596,13 +812,10 @@
           "label": "6",
           "answer": [
             {
-              "text": "Six"
+              "text": "Six (SIX)"
             },
             {
-              "text": "SIX"
-            },
-            {
-              "text": "−····"
+              "image": "morse-digit-6"
             }
           ]
         },
@@ -611,13 +824,10 @@
           "label": "7",
           "answer": [
             {
-              "text": "Seven"
+              "text": "Seven (SEV-en)"
             },
             {
-              "text": "SEV-en"
-            },
-            {
-              "text": "−−···"
+              "image": "morse-digit-7"
             }
           ]
         },
@@ -626,13 +836,10 @@
           "label": "8",
           "answer": [
             {
-              "text": "Eight"
+              "text": "Eight (AIT)"
             },
             {
-              "text": "AIT"
-            },
-            {
-              "text": "−−−··"
+              "image": "morse-digit-8"
             }
           ]
         },
@@ -641,13 +848,10 @@
           "label": "9",
           "answer": [
             {
-              "text": "Nine"
+              "text": "Nine (NIN-er)"
             },
             {
-              "text": "NIN-er"
-            },
-            {
-              "text": "−−−−·"
+              "image": "morse-digit-9"
             }
           ],
           "detail": [
@@ -773,7 +977,7 @@
           ],
           "answer": [
             {
-              "text": "·−·−·−"
+              "image": "morse-full-stop"
             }
           ]
         },
@@ -782,7 +986,7 @@
           "label": "Comma",
           "answer": [
             {
-              "text": "−−··−−"
+              "image": "morse-comma"
             }
           ]
         },
@@ -791,7 +995,7 @@
           "label": "Question mark",
           "answer": [
             {
-              "text": "··−−··"
+              "image": "morse-question-mark"
             }
           ]
         },
@@ -800,7 +1004,7 @@
           "label": "Apostrophe",
           "answer": [
             {
-              "text": "·−−−−·"
+              "image": "morse-apostrophe"
             }
           ]
         },
@@ -813,7 +1017,7 @@
           ],
           "answer": [
             {
-              "text": "−··−·"
+              "image": "morse-slash"
             }
           ]
         },
@@ -826,7 +1030,7 @@
           ],
           "answer": [
             {
-              "text": "−····−"
+              "image": "morse-hyphen"
             }
           ]
         },
@@ -835,7 +1039,7 @@
           "label": "Colon",
           "answer": [
             {
-              "text": "−−−···"
+              "image": "morse-colon"
             }
           ],
           "detail": [
@@ -852,7 +1056,7 @@
           ],
           "answer": [
             {
-              "text": "·−··−·"
+              "image": "morse-quotation-marks"
             }
           ],
           "detail": [
@@ -869,7 +1073,7 @@
           ],
           "answer": [
             {
-              "text": "−·−−·"
+              "image": "morse-open-bracket"
             }
           ]
         },
@@ -881,7 +1085,7 @@
           ],
           "answer": [
             {
-              "text": "−·−−·−"
+              "image": "morse-close-bracket"
             }
           ]
         },
@@ -893,7 +1097,7 @@
           ],
           "answer": [
             {
-              "text": "−···−"
+              "image": "morse-equals"
             }
           ],
           "detail": [
@@ -911,7 +1115,7 @@
           ],
           "answer": [
             {
-              "text": "·−·−·"
+              "image": "morse-plus"
             }
           ],
           "detail": [
@@ -928,7 +1132,7 @@
           ],
           "answer": [
             {
-              "text": "·−−·−·"
+              "image": "morse-at-sign"
             }
           ],
           "detail": [
@@ -942,7 +1146,7 @@
           "label": "Multiplication sign ×",
           "answer": [
             {
-              "text": "−··−"
+              "image": "morse-times"
             }
           ],
           "detail": [
@@ -965,7 +1169,7 @@
           ],
           "answer": [
             {
-              "text": "···−−−···"
+              "image": "morse-sos"
             },
             {
               "text": "Distress: need help now"
@@ -989,7 +1193,7 @@
           ],
           "answer": [
             {
-              "text": "−·−·−"
+              "image": "morse-starting-signal"
             },
             {
               "text": "A transmission begins"
@@ -1005,7 +1209,7 @@
           ],
           "answer": [
             {
-              "text": "·−·−·"
+              "image": "morse-ar"
             },
             {
               "text": "End of message"
@@ -1026,7 +1230,7 @@
           ],
           "answer": [
             {
-              "text": "−·−"
+              "image": "morse-k"
             },
             {
               "text": "Over: go ahead"
@@ -1048,7 +1252,7 @@
           ],
           "answer": [
             {
-              "text": "···−·−"
+              "image": "morse-sk"
             },
             {
               "text": "End of work"
@@ -1069,7 +1273,7 @@
           ],
           "answer": [
             {
-              "text": "−···−"
+              "image": "morse-bt"
             },
             {
               "text": "Break: new section"
@@ -1089,7 +1293,7 @@
           ],
           "answer": [
             {
-              "text": "·−···"
+              "image": "morse-as"
             },
             {
               "text": "Wait"
@@ -1110,7 +1314,7 @@
           ],
           "answer": [
             {
-              "text": "···−·"
+              "image": "morse-understood"
             }
           ],
           "detail": [
@@ -1127,7 +1331,7 @@
           ],
           "answer": [
             {
-              "text": "········"
+              "image": "morse-error"
             },
             {
               "text": "Error: a mistake was sent"
@@ -1148,7 +1352,7 @@
           ],
           "answer": [
             {
-              "text": "−·−· −−·−"
+              "image": "morse-cq"
             },
             {
               "text": "General call to all stations"
@@ -1232,7 +1436,7 @@
           "label": "Worked example: HI",
           "answer": [
             {
-              "text": "···· ··"
+              "image": "morse-example-hi"
             },
             {
               "text": "13 units"
@@ -1254,7 +1458,7 @@
           "label": "Worked example: SOS",
           "answer": [
             {
-              "text": "···−−−···"
+              "image": "morse-example-sos"
             },
             {
               "text": "23 units"

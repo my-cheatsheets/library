@@ -1,0 +1,843 @@
+{
+  "5 Seconds of Summer": {
+    "style": "Sydney four-piece who started out as YouTube stars and broke big supporting One Direction. Bright, hook-heavy pop rock with pop-punk roots that has since moved towards sleeker pop and new wave. Expect a big singalong more than a pit: Youngblood is their most-played track."
+  },
+  "Ally Nicholas": {
+    "style": "Chicago act making alternative rock with a grunge edge, going by MusicBrainz's tags. Deezer puts them alongside newer alt-rock and nu-gaze names such as Violent Vira, who is also on this bill, and Amira Elfeky."
+  },
+  "Ando San": {
+    "style": "Los Angeles musician who mixes djent and math-rock guitar with hip-hop and progressive rock, going by MusicBrainz's tags. Deezer links him to technical guitar acts such as Chon and Jakub Zytecki, and to the punk-rap of HO99O9."
+  },
+  "ASAVA": {
+    "style": "Melodic metalcore band from Canton in the US, going by MusicBrainz. Deezer puts them with newer metalcore and post-hardcore acts such as Holywatr and VOLUMES, and with sace6, who is also on this bill."
+  },
+  "Basement": {
+    "style": "Ipswich band with the same five-piece lineup since forming in 2009. Hazy, melodic alternative rock between emo, post-hardcore and soft grunge, with big fuzzy guitars. They have split up and come back more than once, and their albums include Colourmeinkindness, Promise Everything and Beside Myself."
+  },
+  "Better Lovers": {
+    "style": "Buffalo metalcore supergroup formed in 2023 after Every Time I Die split, with members of Every Time I Die, The Dillinger Escape Plan and Fit For An Autopsy. Chaotic, mathy metalcore and hardcore.",
+    "members": [
+      {
+        "name": "Jordan Buckley",
+        "roles": "guitar"
+      },
+      {
+        "name": "Will Putney",
+        "roles": "guitar"
+      },
+      {
+        "name": "Stephen Micciche",
+        "roles": "bass"
+      },
+      {
+        "name": "Clayton \"Goose\" Holyoak",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Big Ass Truck I.E.": {
+    "style": "Heavy, beatdown-style hardcore band from San Bernardino, California, formed in 2024. I.E. stands for the Inland Empire, where they're from. They have played US festivals such as Louder Than Life and Furnace Fest, toured with Comeback Kid, who are also on this bill, and announced a debut EP, Found On Road Dead. Not the 90s Memphis band called Big Ass Truck.",
+    "genres": [
+      "hardcore",
+      "beatdown hardcore"
+    ],
+    "origin": "San Bernardino, California, US",
+    "formed": 2024,
+    "sources": [
+      "heavymetal.ch: https://heavymetal.ch/artists/6976/index.html",
+      "Metal Injection: https://metalinjection.net/new-music/listen-big-ass-truck-i-e-is-dragging-meat-on-new-song"
+    ]
+  },
+  "Bilmuri": {
+    "style": "The project of Johnny Franck, once of Attack Attack!, who writes and produces everything. It started out as country rock, and now jumps between heavy metalcore riffs, pop-punk, electro-emo and bedroom pop, with saxophone and plenty of humour. Live, it's a full band.",
+    "solo": true,
+    "members": [
+      {
+        "name": "Johnny Franck",
+        "roles": "vocals, guitar, songwriting, production"
+      },
+      {
+        "name": "Gabi Rose",
+        "roles": "saxophone, vocals"
+      },
+      {
+        "name": "Reese Maslen",
+        "roles": "guitar"
+      },
+      {
+        "name": "Xavier Ware",
+        "roles": "drums"
+      },
+      {
+        "name": "Aino Muruaishi",
+        "roles": "bass"
+      }
+    ],
+    "sources": [
+      "Bilmuri on Wikipedia (mirror): https://wiki.riteme.site/wiki/Bilmuri",
+      "Shazam: https://www.shazam.com/artist/-/1072442999"
+    ]
+  },
+  "blink-182": {
+    "style": "The pop-punk band: catchy pop melodies at skate-punk speed, with lyrics about relationships, growing up and not growing up. They came out of the Southern California skate scene and are back with their best-known lineup of Hoppus, DeLonge and Barker. This is their first Download, and their first time at Donington. All The Small Things, What's My Age Again? and I Miss You are the big ones."
+  },
+  "Body Count ft. Ice-T": {
+    "style": "The heavy metal band Ice-T formed in Los Angeles in 1989 with guitarist Ernie C. Crossover thrash and rap metal with blunt lyrics. Ice-T sings and writes most of the words, and Ernie C writes the music. Their 1992 debut caused a storm over the song Cop Killer."
+  },
+  "Bodysnatcher": {
+    "style": "Florida deathcore band founded in 2014: down-tuned, slow and heavy. Deezer links them to the newer heavy hardcore and deathcore crowd, such as Spite and To The Grave."
+  },
+  "breakkaway": {
+    "style": "New York City band formed in 2022, mixing alternative pop with post-rock textures and alternative-metal weight. Their name is written in lower case, and was once breakk.away. Deezer puts them with Holding Absence and sace6, who are both on this bill too."
+  },
+  "Bring Me The Horizon": {
+    "style": "Sheffield band who began as deathcore on Count Your Blessings, turned to metalcore with Suicide Season, and went on to arena-sized alternative rock with electronic and pop sides. Oli Sykes's vocals and huge choruses carry it all. They headlined Download for the first time in 2023, and are back on top of the bill. Can You Feel My Heart and Throne are their most-played tracks."
+  },
+  "Cage Fight": {
+    "style": "London band formed in 2021, with singer Rachel Aspe and guitarist James Monteith. Furious metallic hardcore with a crossover-thrash bite. Deezer puts them alongside UK heavyweights Employed To Serve and Sylosis."
+  },
+  "Cancer Bats": {
+    "style": "Toronto hardcore punk band who mix in metalcore and sludge-metal riffs. Liam Cormier is the only original member. They also play as Bat Sabbath, a Black Sabbath tribute band. Their eighth album, Give Me Dirt, came out in August 2026, and Sabotage is their most-played track on Deezer."
+  },
+  "Carcass": {
+    "style": "Liverpool extreme metal band who began with gory grindcore and goregrind and went on to melodic death metal. Bill Steer and Jeff Walker have been there throughout. They split in 1996 and came back in 2007, and they were one of the few extreme metal bands to sign to a major label."
+  },
+  "Carpenter Brut": {
+    "style": "The French darksynth project of Franck Hueso, from Poitiers. Pounding synths in the style of 80s film scores, with electro, Italo disco and metal guitars. Turbo Killer is the track to know. His latest album, Leather Temple, came out in 2026."
+  },
+  "Castle Rat": {
+    "style": "Brooklyn band formed in 2019 who play traditional doom metal and occult heavy rock, going by MusicBrainz's tags. Expect big, slow Sabbath-style riffs and a fantasy theme, with songs such as Siren, Nightblood and Wizard."
+  },
+  "Cenobia": {
+    "style": "Sydney metal project fronted by a masked character called Cenobia, whose real identity is kept hidden. It blends metalcore with alternative and progressive metal. The debut single Devour Me came out in 2025, and the debut EP, Lethal Devotion, followed in 2026 on Fearless Records. Cenobia has toured with Northlane, and with PRESIDENT, who are also on this bill.",
+    "solo": true,
+    "genres": [
+      "metalcore",
+      "alternative metal",
+      "progressive metal"
+    ],
+    "origin": "Sydney, Australia",
+    "formed": 2025,
+    "sources": [
+      "MetalJunkbox: https://pt.metaljunkbox.com/en/?p=39869",
+      "Heavy Mag: https://heavymag.com.au/cenobia-drops-new-single-swallowed-by-the-world/",
+      "Kerrang!: https://www.kerrang.com/artists/cenobia"
+    ]
+  },
+  "Clutch": {
+    "style": "Maryland band with the same four members since 1991, and among the pioneers of stoner rock. Groovy, bluesy hard rock built on fat riffs. They release music on their own label, Weathermaker. Electric Worry and X-Ray Visions are their most-played tracks."
+  },
+  "Comastatic": {
+    "style": "Zurich alternative rock duo formed in 2022 by singer Mattia Di Paolo and guitarist Jules, signed to Hopeless Records in 2024. Their sound blends melodic metalcore and post-hardcore with trap-style electronics. Their song Primitive features Point North, who are also on this bill.",
+    "genres": [
+      "alternative rock",
+      "post-hardcore",
+      "melodic metalcore"
+    ],
+    "origin": "Zurich, Switzerland",
+    "formed": 2022,
+    "members": [
+      {
+        "name": "Mattia Di Paolo",
+        "roles": "vocals"
+      },
+      {
+        "name": "Jules",
+        "roles": "guitar"
+      }
+    ],
+    "sources": [
+      "Eventim: https://www.eventim.de/artist/comastatic/?affiliate=AGR",
+      "EU Metal Index: https://eumetalindex.com/band/comastatic"
+    ]
+  },
+  "Comeback Kid": {
+    "style": "Winnipeg melodic hardcore band formed in 2001, with fast, catchy, shout-along songs and stage-dive energy. Their eighth album, Chosen Hell, came out in November 2026.",
+    "members": [
+      {
+        "name": "Andrew Neufeld",
+        "roles": "vocals"
+      },
+      {
+        "name": "Jeremy Hiebert",
+        "roles": "guitar"
+      },
+      {
+        "name": "Stu Ross",
+        "roles": "guitar"
+      },
+      {
+        "name": "Chase Brenneman",
+        "roles": "bass"
+      },
+      {
+        "name": "Terrance Pettitt",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Converge": {
+    "style": "Salem, Massachusetts band led by vocalist Jacob Bannon and guitarist-producer Kurt Ballou, and pioneers of metalcore and mathcore. Extremely aggressive, unpredictable music rooted in hardcore and heavy metal. Their 2001 album Jane Doe is a landmark, and the same four have played together since."
+  },
+  "Currents": {
+    "style": "Connecticut metalcore band formed in 2011: progressive, djent-influenced riffs with soaring melodic choruses. No original members remain, and guitarist Chris Wiseman also founded Shadow of Intent. Deezer puts them with ERRA, Polaris and Northlane."
+  },
+  "Dayseeker": {
+    "style": "Orange County post-hardcore band formed in 2012: moody, atmospheric heaviness with melodic vocals from Rory Rodriguez. Their latest album, Creature in the Black Night, came out in October 2025. Shapeshift is their most-played track."
+  },
+  "Deaf Havana": {
+    "style": "Norfolk band formed in 2005 at college in King's Lynn. They started out in post-hardcore and moved to heartfelt alternative rock with folk-rock touches, led now by brothers James and Matthew Veck-Gilodi. Deezer puts them alongside You Me At Six and Mallory Knox."
+  },
+  "DeathbyRomy": {
+    "style": "Los Angeles artist making dark alternative pop with industrial and electronic edges, going by MusicBrainz's tags. Deezer puts her with Mothica, Scene Queen and The Haunt. PRAY TO ME is her most-played track."
+  },
+  "Dexter and The Moonrocks": {
+    "style": "Band from Throckmorton, Texas, formed in 2021, who mix country and rock into what they call Western space grunge. A TikTok clip of their song Couch went viral, and Freakin' Out reached number 33 on the Billboard Hot 100."
+  },
+  "Dogma": {
+    "style": "Masked melodic heavy metal band whose members dress as nuns and use the names of powerful female figures, such as Lilith. They formed in 2021, released a self-titled debut album in 2023, and are signed to MNRK Heavy. The lineup has changed since 2025, and the band calls itself a collective that outlasts any one member.",
+    "genres": [
+      "melodic metal",
+      "heavy metal"
+    ],
+    "formed": 2021,
+    "sources": [
+      "Louder: https://www.loudersound.com/features/dogma-new-noise-feature-2024",
+      "MNRK: https://www.mnrk.com/?p=791"
+    ]
+  },
+  "DOWN": {
+    "style": "New Orleans heavy metal supergroup with Phil Anselmo of Pantera, Pepper Keenan of Corrosion of Conformity, Kirk Windstein and Jimmy Bower. Slow, thick sludge and Southern metal grooves. NOLA (1995) was their debut album."
+  },
+  "Dragged Under": {
+    "style": "Seattle punk band formed in 2019 who mix melodic hardcore, metalcore and punk rock, with big choruses and political bite. Their debut album was The World Is in Your Way. Deezer puts them with Enter Shikari, Beartooth and FEVER 333."
+  },
+  "EMNW": {
+    "style": "Japanese band formed in 2024 who play mixture rock, Japan's term for rock that mixes in rap and other styles. Deezer puts them with SiM, Maximum The Hormone and BABYMETAL, and with HANABIE., who are also on this bill.",
+    "genres": [
+      "mixture rock"
+    ],
+    "sources": [
+      "MusicBrainz: https://musicbrainz.org/search?query=EMNW&type=artist"
+    ]
+  },
+  "Evanescence": {
+    "style": "Little Rock band founded in 1994 by Amy Lee and Ben Moody. Gothic, symphonic alternative metal built around Lee's soaring voice and piano. Their 2003 debut Fallen, with Bring Me to Life and My Immortal, sold millions and won two Grammys. Download's second female-led headliner."
+  },
+  "Faith No More": {
+    "style": "San Francisco band formed in 1979, mixing funk, metal and experimental rock. Mike Patton joined in 1988, and they broke through with The Real Thing (1989) and Angel Dust (1992). Epic, Easy and Midlife Crisis are their most-played tracks."
+  },
+  "Fit For A King": {
+    "style": "Texas metalcore band formed in 2007: heavy breakdowns, melodic choruses and some deathcore weight. No original members remain. They have made seven albums for Solid State Records, and Lonely God is their most-played track."
+  },
+  "Ghostemane": {
+    "style": "Florida rapper and producer Eric Whitney, who mixes heavy metal, hip-hop and industrial music into trap metal. He started in hardcore punk and doom metal bands, and also makes black metal, noise and electronic music under other names. Expect a dark, heavy, moshing hip-hop set."
+  },
+  "grandson": {
+    "style": "Jordan Benjamin, an American and Canadian singer, songwriter and rapper from Toronto, who makes alternative rock and rap rock with political lyrics. His single Blood // Water, from the EP A Modern Tragedy Vol. 1, broke him in 2018. Dirty is his most-played track.",
+    "solo": true
+  },
+  "Guilt Trip": {
+    "style": "Manchester hardcore band, going by MusicBrainz. Deezer puts them with Nasty and Malevolence, who are both on this bill, and with Kublai Khan TX, which points to heavy, metallic beatdown hardcore."
+  },
+  "GWAR": {
+    "style": "Richmond, Virginia thrash metal band famous for grotesque costumes and a sci-fi backstory in which the members are barbarian warriors from space. They're run by an art collective, Slave Pit Inc., and have carried on since frontman Dave Brockie died in 2014."
+  },
+  "HANABIE.": {
+    "style": "Tokyo band of four high-school friends formed in 2015, who call their style Harajuku-core. Metalcore, nu metal and hardcore punk mixed with electronica and J-pop. They started as a cover band, inspired by Maximum the Hormone."
+  },
+  "Hawthorne Heights": {
+    "style": "Dayton, Ohio band formed in 2001, and a big name in 2000s emo and screamo. Their first two albums, The Silence in Black and White and If Only You Were Lonely, went gold. Ohio Is For Lovers is the one everyone knows.",
+    "members": [
+      {
+        "name": "JT Woodruff",
+        "roles": "lead vocals, rhythm guitar"
+      },
+      {
+        "name": "Matt Ridenour",
+        "roles": "bass, backing vocals"
+      },
+      {
+        "name": "Mark McMillon",
+        "roles": "lead guitar, unclean vocals"
+      }
+    ]
+  },
+  "HEALTH": {
+    "style": "Los Angeles industrial rock and metal band from the city's experimental underground. They first made a name with a remix of Crystal Castles' Crimewave. Expect pounding drums, crushing noise and Jake Duzsik's soft, ghostly vocals. Their latest album, Conflict DLC, came out in 2025.",
+    "members": [
+      {
+        "name": "Jake Duzsik",
+        "roles": "vocals, guitar"
+      },
+      {
+        "name": "John Famiglietti",
+        "roles": "bass, electronics, production"
+      },
+      {
+        "name": "B.J. Miller",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Heaven’s Basement": {
+    "style": "English hard rock band formed in 2008, known for their 2013 album Filthy Empire and the single Fire, Fire. They split in January 2017, and started hinting at a comeback in November 2026, so this is a reunion show.",
+    "members": [
+      {
+        "name": "Aaron Buchanan",
+        "roles": "vocals"
+      },
+      {
+        "name": "Sid Glover",
+        "roles": "guitar, vocals"
+      },
+      {
+        "name": "Rob Ellershaw",
+        "roles": "bass, backing vocals"
+      },
+      {
+        "name": "Chris Rivers",
+        "roles": "drums"
+      }
+    ]
+  },
+  "High Vis": {
+    "style": "London band formed in 2016 by members of various hardcore punk bands. They blend hardcore with post-punk, indie rock and baggy grooves. Deezer puts them with SOFT PLAY, who are also on this bill, and with Drug Church."
+  },
+  "Highly Suspect": {
+    "style": "Cape Cod band who began as a bar covers band, then moved to Brooklyn. Bluesy, grungy hard rock. Their first album, Mister Asylum, was nominated for a Grammy for Best Rock Album, and Lydia for Best Rock Song."
+  },
+  "Holding Absence": {
+    "style": "Cardiff band formed in 2015 who play dreamy, emotional post-hardcore with post-rock atmospherics and big, soaring vocals from Lucas Woodland. None of the founders remain. Their name comes from Hammock's song Holding Your Absence."
+  },
+  "Hollow Pact": {
+    "style": "Masked hard rock band fronted by Jager Henry, grandson of Led Zeppelin's John Bonham, and signed to Sumerian Records. They blend hard rock, alt rock and metal. Their first singles were Heavensent and Tear, and they played Warped Tour in Orlando in 2025.",
+    "genres": [
+      "hard rock",
+      "alternative rock",
+      "metal"
+    ],
+    "members": [
+      {
+        "name": "Jager Henry",
+        "roles": "vocals"
+      },
+      {
+        "name": "Niño",
+        "roles": "guitar"
+      },
+      {
+        "name": "Cash Lane",
+        "roles": "bass"
+      },
+      {
+        "name": "Michael Rose",
+        "roles": "drums"
+      }
+    ],
+    "sources": [
+      "Blabbermouth: https://blabbermouth.net/news/john-bonhams-grandson-jager-henry-launches-new-band-hollow-pact",
+      "The Metal Coalition: https://www.themetalcoalition.com/post/hollow-pact-the-new-band-fronted-by-jager-henry-releases-debut-single-heavensent"
+    ]
+  },
+  "Honey Revenge": {
+    "style": "Los Angeles pop rock and pop-punk duo formed in 2021 by singer Devin Papadol and guitarist Donny Lloyd. They name You Me at Six, Paramore, Hannah Montana and Demi Lovato as influences. Their debut album was Retrovision (2023)."
+  },
+  "Hot Mulligan": {
+    "style": "Emo band from Lansing, Michigan, mixing pop-punk and Midwest emo with post-hardcore bite and math-rock guitars. Their song titles are often long jokes, such as John \"The Rock\" Cena, Can You Smell What the Undertaker. Deezer puts them with Tiny Moving Parts and The Wonder Years.",
+    "members": [
+      {
+        "name": "Nathan \"Tades\" Sanville",
+        "roles": "lead vocals"
+      },
+      {
+        "name": "Chris Freeman",
+        "roles": "rhythm guitar, vocals"
+      },
+      {
+        "name": "Ryan Malicsi",
+        "roles": "lead guitar"
+      },
+      {
+        "name": "Jonah Kramer",
+        "roles": "bass"
+      },
+      {
+        "name": "Brandon Blakeley",
+        "roles": "drums"
+      }
+    ]
+  },
+  "I Prevail": {
+    "style": "Michigan band formed in 2013 who blew up with a metal cover of Taylor Swift's Blank Space. Metalcore and post-hardcore with arena-sized hooks, and screams and clean vocals traded back and forth. Bow Down and their album Trauma were nominated for Grammys. Their latest album, Violent Nature, came out in 2025."
+  },
+  "Jinjer": {
+    "style": "Ukrainian band from Donetsk, built around Tatiana Shmayluk, who switches between brutal growls and smooth clean singing. Progressive, groove-laden metalcore with djent rhythms. Their fifth album, Duél, came out in 2025, and Pisces is their best-known track.",
+    "members": [
+      {
+        "name": "Tatiana Shmayluk",
+        "roles": "vocals"
+      },
+      {
+        "name": "Roman Ibramkhalilov",
+        "roles": "guitars"
+      },
+      {
+        "name": "Eugene Abdukhanov",
+        "roles": "bass"
+      },
+      {
+        "name": "Vladislav Ulasevich",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Karen Dió": {
+    "style": "Brazilian punk and rock singer, now working from the UK too, going by MusicBrainz. Deezer puts her with Scowl, Teen Mortgage and Dinosaur Pile-up, which suggests a raw, catchy punk sound.",
+    "genres": [
+      "punk rock",
+      "rock"
+    ]
+  },
+  "Kreator": {
+    "style": "German thrash metal band from Essen, formed in 1982: fast and furious, led by Mille Petrozza, with Ventor on drums. Deezer puts them with Sodom, Destruction and Exodus. Violent Revolution and Satan Is Real are among their most-played tracks."
+  },
+  "Ladrones": {
+    "style": "Guadalajara band formed in 2021 who combine nu metal and rap metal with trap and regional Mexican music, such as corridos tumbados. They have two vocalists, Zxmyr and Cirujano Resendez.",
+    "members": [
+      {
+        "name": "Zxmyr",
+        "roles": "vocals"
+      },
+      {
+        "name": "Cirujano Resendez",
+        "roles": "vocals"
+      },
+      {
+        "name": "José Macario",
+        "roles": "guitars"
+      },
+      {
+        "name": "Diego Zornoza",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Locked Shut": {
+    "style": "Hardcore band from Columbia in the US, formed in 2023, playing tough-guy and melodic hardcore, going by MusicBrainz. Deezer puts them with SPEED and Pain Of Truth, who are both on this bill."
+  },
+  "Malevolence": {
+    "style": "Sheffield band formed in 2010, mixing beatdown hardcore, metalcore, sludge and groove metal into a heavy, swaggering sound. They run their own record label, MLVLTD Music. Deezer puts them with Knocked Loose and Kublai Khan TX."
+  },
+  "Maple’s Pet Dinosaur": {
+    "style": "Australian band from Newcastle, New South Wales, fronted by Maple Johns. Their nu-metal anti-bullying song Lego went viral, with over 50 million views. Their debut EP, Child's Play, is inspired by 80s horror films. They have played Good Things and South By South West.",
+    "genres": [
+      "nu metal"
+    ],
+    "origin": "Newcastle, New South Wales, Australia",
+    "sources": [
+      "Newcastle Herald: https://www.newcastleherald.com.au/story/9077613/maple-johns-and-her-band-maples-pet-dinosaur-take-music-world-by-storm-with-viral-anti-bullying-anthem-lego/",
+      "Newcastle Herald: https://www.newcastleherald.com.au/story/9377652/maples-pet-dinosaur-brings-horror-ep-to-life-at-tower-cinemas/"
+    ]
+  },
+  "Mötley Crüe": {
+    "style": "Hollywood glam metal legends formed in 1981 by Nikki Sixx and Tommy Lee, as famous for their hedonism as their songs. They have sold over 100 million records, and Dr. Feelgood (1989) went to number one in the US. John 5 now plays guitar. Kickstart My Heart, Shout at the Devil and Dr. Feelgood are the ones to know."
+  },
+  "Murderdolls": {
+    "style": "Horror punk and glam metal band founded in 2002 by Joey Jordison and Wednesday 13. Their albums charted better in Europe, the UK, Australia and Japan than at home. They split in 2013 and reformed in November 2026, so this is one of their first shows back."
+  },
+  "Nails": {
+    "style": "Oxnard, California band led by Todd Jones, formerly of Terror, who are also on this bill. Short, savage blasts of grindcore, powerviolence and hardcore. Their albums include Abandon All Life and You Will Never Be One of Us."
+  },
+  "Napalm Death": {
+    "style": "West Midlands band formed in 1981, credited as pioneers of grindcore: blasting speed, very short songs and Barney Greenway's roar. None of the founders remain. Bill Steer of Carcass, who are also on this bill, once played guitar in Napalm Death.",
+    "members": [
+      {
+        "name": "Barney Greenway",
+        "roles": "lead vocals"
+      },
+      {
+        "name": "Shane Embury",
+        "roles": "bass, backing vocals"
+      },
+      {
+        "name": "Danny Herrera",
+        "roles": "drums"
+      },
+      {
+        "name": "John Cooke",
+        "roles": "guitars, vocals"
+      }
+    ]
+  },
+  "Nasty": {
+    "style": "Belgian beatdown hardcore band from Kelmis, formed in 2004 out of the H8000 scene. Brutal, mosh-heavy hardcore with metalcore riffs. Their albums include Menace and Heartbreak Criminals, on Century Media."
+  },
+  "never easy": {
+    "style": "Little-known act. Deezer puts them with Split Chain, who are also on this bill, and with PlasticSkin and Sundazer, which suggests heavy, nu-gaze-style alternative rock. Cold and careless are their most-played tracks."
+  },
+  "Orbit Culture": {
+    "style": "Swedish melodic death metal band from Eksjö, formed in 2013. Huge, groove-driven riffs, cinematic atmosphere and Niklas Karlsson's mix of roars and clean vocals. Deezer puts them with Heaven Shall Burn and Sylosis."
+  },
+  "Pain Of Truth": {
+    "style": "Long Island hardcore band formed in 2020. Tough-guy, beatdown hardcore, known for many guest spots from other hardcore singers on their records. Deezer puts them with SPEED and Locked Shut, who are both on this bill."
+  },
+  "Paledusk": {
+    "style": "Japanese band from Fukuoka, formed in 2014. Chaotic, genre-hopping metalcore with djent, electronics and post-hardcore. Deezer puts them with HANABIE., who are also on this bill, and with Fear, and Loathing in Las Vegas."
+  },
+  "Parkway Drive": {
+    "style": "Byron Bay metalcore band formed in 2003, and one of Australia's top-selling metalcore bands, named by Loudwire in modern metalcore's Big Four with Bring Me the Horizon. Their last three albums all reached number one in Australia. Prey and Wild Eyes are their most-played tracks.",
+    "members": [
+      {
+        "name": "Winston McCall",
+        "roles": "lead vocals"
+      },
+      {
+        "name": "Jeff Ling",
+        "roles": "lead guitar"
+      },
+      {
+        "name": "Luke Kilpatrick",
+        "roles": "guitar"
+      },
+      {
+        "name": "Jia O'Connor",
+        "roles": "bass"
+      },
+      {
+        "name": "Ben Gordon",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Pierce The Veil": {
+    "style": "San Diego band formed in 2006 by brothers Vic and Mike Fuentes, out of the San Diego punk scene. Theatrical post-hardcore and emo with technical guitars. King For A Day is their best-known song."
+  },
+  "Point North": {
+    "style": "Los Angeles band formed in 2017 mixing pop-punk and alternative rock with metalcore heaviness. They have collaborated with The Ghost Inside and Set It Off. They feature on Primitive by Comastatic, who are also on this bill.",
+    "members": [
+      {
+        "name": "Jon Lundin",
+        "roles": "lead vocals"
+      },
+      {
+        "name": "Andy Hersey",
+        "roles": "guitar"
+      }
+    ]
+  },
+  "PRESIDENT": {
+    "style": "Anonymous English band formed in 2025, led by a masked frontman called The President, who blend metalcore with electronica. Nobody had heard any music when they were announced for Download 2025. Their debut album, Blood of Your Empire, came out in September 2026."
+  },
+  "Primus": {
+    "style": "El Sobrante, California band led by bass virtuoso and singer Les Claypool. Weird, funky, slapping alternative metal and prog with cartoonish lyrics. Too Many Puppies and My Name Is Mud are the ones to know.",
+    "members": [
+      {
+        "name": "Les Claypool",
+        "roles": "vocals, bass"
+      },
+      {
+        "name": "Larry LaLonde",
+        "roles": "guitar"
+      },
+      {
+        "name": "John Hoffman",
+        "roles": "drums"
+      }
+    ]
+  },
+  "PVRIS": {
+    "style": "Massachusetts act, pronounced Paris, which began as a four-piece and is now the project of Lynn Gunn. Dark electropop and synth-pop with alternative rock and post-hardcore roots. Their song Snakes is on the Arcane: League of Legends soundtrack."
+  },
+  "Reclus.É": {
+    "style": "Alternative rock duo of Daniel P. Carter, the radio presenter and musician, and Soren Bryce, also of Tummyache. Their debut album, The World Can't Take Much More, came out on Rise Records in November 2026.",
+    "genres": [
+      "alternative rock"
+    ],
+    "origin": "United Kingdom",
+    "sources": [
+      "The Line of Best Fit: https://www.thelineofbestfit.com/news/recluse-announce-debut-album-the-world-cant-take-much-more",
+      "Kerrang!: https://www.kerrang.com/artists/reclus-e"
+    ]
+  },
+  "Riff Wood": {
+    "style": "Rock trio of best friends from Davis County, Utah, who started the band at 11 and won the Utah Battle of the Bands in ninth grade. After their debut album Tough Luck, they signed with Giant Music and made their second, Butterfly in Black and White, with producer Rob Cavallo.",
+    "genres": [
+      "rock"
+    ],
+    "origin": "Davis County, Utah, US",
+    "members": [
+      {
+        "name": "Carson Groves",
+        "roles": "vocals, guitar"
+      },
+      {
+        "name": "Hyrum Russon",
+        "roles": "vocals, guitar"
+      },
+      {
+        "name": "Asher \"Shredder\" Winegar",
+        "roles": "drums"
+      }
+    ],
+    "sources": [
+      "Guitar World: https://www.guitarworld.com/artists/guitarists/riff-wood-butterfly-black-white",
+      "First Avenue: https://first-avenue.com/performer/riff-wood/"
+    ]
+  },
+  "sace6": {
+    "style": "US project mixing alternative metal and djent with shoegaze and electronics, going by MusicBrainz. Deezer puts it with Holywatr and I See Stars, and with Bilmuri, who is also on this bill."
+  },
+  "Senses Fail": {
+    "style": "New Jersey post-hardcore and emo band formed in 2001, with frontman Buddy Nielsen the only constant member. Screamo energy and emotional lyrics. Calling All Cars is their best-known song.",
+    "members": [
+      {
+        "name": "Buddy Nielsen",
+        "roles": "vocals"
+      },
+      {
+        "name": "Gavin Caswell",
+        "roles": "guitar"
+      },
+      {
+        "name": "Daniel Wonacott",
+        "roles": "bass"
+      },
+      {
+        "name": "Steve Carey",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Showing Teeth": {
+    "style": "Nashville vocalist and songwriter Addison, who makes heavy metalcore and deathcore with progressive and grindcore touches. Her debut EP, A Fate Worse Than Loneliness, came out in September 2026."
+  },
+  "SKYND": {
+    "style": "Australian industrial rock duo of singer Skynd and multi-instrumentalist Father. Every song is about a real true-crime case, such as JonBenét Ramsey or the Jonestown mass suicide, so expect dark, disturbing and theatrical.",
+    "members": [
+      {
+        "name": "Skynd",
+        "roles": "vocals"
+      },
+      {
+        "name": "Father",
+        "roles": "multi-instrumentalist"
+      }
+    ]
+  },
+  "SOFT PLAY": {
+    "style": "Tunbridge Wells punk duo who used to be called Slaves. Isaac Holman sings and plays drums, and Laurie Vincent plays guitar. Loud, raw punk rock and hardcore.",
+    "members": [
+      {
+        "name": "Isaac Holman",
+        "roles": "lead vocals, drums"
+      },
+      {
+        "name": "Laurie Vincent",
+        "roles": "guitar, bass, backing vocals"
+      }
+    ]
+  },
+  "Soil": {
+    "style": "Chicago band formed in 1997, part of the turn-of-the-century nu metal and hard rock wave. Big, chugging riffs and anthemic choruses. Halo is the one everyone knows. Deezer puts them with Drowning Pool and Nonpoint."
+  },
+  "SPEED": {
+    "style": "Sydney hardcore band playing tough-guy and beatdown hardcore with metalcore heaviness. Deezer puts them with Locked Shut and Pain Of Truth, who are both on this bill, and with Drain and Jesus Piece."
+  },
+  "Split Chain": {
+    "style": "Bristol band formed in 2023, among the leaders of nu-gaze: shoegaze's walls of sound with nu metal's heaviness, in the vein of Deftones. Signed to Epitaph, they released their debut album, motionblur, in 2025.",
+    "members": [
+      {
+        "name": "Bert Martínez-Cowles",
+        "roles": "vocals"
+      },
+      {
+        "name": "Oli Bowles",
+        "roles": "guitar"
+      },
+      {
+        "name": "Jake Reid",
+        "roles": "guitar"
+      },
+      {
+        "name": "Tom Davies",
+        "roles": "bass"
+      },
+      {
+        "name": "Aaron Black",
+        "roles": "drums"
+      }
+    ],
+    "sources": [
+      "Stereogum: https://stereogum.com/2280713/split-chain-re-extract-feat-softcult/music",
+      "Kerrang!: https://kerrang.com/10-reasons-why-you-need-split-chain-in-your-life-nu-gaze-deftones-tony-hawk-epitaph"
+    ]
+  },
+  "SPLIT DOGS": {
+    "style": "Bristol punk band, going by MusicBrainz. Deezer puts them with The Meffs and RATSALAD., which suggests fast, angry, modern UK punk."
+  },
+  "Static Dress": {
+    "style": "Leeds band formed in 2018 by former members of Galleries. Post-hardcore, screamo and metalcore. They're a concept band: their songs tell a continuing story, with a comic book and video games too."
+  },
+  "Static-X": {
+    "style": "Los Angeles industrial metal band formed in 1994, whose platinum debut Wisconsin Death Trip came out of the late-90s nu metal boom. Founder Wayne Static died in 2014, and Xer0 now sings. Push It and I'm With Stupid are the ones to know."
+  },
+  "Terror": {
+    "style": "Los Angeles hardcore band formed in 2002 and led by Scott Vogel, one of the most influential bands in modern tough-guy hardcore. Short, furious, stage-dive-heavy songs. Their ninth album, Still Suffer, came out in April 2026."
+  },
+  "The Dark.FM": {
+    "style": "Los Angeles rock band formed in 2023, mixing heavy metal and industrial sounds, going by MusicBrainz. Deezer puts them with Windwaker, who are also on this bill.",
+    "genres": [
+      "heavy metal",
+      "industrial rock"
+    ]
+  },
+  "The Devil Wears Prada": {
+    "style": "Dayton, Ohio metalcore band formed in 2005 and named after the novel. Once known as a Christian metalcore band, they mix screams and clean vocals, keyboards and heavy breakdowns. They have made nine albums, from Dear Love: A Beautiful Discord to Flowers.",
+    "members": [
+      {
+        "name": "Mike Hranica",
+        "roles": "vocals, guitar"
+      },
+      {
+        "name": "Jeremy DePoyster",
+        "roles": "rhythm guitar, vocals"
+      },
+      {
+        "name": "Kyle Sipress",
+        "roles": "lead guitar, backing vocals"
+      },
+      {
+        "name": "Mason Nagy",
+        "roles": "bass"
+      },
+      {
+        "name": "Jonathan Gering",
+        "roles": "keyboards, backing vocals"
+      },
+      {
+        "name": "Giuseppe Capolupo",
+        "roles": "drums"
+      }
+    ]
+  },
+  "The Hives": {
+    "style": "Swedish garage punk band from Fagersta, formed in 1993, who rose to fame in the early-2000s garage rock revival. Short, sharp riffs and singer Howlin' Pelle Almqvist. Hate To Say I Told You So and Tick Tick Boom are the ones to know."
+  },
+  "THE HOWLING": {
+    "style": "British rock band formed in 2025 by singer and songwriter Mikey Lord, blending alternative rock and punk. Their debut EP is Salvo. Deezer puts them with unpeople and Dead Pony.",
+    "genres": [
+      "alternative rock",
+      "punk rock"
+    ],
+    "formed": 2025,
+    "members": [
+      {
+        "name": "Mikey Lord",
+        "roles": "vocals, songwriting"
+      }
+    ],
+    "sources": [
+      "GoOut: https://goout.net/en/the-howling/pzodmqg/events/"
+    ]
+  },
+  "The Prodigy": {
+    "style": "Braintree electronic band formed in 1990 by Liam Howlett, described by AllMusic as the godfathers of rave. Big beat and breakbeat with punk attitude: Howlett calls it electronic punk. Firestarter, Breathe and Smack My Bitch Up are the ones to know."
+  },
+  "The Raven Age": {
+    "style": "London heavy metal band formed in 2009 by guitarists George Harris, son of Iron Maiden's Steve Harris, and Dan Wright. Melodic metalcore and groove metal with big choruses."
+  },
+  "Trash Talk": {
+    "style": "Sacramento hardcore punk band formed in 2005, playing short, fast thrashcore and crossover. They've toured all over the world, with praise from Rolling Stone."
+  },
+  "Turnstile": {
+    "style": "Baltimore band who began as hardcore punk and broke out with Glow On (2021), adding dreamy melody, groove and alternative rock without losing the stage-dive energy. Never Enough (2025) made them the first band nominated for Grammys in the rock, alternative and metal categories in one year.",
+    "members": [
+      {
+        "name": "Brendan Yates",
+        "roles": "vocals"
+      },
+      {
+        "name": "Pat McCrory",
+        "roles": "guitar"
+      },
+      {
+        "name": "Meg Mills",
+        "roles": "guitar"
+      },
+      {
+        "name": "Franz Lyons",
+        "roles": "bass"
+      },
+      {
+        "name": "Daniel Fang",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Villanelle": {
+    "style": "UK rock band, going by MusicBrainz. Deezer puts them with Wunderhorse and other young British guitar bands. Placebo and Attitude are their most-played tracks."
+  },
+  "VIOLENT VIRA": {
+    "style": "Boise singer-songwriter Amy Gonzalez, who makes alternative rock and heavy metal. Her debut album, Lover of a Ghost, came out in November 2025. Deezer puts her with Amira Elfeky, and with Ally Nicholas, who is also on this bill."
+  },
+  "Waterparks": {
+    "style": "Houston band formed in 2011, led by Awsten Knight. Colourful pop-punk that swerves into electropop and hyperpop. Deezer puts them with Honey Revenge, who are also on this bill."
+  },
+  "Windwaker": {
+    "style": "Australian metalcore band formed in 2014: alternative metal with electronics, a DJ and big, emotional choruses. Their second album, Hyperviolence, came out in 2024."
+  },
+  "Winona Fighter": {
+    "style": "Nashville punk trio fronted by Coco Kinnon: raw, aggressive but approachable pop-punk. Their debut album, My Apologies to the Chef, came out on Rise Records. They have played Bonnaroo and the Vans Warped Tour.",
+    "genres": [
+      "pop punk",
+      "punk rock"
+    ],
+    "origin": "Nashville, Tennessee, US",
+    "members": [
+      {
+        "name": "Coco Kinnon",
+        "roles": "vocals"
+      },
+      {
+        "name": "Dan Fuson",
+        "roles": "lead guitar"
+      },
+      {
+        "name": "Austin Luther",
+        "roles": "bass, production"
+      }
+    ],
+    "sources": [
+      "The Gazette: https://gazette.com/2025/06/12/nashville-based-punk-band-winona-fighter-set-to-play-in-colorado-springs/",
+      "AllMusic: https://www.allmusic.com/artist/winona-fighter-mn0004591138"
+    ]
+  },
+  "XCOMM": {
+    "style": "Venice, Los Angeles hardcore punk band formed in 2023, short for Excommunication, with a DJ on samples. Signed to Blowed Out Records, co-founded by producer Ross Robinson and Ghostemane, who is also on this bill. Robinson produced their debut single, Reasons."
+  },
+  "Spiritbox": {
+    "style": "Canadian band led by married couple Courtney LaPlante and Mike Stringer, both formerly of Iwrestledabearonce. Metalcore and progressive metal with electronics, and LaPlante's R&B-inspired singing alongside crushing screams. Circle With Me is their most-played track.",
+    "members": [
+      {
+        "name": "Courtney LaPlante",
+        "roles": "vocals"
+      },
+      {
+        "name": "Mike Stringer",
+        "roles": "guitar"
+      },
+      {
+        "name": "Josh Gilbert",
+        "roles": "bass"
+      },
+      {
+        "name": "Zev Rose",
+        "roles": "drums"
+      }
+    ]
+  },
+  "Wargasm": {
+    "style": "London duo of Sam Matlock and Milkie Way, formed in 2018, making electronic punk and nu metal: digital hardcore beats, riffs and chaotic shows. Their debut album, Venom, reached number 3 in the UK Rock & Metal Albums Chart."
+  }
+}

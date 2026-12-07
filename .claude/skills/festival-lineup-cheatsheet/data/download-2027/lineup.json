@@ -1,0 +1,548 @@
+{
+  "festival": "Download Festival",
+  "year": 2027,
+  "place": "Donington Park, Leicestershire",
+  "dates": "9-13 June 2027",
+  "sheet": {
+    "title": "Download Festival 2027 Lineup",
+    "file": "Download Festival 2027 Lineup.json",
+    "description": "Every act announced for Download Festival 2027, Donington Park, 9-13 June: their style, genres, lineup and similar bands.",
+    "tags": [
+      "music",
+      "festival",
+      "rock",
+      "metal"
+    ]
+  },
+  "days": [],
+  "sources": {
+    "official-a-z": {
+      "url": "https://downloadfestival.co.uk/artists-a-z/",
+      "read": "2026-12-07",
+      "note": "The official artist list: 100 acts, A-Z, with no days or stages yet. The headliners are named on https://downloadfestival.co.uk/news-features/100-artists-announced-for-dlxxiv/ (12 November 2026)."
+    },
+    "rocknews": {
+      "url": "https://www.rocknews.co.uk/download-line-up-2027/",
+      "read": "2026-12-07",
+      "note": "The first announcement by billing tier, 12 November 2026. It names Spiritbox and Wargasm, who are not on the official list. Its Asrua, Saceg, EMNU, XCMM, Breakaway and Reclusé are the official ASAVA, sace6, EMNW, XCOMM, breakkaway and Reclus.É. It lacks PVRIS and SOFT PLAY."
+    }
+  },
+  "bands": [
+    {
+      "name": "5 Seconds of Summer",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Ally Nicholas",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Ando San",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "ASAVA",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Basement",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Better Lovers",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Big Ass Truck I.E.",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Bilmuri",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "blink-182",
+      "headliner": true,
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Body Count ft. Ice-T",
+      "searchAs": "Body Count",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Bodysnatcher",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "breakkaway",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Bring Me The Horizon",
+      "headliner": true,
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Cage Fight",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Cancer Bats",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Carcass",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Carpenter Brut",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Castle Rat",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Cenobia",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Clutch",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Comastatic",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Comeback Kid",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Converge",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Currents",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Dayseeker",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Deaf Havana",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "DeathbyRomy",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Dexter and The Moonrocks",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Dogma",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "DOWN",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Dragged Under",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "EMNW",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Evanescence",
+      "headliner": true,
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Faith No More",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Fit For A King",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Ghostemane",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "grandson",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Guilt Trip",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "GWAR",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "HANABIE.",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Hawthorne Heights",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "HEALTH",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Heaven’s Basement",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "High Vis",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Highly Suspect",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Holding Absence",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Hollow Pact",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Honey Revenge",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Hot Mulligan",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "I Prevail",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Jinjer",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Karen Dió",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Kreator",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Ladrones",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Locked Shut",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Malevolence",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Maple’s Pet Dinosaur",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Mötley Crüe",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Murderdolls",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Nails",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Napalm Death",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Nasty",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "never easy",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Orbit Culture",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Pain Of Truth",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Paledusk",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Parkway Drive",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Pierce The Veil",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Point North",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "PRESIDENT",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Primus",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "PVRIS",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Reclus.É",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Riff Wood",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "sace6",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Senses Fail",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Showing Teeth",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "SKYND",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "SOFT PLAY",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Soil",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "SPEED",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Split Chain",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "SPLIT DOGS",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Static Dress",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Static-X",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Terror",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "The Dark.FM",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "The Devil Wears Prada",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "The Hives",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "THE HOWLING",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "The Prodigy",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "The Raven Age",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Trash Talk",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Turnstile",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Villanelle",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "VIOLENT VIRA",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Waterparks",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Windwaker",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Winona Fighter",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "XCOMM",
+      "source": "official-a-z",
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Spiritbox",
+      "source": "rocknews",
+      "official": false,
+      "announced": "2026-11-12"
+    },
+    {
+      "name": "Wargasm",
+      "source": "rocknews",
+      "official": false,
+      "announced": "2026-11-12"
+    }
+  ]
+}

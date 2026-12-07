@@ -22,7 +22,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). You can suggest a sheet in an issue, or 
 
 ## Make your own personal sheet
 
-Two [example skills](.claude/skills/README.md) show how Claude Code can make a personal cheat sheet, and keep it up to date now and then: one for game controls, one for Premier League squad numbers.
+Some [example skills](.claude/skills/README.md) show how Claude Code can make a personal cheat sheet, and keep it up to date now and then.
 
 ## Licence
 

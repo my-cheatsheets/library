@@ -1,0 +1,1466 @@
+{
+  "schemaVersion": 1,
+  "title": "NATO Phonetic Alphabet and Morse Code",
+  "description": "The code word, radio pronunciation and Morse for every letter and digit, with Morse punctuation and signals, how Morse timing works, and the common radio procedure words.",
+  "tags": ["radio", "spelling", "aviation", "military", "ham radio", "sailing", "telegraph"],
+  "sections": [
+    {
+      "id": "letters",
+      "title": "Letters A–Z",
+      "entries": [
+        {
+          "id": "letter-a",
+          "label": "A",
+          "answer": [
+            {
+              "text": "Alfa"
+            },
+            {
+              "text": "AL-fah"
+            },
+            {
+              "text": "·−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt with an f, not ph, so speakers of languages that don't read \"ph\" as \"f\" still say it right. \"Alpha\" is the everyday spelling."
+            }
+          ]
+        },
+        {
+          "id": "letter-b",
+          "label": "B",
+          "answer": [
+            {
+              "text": "Bravo"
+            },
+            {
+              "text": "BRAH-voh"
+            },
+            {
+              "text": "−···"
+            }
+          ]
+        },
+        {
+          "id": "letter-c",
+          "label": "C",
+          "answer": [
+            {
+              "text": "Charlie"
+            },
+            {
+              "text": "CHAR-lee"
+            },
+            {
+              "text": "−·−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "SHAR-lee is also accepted."
+            }
+          ]
+        },
+        {
+          "id": "letter-d",
+          "label": "D",
+          "answer": [
+            {
+              "text": "Delta"
+            },
+            {
+              "text": "DELL-tah"
+            },
+            {
+              "text": "−··"
+            }
+          ]
+        },
+        {
+          "id": "letter-e",
+          "label": "E",
+          "answer": [
+            {
+              "text": "Echo"
+            },
+            {
+              "text": "ECK-oh"
+            },
+            {
+              "text": "·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The shortest Morse letter, a single dot, because E is the most common letter in English."
+            }
+          ]
+        },
+        {
+          "id": "letter-f",
+          "label": "F",
+          "answer": [
+            {
+              "text": "Foxtrot"
+            },
+            {
+              "text": "FOKS-trot"
+            },
+            {
+              "text": "··−·"
+            }
+          ]
+        },
+        {
+          "id": "letter-g",
+          "label": "G",
+          "answer": [
+            {
+              "text": "Golf"
+            },
+            {
+              "text": "GOLF"
+            },
+            {
+              "text": "−−·"
+            }
+          ]
+        },
+        {
+          "id": "letter-h",
+          "label": "H",
+          "answer": [
+            {
+              "text": "Hotel"
+            },
+            {
+              "text": "hoh-TELL"
+            },
+            {
+              "text": "····"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The stress is on the second syllable."
+            }
+          ]
+        },
+        {
+          "id": "letter-i",
+          "label": "I",
+          "answer": [
+            {
+              "text": "India"
+            },
+            {
+              "text": "IN-dee-ah"
+            },
+            {
+              "text": "··"
+            }
+          ]
+        },
+        {
+          "id": "letter-j",
+          "label": "J",
+          "answer": [
+            {
+              "text": "Juliett"
+            },
+            {
+              "text": "JEW-lee-ETT"
+            },
+            {
+              "text": "·−−−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt with two t's so French speakers don't treat the final t as silent."
+            }
+          ]
+        },
+        {
+          "id": "letter-k",
+          "label": "K",
+          "answer": [
+            {
+              "text": "Kilo"
+            },
+            {
+              "text": "KEY-loh"
+            },
+            {
+              "text": "−·−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "On its own in Morse, K means \"over\": go ahead and reply."
+            }
+          ]
+        },
+        {
+          "id": "letter-l",
+          "label": "L",
+          "answer": [
+            {
+              "text": "Lima"
+            },
+            {
+              "text": "LEE-mah"
+            },
+            {
+              "text": "·−··"
+            }
+          ]
+        },
+        {
+          "id": "letter-m",
+          "label": "M",
+          "answer": [
+            {
+              "text": "Mike"
+            },
+            {
+              "text": "MIKE"
+            },
+            {
+              "text": "−−"
+            }
+          ]
+        },
+        {
+          "id": "letter-n",
+          "label": "N",
+          "answer": [
+            {
+              "text": "November"
+            },
+            {
+              "text": "no-VEM-ber"
+            },
+            {
+              "text": "−·"
+            }
+          ]
+        },
+        {
+          "id": "letter-o",
+          "label": "O",
+          "answer": [
+            {
+              "text": "Oscar"
+            },
+            {
+              "text": "OSS-cah"
+            },
+            {
+              "text": "−−−"
+            }
+          ]
+        },
+        {
+          "id": "letter-p",
+          "label": "P",
+          "answer": [
+            {
+              "text": "Papa"
+            },
+            {
+              "text": "pah-PAH"
+            },
+            {
+              "text": "·−−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The stress is on the second syllable."
+            }
+          ]
+        },
+        {
+          "id": "letter-q",
+          "label": "Q",
+          "answer": [
+            {
+              "text": "Quebec"
+            },
+            {
+              "text": "keh-BECK"
+            },
+            {
+              "text": "−−·−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said the French way, \"keh-BECK\", not \"kwi-BECK\"."
+            }
+          ]
+        },
+        {
+          "id": "letter-r",
+          "label": "R",
+          "answer": [
+            {
+              "text": "Romeo"
+            },
+            {
+              "text": "ROW-me-oh"
+            },
+            {
+              "text": "·−·"
+            }
+          ]
+        },
+        {
+          "id": "letter-s",
+          "label": "S",
+          "answer": [
+            {
+              "text": "Sierra"
+            },
+            {
+              "text": "see-AIR-rah"
+            },
+            {
+              "text": "···"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Three syllables, with the stress on the middle one."
+            }
+          ]
+        },
+        {
+          "id": "letter-t",
+          "label": "T",
+          "answer": [
+            {
+              "text": "Tango"
+            },
+            {
+              "text": "TANG-go"
+            },
+            {
+              "text": "−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The shortest dash letter, a single dash."
+            }
+          ]
+        },
+        {
+          "id": "letter-u",
+          "label": "U",
+          "answer": [
+            {
+              "text": "Uniform"
+            },
+            {
+              "text": "YOU-nee-form"
+            },
+            {
+              "text": "··−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "OO-nee-form is also accepted."
+            }
+          ]
+        },
+        {
+          "id": "letter-v",
+          "label": "V",
+          "answer": [
+            {
+              "text": "Victor"
+            },
+            {
+              "text": "VIK-tah"
+            },
+            {
+              "text": "···−"
+            }
+          ]
+        },
+        {
+          "id": "letter-w",
+          "label": "W",
+          "answer": [
+            {
+              "text": "Whiskey"
+            },
+            {
+              "text": "WISS-key"
+            },
+            {
+              "text": "·−−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt with an e in the ICAO list."
+            }
+          ]
+        },
+        {
+          "id": "letter-x",
+          "label": "X",
+          "answer": [
+            {
+              "text": "X-ray"
+            },
+            {
+              "text": "ECKS-ray"
+            },
+            {
+              "text": "−··−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Also written Xray."
+            }
+          ]
+        },
+        {
+          "id": "letter-y",
+          "label": "Y",
+          "answer": [
+            {
+              "text": "Yankee"
+            },
+            {
+              "text": "YANG-key"
+            },
+            {
+              "text": "−·−−"
+            }
+          ]
+        },
+        {
+          "id": "letter-z",
+          "label": "Z",
+          "answer": [
+            {
+              "text": "Zulu"
+            },
+            {
+              "text": "ZOO-loo"
+            },
+            {
+              "text": "−−··"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digits",
+      "title": "Digits 0–9",
+      "entries": [
+        {
+          "id": "digit-0",
+          "label": "0",
+          "answer": [
+            {
+              "text": "Zero"
+            },
+            {
+              "text": "ZE-ro"
+            },
+            {
+              "text": "−−−−−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Always \"zero\", never \"oh\", which can be mistaken for the letter O."
+            }
+          ]
+        },
+        {
+          "id": "digit-1",
+          "label": "1",
+          "answer": [
+            {
+              "text": "One"
+            },
+            {
+              "text": "WUN"
+            },
+            {
+              "text": "·−−−−"
+            }
+          ]
+        },
+        {
+          "id": "digit-2",
+          "label": "2",
+          "answer": [
+            {
+              "text": "Two"
+            },
+            {
+              "text": "TOO"
+            },
+            {
+              "text": "··−−−"
+            }
+          ]
+        },
+        {
+          "id": "digit-3",
+          "label": "3",
+          "answer": [
+            {
+              "text": "Three"
+            },
+            {
+              "text": "TREE"
+            },
+            {
+              "text": "···−−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said \"tree\", as many speakers find the \"th\" sound hard and it gets lost on a poor line."
+            }
+          ]
+        },
+        {
+          "id": "digit-4",
+          "label": "4",
+          "answer": [
+            {
+              "text": "Four"
+            },
+            {
+              "text": "FOW-er"
+            },
+            {
+              "text": "····−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Two syllables, so it isn't mistaken for \"for\"."
+            }
+          ]
+        },
+        {
+          "id": "digit-5",
+          "label": "5",
+          "answer": [
+            {
+              "text": "Five"
+            },
+            {
+              "text": "FIFE"
+            },
+            {
+              "text": "·····"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ending in an f sound keeps it from being mistaken for \"nine\"."
+            }
+          ]
+        },
+        {
+          "id": "digit-6",
+          "label": "6",
+          "answer": [
+            {
+              "text": "Six"
+            },
+            {
+              "text": "SIX"
+            },
+            {
+              "text": "−····"
+            }
+          ]
+        },
+        {
+          "id": "digit-7",
+          "label": "7",
+          "answer": [
+            {
+              "text": "Seven"
+            },
+            {
+              "text": "SEV-en"
+            },
+            {
+              "text": "−−···"
+            }
+          ]
+        },
+        {
+          "id": "digit-8",
+          "label": "8",
+          "answer": [
+            {
+              "text": "Eight"
+            },
+            {
+              "text": "AIT"
+            },
+            {
+              "text": "−−−··"
+            }
+          ]
+        },
+        {
+          "id": "digit-9",
+          "label": "9",
+          "answer": [
+            {
+              "text": "Nine"
+            },
+            {
+              "text": "NIN-er"
+            },
+            {
+              "text": "−−−−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The extra syllable keeps it from being mistaken for \"five\", or for the German \"nein\" (no)."
+            }
+          ]
+        },
+        {
+          "id": "decimal",
+          "label": "Decimal point",
+          "answer": [
+            {
+              "text": "Decimal"
+            },
+            {
+              "text": "DAY-SEE-MAL"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some services say \"point\" instead."
+            },
+            {
+              "text": "118.1 → wun wun ait day-see-mal wun"
+            }
+          ]
+        },
+        {
+          "id": "hundred",
+          "label": "Hundred",
+          "answer": [
+            {
+              "text": "Hundred"
+            },
+            {
+              "text": "HUN-dred"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used only for whole hundreds. Other numbers are said digit by digit."
+            },
+            {
+              "text": "500 → fife hun-dred"
+            },
+            {
+              "text": "520 → fife too zero"
+            }
+          ]
+        },
+        {
+          "id": "thousand",
+          "label": "Thousand",
+          "answer": [
+            {
+              "text": "Thousand"
+            },
+            {
+              "text": "TOU-SAND"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used only for whole thousands, or thousands and hundreds. Other numbers are said digit by digit."
+            },
+            {
+              "text": "1000 → wun tou-sand"
+            },
+            {
+              "text": "2500 → too tou-sand fife hun-dred"
+            },
+            {
+              "text": "11000 → wun wun tou-sand"
+            }
+          ]
+        },
+        {
+          "id": "saying-numbers",
+          "label": "Saying a number",
+          "answer": [
+            {
+              "text": "Digit by digit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Say each digit on its own, so 75 is \"seven fife\", not \"seventy-five\". Only whole hundreds and thousands are said with \"hundred\" or \"thousand\"."
+            },
+            {
+              "text": "Times are said in four digits: 09:20 → zero niner too zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-punctuation",
+      "title": "Morse punctuation",
+      "entries": [
+        {
+          "id": "full-stop",
+          "label": "Full stop",
+          "alt": [
+            "Period"
+          ],
+          "answer": [
+            {
+              "text": "·−·−·−"
+            }
+          ]
+        },
+        {
+          "id": "comma",
+          "label": "Comma",
+          "answer": [
+            {
+              "text": "−−··−−"
+            }
+          ]
+        },
+        {
+          "id": "question-mark",
+          "label": "Question mark",
+          "answer": [
+            {
+              "text": "··−−··"
+            }
+          ]
+        },
+        {
+          "id": "apostrophe",
+          "label": "Apostrophe",
+          "answer": [
+            {
+              "text": "·−−−−·"
+            }
+          ]
+        },
+        {
+          "id": "slash",
+          "label": "Slash",
+          "alt": [
+            "Fraction bar"
+          ],
+          "answer": [
+            {
+              "text": "−··−·"
+            }
+          ]
+        },
+        {
+          "id": "hyphen",
+          "label": "Hyphen",
+          "alt": [
+            "Minus"
+          ],
+          "answer": [
+            {
+              "text": "−····−"
+            }
+          ]
+        },
+        {
+          "id": "colon",
+          "label": "Colon",
+          "answer": [
+            {
+              "text": "−−−···"
+            }
+          ]
+        },
+        {
+          "id": "quotation-marks",
+          "label": "Quotation marks",
+          "answer": [
+            {
+              "text": "·−··−·"
+            }
+          ]
+        },
+        {
+          "id": "open-bracket",
+          "label": "Open bracket (",
+          "alt": [
+            "Left parenthesis"
+          ],
+          "answer": [
+            {
+              "text": "−·−−·"
+            }
+          ]
+        },
+        {
+          "id": "close-bracket",
+          "label": "Close bracket )",
+          "alt": [
+            "Right parenthesis"
+          ],
+          "answer": [
+            {
+              "text": "−·−−·−"
+            }
+          ]
+        },
+        {
+          "id": "equals",
+          "label": "Equals sign =",
+          "answer": [
+            {
+              "text": "−···−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as the BT signal, used to separate parts of a message."
+            }
+          ]
+        },
+        {
+          "id": "plus",
+          "label": "Plus sign +",
+          "answer": [
+            {
+              "text": "·−·−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as the AR signal, the end of a message."
+            }
+          ]
+        },
+        {
+          "id": "at-sign",
+          "label": "At sign @",
+          "answer": [
+            {
+              "text": "·−−·−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Added to the international standard in 2004, for email addresses. It's A and C run together."
+            }
+          ]
+        },
+        {
+          "id": "times",
+          "label": "Multiplication sign ×",
+          "answer": [
+            {
+              "text": "−··−"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as the letter X."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-signals",
+      "title": "Morse signals",
+      "entries": [
+        {
+          "id": "sos",
+          "label": "SOS",
+          "alt": [
+            "Distress"
+          ],
+          "answer": [
+            {
+              "text": "···−−−···"
+            },
+            {
+              "text": "Distress: in grave danger, send help"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one unbroken run of three dots, three dashes and three dots, with no gaps between letters. The letters are only a way to remember it: they don't stand for anything."
+            }
+          ]
+        },
+        {
+          "id": "ar",
+          "label": "AR",
+          "alt": [
+            "End of message"
+          ],
+          "answer": [
+            {
+              "text": "·−·−·"
+            },
+            {
+              "text": "End of message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run, like A and R with no gap. The same as a plus sign."
+            }
+          ]
+        },
+        {
+          "id": "sk",
+          "label": "SK",
+          "alt": [
+            "End of contact",
+            "End of work"
+          ],
+          "answer": [
+            {
+              "text": "···−·−"
+            },
+            {
+              "text": "End of contact"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run, like S and K with no gap. Sent at the very end of a conversation, when neither side will transmit again."
+            }
+          ]
+        },
+        {
+          "id": "k",
+          "label": "K",
+          "alt": [
+            "Over",
+            "Invitation to transmit"
+          ],
+          "answer": [
+            {
+              "text": "−·−"
+            },
+            {
+              "text": "Over: go ahead"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ends a transmission and invites the other station to reply. KN means only the station called should reply."
+            }
+          ]
+        },
+        {
+          "id": "bt",
+          "label": "BT",
+          "alt": [
+            "Break",
+            "Separator"
+          ],
+          "answer": [
+            {
+              "text": "−···−"
+            },
+            {
+              "text": "Break: new section"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Separates the parts of a message, such as the address from the text. The same as an equals sign."
+            }
+          ]
+        },
+        {
+          "id": "as",
+          "label": "AS",
+          "alt": [
+            "Wait"
+          ],
+          "answer": [
+            {
+              "text": "·−···"
+            },
+            {
+              "text": "Wait"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Asks the other station to stand by."
+            }
+          ]
+        },
+        {
+          "id": "understood",
+          "label": "SN",
+          "alt": [
+            "Understood",
+            "VE"
+          ],
+          "answer": [
+            {
+              "text": "···−·"
+            },
+            {
+              "text": "Understood"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Also written VE."
+            }
+          ]
+        },
+        {
+          "id": "error",
+          "label": "Error",
+          "alt": [
+            "HH",
+            "Mistake"
+          ],
+          "answer": [
+            {
+              "text": "········"
+            },
+            {
+              "text": "Error: ignore the last word"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Eight dots in a row. The sender then sends the last correct word again and carries on."
+            }
+          ]
+        },
+        {
+          "id": "cq",
+          "label": "CQ",
+          "alt": [
+            "Calling any station"
+          ],
+          "answer": [
+            {
+              "text": "−·−· −−·−"
+            },
+            {
+              "text": "Calling any station"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as two letters, with the normal gap between them. Used by radio amateurs to start a contact with anyone listening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-timing",
+      "title": "How Morse timing works",
+      "entries": [
+        {
+          "id": "dot",
+          "label": "Dot",
+          "alt": [
+            "Dit"
+          ],
+          "answer": [
+            {
+              "text": "1 unit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything in Morse is measured in units: the length of one dot. Said aloud as \"dit\", or \"di\" when it isn't the last sound in a letter."
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "label": "Dash",
+          "alt": [
+            "Dah"
+          ],
+          "answer": [
+            {
+              "text": "3 units"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Three times as long as a dot. Said aloud as \"dah\"."
+            }
+          ]
+        },
+        {
+          "id": "gap-in-letter",
+          "label": "Gap inside a letter",
+          "answer": [
+            {
+              "text": "1 unit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The silence between the dots and dashes of one letter."
+            }
+          ]
+        },
+        {
+          "id": "gap-between-letters",
+          "label": "Gap between letters",
+          "answer": [
+            {
+              "text": "3 units"
+            }
+          ]
+        },
+        {
+          "id": "gap-between-words",
+          "label": "Gap between words",
+          "answer": [
+            {
+              "text": "7 units"
+            }
+          ]
+        },
+        {
+          "id": "example-hi",
+          "label": "Worked example: HI",
+          "answer": [
+            {
+              "text": "···· ··"
+            },
+            {
+              "text": "13 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "H: 4 dots (4 units) and 3 gaps inside it (3 units) = 7 units",
+                "Gap between the letters = 3 units",
+                "I: 2 dots (2 units) and 1 gap inside it (1 unit) = 3 units",
+                "Total: 7 + 3 + 3 = 13 units"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "example-sos",
+          "label": "Worked example: SOS",
+          "answer": [
+            {
+              "text": "···−−−···"
+            },
+            {
+              "text": "23 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "6 dots = 6 units",
+                "3 dashes = 9 units",
+                "8 gaps inside the signal = 8 units",
+                "Total: 6 + 9 + 8 = 23 units"
+              ]
+            },
+            {
+              "text": "Sent as the three letters S, O and S, with 3-unit gaps between them, it would take 27 units."
+            }
+          ]
+        },
+        {
+          "id": "speed",
+          "label": "Speed",
+          "alt": [
+            "Words per minute",
+            "WPM"
+          ],
+          "answer": [
+            {
+              "text": "Dot length in ms = 1200 ÷ words per minute"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Speed is measured with the word PARIS, which takes exactly 50 units, including the gap after it. At 20 words per minute a dot lasts 60 ms."
+            }
+          ]
+        },
+        {
+          "id": "farnsworth",
+          "label": "Farnsworth spacing",
+          "answer": [
+            {
+              "text": "Letters sent fast, with longer gaps between them"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A way of learning: each letter is sent at a high speed, such as 18 or 20 words per minute, but the gaps between letters and words are stretched to bring the overall speed down. Learners hear each letter as a single sound rather than counting dots and dashes, and don't need to relearn them as they speed up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure-words",
+      "title": "Radio procedure words",
+      "entries": [
+        {
+          "id": "roger",
+          "label": "Roger",
+          "answer": [
+            {
+              "text": "I have received all of your last message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It only says the message got through. It doesn't mean yes, or that you'll do what was asked."
+            }
+          ]
+        },
+        {
+          "id": "wilco",
+          "label": "Wilco",
+          "answer": [
+            {
+              "text": "I understand, and will do it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Short for \"will comply\". It already includes \"roger\", so \"roger wilco\" says the same thing twice."
+            }
+          ]
+        },
+        {
+          "id": "affirm",
+          "label": "Affirm",
+          "alt": [
+            "Affirmative",
+            "Yes"
+          ],
+          "answer": [
+            {
+              "text": "Yes"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The ICAO word, said \"a-FIRM\". Some services say \"affirmative\", which is easier to mistake for \"negative\" on a poor line."
+            }
+          ]
+        },
+        {
+          "id": "negative",
+          "label": "Negative",
+          "alt": [
+            "No"
+          ],
+          "answer": [
+            {
+              "text": "No, or that's not correct, or permission not granted"
+            }
+          ]
+        },
+        {
+          "id": "say-again",
+          "label": "Say again",
+          "answer": [
+            {
+              "text": "Repeat all or part of your last message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ask for just the part you missed with \"say again all after…\", \"all before…\" or \"…from … to …\"."
+            },
+            {
+              "text": "\"Repeat\" is avoided on military radio, where it's an order to fire again."
+            }
+          ]
+        },
+        {
+          "id": "over",
+          "label": "Over",
+          "answer": [
+            {
+              "text": "I've finished; I expect a reply"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Often left out on busy aviation frequencies, where the reply is obvious."
+            }
+          ]
+        },
+        {
+          "id": "out",
+          "label": "Out",
+          "answer": [
+            {
+              "text": "This conversation has ended; no reply is expected"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\"Over and out\" is a contradiction, as it asks for a reply and says none is coming. Say one or the other."
+            }
+          ]
+        },
+        {
+          "id": "break",
+          "label": "Break",
+          "answer": [
+            {
+              "text": "A pause between parts of a message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\"Break break\" separates messages to different stations, one straight after the other, on a busy frequency."
+            }
+          ]
+        },
+        {
+          "id": "stand-by",
+          "label": "Stand by",
+          "alt": [
+            "Wait"
+          ],
+          "answer": [
+            {
+              "text": "Wait, and I'll call you back"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It isn't an answer to the question. The reply comes later."
+            }
+          ]
+        },
+        {
+          "id": "correction",
+          "label": "Correction",
+          "answer": [
+            {
+              "text": "I made a mistake; the right version is…"
+            }
+          ]
+        },
+        {
+          "id": "i-spell",
+          "label": "I spell",
+          "answer": [
+            {
+              "text": "The next word is spelt out in code words"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Say the word, then \"I spell\", then each letter: \"Smyth, I spell, Sierra Mike Yankee Tango Hotel\"."
+            }
+          ]
+        },
+        {
+          "id": "mayday",
+          "label": "Mayday",
+          "alt": [
+            "Distress"
+          ],
+          "answer": [
+            {
+              "text": "Distress: grave and imminent danger, need help now"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times: \"Mayday, Mayday, Mayday\". Only for grave and imminent danger to a ship, aircraft or vehicle, or to someone's life, needing help straight away. It takes priority over every other call."
+            },
+            {
+              "text": "From the French \"m'aider\", \"help me\"."
+            }
+          ]
+        },
+        {
+          "id": "pan-pan",
+          "label": "Pan-pan",
+          "alt": [
+            "Urgency"
+          ],
+          "answer": [
+            {
+              "text": "Urgency: an urgent problem, but no immediate danger"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times: \"Pan-pan, pan-pan, pan-pan\". For an urgent problem with the safety of a craft or a person, such as an engine failure in calm weather or a medical emergency on board, that isn't yet grave and imminent danger. Second only to Mayday."
+            },
+            {
+              "text": "Said \"pahn-pahn\", from the French \"panne\", \"breakdown\"."
+            }
+          ]
+        },
+        {
+          "id": "securite",
+          "label": "Sécurité",
+          "alt": [
+            "Securite",
+            "Safety"
+          ],
+          "answer": [
+            {
+              "text": "Safety: an important warning follows"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times, \"say-KYUR-ee-tay\". Used mostly at sea, before a navigation or weather warning, such as a drifting container or a gale warning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

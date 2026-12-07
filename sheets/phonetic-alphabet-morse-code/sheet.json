@@ -310,6 +310,11 @@
       "description": "Morse code: dot dot dot dot, dot dot"
     },
     {
+      "id": "morse-example-i-see",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='105' cy='38.33' r='5'/><circle cx='125' cy='38.33' r='5'/><circle cx='145' cy='38.33' r='5'/><circle cx='185' cy='38.33' r='5'/><circle cx='225' cy='38.33' r='5'/></svg>",
+      "description": "Morse code: dot dot, word gap, dot dot dot, dot, dot"
+    },
+    {
       "id": "morse-example-sos",
       "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='45' cy='38.33' r='5'/><rect x='60' y='33.33' width='30' height='10' rx='5'/><rect x='100' y='33.33' width='30' height='10' rx='5'/><rect x='140' y='33.33' width='30' height='10' rx='5'/><circle cx='185' cy='38.33' r='5'/><circle cx='205' cy='38.33' r='5'/><circle cx='225' cy='38.33' r='5'/></svg>",
       "description": "Morse code: dot dot dot dash dash dash dot dot dot"
@@ -1432,6 +1437,24 @@
           ]
         },
         {
+          "id": "gap-in-signal",
+          "label": "Gap inside a signal",
+          "alt": [
+            "Prosign",
+            "Procedural signal"
+          ],
+          "answer": [
+            {
+              "text": "1 unit, as inside a letter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A procedural signal, such as SOS, AR or VA, is sent as one run: its letters are joined by 1-unit gaps, not the usual 3, so it's heard as one sound rather than as separate letters. In writing, a bar over the letters shows this. The worked example of SOS shows the difference."
+            }
+          ]
+        },
+        {
           "id": "example-hi",
           "label": "Worked example: HI",
           "answer": [
@@ -1450,6 +1473,35 @@
                 "I: 2 dots (2 units) and 1 gap inside it (1 unit) = 3 units",
                 "Total: 7 + 3 + 3 = 13 units"
               ]
+            }
+          ]
+        },
+        {
+          "id": "example-i-see",
+          "label": "Worked example: I SEE",
+          "answer": [
+            {
+              "image": "morse-example-i-see"
+            },
+            {
+              "text": "23 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "I: 2 dots (2 units) and 1 gap inside it (1 unit) = 3 units",
+                "Gap between the words = 7 units",
+                "S: 3 dots (3 units) and 2 gaps inside it (2 units) = 5 units",
+                "Gap between letters = 3 units",
+                "E: 1 dot = 1 unit",
+                "Gap between letters = 3 units",
+                "E: 1 dot = 1 unit",
+                "Total: 3 + 7 + 5 + 3 + 1 + 3 + 1 = 23 units"
+              ]
+            },
+            {
+              "text": "The same length as SOS sent as one signal, though it has a word gap in it."
             }
           ]
         },

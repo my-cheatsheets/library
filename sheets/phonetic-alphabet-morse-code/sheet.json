@@ -24,7 +24,7 @@
           ],
           "detail": [
             {
-              "text": "Spelt with an f, not ph, so speakers of languages that don't read \"ph\" as \"f\" still say it right. \"Alpha\" is the everyday spelling."
+              "text": "Spelt Alfa, with an f, in ICAO's alphabet."
             }
           ]
         },
@@ -36,10 +36,15 @@
               "text": "Bravo"
             },
             {
-              "text": "BRAH-voh"
+              "text": "BRAH-VOH"
             },
             {
               "text": "−···"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both syllables are stressed equally."
             }
           ]
         },
@@ -94,7 +99,7 @@
           ],
           "detail": [
             {
-              "text": "The shortest Morse letter, a single dot, because E is the most common letter in English."
+              "text": "The shortest Morse letter: a single dot."
             }
           ]
         },
@@ -136,7 +141,7 @@
               "text": "Hotel"
             },
             {
-              "text": "hoh-TELL"
+              "text": "ho-TELL"
             },
             {
               "text": "····"
@@ -179,7 +184,7 @@
           ],
           "detail": [
             {
-              "text": "Spelt with two t's so French speakers don't treat the final t as silent."
+              "text": "Spelt with two t's in ICAO's alphabet."
             }
           ]
         },
@@ -299,7 +304,7 @@
           ],
           "detail": [
             {
-              "text": "Said the French way, \"keh-BECK\", not \"kwi-BECK\"."
+              "text": "Said \"keh-BECK\", not \"kwi-BECK\"."
             }
           ]
         },
@@ -354,7 +359,7 @@
           ],
           "detail": [
             {
-              "text": "The shortest dash letter, a single dash."
+              "text": "A single dash."
             }
           ]
         },
@@ -421,7 +426,7 @@
               "text": "X-ray"
             },
             {
-              "text": "ECKS-ray"
+              "text": "ECKS-RAY"
             },
             {
               "text": "−··−"
@@ -429,7 +434,7 @@
           ],
           "detail": [
             {
-              "text": "Also written Xray."
+              "text": "Both syllables are stressed equally."
             }
           ]
         },
@@ -462,6 +467,23 @@
               "text": "−−··"
             }
           ]
+        },
+        {
+          "id": "when-to-spell",
+          "label": "When to spell out",
+          "answer": [
+            {
+              "text": "Names, abbreviations and any word whose spelling is in doubt"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Pronunciations are given with the stressed syllables in capitals. They're approximate, and vary with the speaker's own language."
+            },
+            {
+              "text": "When there's no risk of being misheard, leave the spelling out: it slows things down."
+            }
+          ]
         }
       ]
     },
@@ -477,7 +499,7 @@
               "text": "Zero"
             },
             {
-              "text": "ZE-ro"
+              "text": "ZE-RO"
             },
             {
               "text": "−−−−−"
@@ -485,7 +507,7 @@
           ],
           "detail": [
             {
-              "text": "Always \"zero\", never \"oh\", which can be mistaken for the letter O."
+              "text": "Both syllables are stressed equally."
             }
           ]
         },
@@ -532,11 +554,6 @@
             {
               "text": "···−−"
             }
-          ],
-          "detail": [
-            {
-              "text": "Said \"tree\", as many speakers find the \"th\" sound hard and it gets lost on a poor line."
-            }
           ]
         },
         {
@@ -555,7 +572,7 @@
           ],
           "detail": [
             {
-              "text": "Two syllables, so it isn't mistaken for \"for\"."
+              "text": "Two syllables, with the stress on the first."
             }
           ]
         },
@@ -571,11 +588,6 @@
             },
             {
               "text": "·····"
-            }
-          ],
-          "detail": [
-            {
-              "text": "Ending in an f sound keeps it from being mistaken for \"nine\"."
             }
           ]
         },
@@ -640,7 +652,7 @@
           ],
           "detail": [
             {
-              "text": "The extra syllable keeps it from being mistaken for \"five\", or for the German \"nein\" (no)."
+              "text": "Two syllables, with the stress on the first."
             }
           ]
         },
@@ -657,7 +669,7 @@
           ],
           "detail": [
             {
-              "text": "Some services say \"point\" instead."
+              "text": "The digits are said one by one, with \"decimal\" in place of the point."
             },
             {
               "text": "118.1 → wun wun ait day-see-mal wun"
@@ -677,13 +689,16 @@
           ],
           "detail": [
             {
-              "text": "Used only for whole hundreds. Other numbers are said digit by digit."
+              "text": "Only for whole hundreds in flight levels, altitudes, cloud heights, visibility and runway visual range. Other numbers, such as headings, are said digit by digit."
             },
             {
-              "text": "500 → fife hun-dred"
+              "text": "Flight level 200 → flight level too hun-dred"
             },
             {
-              "text": "520 → fife too zero"
+              "text": "Altitude 800 → ait hun-dred"
+            },
+            {
+              "text": "Heading 100 → heading wun ze-ro ze-ro"
             }
           ]
         },
@@ -700,16 +715,16 @@
           ],
           "detail": [
             {
-              "text": "Used only for whole thousands, or thousands and hundreds. Other numbers are said digit by digit."
+              "text": "Only for whole thousands, or thousands and whole hundreds, in altitudes, cloud heights, visibility and runway visual range. Also for a transponder code of whole thousands, and a pressure setting of 1000 hPa."
             },
             {
-              "text": "1000 → wun tou-sand"
+              "text": "Altitude 3400 → tree tou-sand fow-er hun-dred"
             },
             {
-              "text": "2500 → too tou-sand fife hun-dred"
+              "text": "Altitude 12000 → wun too tou-sand"
             },
             {
-              "text": "11000 → wun wun tou-sand"
+              "text": "Transponder code 2000 → squawk too tou-sand"
             }
           ]
         },
@@ -723,10 +738,24 @@
           ],
           "detail": [
             {
-              "text": "Say each digit on its own, so 75 is \"seven fife\", not \"seventy-five\". Only whole hundreds and thousands are said with \"hundred\" or \"thousand\"."
+              "text": "Say each digit on its own, so runway 27 is \"runway too seven\", not \"twenty-seven\". Hundred and thousand are used only in the cases above."
+            }
+          ]
+        },
+        {
+          "id": "saying-times",
+          "label": "Saying a time",
+          "answer": [
+            {
+              "text": "Usually just the minutes, digit by digit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Add the hour when it could be in doubt."
             },
             {
-              "text": "Times are said in four digits: 09:20 → zero niner too zero."
+              "text": "09:20 → too ze-ro, or ze-ro nin-er too ze-ro"
             }
           ]
         }
@@ -779,7 +808,8 @@
           "id": "slash",
           "label": "Slash",
           "alt": [
-            "Fraction bar"
+            "Fraction bar",
+            "Division sign"
           ],
           "answer": [
             {
@@ -791,6 +821,7 @@
           "id": "hyphen",
           "label": "Hyphen",
           "alt": [
+            "Dash",
             "Minus"
           ],
           "answer": [
@@ -806,14 +837,27 @@
             {
               "text": "−−−···"
             }
+          ],
+          "detail": [
+            {
+              "text": "Also used as a division sign."
+            }
           ]
         },
         {
           "id": "quotation-marks",
           "label": "Quotation marks",
+          "alt": [
+            "Inverted commas"
+          ],
           "answer": [
             {
               "text": "·−··−·"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent before and after the quoted words."
             }
           ]
         },
@@ -843,7 +887,10 @@
         },
         {
           "id": "equals",
-          "label": "Equals sign =",
+          "label": "Double hyphen =",
+          "alt": [
+            "Equals sign"
+          ],
           "answer": [
             {
               "text": "−···−"
@@ -851,13 +898,17 @@
           ],
           "detail": [
             {
-              "text": "The same as the BT signal, used to separate parts of a message."
+              "text": "The same as the BT signal, which separates the parts of a transmission."
             }
           ]
         },
         {
           "id": "plus",
           "label": "Plus sign +",
+          "alt": [
+            "Cross",
+            "Addition sign"
+          ],
           "answer": [
             {
               "text": "·−·−·"
@@ -865,13 +916,16 @@
           ],
           "detail": [
             {
-              "text": "The same as the AR signal, the end of a message."
+              "text": "The same as the AR signal, which ends a message."
             }
           ]
         },
         {
           "id": "at-sign",
           "label": "At sign @",
+          "alt": [
+            "Commercial at"
+          ],
           "answer": [
             {
               "text": "·−−·−·"
@@ -879,7 +933,7 @@
           ],
           "detail": [
             {
-              "text": "Added to the international standard in 2004, for email addresses. It's A and C run together."
+              "text": "For email addresses. It's A and C run together."
             }
           ]
         },
@@ -893,7 +947,7 @@
           ],
           "detail": [
             {
-              "text": "The same as the letter X."
+              "text": "Sent as the letter X."
             }
           ]
         }
@@ -914,12 +968,28 @@
               "text": "···−−−···"
             },
             {
-              "text": "Distress: in grave danger, send help"
+              "text": "Distress: need help now"
             }
           ],
           "detail": [
             {
-              "text": "Sent as one unbroken run of three dots, three dashes and three dots, with no gaps between letters. The letters are only a way to remember it: they don't stand for anything."
+              "text": "Sent as one unbroken run of three dots, three dashes and three dots, with no gaps between the letters."
+            }
+          ]
+        },
+        {
+          "id": "starting-signal",
+          "label": "Starting signal",
+          "alt": [
+            "KA",
+            "Attention"
+          ],
+          "answer": [
+            {
+              "text": "−·−·−"
+            },
+            {
+              "text": "A transmission begins"
             }
           ]
         },
@@ -927,7 +997,8 @@
           "id": "ar",
           "label": "AR",
           "alt": [
-            "End of message"
+            "End of message",
+            "End of transmission"
           ],
           "answer": [
             {
@@ -940,27 +1011,6 @@
           "detail": [
             {
               "text": "Sent as one run, like A and R with no gap. The same as a plus sign."
-            }
-          ]
-        },
-        {
-          "id": "sk",
-          "label": "SK",
-          "alt": [
-            "End of contact",
-            "End of work"
-          ],
-          "answer": [
-            {
-              "text": "···−·−"
-            },
-            {
-              "text": "End of contact"
-            }
-          ],
-          "detail": [
-            {
-              "text": "Sent as one run, like S and K with no gap. Sent at the very end of a conversation, when neither side will transmit again."
             }
           ]
         },
@@ -981,7 +1031,29 @@
           ],
           "detail": [
             {
-              "text": "Ends a transmission and invites the other station to reply. KN means only the station called should reply."
+              "text": "Invites the other station to transmit. AR then K ends a transmission."
+            }
+          ]
+        },
+        {
+          "id": "sk",
+          "label": "VA",
+          "alt": [
+            "SK",
+            "End of work",
+            "End of contact"
+          ],
+          "answer": [
+            {
+              "text": "···−·−"
+            },
+            {
+              "text": "End of work"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Ends the whole contact, when neither side will transmit again. Radio amateurs call it SK."
             }
           ]
         },
@@ -1002,7 +1074,7 @@
           ],
           "detail": [
             {
-              "text": "Sent as one run. Separates the parts of a message, such as the address from the text. The same as an equals sign."
+              "text": "Sent as one run. Separates the parts of a transmission. The same as the double hyphen (=)."
             }
           ]
         },
@@ -1028,22 +1100,19 @@
         },
         {
           "id": "understood",
-          "label": "SN",
+          "label": "Understood",
           "alt": [
-            "Understood",
+            "SN",
             "VE"
           ],
           "answer": [
             {
               "text": "···−·"
-            },
-            {
-              "text": "Understood"
             }
           ],
           "detail": [
             {
-              "text": "Sent as one run. Also written VE."
+              "text": "Sent as one run. Also written SN or VE."
             }
           ]
         },
@@ -1051,7 +1120,6 @@
           "id": "error",
           "label": "Error",
           "alt": [
-            "HH",
             "Mistake"
           ],
           "answer": [
@@ -1059,12 +1127,12 @@
               "text": "········"
             },
             {
-              "text": "Error: ignore the last word"
+              "text": "Error: a mistake was sent"
             }
           ],
           "detail": [
             {
-              "text": "Eight dots in a row. The sender then sends the last correct word again and carries on."
+              "text": "Eight dots in a row."
             }
           ]
         },
@@ -1072,19 +1140,15 @@
           "id": "cq",
           "label": "CQ",
           "alt": [
-            "Calling any station"
+            "Calling all stations",
+            "General call"
           ],
           "answer": [
             {
               "text": "−·−· −−·−"
             },
             {
-              "text": "Calling any station"
-            }
-          ],
-          "detail": [
-            {
-              "text": "Sent as two letters, with the normal gap between them. Used by radio amateurs to start a contact with anyone listening."
+              "text": "General call to all stations"
             }
           ]
         }
@@ -1250,12 +1314,12 @@
           "label": "Roger",
           "answer": [
             {
-              "text": "I have received all of your last message"
+              "text": "I have received all of your last transmission"
             }
           ],
           "detail": [
             {
-              "text": "It only says the message got through. It doesn't mean yes, or that you'll do what was asked."
+              "text": "It only says the message got through. Never use it to answer a question that needs a yes or no, or a read-back."
             }
           ]
         },
@@ -1264,12 +1328,12 @@
           "label": "Wilco",
           "answer": [
             {
-              "text": "I understand, and will do it"
+              "text": "I understand your message, and will do it"
             }
           ],
           "detail": [
             {
-              "text": "Short for \"will comply\". It already includes \"roger\", so \"roger wilco\" says the same thing twice."
+              "text": "Short for \"will comply\". It already says the message was received, so \"roger wilco\" says it twice."
             }
           ]
         },
@@ -1287,7 +1351,7 @@
           ],
           "detail": [
             {
-              "text": "The ICAO word, said \"a-FIRM\". Some services say \"affirmative\", which is easier to mistake for \"negative\" on a poor line."
+              "text": "ICAO's word for yes. \"Affirmative\" isn't in ICAO's list."
             }
           ]
         },
@@ -1299,7 +1363,7 @@
           ],
           "answer": [
             {
-              "text": "No, or that's not correct, or permission not granted"
+              "text": "No, that's not correct, permission not granted, or not capable"
             }
           ]
         },
@@ -1308,15 +1372,21 @@
           "label": "Say again",
           "answer": [
             {
-              "text": "Repeat all or part of your last message"
+              "text": "Repeat all, or part, of your last transmission"
             }
           ],
           "detail": [
             {
-              "text": "Ask for just the part you missed with \"say again all after…\", \"all before…\" or \"…from … to …\"."
-            },
+              "text": "Ask for just the part you missed with \"say again all after…\", \"all before…\" or \"all between… and…\"."
+            }
+          ]
+        },
+        {
+          "id": "i-say-again",
+          "label": "I say again",
+          "answer": [
             {
-              "text": "\"Repeat\" is avoided on military radio, where it's an order to fire again."
+              "text": "I'm repeating this, to be clear or for emphasis"
             }
           ]
         },
@@ -1325,12 +1395,12 @@
           "label": "Over",
           "answer": [
             {
-              "text": "I've finished; I expect a reply"
+              "text": "I've finished, and I expect a reply"
             }
           ],
           "detail": [
             {
-              "text": "Often left out on busy aviation frequencies, where the reply is obvious."
+              "text": "Not normally used on aviation VHF or satellite voice."
             }
           ]
         },
@@ -1339,12 +1409,15 @@
           "label": "Out",
           "answer": [
             {
-              "text": "This conversation has ended; no reply is expected"
+              "text": "This exchange has ended, and no reply is expected"
             }
           ],
           "detail": [
             {
               "text": "\"Over and out\" is a contradiction, as it asks for a reply and says none is coming. Say one or the other."
+            },
+            {
+              "text": "Not normally used on aviation VHF or satellite voice."
             }
           ]
         },
@@ -1353,29 +1426,30 @@
           "label": "Break",
           "answer": [
             {
-              "text": "A pause between parts of a message"
+              "text": "Separates the parts of a message"
             }
           ],
           "detail": [
             {
-              "text": "\"Break break\" separates messages to different stations, one straight after the other, on a busy frequency."
+              "text": "\"Break break\" separates messages to different stations, one straight after the other, on a very busy frequency."
             }
           ]
         },
         {
           "id": "stand-by",
-          "label": "Stand by",
+          "label": "Standby",
           "alt": [
+            "Stand by",
             "Wait"
           ],
           "answer": [
             {
-              "text": "Wait, and I'll call you back"
+              "text": "Wait, and I'll call you"
             }
           ],
           "detail": [
             {
-              "text": "It isn't an answer to the question. The reply comes later."
+              "text": "It isn't a yes or a no. If the wait is long, the caller would normally call again."
             }
           ]
         },
@@ -1389,20 +1463,6 @@
           ]
         },
         {
-          "id": "i-spell",
-          "label": "I spell",
-          "answer": [
-            {
-              "text": "The next word is spelt out in code words"
-            }
-          ],
-          "detail": [
-            {
-              "text": "Say the word, then \"I spell\", then each letter: \"Smyth, I spell, Sierra Mike Yankee Tango Hotel\"."
-            }
-          ]
-        },
-        {
           "id": "mayday",
           "label": "Mayday",
           "alt": [
@@ -1410,15 +1470,12 @@
           ],
           "answer": [
             {
-              "text": "Distress: grave and imminent danger, need help now"
+              "text": "Distress: serious or imminent danger, need help now"
             }
           ],
           "detail": [
             {
-              "text": "Said three times: \"Mayday, Mayday, Mayday\". Only for grave and imminent danger to a ship, aircraft or vehicle, or to someone's life, needing help straight away. It takes priority over every other call."
-            },
-            {
-              "text": "From the French \"m'aider\", \"help me\"."
+              "text": "Said three times: \"Mayday, Mayday, Mayday\". Only when a craft, or someone on it, is threatened by serious or imminent danger and needs help straight away. It takes priority over every other transmission."
             }
           ]
         },
@@ -1426,19 +1483,20 @@
           "id": "pan-pan",
           "label": "Pan-pan",
           "alt": [
+            "Pan pan",
             "Urgency"
           ],
           "answer": [
             {
-              "text": "Urgency: an urgent problem, but no immediate danger"
+              "text": "Urgency: a safety problem, but no immediate help needed"
             }
           ],
           "detail": [
             {
-              "text": "Said three times: \"Pan-pan, pan-pan, pan-pan\". For an urgent problem with the safety of a craft or a person, such as an engine failure in calm weather or a medical emergency on board, that isn't yet grave and imminent danger. Second only to Mayday."
+              "text": "Said three times: \"Pan-pan, pan-pan, pan-pan\". For a problem with the safety of a craft, or of someone on board or within sight, that doesn't need help straight away. It gives way only to Mayday."
             },
             {
-              "text": "Said \"pahn-pahn\", from the French \"panne\", \"breakdown\"."
+              "text": "Each \"pan\" is said like the French word \"panne\"."
             }
           ]
         },
@@ -1456,7 +1514,7 @@
           ],
           "detail": [
             {
-              "text": "Said three times, \"say-KYUR-ee-tay\". Used mostly at sea, before a navigation or weather warning, such as a drifting container or a gale warning."
+              "text": "Said three times. Used mostly at sea, before a navigation or weather warning."
             }
           ]
         }

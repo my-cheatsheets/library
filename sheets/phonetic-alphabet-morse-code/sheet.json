@@ -1,0 +1,1786 @@
+{
+  "schemaVersion": 1,
+  "title": "NATO Phonetic Alphabet and Morse Code",
+  "description": "The code word, radio pronunciation and Morse for every letter and digit, with Morse punctuation and signals, how Morse timing works, and the common radio procedure words.",
+  "tags": ["radio", "spelling", "aviation", "military", "ham radio", "sailing", "telegraph"],
+  "images": [
+    {
+      "id": "morse-letter-a",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dash"
+    },
+    {
+      "id": "morse-letter-b",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dot dot"
+    },
+    {
+      "id": "morse-letter-c",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dash dot"
+    },
+    {
+      "id": "morse-letter-d",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dot"
+    },
+    {
+      "id": "morse-letter-e",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot"
+    },
+    {
+      "id": "morse-letter-f",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot dash dot"
+    },
+    {
+      "id": "morse-letter-g",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dot"
+    },
+    {
+      "id": "morse-letter-h",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dot"
+    },
+    {
+      "id": "morse-letter-i",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot"
+    },
+    {
+      "id": "morse-letter-j",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dash dash dash"
+    },
+    {
+      "id": "morse-letter-k",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash"
+    },
+    {
+      "id": "morse-letter-l",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dot dot"
+    },
+    {
+      "id": "morse-letter-m",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dash"
+    },
+    {
+      "id": "morse-letter-n",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot"
+    },
+    {
+      "id": "morse-letter-o",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dash dash"
+    },
+    {
+      "id": "morse-letter-p",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dash dot"
+    },
+    {
+      "id": "morse-letter-q",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dash dot dash"
+    },
+    {
+      "id": "morse-letter-r",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dot"
+    },
+    {
+      "id": "morse-letter-s",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot dot"
+    },
+    {
+      "id": "morse-letter-t",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash"
+    },
+    {
+      "id": "morse-letter-u",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dash"
+    },
+    {
+      "id": "morse-letter-v",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dot dash"
+    },
+    {
+      "id": "morse-letter-w",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dash dash"
+    },
+    {
+      "id": "morse-letter-x",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dot dash"
+    },
+    {
+      "id": "morse-letter-y",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash dash"
+    },
+    {
+      "id": "morse-letter-z",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dot dot"
+    },
+    {
+      "id": "morse-digit-0",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dash dash dash dash"
+    },
+    {
+      "id": "morse-digit-1",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dash dash dash dash"
+    },
+    {
+      "id": "morse-digit-2",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dash dash dash"
+    },
+    {
+      "id": "morse-digit-3",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dot dash dash"
+    },
+    {
+      "id": "morse-digit-4",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dot dot dash"
+    },
+    {
+      "id": "morse-digit-5",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dot dot"
+    },
+    {
+      "id": "morse-digit-6",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dot dot dot"
+    },
+    {
+      "id": "morse-digit-7",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dot dot dot"
+    },
+    {
+      "id": "morse-digit-8",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dash dot dot"
+    },
+    {
+      "id": "morse-digit-9",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dash dash dot"
+    },
+    {
+      "id": "morse-full-stop",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dash dot dash dot dash"
+    },
+    {
+      "id": "morse-comma",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dash dot dot dash dash"
+    },
+    {
+      "id": "morse-question-mark",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><circle cx='25' cy='31.67' r='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dot dash dash dot dot"
+    },
+    {
+      "id": "morse-apostrophe",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><rect x='140' y='26.67' width='30' height='10' rx='5'/><circle cx='185' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dash dash dash dot"
+    },
+    {
+      "id": "morse-slash",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dot dash dot"
+    },
+    {
+      "id": "morse-hyphen",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dot dot dot dash"
+    },
+    {
+      "id": "morse-colon",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><rect x='40' y='26.67' width='30' height='10' rx='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/><circle cx='145' cy='31.67' r='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dash dash dot dot dot"
+    },
+    {
+      "id": "morse-quotation-marks",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dot dot dash dot"
+    },
+    {
+      "id": "morse-open-bracket",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dash dot dash dash dot"
+    },
+    {
+      "id": "morse-close-bracket",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/><circle cx='145' cy='31.67' r='5'/><rect x='160' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash dash dot dash"
+    },
+    {
+      "id": "morse-equals",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><circle cx='85' cy='31.67' r='5'/><rect x='100' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dot dot dash"
+    },
+    {
+      "id": "morse-plus",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/><circle cx='125' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dot dash dot"
+    },
+    {
+      "id": "morse-at-sign",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><circle cx='5' cy='31.67' r='5'/><rect x='20' y='26.67' width='30' height='10' rx='5'/><rect x='60' y='26.67' width='30' height='10' rx='5'/><circle cx='105' cy='31.67' r='5'/><rect x='120' y='26.67' width='30' height='10' rx='5'/><circle cx='165' cy='31.67' r='5'/></svg>",
+      "description": "Morse code: dot dash dash dot dash dot"
+    },
+    {
+      "id": "morse-times",
+      "svg": "<svg viewBox='0 0 190 63.33' xmlns='http://www.w3.org/2000/svg' width='190' height='63.33' fill='#9a55f0'><rect x='0' y='26.67' width='30' height='10' rx='5'/><circle cx='45' cy='31.67' r='5'/><circle cx='65' cy='31.67' r='5'/><rect x='80' y='26.67' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dot dash"
+    },
+    {
+      "id": "morse-sos",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><rect x='100' y='40' width='30' height='10' rx='5'/><rect x='140' y='40' width='30' height='10' rx='5'/><circle cx='185' cy='45' r='5'/><circle cx='205' cy='45' r='5'/><circle cx='225' cy='45' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dash dash dash dot dot dot"
+    },
+    {
+      "id": "morse-starting-signal",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='120' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash dot dash"
+    },
+    {
+      "id": "morse-ar",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><rect x='20' y='40' width='30' height='10' rx='5'/><circle cx='65' cy='45' r='5'/><rect x='80' y='40' width='30' height='10' rx='5'/><circle cx='125' cy='45' r='5'/></svg>",
+      "description": "Morse code: dot dash dot dash dot"
+    },
+    {
+      "id": "morse-k",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash"
+    },
+    {
+      "id": "morse-sk",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='120' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dot dot dot dash dot dash"
+    },
+    {
+      "id": "morse-bt",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><rect x='100' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dot dot dash"
+    },
+    {
+      "id": "morse-as",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><rect x='20' y='40' width='30' height='10' rx='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><circle cx='105' cy='45' r='5'/></svg>",
+      "description": "Morse code: dot dash dot dot dot"
+    },
+    {
+      "id": "morse-understood",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dash dot"
+    },
+    {
+      "id": "morse-error",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><circle cx='5' cy='45' r='5'/><circle cx='25' cy='45' r='5'/><circle cx='45' cy='45' r='5'/><circle cx='65' cy='45' r='5'/><circle cx='85' cy='45' r='5'/><circle cx='105' cy='45' r='5'/><circle cx='125' cy='45' r='5'/><circle cx='145' cy='45' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dot dot dot dot dot"
+    },
+    {
+      "id": "morse-cq",
+      "svg": "<svg viewBox='0 0 270 90' xmlns='http://www.w3.org/2000/svg' width='270' height='90' fill='#9a55f0'><rect x='0' y='40' width='30' height='10' rx='5'/><circle cx='45' cy='45' r='5'/><rect x='60' y='40' width='30' height='10' rx='5'/><circle cx='105' cy='45' r='5'/><rect x='140' y='40' width='30' height='10' rx='5'/><rect x='180' y='40' width='30' height='10' rx='5'/><circle cx='225' cy='45' r='5'/><rect x='240' y='40' width='30' height='10' rx='5'/></svg>",
+      "description": "Morse code: dash dot dash dot, dash dash dot dash"
+    },
+    {
+      "id": "morse-example-hi",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='45' cy='38.33' r='5'/><circle cx='65' cy='38.33' r='5'/><circle cx='105' cy='38.33' r='5'/><circle cx='125' cy='38.33' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dot, dot dot"
+    },
+    {
+      "id": "morse-example-i-see",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='105' cy='38.33' r='5'/><circle cx='125' cy='38.33' r='5'/><circle cx='145' cy='38.33' r='5'/><circle cx='185' cy='38.33' r='5'/><circle cx='225' cy='38.33' r='5'/></svg>",
+      "description": "Morse code: dot dot, word gap, dot dot dot, dot, dot"
+    },
+    {
+      "id": "morse-example-sos",
+      "svg": "<svg viewBox='0 0 230 76.67' xmlns='http://www.w3.org/2000/svg' width='230' height='76.67' fill='#9a55f0'><circle cx='5' cy='38.33' r='5'/><circle cx='25' cy='38.33' r='5'/><circle cx='45' cy='38.33' r='5'/><rect x='60' y='33.33' width='30' height='10' rx='5'/><rect x='100' y='33.33' width='30' height='10' rx='5'/><rect x='140' y='33.33' width='30' height='10' rx='5'/><circle cx='185' cy='38.33' r='5'/><circle cx='205' cy='38.33' r='5'/><circle cx='225' cy='38.33' r='5'/></svg>",
+      "description": "Morse code: dot dot dot dash dash dash dot dot dot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "letters",
+      "title": "Letters A–Z",
+      "entries": [
+        {
+          "id": "letter-a",
+          "label": "A",
+          "answer": [
+            {
+              "text": "Alfa (AL-fah)"
+            },
+            {
+              "image": "morse-letter-a"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt Alfa, with an f, in ICAO's alphabet."
+            }
+          ]
+        },
+        {
+          "id": "letter-b",
+          "label": "B",
+          "answer": [
+            {
+              "text": "Bravo (BRAH-VOH)"
+            },
+            {
+              "image": "morse-letter-b"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both syllables are stressed equally."
+            }
+          ]
+        },
+        {
+          "id": "letter-c",
+          "label": "C",
+          "answer": [
+            {
+              "text": "Charlie (CHAR-lee)"
+            },
+            {
+              "image": "morse-letter-c"
+            }
+          ],
+          "detail": [
+            {
+              "text": "SHAR-lee is also accepted."
+            }
+          ]
+        },
+        {
+          "id": "letter-d",
+          "label": "D",
+          "answer": [
+            {
+              "text": "Delta (DELL-tah)"
+            },
+            {
+              "image": "morse-letter-d"
+            }
+          ]
+        },
+        {
+          "id": "letter-e",
+          "label": "E",
+          "answer": [
+            {
+              "text": "Echo (ECK-oh)"
+            },
+            {
+              "image": "morse-letter-e"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The shortest Morse letter: a single dot."
+            }
+          ]
+        },
+        {
+          "id": "letter-f",
+          "label": "F",
+          "answer": [
+            {
+              "text": "Foxtrot (FOKS-trot)"
+            },
+            {
+              "image": "morse-letter-f"
+            }
+          ]
+        },
+        {
+          "id": "letter-g",
+          "label": "G",
+          "answer": [
+            {
+              "text": "Golf (GOLF)"
+            },
+            {
+              "image": "morse-letter-g"
+            }
+          ]
+        },
+        {
+          "id": "letter-h",
+          "label": "H",
+          "answer": [
+            {
+              "text": "Hotel (ho-TELL)"
+            },
+            {
+              "image": "morse-letter-h"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The stress is on the second syllable."
+            }
+          ]
+        },
+        {
+          "id": "letter-i",
+          "label": "I",
+          "answer": [
+            {
+              "text": "India (IN-dee-ah)"
+            },
+            {
+              "image": "morse-letter-i"
+            }
+          ]
+        },
+        {
+          "id": "letter-j",
+          "label": "J",
+          "answer": [
+            {
+              "text": "Juliett (JEW-lee-ETT)"
+            },
+            {
+              "image": "morse-letter-j"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt with two t's in ICAO's alphabet."
+            }
+          ]
+        },
+        {
+          "id": "letter-k",
+          "label": "K",
+          "answer": [
+            {
+              "text": "Kilo (KEY-loh)"
+            },
+            {
+              "image": "morse-letter-k"
+            }
+          ],
+          "detail": [
+            {
+              "text": "On its own in Morse, K means \"over\": go ahead and reply."
+            }
+          ]
+        },
+        {
+          "id": "letter-l",
+          "label": "L",
+          "answer": [
+            {
+              "text": "Lima (LEE-mah)"
+            },
+            {
+              "image": "morse-letter-l"
+            }
+          ]
+        },
+        {
+          "id": "letter-m",
+          "label": "M",
+          "answer": [
+            {
+              "text": "Mike (MIKE)"
+            },
+            {
+              "image": "morse-letter-m"
+            }
+          ]
+        },
+        {
+          "id": "letter-n",
+          "label": "N",
+          "answer": [
+            {
+              "text": "November (no-VEM-ber)"
+            },
+            {
+              "image": "morse-letter-n"
+            }
+          ]
+        },
+        {
+          "id": "letter-o",
+          "label": "O",
+          "answer": [
+            {
+              "text": "Oscar (OSS-cah)"
+            },
+            {
+              "image": "morse-letter-o"
+            }
+          ]
+        },
+        {
+          "id": "letter-p",
+          "label": "P",
+          "answer": [
+            {
+              "text": "Papa (pah-PAH)"
+            },
+            {
+              "image": "morse-letter-p"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The stress is on the second syllable."
+            }
+          ]
+        },
+        {
+          "id": "letter-q",
+          "label": "Q",
+          "answer": [
+            {
+              "text": "Quebec (keh-BECK)"
+            },
+            {
+              "image": "morse-letter-q"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said \"keh-BECK\", not \"kwi-BECK\"."
+            }
+          ]
+        },
+        {
+          "id": "letter-r",
+          "label": "R",
+          "answer": [
+            {
+              "text": "Romeo (ROW-me-oh)"
+            },
+            {
+              "image": "morse-letter-r"
+            }
+          ]
+        },
+        {
+          "id": "letter-s",
+          "label": "S",
+          "answer": [
+            {
+              "text": "Sierra (see-AIR-rah)"
+            },
+            {
+              "image": "morse-letter-s"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Three syllables, with the stress on the middle one."
+            }
+          ]
+        },
+        {
+          "id": "letter-t",
+          "label": "T",
+          "answer": [
+            {
+              "text": "Tango (TANG-go)"
+            },
+            {
+              "image": "morse-letter-t"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A single dash."
+            }
+          ]
+        },
+        {
+          "id": "letter-u",
+          "label": "U",
+          "answer": [
+            {
+              "text": "Uniform (YOU-nee-form)"
+            },
+            {
+              "image": "morse-letter-u"
+            }
+          ],
+          "detail": [
+            {
+              "text": "OO-nee-form is also accepted."
+            }
+          ]
+        },
+        {
+          "id": "letter-v",
+          "label": "V",
+          "answer": [
+            {
+              "text": "Victor (VIK-tah)"
+            },
+            {
+              "image": "morse-letter-v"
+            }
+          ]
+        },
+        {
+          "id": "letter-w",
+          "label": "W",
+          "answer": [
+            {
+              "text": "Whiskey (WISS-key)"
+            },
+            {
+              "image": "morse-letter-w"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spelt with an e in the ICAO list."
+            }
+          ]
+        },
+        {
+          "id": "letter-x",
+          "label": "X",
+          "answer": [
+            {
+              "text": "X-ray (ECKS-RAY)"
+            },
+            {
+              "image": "morse-letter-x"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both syllables are stressed equally."
+            }
+          ]
+        },
+        {
+          "id": "letter-y",
+          "label": "Y",
+          "answer": [
+            {
+              "text": "Yankee (YANG-key)"
+            },
+            {
+              "image": "morse-letter-y"
+            }
+          ]
+        },
+        {
+          "id": "letter-z",
+          "label": "Z",
+          "answer": [
+            {
+              "text": "Zulu (ZOO-loo)"
+            },
+            {
+              "image": "morse-letter-z"
+            }
+          ]
+        },
+        {
+          "id": "when-to-spell",
+          "label": "When to spell out",
+          "answer": [
+            {
+              "text": "Names, abbreviations and any word whose spelling is in doubt"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Pronunciations are given with the stressed syllables in capitals. They're approximate, and vary with the speaker's own language."
+            },
+            {
+              "text": "When there's no risk of being misheard, leave the spelling out: it slows things down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digits",
+      "title": "Digits 0–9",
+      "entries": [
+        {
+          "id": "digit-0",
+          "label": "0",
+          "answer": [
+            {
+              "text": "Zero (ZE-RO)"
+            },
+            {
+              "image": "morse-digit-0"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both syllables are stressed equally."
+            }
+          ]
+        },
+        {
+          "id": "digit-1",
+          "label": "1",
+          "answer": [
+            {
+              "text": "One (WUN)"
+            },
+            {
+              "image": "morse-digit-1"
+            }
+          ]
+        },
+        {
+          "id": "digit-2",
+          "label": "2",
+          "answer": [
+            {
+              "text": "Two (TOO)"
+            },
+            {
+              "image": "morse-digit-2"
+            }
+          ]
+        },
+        {
+          "id": "digit-3",
+          "label": "3",
+          "answer": [
+            {
+              "text": "Three (TREE)"
+            },
+            {
+              "image": "morse-digit-3"
+            }
+          ]
+        },
+        {
+          "id": "digit-4",
+          "label": "4",
+          "answer": [
+            {
+              "text": "Four (FOW-er)"
+            },
+            {
+              "image": "morse-digit-4"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Two syllables, with the stress on the first."
+            }
+          ]
+        },
+        {
+          "id": "digit-5",
+          "label": "5",
+          "answer": [
+            {
+              "text": "Five (FIFE)"
+            },
+            {
+              "image": "morse-digit-5"
+            }
+          ]
+        },
+        {
+          "id": "digit-6",
+          "label": "6",
+          "answer": [
+            {
+              "text": "Six (SIX)"
+            },
+            {
+              "image": "morse-digit-6"
+            }
+          ]
+        },
+        {
+          "id": "digit-7",
+          "label": "7",
+          "answer": [
+            {
+              "text": "Seven (SEV-en)"
+            },
+            {
+              "image": "morse-digit-7"
+            }
+          ]
+        },
+        {
+          "id": "digit-8",
+          "label": "8",
+          "answer": [
+            {
+              "text": "Eight (AIT)"
+            },
+            {
+              "image": "morse-digit-8"
+            }
+          ]
+        },
+        {
+          "id": "digit-9",
+          "label": "9",
+          "answer": [
+            {
+              "text": "Nine (NIN-er)"
+            },
+            {
+              "image": "morse-digit-9"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Two syllables, with the stress on the first."
+            }
+          ]
+        },
+        {
+          "id": "decimal",
+          "label": "Decimal point",
+          "answer": [
+            {
+              "text": "Decimal"
+            },
+            {
+              "text": "DAY-SEE-MAL"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The digits are said one by one, with \"decimal\" in place of the point."
+            },
+            {
+              "text": "118.1 → wun wun ait day-see-mal wun"
+            }
+          ]
+        },
+        {
+          "id": "hundred",
+          "label": "Hundred",
+          "answer": [
+            {
+              "text": "Hundred"
+            },
+            {
+              "text": "HUN-dred"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Only for whole hundreds in flight levels, altitudes, cloud heights, visibility and runway visual range. Other numbers, such as headings, are said digit by digit."
+            },
+            {
+              "text": "Flight level 200 → flight level too hun-dred"
+            },
+            {
+              "text": "Altitude 800 → ait hun-dred"
+            },
+            {
+              "text": "Heading 100 → heading wun ze-ro ze-ro"
+            }
+          ]
+        },
+        {
+          "id": "thousand",
+          "label": "Thousand",
+          "answer": [
+            {
+              "text": "Thousand"
+            },
+            {
+              "text": "TOU-SAND"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Only for whole thousands, or thousands and whole hundreds, in altitudes, cloud heights, visibility and runway visual range. Also for a transponder code of whole thousands, and a pressure setting of 1000 hPa."
+            },
+            {
+              "text": "Altitude 3400 → tree tou-sand fow-er hun-dred"
+            },
+            {
+              "text": "Altitude 12000 → wun too tou-sand"
+            },
+            {
+              "text": "Transponder code 2000 → squawk too tou-sand"
+            }
+          ]
+        },
+        {
+          "id": "saying-numbers",
+          "label": "Saying a number",
+          "answer": [
+            {
+              "text": "Digit by digit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Say each digit on its own, so runway 27 is \"runway too seven\", not \"twenty-seven\". Hundred and thousand are used only in the cases above."
+            }
+          ]
+        },
+        {
+          "id": "saying-times",
+          "label": "Saying a time",
+          "answer": [
+            {
+              "text": "Usually just the minutes, digit by digit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Add the hour when it could be in doubt."
+            },
+            {
+              "text": "09:20 → too ze-ro, or ze-ro nin-er too ze-ro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-punctuation",
+      "title": "Morse punctuation",
+      "entries": [
+        {
+          "id": "full-stop",
+          "label": "Full stop",
+          "alt": [
+            "Period"
+          ],
+          "answer": [
+            {
+              "image": "morse-full-stop"
+            }
+          ]
+        },
+        {
+          "id": "comma",
+          "label": "Comma",
+          "answer": [
+            {
+              "image": "morse-comma"
+            }
+          ]
+        },
+        {
+          "id": "question-mark",
+          "label": "Question mark",
+          "answer": [
+            {
+              "image": "morse-question-mark"
+            }
+          ]
+        },
+        {
+          "id": "apostrophe",
+          "label": "Apostrophe",
+          "answer": [
+            {
+              "image": "morse-apostrophe"
+            }
+          ]
+        },
+        {
+          "id": "slash",
+          "label": "Slash",
+          "alt": [
+            "Fraction bar",
+            "Division sign"
+          ],
+          "answer": [
+            {
+              "image": "morse-slash"
+            }
+          ]
+        },
+        {
+          "id": "hyphen",
+          "label": "Hyphen",
+          "alt": [
+            "Dash",
+            "Minus"
+          ],
+          "answer": [
+            {
+              "image": "morse-hyphen"
+            }
+          ]
+        },
+        {
+          "id": "colon",
+          "label": "Colon",
+          "answer": [
+            {
+              "image": "morse-colon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Also used as a division sign."
+            }
+          ]
+        },
+        {
+          "id": "quotation-marks",
+          "label": "Quotation marks",
+          "alt": [
+            "Inverted commas"
+          ],
+          "answer": [
+            {
+              "image": "morse-quotation-marks"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent before and after the quoted words."
+            }
+          ]
+        },
+        {
+          "id": "open-bracket",
+          "label": "Open bracket (",
+          "alt": [
+            "Left parenthesis"
+          ],
+          "answer": [
+            {
+              "image": "morse-open-bracket"
+            }
+          ]
+        },
+        {
+          "id": "close-bracket",
+          "label": "Close bracket )",
+          "alt": [
+            "Right parenthesis"
+          ],
+          "answer": [
+            {
+              "image": "morse-close-bracket"
+            }
+          ]
+        },
+        {
+          "id": "equals",
+          "label": "Double hyphen =",
+          "alt": [
+            "Equals sign"
+          ],
+          "answer": [
+            {
+              "image": "morse-equals"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as the BT signal, which separates the parts of a transmission."
+            }
+          ]
+        },
+        {
+          "id": "plus",
+          "label": "Plus sign +",
+          "alt": [
+            "Cross",
+            "Addition sign"
+          ],
+          "answer": [
+            {
+              "image": "morse-plus"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as the AR signal, which ends a message."
+            }
+          ]
+        },
+        {
+          "id": "at-sign",
+          "label": "At sign @",
+          "alt": [
+            "Commercial at"
+          ],
+          "answer": [
+            {
+              "image": "morse-at-sign"
+            }
+          ],
+          "detail": [
+            {
+              "text": "For email addresses. It's A and C run together."
+            }
+          ]
+        },
+        {
+          "id": "times",
+          "label": "Multiplication sign ×",
+          "answer": [
+            {
+              "image": "morse-times"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as the letter X."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-signals",
+      "title": "Morse signals",
+      "entries": [
+        {
+          "id": "sos",
+          "label": "SOS",
+          "alt": [
+            "Distress"
+          ],
+          "answer": [
+            {
+              "image": "morse-sos"
+            },
+            {
+              "text": "Distress: need help now"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one unbroken signal of three dots, three dashes and three dots, with 1-unit gaps between its letters, not 3, and with the dashes stressed so they stand out from the dots."
+            },
+            {
+              "text": "It means a ship, aircraft or other vehicle is in grave and imminent danger and needs help straight away."
+            }
+          ]
+        },
+        {
+          "id": "starting-signal",
+          "label": "Starting signal",
+          "alt": [
+            "KA",
+            "Attention"
+          ],
+          "answer": [
+            {
+              "image": "morse-starting-signal"
+            },
+            {
+              "text": "A transmission begins"
+            }
+          ]
+        },
+        {
+          "id": "ar",
+          "label": "AR",
+          "alt": [
+            "End of message",
+            "End of transmission"
+          ],
+          "answer": [
+            {
+              "image": "morse-ar"
+            },
+            {
+              "text": "End of message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run, like A and R with no gap. The same as a plus sign."
+            }
+          ]
+        },
+        {
+          "id": "k",
+          "label": "K",
+          "alt": [
+            "Over",
+            "Invitation to transmit"
+          ],
+          "answer": [
+            {
+              "image": "morse-k"
+            },
+            {
+              "text": "Over: go ahead"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Invites the other station to transmit. AR then K ends a transmission."
+            }
+          ]
+        },
+        {
+          "id": "sk",
+          "label": "VA",
+          "alt": [
+            "SK",
+            "End of work",
+            "End of contact"
+          ],
+          "answer": [
+            {
+              "image": "morse-sk"
+            },
+            {
+              "text": "End of work"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Ends the whole contact, when neither side will transmit again. Radio amateurs call it SK."
+            }
+          ]
+        },
+        {
+          "id": "bt",
+          "label": "BT",
+          "alt": [
+            "Break",
+            "Separator"
+          ],
+          "answer": [
+            {
+              "image": "morse-bt"
+            },
+            {
+              "text": "Break: new section"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Separates the parts of a transmission. The same as the double hyphen (=)."
+            }
+          ]
+        },
+        {
+          "id": "as",
+          "label": "AS",
+          "alt": [
+            "Wait"
+          ],
+          "answer": [
+            {
+              "image": "morse-as"
+            },
+            {
+              "text": "Wait"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Asks the other station to stand by."
+            }
+          ]
+        },
+        {
+          "id": "understood",
+          "label": "Understood",
+          "alt": [
+            "SN",
+            "VE"
+          ],
+          "answer": [
+            {
+              "image": "morse-understood"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sent as one run. Also written SN or VE."
+            }
+          ]
+        },
+        {
+          "id": "error",
+          "label": "Error",
+          "alt": [
+            "Mistake"
+          ],
+          "answer": [
+            {
+              "image": "morse-error"
+            },
+            {
+              "text": "Error: a mistake was sent"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Eight dots in a row."
+            }
+          ]
+        },
+        {
+          "id": "cq",
+          "label": "CQ",
+          "alt": [
+            "Calling all stations",
+            "General call"
+          ],
+          "answer": [
+            {
+              "image": "morse-cq"
+            },
+            {
+              "text": "General call to all stations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "morse-timing",
+      "title": "How Morse timing works",
+      "entries": [
+        {
+          "id": "dot",
+          "label": "Dot",
+          "alt": [
+            "Dit"
+          ],
+          "answer": [
+            {
+              "text": "1 unit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything in Morse is measured in units: the length of one dot. Said aloud as \"dit\", or \"di\" when it isn't the last sound in a letter."
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "label": "Dash",
+          "alt": [
+            "Dah"
+          ],
+          "answer": [
+            {
+              "text": "3 units"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Three times as long as a dot. Said aloud as \"dah\"."
+            }
+          ]
+        },
+        {
+          "id": "gap-in-letter",
+          "label": "Gap inside a letter",
+          "answer": [
+            {
+              "text": "1 unit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The silence between the dots and dashes of one letter."
+            }
+          ]
+        },
+        {
+          "id": "gap-between-letters",
+          "label": "Gap between letters",
+          "answer": [
+            {
+              "text": "3 units"
+            }
+          ]
+        },
+        {
+          "id": "gap-between-words",
+          "label": "Gap between words",
+          "answer": [
+            {
+              "text": "7 units"
+            }
+          ]
+        },
+        {
+          "id": "gap-in-signal",
+          "label": "Gap inside a signal",
+          "alt": [
+            "Prosign",
+            "Procedural signal"
+          ],
+          "answer": [
+            {
+              "text": "1 unit, as inside a letter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A procedural signal, such as SOS, AR or VA, is sent as one run: its letters are joined by 1-unit gaps, not the usual 3, so it's heard as one sound rather than as separate letters. In writing, a bar over the letters shows this. The worked example of SOS shows the difference."
+            }
+          ]
+        },
+        {
+          "id": "example-hi",
+          "label": "Worked example: HI",
+          "answer": [
+            {
+              "image": "morse-example-hi"
+            },
+            {
+              "text": "13 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "H: 4 dots (4 units) and 3 gaps inside it (3 units) = 7 units",
+                "Gap between the letters = 3 units",
+                "I: 2 dots (2 units) and 1 gap inside it (1 unit) = 3 units",
+                "Total: 7 + 3 + 3 = 13 units"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "example-i-see",
+          "label": "Worked example: I SEE",
+          "answer": [
+            {
+              "image": "morse-example-i-see"
+            },
+            {
+              "text": "23 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "I: 2 dots (2 units) and 1 gap inside it (1 unit) = 3 units",
+                "Gap between the words = 7 units",
+                "S: 3 dots (3 units) and 2 gaps inside it (2 units) = 5 units",
+                "Gap between letters = 3 units",
+                "E: 1 dot = 1 unit",
+                "Gap between letters = 3 units",
+                "E: 1 dot = 1 unit",
+                "Total: 3 + 7 + 5 + 3 + 1 + 3 + 1 = 23 units"
+              ]
+            },
+            {
+              "text": "The same length as SOS sent as one signal, though it has a word gap in it."
+            }
+          ]
+        },
+        {
+          "id": "example-sos",
+          "label": "Worked example: SOS",
+          "answer": [
+            {
+              "image": "morse-example-sos"
+            },
+            {
+              "text": "23 units"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "6 dots = 6 units",
+                "3 dashes = 9 units",
+                "8 gaps inside the signal = 8 units",
+                "Total: 6 + 9 + 8 = 23 units"
+              ]
+            },
+            {
+              "text": "Sent as the three letters S, O and S, with 3-unit gaps between them, it would take 27 units."
+            }
+          ]
+        },
+        {
+          "id": "speed",
+          "label": "Speed",
+          "alt": [
+            "Words per minute",
+            "WPM"
+          ],
+          "answer": [
+            {
+              "text": "Dot length in ms = 1200 ÷ words per minute"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Speed is measured with the word PARIS, which takes exactly 50 units, including the gap after it. At 20 words per minute a dot lasts 60 ms."
+            }
+          ]
+        },
+        {
+          "id": "farnsworth",
+          "label": "Farnsworth spacing",
+          "answer": [
+            {
+              "text": "Letters sent fast, with longer gaps between them"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A way of learning: each letter is sent at a high speed, such as 18 or 20 words per minute, but the gaps between letters and words are stretched to bring the overall speed down. Learners hear each letter as a single sound rather than counting dots and dashes, and don't need to relearn them as they speed up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure-words",
+      "title": "Radio procedure words",
+      "entries": [
+        {
+          "id": "roger",
+          "label": "Roger",
+          "answer": [
+            {
+              "text": "I have received all of your last transmission"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It only says the message got through. Never use it to answer a question that needs a yes or no, or a read-back."
+            }
+          ]
+        },
+        {
+          "id": "wilco",
+          "label": "Wilco",
+          "answer": [
+            {
+              "text": "I understand your message, and will do it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Short for \"will comply\". It already says the message was received, so \"roger wilco\" says it twice."
+            }
+          ]
+        },
+        {
+          "id": "affirm",
+          "label": "Affirm",
+          "alt": [
+            "Affirmative",
+            "Yes"
+          ],
+          "answer": [
+            {
+              "text": "Yes"
+            }
+          ],
+          "detail": [
+            {
+              "text": "ICAO's word for yes. \"Affirmative\" isn't in ICAO's list."
+            }
+          ]
+        },
+        {
+          "id": "negative",
+          "label": "Negative",
+          "alt": [
+            "No"
+          ],
+          "answer": [
+            {
+              "text": "No, that's not correct, permission not granted, or not capable"
+            }
+          ]
+        },
+        {
+          "id": "say-again",
+          "label": "Say again",
+          "answer": [
+            {
+              "text": "Repeat all, or part, of your last transmission"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ask for just the part you missed with \"say again all after…\", \"all before…\" or \"all between… and…\"."
+            }
+          ]
+        },
+        {
+          "id": "i-say-again",
+          "label": "I say again",
+          "answer": [
+            {
+              "text": "I'm repeating this, to be clear or for emphasis"
+            }
+          ]
+        },
+        {
+          "id": "over",
+          "label": "Over",
+          "answer": [
+            {
+              "text": "I've finished, and I expect a reply"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Not normally used on aviation VHF or satellite voice."
+            }
+          ]
+        },
+        {
+          "id": "out",
+          "label": "Out",
+          "answer": [
+            {
+              "text": "This exchange has ended, and no reply is expected"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\"Over and out\" is a contradiction, as it asks for a reply and says none is coming. Say one or the other."
+            },
+            {
+              "text": "Not normally used on aviation VHF or satellite voice."
+            }
+          ]
+        },
+        {
+          "id": "break",
+          "label": "Break",
+          "answer": [
+            {
+              "text": "Separates the parts of a message"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\"Break break\" separates messages to different stations, one straight after the other, on a very busy frequency."
+            }
+          ]
+        },
+        {
+          "id": "stand-by",
+          "label": "Standby",
+          "alt": [
+            "Stand by",
+            "Wait"
+          ],
+          "answer": [
+            {
+              "text": "Wait, and I'll call you"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It isn't a yes or a no. If the wait is long, the caller would normally call again."
+            }
+          ]
+        },
+        {
+          "id": "correction",
+          "label": "Correction",
+          "answer": [
+            {
+              "text": "I made a mistake; the right version is…"
+            }
+          ]
+        },
+        {
+          "id": "mayday",
+          "label": "Mayday",
+          "alt": [
+            "Distress"
+          ],
+          "answer": [
+            {
+              "text": "Distress: serious or imminent danger, need help now"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times: \"Mayday, Mayday, Mayday\". Only when a craft, or someone on it, is threatened by serious or imminent danger and needs help straight away. It takes priority over every other transmission."
+            },
+            {
+              "text": "Pronounced like the French \"m'aider\"."
+            }
+          ]
+        },
+        {
+          "id": "pan-pan",
+          "label": "Pan-pan",
+          "alt": [
+            "Pan pan",
+            "Urgency"
+          ],
+          "answer": [
+            {
+              "text": "Urgency: a safety problem, but no immediate help needed"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times: \"Pan-pan, pan-pan, pan-pan\". For a problem with the safety of a craft, or of someone on board or within sight, that doesn't need help straight away. It gives way only to Mayday."
+            },
+            {
+              "text": "Each \"pan\" is said like the French word \"panne\"."
+            }
+          ]
+        },
+        {
+          "id": "securite",
+          "label": "Sécurité",
+          "alt": [
+            "Securite",
+            "Safety"
+          ],
+          "answer": [
+            {
+              "text": "Safety: an important warning follows"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Said three times, pronounced as in French. Used mostly at sea, before an important navigation or weather warning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

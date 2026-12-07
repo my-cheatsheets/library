@@ -1,0 +1,33 @@
+{
+  "group": "Communication",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Code words, pronunciations, saying numbers and times, procedure words, Mayday and Pan-pan: ICAO, Annex 10 to the Convention on International Civil Aviation, Volume II, Communication Procedures, 7th edition, 2016",
+      "url": "https://www.bazl.admin.ch/dam/en/sd-web/S16bWUG7eTRQ/icao_annex_10_aeronauticaltelecommunicationsvolumeii-communicati.pdf"
+    },
+    {
+      "text": "Say again, and the priority of distress and urgency calls: ICAO, Doc 9432, Manual of Radiotelephony, 4th edition, 2007"
+    },
+    {
+      "text": "Morse letters, digits, punctuation, signals and spacing: ITU, Recommendation ITU-R M.1677-1, International Morse code, 2009",
+      "url": "https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en"
+    },
+    {
+      "text": "Morse signals AR, AS, BT, CQ and VA: ITU, Recommendation ITU-R M.1172, Miscellaneous abbreviations and signals to be used for radiocommunications in the maritime mobile service, 1995",
+      "url": "https://www.itu.int/rec/R-REC-M.1172-0-199510-I/en"
+    },
+    {
+      "text": "Sécurité, and how Mayday and Pan-pan are pronounced: ITU, Radio Regulations, edition of 2024, Articles 32 and 33",
+      "url": "https://www.itu.int/pub/R-REG-RR-2024"
+    },
+    {
+      "text": "SOS: ITU, Radio Regulations, edition of 2004, Appendix 13",
+      "url": "https://www.itu.int/en/history/Pages/RadioRegulationsA.aspx?reg=1.16"
+    },
+    {
+      "text": "The PARIS speed standard and Farnsworth spacing: Jon Bloom, KE3Z, ARRL Laboratory, A Standard for Morse Timing Using the Farnsworth Technique, QEX, April 1990",
+      "url": "https://www.arrl.org/files/file/Technology/x9004008.pdf"
+    }
+  ]
+}

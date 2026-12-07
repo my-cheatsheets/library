@@ -1,0 +1,4584 @@
+{
+  "season": "2026-27",
+  "clubs": {
+    "Arsenal": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/3/arsenal/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "David Raya",
+          "position": "goalkeeper",
+          "country": "Spain",
+          "born": "1995-09-15"
+        },
+        {
+          "number": 2,
+          "name": "William Saliba",
+          "position": "defender",
+          "country": "France",
+          "born": "2001-03-24"
+        },
+        {
+          "number": 3,
+          "name": "Cristhian Mosquera",
+          "position": "defender",
+          "country": "Spain",
+          "born": "2004-06-27"
+        },
+        {
+          "number": 4,
+          "name": "Ben White",
+          "position": "defender",
+          "country": "England",
+          "born": "1997-10-08"
+        },
+        {
+          "number": 5,
+          "name": "Piero Hincapie",
+          "position": "defender",
+          "country": "Ecuador",
+          "born": "2002-01-09"
+        },
+        {
+          "number": 6,
+          "name": "Gabriel Magalhaes",
+          "position": "defender",
+          "country": "Brazil",
+          "born": "1997-12-19"
+        },
+        {
+          "number": 7,
+          "name": "Bukayo Saka",
+          "position": "forward",
+          "country": "England",
+          "born": "2001-09-05"
+        },
+        {
+          "number": 8,
+          "name": "Martin Odegaard",
+          "position": "midfielder",
+          "country": "Norway",
+          "born": "1998-12-17"
+        },
+        {
+          "number": 10,
+          "name": "Eberechi Eze",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1998-06-29"
+        },
+        {
+          "number": 12,
+          "name": "Jurrien Timber",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2001-06-17"
+        },
+        {
+          "number": 13,
+          "name": "Kepa Arrizabalaga",
+          "position": "goalkeeper",
+          "country": "Spain",
+          "born": "1994-10-03"
+        },
+        {
+          "number": 14,
+          "name": "Viktor Gyokeres",
+          "position": "forward",
+          "country": "Sweden",
+          "born": "1998-06-04"
+        },
+        {
+          "number": 15,
+          "name": "Ezri Konsa",
+          "position": "defender",
+          "country": "England",
+          "born": "1997-10-23"
+        },
+        {
+          "number": 17,
+          "name": "Christos Tzolis",
+          "position": "forward",
+          "country": "Greece",
+          "born": "2002-01-30"
+        },
+        {
+          "number": 20,
+          "name": "Noni Madueke",
+          "position": "forward",
+          "country": "England",
+          "born": "2002-03-10"
+        },
+        {
+          "number": 22,
+          "name": "Ethan Nwaneri",
+          "position": null,
+          "country": null,
+          "born": "2007-03-21",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 23,
+          "name": "Mikel Merino",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "1996-06-22"
+        },
+        {
+          "number": 29,
+          "name": "Kai Havertz",
+          "position": "forward",
+          "country": "Germany",
+          "born": "1999-06-11"
+        },
+        {
+          "number": 30,
+          "name": "Illan Meslier",
+          "position": "goalkeeper",
+          "country": "France",
+          "born": "2000-03-02"
+        },
+        {
+          "number": 33,
+          "name": "Riccardo Calafiori",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2002-05-19"
+        },
+        {
+          "number": 36,
+          "name": "Martin Zubimendi",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "1999-02-02"
+        },
+        {
+          "number": 39,
+          "name": "Bruno Guimaraes",
+          "position": "midfielder",
+          "country": "Brazil",
+          "born": "1997-11-16"
+        },
+        {
+          "number": 41,
+          "name": "Declan Rice",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1999-01-14"
+        },
+        {
+          "number": 49,
+          "name": "Myles Lewis-Skelly",
+          "position": "defender",
+          "country": "England",
+          "born": "2006-09-26"
+        },
+        {
+          "number": 56,
+          "name": "Max Dowman",
+          "position": "forward",
+          "country": "England",
+          "born": "2009-12-31"
+        },
+        {
+          "number": 55,
+          "name": "Jack Porter",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 60,
+          "name": "Marcell Washington",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 89,
+          "name": "Marli Salmon",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 44,
+          "name": "Ife Ibrahim",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 45,
+          "name": "Theo Julienne",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 74,
+          "name": "Maalik Hashi",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 43,
+          "name": "Andre Harriman-Annous",
+          "position": "forward",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        },
+        {
+          "number": 53,
+          "name": "Ceadach O'Neill",
+          "position": "forward",
+          "country": "Northern Ireland",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/3/arsenal/squad"
+        }
+      ]
+    },
+    "Aston Villa": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/7/aston-villa/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Zion Suzuki",
+          "position": "goalkeeper",
+          "country": "Japan",
+          "born": "2002-08-21"
+        },
+        {
+          "number": 2,
+          "name": "Matty Cash",
+          "position": "defender",
+          "country": "Poland",
+          "born": "1997-08-07"
+        },
+        {
+          "number": 3,
+          "name": "Victor Lindelof",
+          "position": "defender",
+          "country": "Sweden",
+          "born": "1994-07-17"
+        },
+        {
+          "number": 4,
+          "name": "Taylor Harwood-Bellis",
+          "position": "defender",
+          "country": "England",
+          "born": "2002-01-30"
+        },
+        {
+          "number": 5,
+          "name": "Tyrone Mings",
+          "position": "defender",
+          "country": "England",
+          "born": "1993-03-13"
+        },
+        {
+          "number": 6,
+          "name": "Ross Barkley",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1993-12-05"
+        },
+        {
+          "number": 7,
+          "name": "John McGinn",
+          "position": "midfielder",
+          "country": "Scotland",
+          "born": "1994-10-18"
+        },
+        {
+          "number": 8,
+          "name": "Boubacar Kamara",
+          "position": "midfielder",
+          "country": "France",
+          "born": "1999-11-23"
+        },
+        {
+          "number": 10,
+          "name": "Emiliano Buendia",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "1996-12-25"
+        },
+        {
+          "number": 11,
+          "name": "Nicolas Jackson",
+          "position": "forward",
+          "country": "Senegal",
+          "born": "2001-06-20"
+        },
+        {
+          "number": 13,
+          "name": "Matteo Ruggeri",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2002-07-11"
+        },
+        {
+          "number": 14,
+          "name": "Pau Torres",
+          "position": "defender",
+          "country": "Spain",
+          "born": "1997-01-16"
+        },
+        {
+          "number": 17,
+          "name": "Alejandro Garnacho",
+          "position": "forward",
+          "country": "Argentina",
+          "born": "2004-07-01"
+        },
+        {
+          "number": 18,
+          "name": "Tammy Abraham",
+          "position": "forward",
+          "country": "England",
+          "born": "1997-10-02"
+        },
+        {
+          "number": 19,
+          "name": "Ibrahim Mbaye",
+          "position": "forward",
+          "country": "Senegal",
+          "born": "2008-01-24"
+        },
+        {
+          "number": 22,
+          "name": "Ian Maatsen",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2002-03-10"
+        },
+        {
+          "number": 24,
+          "name": "Amadou Onana",
+          "position": "midfielder",
+          "country": "Belgium",
+          "born": "2001-08-16"
+        },
+        {
+          "number": 26,
+          "name": "Lamare Bogarde",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2004-01-05"
+        },
+        {
+          "number": 27,
+          "name": "Leon Goretzka",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "1995-02-06"
+        },
+        {
+          "number": 29,
+          "name": "Aaron Wan-Bissaka",
+          "position": "defender",
+          "country": "DR Congo",
+          "born": "1997-11-26"
+        },
+        {
+          "number": 35,
+          "name": "Joao Gomes",
+          "position": "midfielder",
+          "country": "Brazil",
+          "born": "2001-02-12"
+        },
+        {
+          "number": 39,
+          "name": "Brian Madjo",
+          "position": "forward",
+          "country": "England",
+          "born": "2009-01-12"
+        },
+        {
+          "number": 40,
+          "name": "Marco Bizot",
+          "position": "goalkeeper",
+          "country": "Netherlands",
+          "born": "1991-03-10"
+        },
+        {
+          "number": 42,
+          "name": "James Wright",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2004-12-02"
+        },
+        {
+          "number": 44,
+          "name": "Johan Manzambi",
+          "position": "midfielder",
+          "country": "Switzerland",
+          "born": "2005-10-14"
+        },
+        {
+          "number": 45,
+          "name": "Triston Rowe",
+          "position": null,
+          "country": null,
+          "born": "2006-10-02",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 47,
+          "name": "Alysson",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2006-05-05"
+        },
+        {
+          "number": 48,
+          "name": "Modou Keba Cisse",
+          "position": "defender",
+          "country": "Senegal",
+          "born": "2005-08-04"
+        },
+        {
+          "number": 49,
+          "name": "Bradley Burrowes",
+          "position": null,
+          "country": null,
+          "born": "2008-03-04",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 53,
+          "name": "George Hemmings",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-03-04"
+        },
+        {
+          "number": 74,
+          "name": "Luka Lynch",
+          "position": null,
+          "country": null,
+          "born": "2007-01-11",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 60,
+          "name": "Owen Asemota",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/7/aston-villa/squad"
+        }
+      ]
+    },
+    "AFC Bournemouth": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/91/afc-bournemouth/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Djordje Petrovic",
+          "position": "goalkeeper",
+          "country": "Serbia",
+          "born": "1999-10-08"
+        },
+        {
+          "number": 2,
+          "name": "Julian Araujo",
+          "position": "defender",
+          "country": "Mexico",
+          "born": "2001-08-13"
+        },
+        {
+          "number": 3,
+          "name": "Adrien Truffert",
+          "position": "defender",
+          "country": "France",
+          "born": "2001-11-20"
+        },
+        {
+          "number": 4,
+          "name": "Lewis Cook",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-02-03"
+        },
+        {
+          "number": 5,
+          "name": "James Hill",
+          "position": "defender",
+          "country": "England",
+          "born": "2002-01-10"
+        },
+        {
+          "number": 6,
+          "name": "Julio Soler",
+          "position": "defender",
+          "country": "Argentina",
+          "born": "2005-02-16"
+        },
+        {
+          "number": 7,
+          "name": "David Brooks",
+          "position": "midfielder",
+          "country": "Wales",
+          "born": "1997-07-08"
+        },
+        {
+          "number": 8,
+          "name": "Alex Scott",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2003-08-21"
+        },
+        {
+          "number": 9,
+          "name": "Evanilson",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "1999-10-06"
+        },
+        {
+          "number": 10,
+          "name": "Ryan Christie",
+          "position": "midfielder",
+          "country": "Scotland",
+          "born": "1995-02-22"
+        },
+        {
+          "number": 11,
+          "name": "Ben Gannon-Doak",
+          "position": "forward",
+          "country": "Scotland",
+          "born": "2005-11-11"
+        },
+        {
+          "number": 12,
+          "name": "Tyler Adams",
+          "position": "midfielder",
+          "country": "United States",
+          "born": "1999-02-14"
+        },
+        {
+          "number": 14,
+          "name": "Antonio Silva",
+          "position": "defender",
+          "country": "Portugal",
+          "born": "2003-10-30"
+        },
+        {
+          "number": 15,
+          "name": "Adam Smith",
+          "position": "defender",
+          "country": "England",
+          "born": "1991-04-29"
+        },
+        {
+          "number": 16,
+          "name": "Marcus Tavernier",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1999-03-22"
+        },
+        {
+          "number": 17,
+          "name": "Fraser Forster",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1988-03-17"
+        },
+        {
+          "number": 18,
+          "name": "Bafode Diakite",
+          "position": "defender",
+          "country": "France",
+          "born": "2001-01-06"
+        },
+        {
+          "number": 19,
+          "name": "Justin Kluivert",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "1999-05-05"
+        },
+        {
+          "number": 20,
+          "name": "Michele Di Gregorio",
+          "position": "goalkeeper",
+          "country": "Italy",
+          "born": "1997-07-27"
+        },
+        {
+          "number": 21,
+          "name": "Amine Adli",
+          "position": "forward",
+          "country": "Morocco",
+          "born": "2000-05-10"
+        },
+        {
+          "number": 22,
+          "name": "Junior Kroupi",
+          "position": "forward",
+          "country": "France",
+          "born": "2006-06-23"
+        },
+        {
+          "number": 24,
+          "name": "Juanlu Sanchez",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2003-08-15"
+        },
+        {
+          "number": 27,
+          "name": "Alex Toth",
+          "position": "midfielder",
+          "country": "Hungary",
+          "born": "2005-10-23"
+        },
+        {
+          "number": 28,
+          "name": "Max Aarons",
+          "position": "defender",
+          "country": "England",
+          "born": null
+        },
+        {
+          "number": 29,
+          "name": "Daniel Jebbison",
+          "position": "forward",
+          "country": "Canada",
+          "born": "2003-08-13"
+        },
+        {
+          "number": 30,
+          "name": "Alvaro Rodriguez",
+          "position": "forward",
+          "country": "Uruguay",
+          "born": "2004-07-14"
+        },
+        {
+          "number": 37,
+          "name": "Rayan",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2006-08-03"
+        },
+        {
+          "number": 44,
+          "name": "Veljko Milosavljevic",
+          "position": "defender",
+          "country": "Serbia",
+          "born": "2007-06-28"
+        },
+        {
+          "number": 47,
+          "name": "Ben Winterburn",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 55,
+          "name": "Mack Allan",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/91/afc-bournemouth/squad"
+        }
+      ]
+    },
+    "Brentford": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/94/brentford/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Caoimhin Kelleher",
+          "position": "goalkeeper",
+          "country": "Ireland",
+          "born": "1998-11-23"
+        },
+        {
+          "number": 2,
+          "name": "Aaron Hickey",
+          "position": "defender",
+          "country": "Scotland",
+          "born": "2002-06-10"
+        },
+        {
+          "number": 3,
+          "name": "Rico Henry",
+          "position": "defender",
+          "country": "Jamaica",
+          "born": "1997-07-08"
+        },
+        {
+          "number": 4,
+          "name": "Sepp van den Berg",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2001-12-20"
+        },
+        {
+          "number": 6,
+          "name": "Yehor Yarmoliuk",
+          "position": "midfielder",
+          "country": "Ukraine",
+          "born": "2004-03-01"
+        },
+        {
+          "number": 7,
+          "name": "Kevin Schade",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "2001-11-27"
+        },
+        {
+          "number": 8,
+          "name": "Mathias Jensen",
+          "position": "midfielder",
+          "country": "Denmark",
+          "born": "1996-01-01"
+        },
+        {
+          "number": 9,
+          "name": "Igor Thiago",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2001-06-26"
+        },
+        {
+          "number": 10,
+          "name": "Josh Dasilva",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1998-10-23"
+        },
+        {
+          "number": 11,
+          "name": "Dango Ouattara",
+          "position": "forward",
+          "country": "Burkina Faso",
+          "born": "2002-02-11"
+        },
+        {
+          "number": 12,
+          "name": "Hakon Valdimarsson",
+          "position": "goalkeeper",
+          "country": "Iceland",
+          "born": "2001-10-13"
+        },
+        {
+          "number": 13,
+          "name": "Callum Wilson",
+          "position": "forward",
+          "country": "England",
+          "born": "1992-02-27"
+        },
+        {
+          "number": 14,
+          "name": "Fabio Carvalho",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "2002-08-30"
+        },
+        {
+          "number": 17,
+          "name": "Antoni Milambo",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2005-04-03"
+        },
+        {
+          "number": 18,
+          "name": "Mamadou Sangare",
+          "position": "midfielder",
+          "country": "Mali",
+          "born": "2002-06-26"
+        },
+        {
+          "number": 19,
+          "name": "Jaidon Anthony",
+          "position": "forward",
+          "country": "England",
+          "born": "1999-12-01"
+        },
+        {
+          "number": 20,
+          "name": "Kristoffer Ajer",
+          "position": "defender",
+          "country": "Norway",
+          "born": "1998-04-17"
+        },
+        {
+          "number": 22,
+          "name": "Nathan Collins",
+          "position": "defender",
+          "country": "Ireland",
+          "born": "2001-04-30"
+        },
+        {
+          "number": 23,
+          "name": "Keane Lewis-Potter",
+          "position": "forward",
+          "country": "England",
+          "born": "2001-02-22"
+        },
+        {
+          "number": 24,
+          "name": "Mikkel Damsgaard",
+          "position": "midfielder",
+          "country": "Denmark",
+          "born": "2000-07-03"
+        },
+        {
+          "number": 25,
+          "name": "El Hadji Malick Diouf",
+          "position": "defender",
+          "country": "Senegal",
+          "born": "2004-12-29"
+        },
+        {
+          "number": 27,
+          "name": "Vitaly Janelt",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "1998-05-10"
+        },
+        {
+          "number": 31,
+          "name": "Ellery Balcombe",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1999-10-15"
+        },
+        {
+          "number": 33,
+          "name": "Michael Kayode",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2004-07-10"
+        },
+        {
+          "number": 36,
+          "name": "Kim Ji-Soo",
+          "position": "defender",
+          "country": "South Korea",
+          "born": "2004-12-24"
+        },
+        {
+          "number": 39,
+          "name": "Gustavo Nunes",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2005-11-20"
+        },
+        {
+          "number": 44,
+          "name": "Jannik Schuster",
+          "position": "defender",
+          "country": "Austria",
+          "born": "2006-05-16"
+        },
+        {
+          "number": 48,
+          "name": "Benjamin Fredrick",
+          "position": "defender",
+          "country": "Nigeria",
+          "born": "2005-05-28"
+        },
+        {
+          "number": 59,
+          "name": "Caelan Avenell",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 47,
+          "name": "Kaye Furo",
+          "position": "forward",
+          "country": "Belgium",
+          "born": "2007-02-06",
+          "source": "https://www.premierleague.com/en/clubs/94/brentford/squad"
+        }
+      ]
+    },
+    "Brighton & Hove Albion": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Bart Verbruggen",
+          "position": "goalkeeper",
+          "country": "Netherlands",
+          "born": "2002-08-18"
+        },
+        {
+          "number": 3,
+          "name": "Jaouen Hadjam",
+          "position": "defender",
+          "country": "Algeria",
+          "born": "2003-03-26"
+        },
+        {
+          "number": 4,
+          "name": "Pascal Struijk",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "1999-08-11"
+        },
+        {
+          "number": 5,
+          "name": "Lewis Dunk",
+          "position": "defender",
+          "country": "England",
+          "born": "1991-11-21"
+        },
+        {
+          "number": 7,
+          "name": "Kaoru Mitoma",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1997-05-20"
+        },
+        {
+          "number": 8,
+          "name": "Jack Hinshelwood",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2005-04-11"
+        },
+        {
+          "number": 9,
+          "name": "Stefanos Tzimas",
+          "position": "forward",
+          "country": "Greece",
+          "born": "2006-01-06"
+        },
+        {
+          "number": 10,
+          "name": "Georginio Rutter",
+          "position": "forward",
+          "country": "France",
+          "born": "2002-04-20"
+        },
+        {
+          "number": 11,
+          "name": "Yankuba Minteh",
+          "position": "forward",
+          "country": "Gambia",
+          "born": "2004-07-22"
+        },
+        {
+          "number": 12,
+          "name": "Promise David",
+          "position": "forward",
+          "country": "Canada",
+          "born": "2001-07-03"
+        },
+        {
+          "number": 13,
+          "name": "Pascal Gross",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "1991-06-15"
+        },
+        {
+          "number": 14,
+          "name": "Chema Andres",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2005-04-25"
+        },
+        {
+          "number": 15,
+          "name": "Ibrahim Osman",
+          "position": "forward",
+          "country": "Ghana",
+          "born": "2004-11-29"
+        },
+        {
+          "number": 19,
+          "name": "Charalampos Kostoulas",
+          "position": "forward",
+          "country": "Greece",
+          "born": "2007-05-30"
+        },
+        {
+          "number": 20,
+          "name": "Costinha",
+          "position": "defender",
+          "country": "Portugal",
+          "born": "2000-03-26"
+        },
+        {
+          "number": 21,
+          "name": "Olivier Boscagli",
+          "position": "defender",
+          "country": "France",
+          "born": "1997-11-18"
+        },
+        {
+          "number": 22,
+          "name": "Amario Cozier-Duberry",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 23,
+          "name": "Jason Steele",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1990-08-18"
+        },
+        {
+          "number": 24,
+          "name": "Ferdi Kadioglu",
+          "position": "defender",
+          "country": "Turkey",
+          "born": "1999-10-07"
+        },
+        {
+          "number": 25,
+          "name": "Diego Gomez",
+          "position": "midfielder",
+          "country": "Paraguay",
+          "born": "2003-03-27"
+        },
+        {
+          "number": 26,
+          "name": "Yasin Ayari",
+          "position": "midfielder",
+          "country": "Sweden",
+          "born": "2003-10-06"
+        },
+        {
+          "number": 27,
+          "name": "Mats Wieffer",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "1999-11-16"
+        },
+        {
+          "number": 28,
+          "name": "Evan Ferguson",
+          "position": "forward",
+          "country": "Ireland",
+          "born": "2004-10-19"
+        },
+        {
+          "number": 29,
+          "name": "Maxim De Cuyper",
+          "position": "defender",
+          "country": "Belgium",
+          "born": "2000-12-22"
+        },
+        {
+          "number": 30,
+          "name": "Michael Svoboda",
+          "position": "defender",
+          "country": "Austria",
+          "born": "1998-10-15"
+        },
+        {
+          "number": 33,
+          "name": "Matt O'Riley",
+          "position": "midfielder",
+          "country": "Denmark",
+          "born": "2000-11-21"
+        },
+        {
+          "number": 35,
+          "name": "Malick Yalcouye",
+          "position": "midfielder",
+          "country": "Cote d'Ivoire",
+          "born": "2005-11-18"
+        },
+        {
+          "number": 36,
+          "name": "Zadok Yohanna",
+          "position": "forward",
+          "country": "Nigeria",
+          "born": "2007-06-29"
+        },
+        {
+          "number": 38,
+          "name": "Tom McGill",
+          "position": "goalkeeper",
+          "country": "Canada",
+          "born": null
+        },
+        {
+          "number": 39,
+          "name": "Femi Azeez",
+          "position": "forward",
+          "country": "Nigeria",
+          "born": "2001-06-05"
+        },
+        {
+          "number": 44,
+          "name": "Luka Vuskovic",
+          "position": "defender",
+          "country": "Croatia",
+          "born": "2007-02-24"
+        },
+        {
+          "number": 49,
+          "name": "Nehemiah Oriola",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-06-11"
+        },
+        {
+          "number": 61,
+          "name": "Steven Hall",
+          "position": "goalkeeper",
+          "country": "Australia",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad"
+        },
+        {
+          "number": 51,
+          "name": "Shane Nti",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad"
+        },
+        {
+          "number": 59,
+          "name": "Younes Ibrahim",
+          "position": "midfielder",
+          "country": "Egypt",
+          "born": "2008-02-16",
+          "source": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad"
+        }
+      ]
+    },
+    "Chelsea": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/8/chelsea/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Emiliano Martinez",
+          "position": "goalkeeper",
+          "country": "Argentina",
+          "born": "1992-09-02"
+        },
+        {
+          "number": 2,
+          "name": "Marco Palestra",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2005-03-03"
+        },
+        {
+          "number": 3,
+          "name": "Wesley Fofana",
+          "position": "defender",
+          "country": "France",
+          "born": "2000-12-17"
+        },
+        {
+          "number": 4,
+          "name": "Valentin Barco",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "2004-07-23"
+        },
+        {
+          "number": 5,
+          "name": "Maxence Lacroix",
+          "position": "defender",
+          "country": "France",
+          "born": "2000-04-06"
+        },
+        {
+          "number": 6,
+          "name": "Levi Colwill",
+          "position": "defender",
+          "country": "England",
+          "born": "2003-02-26"
+        },
+        {
+          "number": 7,
+          "name": "Pedro Neto",
+          "position": "forward",
+          "country": "Portugal",
+          "born": "2000-03-09"
+        },
+        {
+          "number": 9,
+          "name": "Joao Pedro",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2001-09-26"
+        },
+        {
+          "number": 10,
+          "name": "Cole Palmer",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2002-05-06"
+        },
+        {
+          "number": 11,
+          "name": "Jamie Gittens",
+          "position": "forward",
+          "country": "England",
+          "born": "2004-08-08"
+        },
+        {
+          "number": 14,
+          "name": "Jordan Henderson",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1990-06-17"
+        },
+        {
+          "number": 17,
+          "name": "Morgan Rogers",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2002-07-26"
+        },
+        {
+          "number": 18,
+          "name": "Danny Welbeck",
+          "position": "forward",
+          "country": "England",
+          "born": "1990-11-26"
+        },
+        {
+          "number": 21,
+          "name": "Jorrel Hato",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2006-03-07"
+        },
+        {
+          "number": 22,
+          "name": "Emmanuel Emegha",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "2003-02-03"
+        },
+        {
+          "number": 23,
+          "name": "Geovany Quenda",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "2007-04-30"
+        },
+        {
+          "number": 24,
+          "name": "Reece James",
+          "position": "defender",
+          "country": "England",
+          "born": "1999-12-08"
+        },
+        {
+          "number": 25,
+          "name": "Moises Caicedo",
+          "position": "midfielder",
+          "country": "Ecuador",
+          "born": "2001-11-02"
+        },
+        {
+          "number": 27,
+          "name": "Malo Gusto",
+          "position": "defender",
+          "country": "France",
+          "born": "2003-05-19"
+        },
+        {
+          "number": 28,
+          "name": "Teddy Sharman-Lowe",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2003-03-30"
+        },
+        {
+          "number": 29,
+          "name": "Pep Chavarria",
+          "position": "defender",
+          "country": "Spain",
+          "born": "1998-04-10"
+        },
+        {
+          "number": 30,
+          "name": "Aaron Anselmino",
+          "position": "defender",
+          "country": "Argentina",
+          "born": "2005-04-29"
+        },
+        {
+          "number": 32,
+          "name": "Mahdi Nicoll-Jazuli",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2010-01-06"
+        },
+        {
+          "number": 34,
+          "name": "Josh Acheampong",
+          "position": "defender",
+          "country": "England",
+          "born": "2006-05-05"
+        },
+        {
+          "number": 37,
+          "name": "Olutayo Subuloye",
+          "position": "defender",
+          "country": "England",
+          "born": "2007-12-18"
+        },
+        {
+          "number": 39,
+          "name": "Mike Penders",
+          "position": "goalkeeper",
+          "country": "Belgium",
+          "born": "2005-07-31"
+        },
+        {
+          "number": 41,
+          "name": "Estevao",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2007-04-24"
+        },
+        {
+          "number": 44,
+          "name": "Gabriel Slonina",
+          "position": "goalkeeper",
+          "country": "United States",
+          "born": null
+        },
+        {
+          "number": 45,
+          "name": "Romeo Lavia",
+          "position": "midfielder",
+          "country": "Belgium",
+          "born": "2004-01-06"
+        },
+        {
+          "number": 31,
+          "name": "Reggie Watson",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/8/chelsea/squad"
+        }
+      ]
+    },
+    "Coventry City": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/9/coventry-city/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 2,
+          "name": "Ethan Pinnock",
+          "position": "defender",
+          "country": "Jamaica",
+          "born": "1993-05-29"
+        },
+        {
+          "number": 3,
+          "name": "Jay Dasilva",
+          "position": "defender",
+          "country": "Wales",
+          "born": "1998-04-22"
+        },
+        {
+          "number": 4,
+          "name": "Bobby Thomas",
+          "position": "defender",
+          "country": "England",
+          "born": "2001-01-30"
+        },
+        {
+          "number": 5,
+          "name": "Jack Rudoni",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2001-06-14"
+        },
+        {
+          "number": 6,
+          "name": "Matt Grimes",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1995-07-15"
+        },
+        {
+          "number": 7,
+          "name": "Tatsuhiro Sakamoto",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1996-10-22"
+        },
+        {
+          "number": 8,
+          "name": "Caleb Yirenkyi",
+          "position": "midfielder",
+          "country": "Ghana",
+          "born": "2006-01-15"
+        },
+        {
+          "number": 9,
+          "name": "Ellis Simms",
+          "position": "forward",
+          "country": "England",
+          "born": "2001-01-05"
+        },
+        {
+          "number": 10,
+          "name": "Ephron Mason-Clark",
+          "position": "midfielder",
+          "country": "Jamaica",
+          "born": "1999-08-25"
+        },
+        {
+          "number": 11,
+          "name": "Haji Wright",
+          "position": "forward",
+          "country": "United States",
+          "born": "1998-03-27"
+        },
+        {
+          "number": 12,
+          "name": "Stephen Mfuni",
+          "position": "defender",
+          "country": "England",
+          "born": "2008-02-12"
+        },
+        {
+          "number": 13,
+          "name": "Ben Wilson",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1992-08-09"
+        },
+        {
+          "number": 14,
+          "name": "Taiwo Awoniyi",
+          "position": "forward",
+          "country": "Nigeria",
+          "born": "1997-08-12"
+        },
+        {
+          "number": 16,
+          "name": "Frank Onyeka",
+          "position": "midfielder",
+          "country": "Nigeria",
+          "born": "1998-01-01"
+        },
+        {
+          "number": 17,
+          "name": "Loum Tchaouna",
+          "position": "forward",
+          "country": "France",
+          "born": "2003-09-08",
+          "source": "https://www.premierleague.com/en/clubs/9/coventry-city/squad (17, more recent than the squad numbers article, which gives 18)"
+        },
+        {
+          "number": 19,
+          "name": "Carl Rushworth",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2001-07-02"
+        },
+        {
+          "number": 20,
+          "name": "Kaine Kesler-Hayden",
+          "position": "defender",
+          "country": "England",
+          "born": "2002-10-23"
+        },
+        {
+          "number": 21,
+          "name": "Jake Bidwell",
+          "position": "defender",
+          "country": "England",
+          "born": "1993-03-21"
+        },
+        {
+          "number": 22,
+          "name": "Joel Latibeaudiere",
+          "position": "defender",
+          "country": "Jamaica",
+          "born": "2000-01-06"
+        },
+        {
+          "number": 23,
+          "name": "Brandon Thomas-Asante",
+          "position": "forward",
+          "country": "Ghana",
+          "born": "1998-12-29"
+        },
+        {
+          "number": 24,
+          "name": "Aurele Amenda",
+          "position": "defender",
+          "country": "Switzerland",
+          "born": "2003-07-31"
+        },
+        {
+          "number": 25,
+          "name": "Dan Bentley",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1993-07-13"
+        },
+        {
+          "number": 26,
+          "name": "Luke Woolfenden",
+          "position": "defender",
+          "country": "England",
+          "born": "1998-10-21"
+        },
+        {
+          "number": 27,
+          "name": "Milan van Ewijk",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2000-09-08"
+        },
+        {
+          "number": 28,
+          "name": "Josh Eccles",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-04-06"
+        },
+        {
+          "number": 29,
+          "name": "Victor Torp",
+          "position": "midfielder",
+          "country": "Denmark",
+          "born": "1999-07-30"
+        },
+        {
+          "number": 34,
+          "name": "Yann Gboho",
+          "position": "forward",
+          "country": "Cote d'Ivoire",
+          "born": "2001-01-14"
+        },
+        {
+          "number": 38,
+          "name": "Gustavo Hamer",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "1997-06-24"
+        },
+        {
+          "number": 49,
+          "name": "Sidiki Cherif",
+          "position": "forward",
+          "country": "France",
+          "born": "2006-12-15"
+        }
+      ]
+    },
+    "Crystal Palace": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/31/crystal-palace/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Dean Henderson",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1997-03-12"
+        },
+        {
+          "number": 3,
+          "name": "Tyrick Mitchell",
+          "position": "defender",
+          "country": "England",
+          "born": "1999-09-01"
+        },
+        {
+          "number": 4,
+          "name": "Chadi Riad",
+          "position": "defender",
+          "country": "Morocco",
+          "born": "2003-06-17"
+        },
+        {
+          "number": 5,
+          "name": "Axel Disasi",
+          "position": "defender",
+          "country": "France",
+          "born": "1998-03-11"
+        },
+        {
+          "number": 6,
+          "name": "Jaydee Canvot",
+          "position": "defender",
+          "country": "France",
+          "born": "2006-07-29"
+        },
+        {
+          "number": 7,
+          "name": "Ismaila Sarr",
+          "position": "forward",
+          "country": "Senegal",
+          "born": "1998-02-25"
+        },
+        {
+          "number": 8,
+          "name": "Jefferson Lerma",
+          "position": "midfielder",
+          "country": "Colombia",
+          "born": "1994-10-25"
+        },
+        {
+          "number": 9,
+          "name": "Eddie Nketiah",
+          "position": "forward",
+          "country": "England",
+          "born": "1999-05-30"
+        },
+        {
+          "number": 10,
+          "name": "Yeremy Pino",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2002-10-20"
+        },
+        {
+          "number": 11,
+          "name": "Dwight McNeil",
+          "position": "forward",
+          "country": "England",
+          "born": "1999-11-22"
+        },
+        {
+          "number": 12,
+          "name": "Zavier Gozo",
+          "position": "forward",
+          "country": "United States",
+          "born": "2007-03-22"
+        },
+        {
+          "number": 14,
+          "name": "Jean-Philippe Mateta",
+          "position": "forward",
+          "country": "France",
+          "born": "1997-06-28"
+        },
+        {
+          "number": 17,
+          "name": "Takehiro Tomiyasu",
+          "position": "defender",
+          "country": "Japan",
+          "born": "1998-11-05"
+        },
+        {
+          "number": 18,
+          "name": "Daichi Kamada",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1996-08-05"
+        },
+        {
+          "number": 19,
+          "name": "Will Hughes",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1995-04-17"
+        },
+        {
+          "number": 20,
+          "name": "Adam Wharton",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2004-02-06"
+        },
+        {
+          "number": 21,
+          "name": "Honest Ahanor",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2008-02-23"
+        },
+        {
+          "number": 22,
+          "name": "Jorgen Strand Larsen",
+          "position": "forward",
+          "country": "Norway",
+          "born": "2000-02-06"
+        },
+        {
+          "number": 23,
+          "name": "Quinten Timber",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2001-06-17"
+        },
+        {
+          "number": 24,
+          "name": "Dario Osorio",
+          "position": "midfielder",
+          "country": "Chile",
+          "born": "2004-01-24"
+        },
+        {
+          "number": 25,
+          "name": "Anan Khalaili",
+          "position": "defender",
+          "country": "Israel",
+          "born": "2004-09-03"
+        },
+        {
+          "number": 26,
+          "name": "Chris Richards",
+          "position": "defender",
+          "country": "United States",
+          "born": "2000-03-28"
+        },
+        {
+          "number": 27,
+          "name": "Matheus Franca",
+          "position": null,
+          "country": null,
+          "born": "2004-04-01",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 28,
+          "name": "Cheick Doucoure",
+          "position": "midfielder",
+          "country": "Mali",
+          "born": "2000-01-08"
+        },
+        {
+          "number": 29,
+          "name": "Evann Guessand",
+          "position": "forward",
+          "country": "Cote d'Ivoire",
+          "born": "2001-07-01"
+        },
+        {
+          "number": 30,
+          "name": "Oscar Mingueza",
+          "position": "defender",
+          "country": "Spain",
+          "born": "1999-05-13"
+        },
+        {
+          "number": 31,
+          "name": "Remi Matthews",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1994-02-10"
+        },
+        {
+          "number": 33,
+          "name": "Ben Chilwell",
+          "position": "defender",
+          "country": "England",
+          "born": "1996-12-21"
+        },
+        {
+          "number": 44,
+          "name": "Walter Benitez",
+          "position": "goalkeeper",
+          "country": "Argentina",
+          "born": "1993-01-19"
+        },
+        {
+          "number": 81,
+          "name": "Lucca Benetton",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 38,
+          "name": "Caleb Kporha",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 54,
+          "name": "Dean Benamar",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 56,
+          "name": "Charlie Walker-Smith",
+          "position": "defender",
+          "country": "Wales",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 60,
+          "name": "George King",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 65,
+          "name": "Nathanael James Kalembo",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        },
+        {
+          "number": 43,
+          "name": "Sebastian Williams",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad"
+        }
+      ]
+    },
+    "Everton": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/11/everton/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Jordan Pickford",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1994-03-07"
+        },
+        {
+          "number": 2,
+          "name": "Ainsley Maitland-Niles",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-08-29"
+        },
+        {
+          "number": 4,
+          "name": "Jarrad Branthwaite",
+          "position": "defender",
+          "country": "England",
+          "born": "2002-06-27"
+        },
+        {
+          "number": 5,
+          "name": "Michael Keane",
+          "position": "defender",
+          "country": "England",
+          "born": "1993-01-11"
+        },
+        {
+          "number": 6,
+          "name": "James Tarkowski",
+          "position": "defender",
+          "country": "England",
+          "born": "1992-11-19"
+        },
+        {
+          "number": 8,
+          "name": "Kiernan Dewsbury-Hall",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1998-09-06"
+        },
+        {
+          "number": 10,
+          "name": "Jack Grealish",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1995-09-10"
+        },
+        {
+          "number": 11,
+          "name": "Thierno Barry",
+          "position": "forward",
+          "country": "France",
+          "born": "2002-10-21"
+        },
+        {
+          "number": 12,
+          "name": "Mark Travers",
+          "position": "goalkeeper",
+          "country": "Ireland",
+          "born": "1999-05-18"
+        },
+        {
+          "number": 15,
+          "name": "Jake O'Brien",
+          "position": "defender",
+          "country": "Ireland",
+          "born": "2001-05-15"
+        },
+        {
+          "number": 16,
+          "name": "Vitalii Mykolenko",
+          "position": "defender",
+          "country": "Ukraine",
+          "born": "1999-05-29"
+        },
+        {
+          "number": 19,
+          "name": "Tyrique George",
+          "position": "forward",
+          "country": "England",
+          "born": "2006-02-04"
+        },
+        {
+          "number": 20,
+          "name": "Tyler Dibling",
+          "position": "forward",
+          "country": "England",
+          "born": "2006-02-17"
+        },
+        {
+          "number": 22,
+          "name": "Brennan Johnson",
+          "position": "forward",
+          "country": "Wales",
+          "born": "2001-05-23"
+        },
+        {
+          "number": 23,
+          "name": "Christian Norgaard",
+          "position": "midfielder",
+          "country": "Denmark",
+          "born": "1994-03-10"
+        },
+        {
+          "number": 24,
+          "name": "Charly Alcaraz",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "2002-11-30"
+        },
+        {
+          "number": 30,
+          "name": "Hayden Hackney",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2002-06-26"
+        },
+        {
+          "number": 31,
+          "name": "Tom King",
+          "position": "goalkeeper",
+          "country": "Wales",
+          "born": "1995-03-09"
+        },
+        {
+          "number": 34,
+          "name": "Merlin Rohl",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "2002-07-05"
+        },
+        {
+          "number": 37,
+          "name": "James Garner",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2001-03-13"
+        },
+        {
+          "number": 45,
+          "name": "Harrison Armstrong",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-01-19"
+        },
+        {
+          "number": 47,
+          "name": "Fraser Barnsley",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 50,
+          "name": "George Pickford",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2007-02-06",
+          "source": "https://www.premierleague.com/en/clubs/11/everton/squad"
+        },
+        {
+          "number": 76,
+          "name": "Malik Olayiwola",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/11/everton/squad"
+        },
+        {
+          "number": 81,
+          "name": "Harvey Foster",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/11/everton/squad"
+        },
+        {
+          "number": 58,
+          "name": "Braiden Graham",
+          "position": "forward",
+          "country": "Northern Ireland",
+          "born": "2007-11-07",
+          "source": "https://www.premierleague.com/en/clubs/11/everton/squad"
+        }
+      ]
+    },
+    "Fulham": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/54/fulham/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Bernd Leno",
+          "position": "goalkeeper",
+          "country": "Germany",
+          "born": "1992-03-04"
+        },
+        {
+          "number": 2,
+          "name": "Kenny Tete",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "1995-10-09"
+        },
+        {
+          "number": 3,
+          "name": "Calvin Bassey",
+          "position": "defender",
+          "country": "Nigeria",
+          "born": "1999-12-31"
+        },
+        {
+          "number": 4,
+          "name": "Jorge Cuenca",
+          "position": "defender",
+          "country": "Spain",
+          "born": "1999-11-17"
+        },
+        {
+          "number": 5,
+          "name": "Joachim Andersen",
+          "position": "defender",
+          "country": "Denmark",
+          "born": "1996-05-31"
+        },
+        {
+          "number": 6,
+          "name": "Harrison Reed",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1995-01-27"
+        },
+        {
+          "number": 7,
+          "name": "Gonzalo Garcia",
+          "position": "forward",
+          "country": "Spain",
+          "born": "2004-03-24"
+        },
+        {
+          "number": 8,
+          "name": "Cesar Palacios",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2004-11-11"
+        },
+        {
+          "number": 9,
+          "name": "Rodrigo Muniz",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2001-05-04"
+        },
+        {
+          "number": 10,
+          "name": "Tom Cairney",
+          "position": "midfielder",
+          "country": "Scotland",
+          "born": "1991-01-20"
+        },
+        {
+          "number": 11,
+          "name": "Kevin",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2003-01-04"
+        },
+        {
+          "number": 14,
+          "name": "Oscar Bobb",
+          "position": "midfielder",
+          "country": "Norway",
+          "born": "2003-07-12"
+        },
+        {
+          "number": 15,
+          "name": "Hugo Larsson",
+          "position": "midfielder",
+          "country": "Sweden",
+          "born": "2004-06-27"
+        },
+        {
+          "number": 16,
+          "name": "Sander Berge",
+          "position": "midfielder",
+          "country": "Norway",
+          "born": "1998-02-14"
+        },
+        {
+          "number": 17,
+          "name": "Alex Iwobi",
+          "position": "forward",
+          "country": "Nigeria",
+          "born": "1996-05-03"
+        },
+        {
+          "number": 18,
+          "name": "Jonah Kusi-Asare",
+          "position": "forward",
+          "country": "Sweden",
+          "born": "2007-07-04"
+        },
+        {
+          "number": 19,
+          "name": "Shea Charles",
+          "position": "midfielder",
+          "country": "Northern Ireland",
+          "born": "2003-11-05"
+        },
+        {
+          "number": 20,
+          "name": "Manuel Angel",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2004-03-15"
+        },
+        {
+          "number": 21,
+          "name": "Timothy Castagne",
+          "position": "defender",
+          "country": "Belgium",
+          "born": "1995-12-05"
+        },
+        {
+          "number": 22,
+          "name": "David Affengruber",
+          "position": "defender",
+          "country": "Austria",
+          "born": "2001-03-19"
+        },
+        {
+          "number": 23,
+          "name": "Benjamin Lecomte",
+          "position": "goalkeeper",
+          "country": "France",
+          "born": "1991-04-26"
+        },
+        {
+          "number": 24,
+          "name": "Josh King",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-01-03"
+        },
+        {
+          "number": 30,
+          "name": "Ryan Sessegnon",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-05-18"
+        },
+        {
+          "number": 32,
+          "name": "Emile Smith Rowe",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-07-28"
+        },
+        {
+          "number": 33,
+          "name": "Antonee Robinson",
+          "position": "defender",
+          "country": "United States",
+          "born": "1997-08-08"
+        },
+        {
+          "number": 35,
+          "name": "Macaulay Zepa",
+          "position": "forward",
+          "country": "Cameroon",
+          "born": "2008-07-07"
+        },
+        {
+          "number": 36,
+          "name": "Alex Borto",
+          "position": "goalkeeper",
+          "country": "United States",
+          "born": null
+        },
+        {
+          "number": 39,
+          "name": "Michael Allen",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 44,
+          "name": "Luc De Fougerolles",
+          "position": null,
+          "country": null,
+          "born": "2005-10-12",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 37,
+          "name": "Dino Kaiser",
+          "position": "goalkeeper",
+          "country": "Bosnia & Herzegovina",
+          "born": "2007-02-09",
+          "source": "https://www.premierleague.com/en/clubs/54/fulham/squad"
+        },
+        {
+          "number": 40,
+          "name": "Bradley Slade",
+          "position": "defender",
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/54/fulham/squad"
+        },
+        {
+          "number": 34,
+          "name": "Chibby Nwoko",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/54/fulham/squad"
+        }
+      ]
+    },
+    "Hull City": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/88/hull-city/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Jack Butland",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1993-03-10"
+        },
+        {
+          "number": 2,
+          "name": "Lewie Coyle",
+          "position": "defender",
+          "country": "England",
+          "born": "1995-10-15"
+        },
+        {
+          "number": 3,
+          "name": "Ryan Giles",
+          "position": "defender",
+          "country": "England",
+          "born": "2000-01-26"
+        },
+        {
+          "number": 4,
+          "name": "Charlie Hughes",
+          "position": "defender",
+          "country": "England",
+          "born": "2003-10-16"
+        },
+        {
+          "number": 5,
+          "name": "Hidemasa Morita",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1995-05-10"
+        },
+        {
+          "number": 6,
+          "name": "Semi Ajayi",
+          "position": "defender",
+          "country": "Nigeria",
+          "born": "1993-11-09"
+        },
+        {
+          "number": 7,
+          "name": "Sorba Thomas",
+          "position": "forward",
+          "country": "Wales",
+          "born": "1999-01-25"
+        },
+        {
+          "number": 8,
+          "name": "Eliot Matazo",
+          "position": "midfielder",
+          "country": "Belgium",
+          "born": "2002-02-15"
+        },
+        {
+          "number": 9,
+          "name": "Oliver McBurnie",
+          "position": "forward",
+          "country": "Scotland",
+          "born": "1996-06-04"
+        },
+        {
+          "number": 10,
+          "name": "Mohamed Belloumi",
+          "position": "forward",
+          "country": "Algeria",
+          "born": "2002-06-01"
+        },
+        {
+          "number": 11,
+          "name": "Joe Gelhardt",
+          "position": "forward",
+          "country": "England",
+          "born": "2002-05-04"
+        },
+        {
+          "number": 12,
+          "name": "Dillon Phillips",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1995-06-11"
+        },
+        {
+          "number": 14,
+          "name": "Jens Hjerto-Dahl",
+          "position": "midfielder",
+          "country": "Norway",
+          "born": "2005-10-31"
+        },
+        {
+          "number": 15,
+          "name": "John Egan",
+          "position": "defender",
+          "country": "Ireland",
+          "born": "1992-10-20"
+        },
+        {
+          "number": 17,
+          "name": "Paddy McNair",
+          "position": "defender",
+          "country": "Northern Ireland",
+          "born": "1995-04-27"
+        },
+        {
+          "number": 18,
+          "name": "Brooke Norton-Cuffy",
+          "position": "defender",
+          "country": "England",
+          "born": "2004-01-12"
+        },
+        {
+          "number": 19,
+          "name": "Konstantinos Tzolakis",
+          "position": "goalkeeper",
+          "country": "Greece",
+          "born": "2002-11-08"
+        },
+        {
+          "number": 21,
+          "name": "Elliot Stroud",
+          "position": "midfielder",
+          "country": "Sweden",
+          "born": "2002-06-22"
+        },
+        {
+          "number": 22,
+          "name": "Lucas Herrington",
+          "position": "defender",
+          "country": "Australia",
+          "born": "2007-09-05"
+        },
+        {
+          "number": 23,
+          "name": "Matt Targett",
+          "position": "defender",
+          "country": "England",
+          "born": "1995-09-18"
+        },
+        {
+          "number": 25,
+          "name": "Matt Crooks",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1994-01-20"
+        },
+        {
+          "number": 27,
+          "name": "Regan Slater",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1999-09-11"
+        },
+        {
+          "number": 28,
+          "name": "Ilyas Ansah",
+          "position": "forward",
+          "country": "Germany",
+          "born": "2004-11-08"
+        },
+        {
+          "number": 29,
+          "name": "Lucas Gourna-Douath",
+          "position": "midfielder",
+          "country": "France",
+          "born": "2003-08-05"
+        },
+        {
+          "number": 32,
+          "name": "Nobel Mendy",
+          "position": "defender",
+          "country": "Senegal",
+          "born": "2004-09-03"
+        },
+        {
+          "number": 33,
+          "name": "Abdulkadir Omur",
+          "position": "midfielder",
+          "country": "Turkey",
+          "born": "1999-06-25"
+        },
+        {
+          "number": 42,
+          "name": "Tim Iroegbunam",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2003-06-30"
+        },
+        {
+          "number": 50,
+          "name": "Mohamed-Ali Cho",
+          "position": "forward",
+          "country": "France",
+          "born": "2004-01-19"
+        },
+        {
+          "number": 55,
+          "name": "Archie Howard",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        },
+        {
+          "number": 20,
+          "name": "Oscar Zambrano",
+          "position": "midfielder",
+          "country": "Ecuador",
+          "born": "2004-04-20",
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        },
+        {
+          "number": 24,
+          "name": "Darko Gyabi",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2004-02-18",
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        },
+        {
+          "number": 26,
+          "name": "Kieran Dowell",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-10-10",
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        },
+        {
+          "number": 36,
+          "name": "Christos Mouzakitis",
+          "position": "midfielder",
+          "country": "Greece",
+          "born": "2006-12-25",
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        },
+        {
+          "number": 47,
+          "name": "Robinio Vaz",
+          "position": "forward",
+          "country": "France",
+          "born": "2007-02-17",
+          "source": "https://www.premierleague.com/en/clubs/88/hull-city/squad"
+        }
+      ]
+    },
+    "Ipswich Town": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/40/ipswich-town/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Alex Palmer",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1996-08-10"
+        },
+        {
+          "number": 2,
+          "name": "Darnell Furlong",
+          "position": "defender",
+          "country": "England",
+          "born": "1995-10-31"
+        },
+        {
+          "number": 3,
+          "name": "Leif Davis",
+          "position": "defender",
+          "country": "England",
+          "born": "1999-12-31"
+        },
+        {
+          "number": 4,
+          "name": "Cedric Kipre",
+          "position": "defender",
+          "country": "Cote d'Ivoire",
+          "born": "1996-12-09"
+        },
+        {
+          "number": 5,
+          "name": "Azor Matusiwa",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "1998-04-28"
+        },
+        {
+          "number": 6,
+          "name": "Issa Diop",
+          "position": "defender",
+          "country": "Morocco",
+          "born": "1997-01-09"
+        },
+        {
+          "number": 7,
+          "name": "Abdul Fatawu",
+          "position": "forward",
+          "country": "Ghana",
+          "born": "2004-03-08"
+        },
+        {
+          "number": 8,
+          "name": "Sindre Egeli",
+          "position": "forward",
+          "country": "Norway",
+          "born": "2006-06-21"
+        },
+        {
+          "number": 9,
+          "name": "Zian Flemming",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "1998-08-01"
+        },
+        {
+          "number": 10,
+          "name": "Julio Enciso",
+          "position": "midfielder",
+          "country": "Paraguay",
+          "born": "2004-01-23"
+        },
+        {
+          "number": 11,
+          "name": "Jaden Philogene",
+          "position": "forward",
+          "country": "England",
+          "born": "2002-02-08"
+        },
+        {
+          "number": 12,
+          "name": "Florentino",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "1999-08-19"
+        },
+        {
+          "number": 14,
+          "name": "Jack Taylor",
+          "position": "midfielder",
+          "country": "Ireland",
+          "born": "1998-06-23"
+        },
+        {
+          "number": 19,
+          "name": "Emersonn",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2004-07-16"
+        },
+        {
+          "number": 20,
+          "name": "Kasey McAteer",
+          "position": "midfielder",
+          "country": "Ireland",
+          "born": "2001-11-22"
+        },
+        {
+          "number": 23,
+          "name": "Sasa Lukic",
+          "position": "midfielder",
+          "country": "Serbia",
+          "born": "1996-08-13"
+        },
+        {
+          "number": 24,
+          "name": "Jacob Greaves",
+          "position": "defender",
+          "country": "England",
+          "born": "2000-09-12"
+        },
+        {
+          "number": 25,
+          "name": "Exequiel Palacios",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "1998-10-05"
+        },
+        {
+          "number": 26,
+          "name": "Dara O'Shea",
+          "position": "defender",
+          "country": "Ireland",
+          "born": "1999-03-04"
+        },
+        {
+          "number": 27,
+          "name": "David Button",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1989-02-27"
+        },
+        {
+          "number": 28,
+          "name": "Christian Walton",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1995-11-09"
+        },
+        {
+          "number": 29,
+          "name": "Chuba Akpom",
+          "position": "forward",
+          "country": "England",
+          "born": "1995-10-09"
+        },
+        {
+          "number": 32,
+          "name": "Marcelino Nunez",
+          "position": "midfielder",
+          "country": "Chile",
+          "born": "2000-03-01"
+        },
+        {
+          "number": 33,
+          "name": "Anis Mehmeti",
+          "position": "midfielder",
+          "country": "Albania",
+          "born": "2001-01-09"
+        },
+        {
+          "number": 37,
+          "name": "Kjell Scherpen",
+          "position": "goalkeeper",
+          "country": "Netherlands",
+          "born": "2000-01-23"
+        },
+        {
+          "number": 38,
+          "name": "Daizen Maeda",
+          "position": "forward",
+          "country": "Japan",
+          "born": "1997-10-20"
+        },
+        {
+          "number": 42,
+          "name": "Abdoul Ouattara",
+          "position": "defender",
+          "country": "Cote d'Ivoire",
+          "born": "2005-10-22"
+        },
+        {
+          "number": 47,
+          "name": "Jack Clarke",
+          "position": "forward",
+          "country": "England",
+          "born": "2000-11-23"
+        },
+        {
+          "number": 40,
+          "name": "Charlie Compton",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/40/ipswich-town/squad"
+        }
+      ]
+    },
+    "Leeds United": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/2/leeds-united/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "James Trafford",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2002-10-10"
+        },
+        {
+          "number": 2,
+          "name": "Jayden Bogle",
+          "position": "defender",
+          "country": "England",
+          "born": "2000-07-27"
+        },
+        {
+          "number": 3,
+          "name": "Gabriel Gudmundsson",
+          "position": "defender",
+          "country": "Sweden",
+          "born": "1999-04-29"
+        },
+        {
+          "number": 4,
+          "name": "Ethan Ampadu",
+          "position": "midfielder",
+          "country": "Wales",
+          "born": "2000-09-14"
+        },
+        {
+          "number": 5,
+          "name": "Tarik Muharemovic",
+          "position": "defender",
+          "country": "Bosnia & Herzegovina",
+          "born": "2003-02-28"
+        },
+        {
+          "number": 6,
+          "name": "Joe Rodon",
+          "position": "defender",
+          "country": "Wales",
+          "born": "1997-10-22"
+        },
+        {
+          "number": 7,
+          "name": "Daniel James",
+          "position": "forward",
+          "country": "Wales",
+          "born": "1997-11-10"
+        },
+        {
+          "number": 8,
+          "name": "Sean Longstaff",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-10-30"
+        },
+        {
+          "number": 9,
+          "name": "Dominic Calvert-Lewin",
+          "position": "forward",
+          "country": "England",
+          "born": "1997-03-16"
+        },
+        {
+          "number": 10,
+          "name": "Harry Wilson",
+          "position": "forward",
+          "country": "Wales",
+          "born": "1997-03-22"
+        },
+        {
+          "number": 11,
+          "name": "Brenden Aaronson",
+          "position": "midfielder",
+          "country": "United States",
+          "born": "2000-10-22"
+        },
+        {
+          "number": 14,
+          "name": "Lukas Nmecha",
+          "position": "forward",
+          "country": "Germany",
+          "born": "1998-12-14"
+        },
+        {
+          "number": 15,
+          "name": "Jaka Bijol",
+          "position": "defender",
+          "country": "Slovenia",
+          "born": "1999-02-05"
+        },
+        {
+          "number": 16,
+          "name": "Michael Zetterer",
+          "position": "goalkeeper",
+          "country": "Germany",
+          "born": "1995-07-12"
+        },
+        {
+          "number": 18,
+          "name": "Anton Stach",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "1998-11-15"
+        },
+        {
+          "number": 19,
+          "name": "Noah Okafor",
+          "position": "forward",
+          "country": "Switzerland",
+          "born": "2000-05-24"
+        },
+        {
+          "number": 21,
+          "name": "Alex Cairns",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1993-01-04"
+        },
+        {
+          "number": 22,
+          "name": "Ao Tanaka",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1998-09-10"
+        },
+        {
+          "number": 23,
+          "name": "Jean-Matteo Bahoya",
+          "position": "forward",
+          "country": "France",
+          "born": "2005-05-07"
+        },
+        {
+          "number": 24,
+          "name": "James Justin",
+          "position": "defender",
+          "country": "England",
+          "born": "1998-02-23"
+        },
+        {
+          "number": 26,
+          "name": "Melvin Bard",
+          "position": "defender",
+          "country": "France",
+          "born": "2000-11-06"
+        },
+        {
+          "number": 30,
+          "name": "Nico Elvedi",
+          "position": "defender",
+          "country": "Switzerland",
+          "born": "1996-09-30"
+        },
+        {
+          "number": 44,
+          "name": "Ilia Gruev",
+          "position": "midfielder",
+          "country": "Bulgaria",
+          "born": "2000-05-06"
+        },
+        {
+          "number": 48,
+          "name": "Rory Mahady",
+          "position": "goalkeeper",
+          "country": "Scotland",
+          "born": null
+        },
+        {
+          "number": 50,
+          "name": "Alfie Cresswell",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-07-15"
+        },
+        {
+          "number": 65,
+          "name": "Jayden Lienou",
+          "position": "defender",
+          "country": "Wales",
+          "born": "2008-04-08"
+        },
+        {
+          "number": 72,
+          "name": "Callum Mills",
+          "position": "midfielder",
+          "country": "England",
+          "born": null
+        },
+        {
+          "number": 49,
+          "name": "Darryl Ombang",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/2/leeds-united/squad"
+        },
+        {
+          "number": 47,
+          "name": "Rhys Chadwick",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/2/leeds-united/squad"
+        }
+      ]
+    },
+    "Liverpool": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/14/liverpool/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Alisson Becker",
+          "position": "goalkeeper",
+          "country": "Brazil",
+          "born": "1992-10-02"
+        },
+        {
+          "number": 2,
+          "name": "Joe Gomez",
+          "position": "defender",
+          "country": "England",
+          "born": "1997-05-23"
+        },
+        {
+          "number": 3,
+          "name": "Wataru Endo",
+          "position": "midfielder",
+          "country": "Japan",
+          "born": "1993-02-09"
+        },
+        {
+          "number": 4,
+          "name": "Virgil van Dijk",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "1991-07-08"
+        },
+        {
+          "number": 5,
+          "name": "Jeremy Jacquet",
+          "position": "defender",
+          "country": "France",
+          "born": "2005-07-13"
+        },
+        {
+          "number": 6,
+          "name": "Milos Kerkez",
+          "position": "defender",
+          "country": "Hungary",
+          "born": "2003-11-07"
+        },
+        {
+          "number": 7,
+          "name": "Florian Wirtz",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "2003-05-03"
+        },
+        {
+          "number": 8,
+          "name": "Dominik Szoboszlai",
+          "position": "midfielder",
+          "country": "Hungary",
+          "born": "2000-10-25"
+        },
+        {
+          "number": 9,
+          "name": "Alexander Isak",
+          "position": "forward",
+          "country": "Sweden",
+          "born": "1999-09-21"
+        },
+        {
+          "number": 10,
+          "name": "Alexis Mac Allister",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "1998-12-24"
+        },
+        {
+          "number": 12,
+          "name": "Conor Bradley",
+          "position": "defender",
+          "country": "Northern Ireland",
+          "born": "2003-07-09"
+        },
+        {
+          "number": 14,
+          "name": "Federico Chiesa",
+          "position": "forward",
+          "country": "Italy",
+          "born": "1997-10-25"
+        },
+        {
+          "number": 15,
+          "name": "Giovanni Leoni",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2006-12-21"
+        },
+        {
+          "number": 18,
+          "name": "Cody Gakpo",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "1999-05-07"
+        },
+        {
+          "number": 21,
+          "name": "Kostas Tsimikas",
+          "position": "defender",
+          "country": "Greece",
+          "born": "1996-05-12"
+        },
+        {
+          "number": 22,
+          "name": "Hugo Ekitike",
+          "position": "forward",
+          "country": "France",
+          "born": "2002-06-20"
+        },
+        {
+          "number": 23,
+          "name": "Victor Munoz",
+          "position": "forward",
+          "country": "Spain",
+          "born": "2003-07-13"
+        },
+        {
+          "number": 25,
+          "name": "Giorgi Mamardashvili",
+          "position": "goalkeeper",
+          "country": "Georgia",
+          "born": "2000-09-29"
+        },
+        {
+          "number": 28,
+          "name": "Freddie Woodman",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1997-03-04"
+        },
+        {
+          "number": 29,
+          "name": "Bradley Barcola",
+          "position": "forward",
+          "country": "France",
+          "born": "2002-09-02"
+        },
+        {
+          "number": 30,
+          "name": "Jeremie Frimpong",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2000-12-10"
+        },
+        {
+          "number": 33,
+          "name": "Ronald Araujo",
+          "position": "defender",
+          "country": "Uruguay",
+          "born": "1999-03-07"
+        },
+        {
+          "number": 38,
+          "name": "Ryan Gravenberch",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2002-05-16"
+        },
+        {
+          "number": 42,
+          "name": "Trey Nyoni",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-06-30"
+        },
+        {
+          "number": 44,
+          "name": "Luke Chambers",
+          "position": "defender",
+          "country": "England",
+          "born": "2004-06-24"
+        },
+        {
+          "number": 52,
+          "name": "Isaac Mabaya",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 53,
+          "name": "James McConnell",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2004-09-13"
+        },
+        {
+          "number": 56,
+          "name": "Vitezslav Jaros",
+          "position": "goalkeeper",
+          "country": "Czech Republic",
+          "born": "2001-07-23"
+        },
+        {
+          "number": 67,
+          "name": "Lewis Koumas",
+          "position": "forward",
+          "country": "Wales",
+          "born": "2005-09-19"
+        },
+        {
+          "number": 73,
+          "name": "Rio Ngumoha",
+          "position": "forward",
+          "country": "England",
+          "born": "2008-08-29"
+        },
+        {
+          "number": 76,
+          "name": "Jayden Danns",
+          "position": "forward",
+          "country": "England",
+          "born": "2006-01-16"
+        },
+        {
+          "number": 95,
+          "name": "Harvey Davies",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2003-09-03"
+        },
+        {
+          "number": 92,
+          "name": "Wellity Lucky",
+          "position": "defender",
+          "country": "Spain",
+          "born": "2006-01-12",
+          "source": "https://www.premierleague.com/en/clubs/14/liverpool/squad"
+        },
+        {
+          "number": 94,
+          "name": "Michael Laffey",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/14/liverpool/squad"
+        },
+        {
+          "number": 82,
+          "name": "Joshua Sonni-Lambie",
+          "position": "forward",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/14/liverpool/squad"
+        }
+      ]
+    },
+    "Manchester City": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/43/manchester-city/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Gianluigi Donnarumma",
+          "position": "goalkeeper",
+          "country": "Italy",
+          "born": "1999-02-25"
+        },
+        {
+          "number": 3,
+          "name": "Ruben Dias",
+          "position": "defender",
+          "country": "Portugal",
+          "born": "1997-05-14"
+        },
+        {
+          "number": 5,
+          "name": "Elliot Anderson",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2002-11-06"
+        },
+        {
+          "number": 6,
+          "name": "Marc Guehi",
+          "position": "defender",
+          "country": "England",
+          "born": "2000-07-13"
+        },
+        {
+          "number": 7,
+          "name": "Iliman Ndiaye",
+          "position": "forward",
+          "country": "Senegal",
+          "born": "2000-03-06"
+        },
+        {
+          "number": 8,
+          "name": "Mateo Kovacic",
+          "position": "midfielder",
+          "country": "Croatia",
+          "born": "1994-05-06"
+        },
+        {
+          "number": 9,
+          "name": "Erling Haaland",
+          "position": "forward",
+          "country": "Norway",
+          "born": "2000-07-21"
+        },
+        {
+          "number": 10,
+          "name": "Rayan Cherki",
+          "position": "midfielder",
+          "country": "France",
+          "born": "2003-08-17"
+        },
+        {
+          "number": 11,
+          "name": "Jeremy Doku",
+          "position": "forward",
+          "country": "Belgium",
+          "born": "2002-05-27"
+        },
+        {
+          "number": 13,
+          "name": "Marcus Bettinelli",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1992-05-24"
+        },
+        {
+          "number": 17,
+          "name": "Enzo Fernandez",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "2001-01-17"
+        },
+        {
+          "number": 21,
+          "name": "Rayan Ait-Nouri",
+          "position": "defender",
+          "country": "Algeria",
+          "born": "2001-06-06"
+        },
+        {
+          "number": 22,
+          "name": "Vitor Reis",
+          "position": "defender",
+          "country": "Brazil",
+          "born": "2006-01-12"
+        },
+        {
+          "number": 24,
+          "name": "Josko Gvardiol",
+          "position": "defender",
+          "country": "Croatia",
+          "born": "2002-01-23"
+        },
+        {
+          "number": 27,
+          "name": "Matheus Nunes",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "1998-08-27"
+        },
+        {
+          "number": 28,
+          "name": "Geronimo Rulli",
+          "position": "goalkeeper",
+          "country": "Argentina",
+          "born": "1992-05-20"
+        },
+        {
+          "number": 30,
+          "name": "Claudio Echeverri",
+          "position": null,
+          "country": null,
+          "born": "2006-01-02",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 32,
+          "name": "Ayyoub Bouaddi",
+          "position": "midfielder",
+          "country": "Morocco",
+          "born": "2007-10-02"
+        },
+        {
+          "number": 33,
+          "name": "Nico O'Reilly",
+          "position": "defender",
+          "country": "England",
+          "born": "2005-03-21"
+        },
+        {
+          "number": 37,
+          "name": "Allan",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2004-04-19"
+        },
+        {
+          "number": 42,
+          "name": "Antoine Semenyo",
+          "position": "forward",
+          "country": "Ghana",
+          "born": "2000-01-07"
+        },
+        {
+          "number": 45,
+          "name": "Abdukodir Khusanov",
+          "position": "defender",
+          "country": "Uzbekistan",
+          "born": "2004-02-29"
+        },
+        {
+          "number": 47,
+          "name": "Phil Foden",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-05-28"
+        },
+        {
+          "number": 56,
+          "name": "Ryan McAidoo",
+          "position": "forward",
+          "country": "England",
+          "born": "2008-06-24"
+        },
+        {
+          "number": 61,
+          "name": "Kaden Braithwaite",
+          "position": "defender",
+          "country": "England",
+          "born": "2008-02-08"
+        },
+        {
+          "number": 82,
+          "name": "Rico Lewis",
+          "position": "defender",
+          "country": "England",
+          "born": "2004-11-21"
+        },
+        {
+          "number": 94,
+          "name": "Max-Edgar Chabot",
+          "position": "goalkeeper",
+          "country": "France",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/43/manchester-city/squad"
+        },
+        {
+          "number": 75,
+          "name": "Floyd Samba",
+          "position": "midfielder",
+          "country": "Germany",
+          "born": "2009-01-15",
+          "source": "https://www.premierleague.com/en/clubs/43/manchester-city/squad"
+        },
+        {
+          "number": 76,
+          "name": "Dexter Oliver",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/43/manchester-city/squad"
+        }
+      ]
+    },
+    "Manchester United": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/1/manchester-united/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Senne Lammens",
+          "position": "goalkeeper",
+          "country": "Belgium",
+          "born": "2002-07-07"
+        },
+        {
+          "number": 2,
+          "name": "Diogo Dalot",
+          "position": "defender",
+          "country": "Portugal",
+          "born": "1999-03-18"
+        },
+        {
+          "number": 3,
+          "name": "Noussair Mazraoui",
+          "position": "defender",
+          "country": "Morocco",
+          "born": "1997-11-14"
+        },
+        {
+          "number": 4,
+          "name": "Matthijs de Ligt",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "1999-08-12"
+        },
+        {
+          "number": 5,
+          "name": "Harry Maguire",
+          "position": "defender",
+          "country": "England",
+          "born": "1993-03-05"
+        },
+        {
+          "number": 6,
+          "name": "Lisandro Martinez",
+          "position": "defender",
+          "country": "Argentina",
+          "born": "1998-01-18"
+        },
+        {
+          "number": 7,
+          "name": "Mason Mount",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1999-01-10"
+        },
+        {
+          "number": 8,
+          "name": "Bruno Fernandes",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "1994-09-08"
+        },
+        {
+          "number": 9,
+          "name": "Marcus Rashford",
+          "position": "forward",
+          "country": "England",
+          "born": "1997-10-31"
+        },
+        {
+          "number": 10,
+          "name": "Matheus Cunha",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "1999-05-27"
+        },
+        {
+          "number": 11,
+          "name": "Joshua Zirkzee",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "2001-05-22"
+        },
+        {
+          "number": 12,
+          "name": "Karl Darlow",
+          "position": "goalkeeper",
+          "country": "Wales",
+          "born": "1990-10-08"
+        },
+        {
+          "number": 13,
+          "name": "Patrick Dorgu",
+          "position": "defender",
+          "country": "Denmark",
+          "born": "2004-10-26"
+        },
+        {
+          "number": 15,
+          "name": "Leny Yoro",
+          "position": "defender",
+          "country": "France",
+          "born": "2005-11-13"
+        },
+        {
+          "number": 16,
+          "name": "Amad Diallo",
+          "position": "forward",
+          "country": "Cote d'Ivoire",
+          "born": "2002-07-11"
+        },
+        {
+          "number": 17,
+          "name": "Andrey Santos",
+          "position": "midfielder",
+          "country": "Brazil",
+          "born": "2004-05-03"
+        },
+        {
+          "number": 18,
+          "name": "Youri Tielemans",
+          "position": "midfielder",
+          "country": "Belgium",
+          "born": "1997-05-07"
+        },
+        {
+          "number": 19,
+          "name": "Bryan Mbeumo",
+          "position": "forward",
+          "country": "Cameroon",
+          "born": "1999-08-07"
+        },
+        {
+          "number": 20,
+          "name": "Carlos Baleba",
+          "position": "midfielder",
+          "country": "Cameroon",
+          "born": "2004-01-03"
+        },
+        {
+          "number": 22,
+          "name": "Tom Heaton",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1986-04-15"
+        },
+        {
+          "number": 23,
+          "name": "Luke Shaw",
+          "position": "defender",
+          "country": "England",
+          "born": "1995-07-12"
+        },
+        {
+          "number": 25,
+          "name": "Manuel Ugarte",
+          "position": "midfielder",
+          "country": "Uruguay",
+          "born": "2001-04-11"
+        },
+        {
+          "number": 26,
+          "name": "Ayden Heaven",
+          "position": "defender",
+          "country": "England",
+          "born": "2006-09-22"
+        },
+        {
+          "number": 30,
+          "name": "Benjamin Sesko",
+          "position": "forward",
+          "country": "Slovenia",
+          "born": "2003-05-31"
+        },
+        {
+          "number": 31,
+          "name": "Shea Lacey",
+          "position": "forward",
+          "country": "England",
+          "born": "2007-04-14"
+        },
+        {
+          "number": 37,
+          "name": "Kobbie Mainoo",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2005-04-19"
+        },
+        {
+          "number": 38,
+          "name": "Jack Fletcher",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-03-19"
+        },
+        {
+          "number": 39,
+          "name": "Tyler Fletcher",
+          "position": "midfielder",
+          "country": "Scotland",
+          "born": "2007-03-19"
+        },
+        {
+          "number": 41,
+          "name": "Harry Amass",
+          "position": "defender",
+          "country": "England",
+          "born": "2007-03-16"
+        },
+        {
+          "number": 45,
+          "name": "Dermot Mee",
+          "position": "goalkeeper",
+          "country": "Northern Ireland",
+          "born": null
+        },
+        {
+          "number": 56,
+          "name": "Jaydan Kamason",
+          "position": "defender",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/1/manchester-united/squad"
+        },
+        {
+          "number": 57,
+          "name": "Daniel Armer",
+          "position": "defender",
+          "country": "Scotland",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/1/manchester-united/squad"
+        },
+        {
+          "number": 27,
+          "name": "Tynan Thompson",
+          "position": "forward",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/1/manchester-united/squad"
+        }
+      ]
+    },
+    "Newcastle United": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/4/newcastle-united/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 1,
+          "name": "Nick Pope",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1992-04-19"
+        },
+        {
+          "number": 2,
+          "name": "Tino Livramento",
+          "position": "defender",
+          "country": "England",
+          "born": "2002-11-12"
+        },
+        {
+          "number": 3,
+          "name": "Lewis Hall",
+          "position": "defender",
+          "country": "England",
+          "born": "2004-09-08"
+        },
+        {
+          "number": 4,
+          "name": "Sven Botman",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2000-01-12"
+        },
+        {
+          "number": 5,
+          "name": "Fabian Schar",
+          "position": "defender",
+          "country": "Switzerland",
+          "born": "1991-12-20"
+        },
+        {
+          "number": 6,
+          "name": "Nico Gonzalez",
+          "position": "midfielder",
+          "country": "Spain",
+          "born": "2002-01-03"
+        },
+        {
+          "number": 7,
+          "name": "Joelinton",
+          "position": "midfielder",
+          "country": "Brazil",
+          "born": "1996-08-14"
+        },
+        {
+          "number": 8,
+          "name": "Aladji Bamba",
+          "position": "midfielder",
+          "country": "France",
+          "born": "2006-07-14"
+        },
+        {
+          "number": 9,
+          "name": "Yoane Wissa",
+          "position": "forward",
+          "country": "DR Congo",
+          "born": "1996-09-03"
+        },
+        {
+          "number": 10,
+          "name": "William Osula",
+          "position": "forward",
+          "country": "Denmark",
+          "born": "2003-08-04"
+        },
+        {
+          "number": 11,
+          "name": "Harvey Barnes",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-12-09"
+        },
+        {
+          "number": 12,
+          "name": "Malick Thiaw",
+          "position": "defender",
+          "country": "Germany",
+          "born": "2001-08-08"
+        },
+        {
+          "number": 14,
+          "name": "Sean Steur",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2008-01-11"
+        },
+        {
+          "number": 17,
+          "name": "Bazoumana Toure",
+          "position": "forward",
+          "country": "Cote d'Ivoire",
+          "born": "2006-03-02"
+        },
+        {
+          "number": 19,
+          "name": "Anthony Elanga",
+          "position": "forward",
+          "country": "Sweden",
+          "born": "2002-04-27"
+        },
+        {
+          "number": 20,
+          "name": "Matias Fernandez-Pardo",
+          "position": "forward",
+          "country": "Belgium",
+          "born": "2005-02-03"
+        },
+        {
+          "number": 21,
+          "name": "Lukas Hornicek",
+          "position": "goalkeeper",
+          "country": "Czech Republic",
+          "born": "2002-07-13"
+        },
+        {
+          "number": 23,
+          "name": "Jacob Murphy",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1995-02-24"
+        },
+        {
+          "number": 24,
+          "name": "Ewen Jaouen",
+          "position": "goalkeeper",
+          "country": "France",
+          "born": "2005-12-29"
+        },
+        {
+          "number": 28,
+          "name": "Joe Willock",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1999-08-20"
+        },
+        {
+          "number": 29,
+          "name": "Mark Gillespie",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1992-03-27"
+        },
+        {
+          "number": 31,
+          "name": "Aidan Harris",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 33,
+          "name": "Dan Burn",
+          "position": "defender",
+          "country": "England",
+          "born": "1992-05-09"
+        },
+        {
+          "number": 37,
+          "name": "Amar Dedic",
+          "position": "defender",
+          "country": "Bosnia & Herzegovina",
+          "born": "2002-08-18"
+        },
+        {
+          "number": 41,
+          "name": "Jacob Ramsey",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2001-05-28"
+        },
+        {
+          "number": 51,
+          "name": "Leo Shahar",
+          "position": null,
+          "country": null,
+          "born": "2007-03-18",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 67,
+          "name": "Lewis Miley",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2006-05-01"
+        },
+        {
+          "number": 48,
+          "name": "Miodrag Pivas",
+          "position": "defender",
+          "country": "Serbia",
+          "born": "2005-05-17",
+          "source": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad"
+        },
+        {
+          "number": 76,
+          "name": "Mason Miley",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2008-09-29",
+          "source": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad"
+        },
+        {
+          "number": 44,
+          "name": "Kyran Thompson",
+          "position": "forward",
+          "country": "England",
+          "born": "2009-09-06",
+          "source": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad"
+        },
+        {
+          "number": 49,
+          "name": "Vakhtang Salia",
+          "position": "forward",
+          "country": "Georgia",
+          "born": "2007-08-30",
+          "source": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad"
+        },
+        {
+          "number": 77,
+          "name": "Michael Mills",
+          "position": "forward",
+          "country": "England",
+          "born": "2009-02-18",
+          "source": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad"
+        }
+      ]
+    },
+    "Nottingham Forest": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/17/nottingham-forest/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 2,
+          "name": "Ousmane Diomande",
+          "position": "defender",
+          "country": "Cote d'Ivoire",
+          "born": "2003-12-04"
+        },
+        {
+          "number": 3,
+          "name": "Neco Williams",
+          "position": "defender",
+          "country": "Wales",
+          "born": "2001-04-13"
+        },
+        {
+          "number": 4,
+          "name": "Morato",
+          "position": null,
+          "country": null,
+          "born": "2001-06-30",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 5,
+          "name": "Murillo",
+          "position": "defender",
+          "country": "Brazil",
+          "born": "2002-07-04"
+        },
+        {
+          "number": 6,
+          "name": "Ibrahim Sangare",
+          "position": "midfielder",
+          "country": "Cote d'Ivoire",
+          "born": "1997-12-02"
+        },
+        {
+          "number": 7,
+          "name": "Callum Hudson-Odoi",
+          "position": "forward",
+          "country": "England",
+          "born": "2000-11-07"
+        },
+        {
+          "number": 8,
+          "name": "Nicolas Dominguez",
+          "position": "midfielder",
+          "country": "Argentina",
+          "born": "1998-06-28"
+        },
+        {
+          "number": 9,
+          "name": "Chris Wood",
+          "position": "forward",
+          "country": "New Zealand",
+          "born": "1991-12-07"
+        },
+        {
+          "number": 10,
+          "name": "Morgan Gibbs-White",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-01-27"
+        },
+        {
+          "number": 11,
+          "name": "Igor Jesus",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2001-02-25"
+        },
+        {
+          "number": 12,
+          "name": "John Victor",
+          "position": "goalkeeper",
+          "country": "Brazil",
+          "born": "1996-02-13"
+        },
+        {
+          "number": 14,
+          "name": "Dan Ndoye",
+          "position": "forward",
+          "country": "Switzerland",
+          "born": "2000-10-25"
+        },
+        {
+          "number": 15,
+          "name": "Arnaud Kalimuendo",
+          "position": "forward",
+          "country": "France",
+          "born": "2002-01-20"
+        },
+        {
+          "number": 19,
+          "name": "Liam Delap",
+          "position": "forward",
+          "country": "England",
+          "born": "2003-02-08"
+        },
+        {
+          "number": 21,
+          "name": "Xaver Schlager",
+          "position": "midfielder",
+          "country": "Austria",
+          "born": "1997-09-28"
+        },
+        {
+          "number": 22,
+          "name": "Ryan Yates",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1997-11-21"
+        },
+        {
+          "number": 23,
+          "name": "Jair Cunha",
+          "position": "defender",
+          "country": "Brazil",
+          "born": "2005-03-07"
+        },
+        {
+          "number": 24,
+          "name": "James McAtee",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2002-10-18"
+        },
+        {
+          "number": 25,
+          "name": "Luca Netz",
+          "position": "defender",
+          "country": "Germany",
+          "born": "2003-05-15"
+        },
+        {
+          "number": 26,
+          "name": "Matz Sels",
+          "position": "goalkeeper",
+          "country": "Belgium",
+          "born": "1992-02-26"
+        },
+        {
+          "number": 27,
+          "name": "Daniel Munoz",
+          "position": "defender",
+          "country": "Colombia",
+          "born": "1996-05-26"
+        },
+        {
+          "number": 31,
+          "name": "Nikola Milenkovic",
+          "position": "defender",
+          "country": "Serbia",
+          "born": "1997-10-12"
+        },
+        {
+          "number": 33,
+          "name": "Steven Benda",
+          "position": "goalkeeper",
+          "country": "Germany",
+          "born": "1998-10-01"
+        },
+        {
+          "number": 34,
+          "name": "Ola Aina",
+          "position": "defender",
+          "country": "Nigeria",
+          "born": "1996-10-08"
+        },
+        {
+          "number": 37,
+          "name": "Nicolo Savona",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2003-03-19"
+        },
+        {
+          "number": 44,
+          "name": "Zach Abbott",
+          "position": null,
+          "country": null,
+          "born": "2006-05-13",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 63,
+          "name": "Aaron Bott",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        }
+      ]
+    },
+    "Sunderland": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/56/sunderland/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 4,
+          "name": "Kevin Danso",
+          "position": "defender",
+          "country": "Austria",
+          "born": "1998-09-19"
+        },
+        {
+          "number": 5,
+          "name": "Dan Ballard",
+          "position": "defender",
+          "country": "Northern Ireland",
+          "born": "1999-09-22"
+        },
+        {
+          "number": 6,
+          "name": "Dayann Methalie",
+          "position": "defender",
+          "country": "France",
+          "born": "2006-02-15"
+        },
+        {
+          "number": 7,
+          "name": "Chemsdine Talbi",
+          "position": "forward",
+          "country": "Morocco",
+          "born": "2005-05-09"
+        },
+        {
+          "number": 8,
+          "name": "Alan Browne",
+          "position": "midfielder",
+          "country": "Ireland",
+          "born": "1995-04-15"
+        },
+        {
+          "number": 9,
+          "name": "Brian Brobbey",
+          "position": "forward",
+          "country": "Netherlands",
+          "born": "2002-02-01"
+        },
+        {
+          "number": 10,
+          "name": "Nilson Angulo",
+          "position": "forward",
+          "country": "Ecuador",
+          "born": "2003-06-19"
+        },
+        {
+          "number": 11,
+          "name": "Chris Rigg",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-06-18"
+        },
+        {
+          "number": 12,
+          "name": "Thomas Meunier",
+          "position": "defender",
+          "country": "Belgium",
+          "born": "1991-09-12"
+        },
+        {
+          "number": 13,
+          "name": "Luke O'Nien",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1994-11-21"
+        },
+        {
+          "number": 14,
+          "name": "Romaine Mundle",
+          "position": "forward",
+          "country": "England",
+          "born": "2003-04-24"
+        },
+        {
+          "number": 15,
+          "name": "Omar Alderete",
+          "position": "defender",
+          "country": "Paraguay",
+          "born": "1996-12-26"
+        },
+        {
+          "number": 17,
+          "name": "Reinildo Mandava",
+          "position": "defender",
+          "country": "Mozambique",
+          "born": "1994-01-21"
+        },
+        {
+          "number": 18,
+          "name": "Wilson Isidor",
+          "position": "forward",
+          "country": "Haiti",
+          "born": "2000-08-27"
+        },
+        {
+          "number": 19,
+          "name": "Habib Diarra",
+          "position": "midfielder",
+          "country": "Senegal",
+          "born": "2004-01-03"
+        },
+        {
+          "number": 20,
+          "name": "Nordi Mukiele",
+          "position": "defender",
+          "country": "France",
+          "born": "1997-11-01"
+        },
+        {
+          "number": 21,
+          "name": "Simon Moore",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null
+        },
+        {
+          "number": 22,
+          "name": "Robin Roefs",
+          "position": "goalkeeper",
+          "country": "Netherlands",
+          "born": "2003-01-17"
+        },
+        {
+          "number": 27,
+          "name": "Noah Sadiki",
+          "position": "midfielder",
+          "country": "DR Congo",
+          "born": "2004-12-17"
+        },
+        {
+          "number": 28,
+          "name": "Enzo Le Fee",
+          "position": "midfielder",
+          "country": "France",
+          "born": "2000-02-03"
+        },
+        {
+          "number": 29,
+          "name": "Jules Ahoka",
+          "position": "midfielder",
+          "country": "DR Congo",
+          "born": "2006-05-08"
+        },
+        {
+          "number": 31,
+          "name": "Melker Ellborg",
+          "position": "goalkeeper",
+          "country": "Sweden",
+          "born": "2003-05-22"
+        },
+        {
+          "number": 32,
+          "name": "Trai Hume",
+          "position": "defender",
+          "country": "Northern Ireland",
+          "born": "2002-03-18"
+        },
+        {
+          "number": 34,
+          "name": "Granit Xhaka",
+          "position": "midfielder",
+          "country": "Switzerland",
+          "born": "1992-09-27"
+        },
+        {
+          "number": 37,
+          "name": "Jocelin Ta Bi",
+          "position": "forward",
+          "country": "Cote d'Ivoire",
+          "born": "2005-02-09"
+        },
+        {
+          "number": 39,
+          "name": "Malick Fofana",
+          "position": "forward",
+          "country": "Belgium",
+          "born": "2005-03-31"
+        },
+        {
+          "number": 57,
+          "name": "Tymur Tutierov",
+          "position": "forward",
+          "country": "Ukraine",
+          "born": "2005-06-11"
+        },
+        {
+          "number": 60,
+          "name": "Joe Cowan",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 48,
+          "name": "Jenson Jones",
+          "position": "defender",
+          "country": "England",
+          "born": "2006-06-26",
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 40,
+          "name": "Jack Whittaker",
+          "position": "midfielder",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 77,
+          "name": "Tom Proctor",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2009-06-19",
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 47,
+          "name": "Trey Samuel-Ogunsuyi",
+          "position": "forward",
+          "country": "Belgium",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 49,
+          "name": "Felix Scott",
+          "position": "forward",
+          "country": "England",
+          "born": null,
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        },
+        {
+          "number": 50,
+          "name": "Juan Angulo",
+          "position": "forward",
+          "country": "Ecuador",
+          "born": "2008-01-12",
+          "source": "https://www.premierleague.com/en/clubs/56/sunderland/squad"
+        }
+      ]
+    },
+    "Tottenham Hotspur": {
+      "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season (numbers), https://www.premierleague.com/en/clubs/6/tottenham-hotspur/squad (positions, and countries read on 7 Dec 2026), https://fantasy.premierleague.com/api/bootstrap-static/ (dates of birth, read on 7 Dec 2026)",
+      "players": [
+        {
+          "number": 3,
+          "name": "Andy Robertson",
+          "position": "defender",
+          "country": "Scotland",
+          "born": "1994-03-11"
+        },
+        {
+          "number": 4,
+          "name": "Tosin Adarabioyo",
+          "position": "defender",
+          "country": "England",
+          "born": "1997-09-24"
+        },
+        {
+          "number": 5,
+          "name": "Marcos Senesi",
+          "position": "defender",
+          "country": "Argentina",
+          "born": "1997-05-10"
+        },
+        {
+          "number": 6,
+          "name": "Jan Paul van Hecke",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2000-06-08"
+        },
+        {
+          "number": 7,
+          "name": "Xavi Simons",
+          "position": "midfielder",
+          "country": "Netherlands",
+          "born": "2003-04-21"
+        },
+        {
+          "number": 8,
+          "name": "Conor Gallagher",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2000-02-06"
+        },
+        {
+          "number": 10,
+          "name": "James Maddison",
+          "position": "midfielder",
+          "country": "England",
+          "born": "1996-11-23"
+        },
+        {
+          "number": 11,
+          "name": "Mathys Tel",
+          "position": "forward",
+          "country": "France",
+          "born": "2005-04-27"
+        },
+        {
+          "number": 13,
+          "name": "Destiny Udogie",
+          "position": "defender",
+          "country": "Italy",
+          "born": "2002-11-28"
+        },
+        {
+          "number": 14,
+          "name": "Archie Gray",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2006-03-12"
+        },
+        {
+          "number": 15,
+          "name": "Lucas Bergvall",
+          "position": "midfielder",
+          "country": "Sweden",
+          "born": "2006-02-02"
+        },
+        {
+          "number": 16,
+          "name": "Sandro Tonali",
+          "position": "midfielder",
+          "country": "Italy",
+          "born": "2000-05-08"
+        },
+        {
+          "number": 17,
+          "name": "Savio",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "2004-04-10"
+        },
+        {
+          "number": 18,
+          "name": "Mateus Fernandes",
+          "position": "midfielder",
+          "country": "Portugal",
+          "born": "2004-07-10"
+        },
+        {
+          "number": 19,
+          "name": "Dominic Solanke",
+          "position": "forward",
+          "country": "England",
+          "born": "1997-09-14"
+        },
+        {
+          "number": 20,
+          "name": "Mohammed Kudus",
+          "position": "midfielder",
+          "country": "Ghana",
+          "born": "2000-08-02"
+        },
+        {
+          "number": 21,
+          "name": "Dejan Kulusevski",
+          "position": "midfielder",
+          "country": "Sweden",
+          "born": "2000-04-25"
+        },
+        {
+          "number": 22,
+          "name": "Omar Marmoush",
+          "position": "forward",
+          "country": "Egypt",
+          "born": "1999-02-07"
+        },
+        {
+          "number": 23,
+          "name": "Pedro Porro",
+          "position": "defender",
+          "country": "Spain",
+          "born": "1999-09-13"
+        },
+        {
+          "number": 27,
+          "name": "Mykhailo Mudryk",
+          "position": "midfielder",
+          "country": "Ukraine",
+          "born": "2001-01-05"
+        },
+        {
+          "number": 28,
+          "name": "Wilson Odobert",
+          "position": "forward",
+          "country": "France",
+          "born": "2004-11-28"
+        },
+        {
+          "number": 30,
+          "name": "Rodrigo Bentancur",
+          "position": "midfielder",
+          "country": "Uruguay",
+          "born": "1997-06-25"
+        },
+        {
+          "number": 31,
+          "name": "Antonin Kinsky",
+          "position": "goalkeeper",
+          "country": "Czech Republic",
+          "born": "2003-03-13"
+        },
+        {
+          "number": 33,
+          "name": "Ben Davies",
+          "position": "defender",
+          "country": "Wales",
+          "born": "1993-04-24"
+        },
+        {
+          "number": 37,
+          "name": "Micky van de Ven",
+          "position": "defender",
+          "country": "Netherlands",
+          "born": "2001-04-19"
+        },
+        {
+          "number": 39,
+          "name": "Martin Dubravka",
+          "position": "goalkeeper",
+          "country": "Slovakia",
+          "born": "1989-01-15"
+        },
+        {
+          "number": 40,
+          "name": "Brandon Austin",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "1999-01-08"
+        },
+        {
+          "number": 47,
+          "name": "Mikey Moore",
+          "position": null,
+          "country": null,
+          "born": "2007-08-11",
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 51,
+          "name": "Jacob Knightbridge",
+          "position": null,
+          "country": null,
+          "born": null,
+          "source": "https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season"
+        },
+        {
+          "number": 68,
+          "name": "Luca Williams-Barnett",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2008-10-01"
+        },
+        {
+          "number": 46,
+          "name": "Luca Gunter",
+          "position": "goalkeeper",
+          "country": "England",
+          "born": "2005-03-23",
+          "source": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur/squad"
+        },
+        {
+          "number": 52,
+          "name": "Callum Olusesi",
+          "position": "midfielder",
+          "country": "England",
+          "born": "2007-03-11",
+          "source": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur/squad"
+        },
+        {
+          "number": 9,
+          "name": "Richarlison",
+          "position": "forward",
+          "country": "Brazil",
+          "born": "1997-05-10",
+          "source": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur/squad"
+        }
+      ]
+    }
+  }
+}

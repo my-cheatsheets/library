@@ -20,6 +20,10 @@ Sheets about a company's products aren't made or endorsed by that company.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). You can suggest a sheet in an issue, or add one yourself with a pull request.
 
+## Make your own personal sheet
+
+Two [example skills](.claude/skills/README.md) show how Claude Code can make a personal cheat sheet, and keep it up to date now and then: one for game controls, one for Premier League squad numbers.
+
 ## Licence
 
 Each sheet is under the licence its `about.json` names: [CC BY 4.0](LICENSES/CC-BY-4.0.txt) unless it says otherwise. The scripts are under the [MIT licence](LICENSES/MIT.txt). See [LICENSE.md](LICENSE.md).

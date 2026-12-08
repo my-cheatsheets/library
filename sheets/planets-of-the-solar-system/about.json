@@ -1,0 +1,54 @@
+{
+  "group": "Science",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Planetary figures: NASA Goddard Space Flight Center, Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "text": "Figures for the Sun: NASA Goddard Space Flight Center, Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    {
+      "text": "Picture of Mercury, traced from a photo taken by MESSENGER: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "url": "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg"
+    },
+    {
+      "text": "Picture of Venus, traced from a photo taken by Mariner 10: NASA/JPL-Caltech",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA23791"
+    },
+    {
+      "text": "Picture of Earth, traced from a photo taken by the crew of Apollo 17: NASA",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+    },
+    {
+      "text": "Picture of Mars, traced from a photo taken by the Viking orbiters: NASA/USGS",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA04304"
+    },
+    {
+      "text": "Picture of Jupiter, traced from a photo taken by Cassini: NASA/JPL/University of Arizona",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA02873"
+    },
+    {
+      "text": "Picture of Saturn, traced from a photo taken by Cassini: NASA/JPL/Space Science Institute",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11141"
+    },
+    {
+      "text": "Picture of Uranus, traced from a photo taken by Voyager 2: NASA/JPL-Caltech",
+      "url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg"
+    },
+    {
+      "text": "Picture of Neptune, traced from a photo taken by Voyager 2: NASA/JPL",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA01492"
+    },
+    {
+      "text": "Picture of Pluto, traced from a photo taken by New Horizons: NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+    },
+    {
+      "text": "Picture of Ceres, traced from a photo taken by Dawn: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA19562"
+    }
+  ]
+}

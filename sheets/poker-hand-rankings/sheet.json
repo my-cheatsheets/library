@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "title": "Poker Hand Rankings",
+  "description": "The ten poker hands from royal flush to high card, with an example of each and how rare it is, then how ties are broken, the ace and the board, short-deck and lowball, and how a hand of Texas Hold'em is played.",
+  "tags": ["cards", "card games", "texas holdem", "hold'em", "casino", "odds", "games"],
+  "sections": [
+    {
+      "id": "hands",
+      "title": "The ten hands, best first",
+      "entries": [
+        {
+          "id": "royal-flush",
+          "label": "Royal flush",
+          "alt": ["Best hand"],
+          "answer": [
+            { "text": "Ace, king, queen, jack and ten, all of one suit" },
+            { "text": "A♠ K♠ Q♠ J♠ 10♠" },
+            { "text": "About 1 in 649,740" }
+          ],
+          "detail": [
+            { "text": "The best hand in standard poker. It's simply the highest straight flush, so it gets its own name. There are only four, one per suit, and two of them always tie." },
+            { "text": "In Texas Hold'em, making one from your seven cards: about 1 in 30,940." }
+          ]
+        },
+        {
+          "id": "straight-flush",
+          "label": "Straight flush",
+          "answer": [
+            { "text": "Five cards in a row, all of one suit" },
+            { "text": "9♥ 8♥ 7♥ 6♥ 5♥" },
+            { "text": "About 1 in 72,193" }
+          ],
+          "detail": [
+            { "text": "The higher top card wins. The lowest is 5♣ 4♣ 3♣ 2♣ A♣, with the ace counting low." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 3,590." }
+          ]
+        },
+        {
+          "id": "four-of-a-kind",
+          "label": "Four of a kind",
+          "alt": ["Quads"],
+          "answer": [
+            { "text": "All four cards of one rank, plus any fifth card" },
+            { "text": "J♣ J♦ J♥ J♠ 4♦" },
+            { "text": "About 1 in 4,165" }
+          ],
+          "detail": [
+            { "text": "The higher four wins. If both players share the same four, which can happen with community cards, the fifth card, the kicker, decides." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 595." }
+          ]
+        },
+        {
+          "id": "full-house",
+          "label": "Full house",
+          "alt": ["Boat", "Full boat"],
+          "answer": [
+            { "text": "Three of a kind plus a pair" },
+            { "text": "10♥ 10♦ 10♠ 4♣ 4♥" },
+            { "text": "About 1 in 694" }
+          ],
+          "detail": [
+            { "text": "Said as the three \"full of\" the pair: this one is tens full of fours." },
+            { "text": "The higher three of a kind wins, whatever the pairs are: 3-3-3-2-2 beats 2-2-2-A-A. Only if the threes match does the pair decide." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 38.5." }
+          ]
+        },
+        {
+          "id": "flush",
+          "label": "Flush",
+          "answer": [
+            { "text": "Any five cards of one suit, not in a row" },
+            { "text": "K♦ 10♦ 7♦ 6♦ 2♦" },
+            { "text": "About 1 in 509" }
+          ],
+          "detail": [
+            { "text": "Compare the highest cards. If they match, compare the next, and so on through all five. The suit never matters." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 33." }
+          ]
+        },
+        {
+          "id": "straight",
+          "label": "Straight",
+          "alt": ["Run"],
+          "answer": [
+            { "text": "Five cards in a row, of mixed suits" },
+            { "text": "8♣ 7♦ 6♥ 5♠ 4♣" },
+            { "text": "About 1 in 255" }
+          ],
+          "detail": [
+            { "text": "The higher top card wins. The best is A-K-Q-J-10, called Broadway. The lowest is 5-4-3-2-A, called a wheel, where the ace counts as one." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 21.6." }
+          ]
+        },
+        {
+          "id": "three-of-a-kind",
+          "label": "Three of a kind",
+          "alt": ["Trips", "Set"],
+          "answer": [
+            { "text": "Three cards of one rank, plus two unmatched cards" },
+            { "text": "7♠ 7♥ 7♦ K♣ 3♦" },
+            { "text": "About 1 in 47" }
+          ],
+          "detail": [
+            { "text": "The higher three wins, then the higher kicker, then the second kicker." },
+            { "text": "In Texas Hold'em, a set is a pocket pair plus one matching card on the board, and trips is one card in your hand plus a pair on the board. They rank the same; the names only say how it was made." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 20.7." }
+          ]
+        },
+        {
+          "id": "two-pair",
+          "label": "Two pair",
+          "answer": [
+            { "text": "Two pairs of different ranks, plus a fifth card" },
+            { "text": "Q♣ Q♦ 5♥ 5♠ 9♣" },
+            { "text": "About 1 in 21" }
+          ],
+          "detail": [
+            { "text": "Said by the higher pair first: this one is queens and fives, or queens up." },
+            { "text": "The higher top pair wins, then the lower pair, then the kicker: K-K-2-2 beats Q-Q-J-J." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 4.3." }
+          ]
+        },
+        {
+          "id": "one-pair",
+          "label": "One pair",
+          "alt": ["Pair"],
+          "answer": [
+            { "text": "Two cards of one rank, plus three unmatched cards" },
+            { "text": "6♦ 6♠ A♥ 10♣ 3♠" },
+            { "text": "About 1 in 2.4 (42%)" }
+          ],
+          "detail": [
+            { "text": "The higher pair wins, then the highest kicker, then the next, then the last." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 2.3 (44%), the most common hand there." }
+          ]
+        },
+        {
+          "id": "high-card",
+          "label": "High card",
+          "alt": ["No pair", "Nothing"],
+          "answer": [
+            { "text": "None of the above: just the highest cards" },
+            { "text": "A♣ J♦ 8♥ 6♠ 2♣ (ace high)" },
+            { "text": "About 1 in 2 (50%)" }
+          ],
+          "detail": [
+            { "text": "Named by its top card, such as \"ace high\". Compare the highest cards, then the next, down through all five." },
+            { "text": "In Texas Hold'em, from seven cards: about 1 in 5.7 (17%). With seven cards to choose from, you usually make at least a pair." }
+          ]
+        },
+        {
+          "id": "how-odds-work",
+          "label": "Where the odds come from",
+          "answer": [
+            { "text": "Every possible five-card hand from a 52-card deck: 2,598,960 of them" }
+          ],
+          "detail": [
+            { "text": "The main figure is the chance of being dealt the hand in five cards, as in five-card draw before any cards are swapped. Each hand counts only once, at its best rank: a straight flush isn't also counted as a flush." },
+            { "text": "The Texas Hold'em figure is the chance that the best five of seven cards (your two plus the five on the board) makes that hand, over all 133,784,560 seven-card combinations." },
+            { "text": "The ranking follows the five-card odds: the rarer the hand, the higher it ranks." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ties",
+      "title": "Breaking ties",
+      "entries": [
+        {
+          "id": "only-five-cards-count",
+          "label": "Only five cards count",
+          "answer": [
+            { "text": "A hand is always exactly five cards, even when you hold more" }
+          ],
+          "detail": [
+            { "text": "In Texas Hold'em or seven-card stud, you choose your best five. A sixth card never breaks a tie, however high it is." }
+          ]
+        },
+        {
+          "id": "kicker",
+          "label": "Kicker",
+          "answer": [
+            { "text": "A card that isn't part of the pair, three or four, used to break a tie" }
+          ],
+          "detail": [
+            { "text": "Example in Texas Hold'em: the board is A♦ 9♣ 6♥ 3♠ 2♦. You hold A♠ K♣ and your opponent holds A♥ Q♦. You both have a pair of aces, but your king beats their queen." },
+            { "text": "Kickers are compared from the highest down, and only as many as fit in five cards." }
+          ]
+        },
+        {
+          "id": "same-rank-hands",
+          "label": "Two hands of the same rank",
+          "answer": [
+            { "text": "Compare the cards that make the hand first, then the kickers" }
+          ],
+          "detail": [
+            { "text": "Four of a kind, three of a kind, pairs: the rank of the matched cards first, then kickers from the highest down." },
+            { "text": "Straights and straight flushes: the top card only." },
+            { "text": "Flushes and high card: the highest card, then the next, through all five." },
+            { "text": "Full house: the three first, then the pair. Two pair: the higher pair, the lower pair, then the kicker." }
+          ]
+        },
+        {
+          "id": "suits-never-break-ties",
+          "label": "Do suits break a tie?",
+          "answer": [
+            { "text": "No. Hands that tie exactly split the pot" }
+          ],
+          "detail": [
+            { "text": "In standard poker no suit beats another. A♠ K♠ Q♠ J♠ 10♠ and A♥ K♥ Q♥ J♥ 10♥ tie." },
+            { "text": "Some games and card rooms rank suits for side matters, such as who gets the dealer button or who must open the betting in stud, but never to decide who wins a pot." }
+          ]
+        },
+        {
+          "id": "split-pot",
+          "label": "Split pot",
+          "alt": ["Chop"],
+          "answer": [
+            { "text": "Tied hands share the pot equally" }
+          ],
+          "detail": [
+            { "text": "If the pot can't be split evenly, house rules decide who gets the odd chip. A common rule gives it to the first tied player to the left of the dealer button." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "which-wins",
+      "title": "Which wins?",
+      "entries": [
+        {
+          "id": "flush-or-straight",
+          "label": "Flush or straight?",
+          "answer": [
+            { "text": "Flush" }
+          ],
+          "detail": [
+            { "text": "A flush is about twice as rare: about 1 in 509 against 1 in 255." }
+          ]
+        },
+        {
+          "id": "full-house-or-flush",
+          "label": "Full house or flush?",
+          "answer": [
+            { "text": "Full house" }
+          ],
+          "detail": [
+            { "text": "Except in short-deck poker, where the flush wins." }
+          ]
+        },
+        {
+          "id": "three-of-a-kind-or-two-pair",
+          "label": "Three of a kind or two pair?",
+          "answer": [
+            { "text": "Three of a kind" }
+          ],
+          "detail": [
+            { "text": "Even the lowest three of a kind, 2-2-2, beats aces and kings." }
+          ]
+        },
+        {
+          "id": "straight-or-three-of-a-kind",
+          "label": "Straight or three of a kind?",
+          "answer": [
+            { "text": "Straight" }
+          ],
+          "detail": [
+            { "text": "Except in some short-deck games, which rank three of a kind above a straight." }
+          ]
+        },
+        {
+          "id": "four-of-a-kind-or-full-house",
+          "label": "Four of a kind or full house?",
+          "answer": [
+            { "text": "Four of a kind" }
+          ]
+        },
+        {
+          "id": "low-full-house-or-high-flush",
+          "label": "Low full house or ace-high flush?",
+          "answer": [
+            { "text": "Full house" }
+          ],
+          "detail": [
+            { "text": "Any hand of a higher rank beats every hand of a lower rank. The cards inside it only matter between hands of the same rank." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-cases",
+      "title": "Aces, the board and seven cards",
+      "entries": [
+        {
+          "id": "ace-high-or-low",
+          "label": "Is the ace high or low?",
+          "answer": [
+            { "text": "Either, in a straight. Otherwise it's high" }
+          ],
+          "detail": [
+            { "text": "A-K-Q-J-10 is the highest straight and 5-4-3-2-A the lowest. In pairs, kickers and flushes the ace is the highest card." }
+          ]
+        },
+        {
+          "id": "no-wrap-around",
+          "label": "Is Q-K-A-2-3 a straight?",
+          "answer": [
+            { "text": "No. A straight can't wrap round from ace to two" }
+          ],
+          "detail": [
+            { "text": "Q-K-A-2-3 is only ace high. The ace can be at the top of a straight or the bottom, never the middle." }
+          ]
+        },
+        {
+          "id": "best-five-of-seven",
+          "label": "Best five of seven",
+          "answer": [
+            { "text": "In Texas Hold'em, use any five of your two cards and the five on the board" }
+          ],
+          "detail": [
+            { "text": "You can use both of your cards, one, or none. Omaha is different: there you must use exactly two of your four cards and three from the board." }
+          ]
+        },
+        {
+          "id": "playing-the-board",
+          "label": "Playing the board",
+          "answer": [
+            { "text": "When the five board cards are your best hand" }
+          ],
+          "detail": [
+            { "text": "Everyone still in can use the same five cards, so the best you can do is split the pot. Example: the board is 8♣ 8♦ 8♥ 8♠ A♣. No one can beat four eights with an ace kicker, so everyone left splits it." }
+          ]
+        },
+        {
+          "id": "counterfeited",
+          "label": "Counterfeited",
+          "answer": [
+            { "text": "When a board card makes your hand no better than someone else's" }
+          ],
+          "detail": [
+            { "text": "Example: you hold 4♠ 4♥ and the board is K♣ K♦ 9♠ 9♥ 2♣. Your best five are K-K-9-9-4, and anyone holding a card above a four beats you with a better kicker. The second pair on the board made your pair of fours useless." }
+          ]
+        },
+        {
+          "id": "six-card-flush",
+          "label": "Six or seven cards of one suit",
+          "answer": [
+            { "text": "Only the five highest count" }
+          ],
+          "detail": [
+            { "text": "Example: the board is K♥ 10♥ 8♥ 5♥ 3♥. A player holding Q♥ has K-Q-10-8-5 and beats the board. A player holding 2♥ still has only the board's flush, because the 2 isn't in their best five." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "variations",
+      "title": "Variations",
+      "entries": [
+        {
+          "id": "five-of-a-kind",
+          "label": "Five of a kind",
+          "answer": [
+            { "text": "Only with wild cards: four of a kind plus a wild card" },
+            { "text": "A♠ A♥ A♦ A♣ and a joker" }
+          ],
+          "detail": [
+            { "text": "Most house rules rank it above a royal flush, as the rarest hand. Agree before you start, along with what the wild cards are." }
+          ]
+        },
+        {
+          "id": "short-deck",
+          "label": "Short-deck",
+          "alt": ["Six-plus", "6+ hold'em"],
+          "answer": [
+            { "text": "36 cards, with the twos to fives taken out. A flush beats a full house" }
+          ],
+          "detail": [
+            { "text": "With fewer cards in each suit, flushes become rarer than full houses, so they swap places." },
+            { "text": "The ace still plays low: A-6-7-8-9 is the lowest straight." },
+            { "text": "Many games also rank three of a kind above a straight. Rules differ, so check which apply." }
+          ]
+        },
+        {
+          "id": "ace-to-five-lowball",
+          "label": "Ace-to-five lowball",
+          "alt": ["California lowball", "Razz"],
+          "answer": [
+            { "text": "Lowest hand wins. Aces are low; straights and flushes don't count" },
+            { "text": "Best hand: 5-4-3-2-A" }
+          ],
+          "detail": [
+            { "text": "Compare the highest card first: 7-5-4-3-2 beats 8-4-3-2-A. Pairs are bad. Razz is seven-card stud played this way." }
+          ]
+        },
+        {
+          "id": "deuce-to-seven-lowball",
+          "label": "Deuce-to-seven lowball",
+          "alt": ["2-7 lowball", "Kansas City lowball"],
+          "answer": [
+            { "text": "Lowest hand wins. Aces are high; straights and flushes count against you" },
+            { "text": "Best hand: 7-5-4-3-2, not all one suit" }
+          ],
+          "detail": [
+            { "text": "5-4-3-2-A is only ace high here, not a straight, and 6-5-4-3-2 is a straight, so neither is good." }
+          ]
+        },
+        {
+          "id": "high-low-split",
+          "label": "High-low split",
+          "alt": ["Hi-lo", "Eight or better"],
+          "answer": [
+            { "text": "The pot is split between the best high hand and the best low hand" }
+          ],
+          "detail": [
+            { "text": "In \"eight or better\" games, such as Omaha hi-lo, a low hand must have five different cards of eight or below. If no one has one, the best high hand takes the whole pot." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdem",
+      "title": "How a hand of Texas Hold'em goes",
+      "entries": [
+        {
+          "id": "button-and-blinds",
+          "label": "Button and blinds",
+          "answer": [
+            { "text": "The two players left of the dealer button put in forced bets before the deal" }
+          ],
+          "detail": [
+            { "text": "The small blind is on the button's left, then the big blind, usually twice as much. The button moves one seat left after each hand, so everyone takes a turn." },
+            { "text": "With only two players, the button posts the small blind, and acts first before the flop and last after it." }
+          ]
+        },
+        {
+          "id": "pre-flop",
+          "label": "Pre-flop",
+          "answer": [
+            { "text": "Each player gets two cards face down, then a round of betting" }
+          ],
+          "detail": [
+            { "text": "Betting starts with the player to the left of the big blind and goes round to the left. Each player folds, calls or raises." }
+          ]
+        },
+        {
+          "id": "flop",
+          "label": "Flop",
+          "answer": [
+            { "text": "Three shared cards are dealt face up, then a round of betting" }
+          ],
+          "detail": [
+            { "text": "From here on, betting starts with the first player still in to the left of the button." }
+          ]
+        },
+        {
+          "id": "turn",
+          "label": "Turn",
+          "alt": ["Fourth street"],
+          "answer": [
+            { "text": "A fourth shared card, then a round of betting" }
+          ]
+        },
+        {
+          "id": "river",
+          "label": "River",
+          "alt": ["Fifth street"],
+          "answer": [
+            { "text": "The fifth and last shared card, then the last round of betting" }
+          ]
+        },
+        {
+          "id": "showdown",
+          "label": "Showdown",
+          "answer": [
+            { "text": "Players still in show their cards. The best five of seven wins" }
+          ],
+          "detail": [
+            { "text": "If everyone else folds earlier, the last player left wins without showing." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "title": "Words at the table",
+      "entries": [
+        {
+          "id": "check",
+          "label": "Check",
+          "answer": [
+            { "text": "Pass without betting, keeping your cards" }
+          ],
+          "detail": [
+            { "text": "Only allowed when no one has bet in this round. Often shown by tapping the table." }
+          ]
+        },
+        {
+          "id": "bet",
+          "label": "Bet",
+          "answer": [
+            { "text": "Put the first chips into the pot in a betting round" }
+          ]
+        },
+        {
+          "id": "call",
+          "label": "Call",
+          "answer": [
+            { "text": "Match the current bet to stay in" }
+          ]
+        },
+        {
+          "id": "raise",
+          "label": "Raise",
+          "answer": [
+            { "text": "Increase the current bet, so others must match the new amount" }
+          ],
+          "detail": [
+            { "text": "In no-limit games a raise must be at least as big as the last bet or raise in that round." }
+          ]
+        },
+        {
+          "id": "fold",
+          "label": "Fold",
+          "answer": [
+            { "text": "Give up your cards and any chance at the pot" }
+          ]
+        },
+        {
+          "id": "all-in",
+          "label": "All-in",
+          "answer": [
+            { "text": "Bet every chip you have left" }
+          ],
+          "detail": [
+            { "text": "You can't be forced out for being short of chips. You can only win as much from each player as you put in; any more goes into a side pot." }
+          ]
+        },
+        {
+          "id": "side-pot",
+          "label": "Side pot",
+          "answer": [
+            { "text": "A separate pot for bets an all-in player can't match" }
+          ],
+          "detail": [
+            { "text": "Only players who put chips into a side pot can win it. The main pot is settled with everyone, including the all-in player." }
+          ]
+        },
+        {
+          "id": "the-nuts",
+          "label": "The nuts",
+          "answer": [
+            { "text": "The best possible hand with the cards on the board" }
+          ],
+          "detail": [
+            { "text": "Example: on a board of K♥ Q♥ 7♣ 4♠ 2♦, with no straight or flush possible, three kings is the nuts." }
+          ]
+        },
+        {
+          "id": "hole-cards",
+          "label": "Hole cards",
+          "alt": ["Pocket cards"],
+          "answer": [
+            { "text": "Your own face-down cards" }
+          ],
+          "detail": [
+            { "text": "Two in Texas Hold'em, four in Omaha. A pocket pair is two hole cards of the same rank." }
+          ]
+        },
+        {
+          "id": "board",
+          "label": "Board",
+          "alt": ["Community cards"],
+          "answer": [
+            { "text": "The shared cards face up in the middle, used by every player" }
+          ]
+        },
+        {
+          "id": "suited",
+          "label": "Suited",
+          "answer": [
+            { "text": "Two hole cards of the same suit, such as A♠ K♠" }
+          ],
+          "detail": [
+            { "text": "Offsuit means different suits. A rainbow board has no two cards of the same suit, so no flush is close." }
+          ]
+        },
+        {
+          "id": "outs",
+          "label": "Outs",
+          "answer": [
+            { "text": "The unseen cards that would make your hand the winner" }
+          ],
+          "detail": [
+            { "text": "A rough guide in Texas Hold'em: after the flop, multiply your outs by 4 for your chance by the river; after the turn, by 2 for the river alone. Nine outs for a flush draw gives about 36%, then about 18%." }
+          ]
+        },
+        {
+          "id": "muck",
+          "label": "Muck",
+          "answer": [
+            { "text": "The pile of folded and discarded cards, or to throw your hand into it" }
+          ],
+          "detail": [
+            { "text": "A hand thrown into the muck is usually dead and can't win, even if it was the best." }
+          ]
+        }
+      ]
+    }
+  ]
+}

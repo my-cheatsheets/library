@@ -2,3 +2,5 @@ validate.mjs
 _site/
 .DS_Store
 .idea/
+tools/planets-of-the-solar-system/photos/
+__pycache__/

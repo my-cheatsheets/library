@@ -10,6 +10,7 @@ Every sheet is checked by a person before the website shows it.
 | [MacBook Pro (Apple silicon)](sheets/macbook-pro-apple-silicon/sheet.json) | Keyboard shortcuts, trackpad and Magic Mouse gestures on a MacBook Pro with an M-series chip, running macOS Tahoe 26 or later. |
 | [NATO Phonetic Alphabet and Morse Code](sheets/phonetic-alphabet-morse-code/sheet.json) | The code word, radio pronunciation and Morse for every letter and digit, with Morse punctuation and signals, how Morse timing works, and the common radio procedure words. |
 | [Periodic Table](sheets/periodic-table/sheet.json) | All 118 elements: each one's name, symbol, atomic number and atomic weight, with a plain-English description of what it is and what it's used for. |
+| [Poker Hand Rankings](sheets/poker-hand-rankings/sheet.json) | The ten poker hands from royal flush to high card, with an example and the odds of each, how ties are broken, aces and the board, short-deck and lowball, and how a hand of Texas Hold'em is played. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

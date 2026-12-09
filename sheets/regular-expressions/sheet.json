@@ -414,7 +414,7 @@
       "title": "Characters and escapes",
       "entries": [
         {
-          "id": "any-character",
+          "id": "any-character-pcre",
           "label": "Wildcard: any one character",
           "alt": [
             "Wildcard",
@@ -430,13 +430,63 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "JavaScript",
                 "Python",
-                "Java",
                 ".NET/C#",
                 "Ruby",
                 "Go",
-                "Rust",
+                "Rust"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags."
+            }
+          ]
+        },
+        {
+          "id": "any-character-js",
+          "label": "Wildcard: any one character",
+          "alt": [
+            "Wildcard",
+            "Dot",
+            "Period",
+            "Full stop",
+            "Any character"
+          ],
+          "answer": [
+            {
+              "text": "."
+            },
+            {
+              "tags": [
+                "JavaScript",
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. It also leaves out \\r and the Unicode line separators."
+            }
+          ]
+        },
+        {
+          "id": "any-character-ere",
+          "label": "Wildcard: any one character",
+          "alt": [
+            "Wildcard",
+            "Dot",
+            "Period",
+            "Full stop",
+            "Any character"
+          ],
+          "answer": [
+            {
+              "text": "."
+            },
+            {
+              "tags": [
                 "POSIX ERE",
                 "POSIX BRE"
               ]
@@ -444,7 +494,7 @@
           ],
           "detail": [
             {
-              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. JavaScript and Java also leave out \\r and the Unicode line separators. In sed, it matches a newline once lines have been joined with N."
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. In sed, it matches a newline once lines have been joined with N."
             }
           ]
         },
@@ -781,7 +831,6 @@
                 "Python",
                 "Java",
                 ".NET/C#",
-                "Ruby",
                 "Go",
                 "Rust"
               ]
@@ -789,7 +838,33 @@
           ],
           "detail": [
             {
-              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde.\n\nIn Ruby, codes above 7F stand for bytes, not characters: use \\u00A9 for ©."
+              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde."
+            }
+          ]
+        },
+        {
+          "id": "hex-code-ruby",
+          "label": "Character by hex code, two digits",
+          "alt": [
+            "Hex escape",
+            "Hexadecimal",
+            "\\x",
+            "Character code",
+            "ASCII code"
+          ],
+          "answer": [
+            {
+              "text": "\\x41"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde.\n\nCodes above 7F stand for bytes, not characters: use \\u00A9 for ©."
             }
           ]
         },
@@ -837,16 +912,94 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
-                "Java",
-                "Go",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nAlso \\N{U+263A}."
+            }
+          ]
+        },
+        {
+          "id": "code-point-java",
+          "label": "Character by code point",
+          "alt": [
+            "Unicode escape",
+            "Hex escape",
+            "Emoji",
+            "Code point",
+            "\\u",
+            "\\x{…}"
+          ],
+          "answer": [
+            {
+              "text": "\\x{263A}"
+            },
+            {
+              "tags": [
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nAlso \\u263A."
+            }
+          ]
+        },
+        {
+          "id": "code-point-go",
+          "label": "Character by code point",
+          "alt": [
+            "Unicode escape",
+            "Hex escape",
+            "Emoji",
+            "Code point",
+            "\\u",
+            "\\x{…}"
+          ],
+          "answer": [
+            {
+              "text": "\\x{263A}"
+            },
+            {
+              "tags": [
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀."
+            }
+          ]
+        },
+        {
+          "id": "code-point-rust",
+          "label": "Character by code point",
+          "alt": [
+            "Unicode escape",
+            "Hex escape",
+            "Emoji",
+            "Code point",
+            "\\u",
+            "\\x{…}"
+          ],
+          "answer": [
+            {
+              "text": "\\x{263A}"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nJava and Rust also take \\u263A. PCRE2 and Perl also take \\N{U+263A}. Rust also takes \\u{263A} and \\U0001F600."
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nAlso \\u263A, \\u{263A} and \\U0001F600."
             }
           ]
         },
@@ -1184,14 +1337,37 @@
             },
             {
               "tags": [
-                "Python",
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nFrom Python 3.8."
+            }
+          ]
+        },
+        {
+          "id": "unicode-name-java",
+          "label": "Character by Unicode name",
+          "alt": [
+            "Named character",
+            "\\N{…}",
+            "Unicode name"
+          ],
+          "answer": [
+            {
+              "text": "\\N{EM DASH}"
+            },
+            {
+              "tags": [
                 "Java"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nPython from 3.8, Java from 9."
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nFrom Java 9."
             }
           ]
         },
@@ -1408,19 +1584,67 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "JavaScript",
                 "Python",
-                "Java",
                 ".NET/C#",
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last."
+            }
+          ]
+        },
+        {
+          "id": "class-specials-js",
+          "label": "Special characters in a character class",
+          "alt": [
+            "Escape in a character class",
+            "Literal ] in a set",
+            "Character classes",
+            "Literal hyphen"
+          ],
+          "answer": [
+            {
+              "text": "[\\]\\\\^-]: escape ] and \\ with \\"
+            },
+            {
+              "tags": [
+                "JavaScript"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. With the v flag, also escape ( ) [ ] { } / - \\ and |."
+            }
+          ]
+        },
+        {
+          "id": "class-specials-java",
+          "label": "Special characters in a character class",
+          "alt": [
+            "Escape in a character class",
+            "Literal ] in a set",
+            "Character classes",
+            "Literal hyphen"
+          ],
+          "answer": [
+            {
+              "text": "[\\]\\\\^-]: escape ] and \\ with \\"
+            },
+            {
+              "tags": [
+                "Java",
                 "Ruby",
-                "Go",
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. In Java, Ruby and Rust, escape [ as well. JavaScript with the v flag also needs ( ) [ ] { } / - \\ and | escaped."
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. Escape [ as well."
             }
           ]
         },
@@ -1439,14 +1663,38 @@
             },
             {
               "tags": [
-                "POSIX ERE",
-                "POSIX BRE"
+                "POSIX ERE"
               ]
             }
           ],
           "detail": [
             {
               "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nExcept in awk, where \\ escapes."
+            }
+          ]
+        },
+        {
+          "id": "class-specials-bre",
+          "label": "Special characters in a character class",
+          "alt": [
+            "Escape in a character class",
+            "Literal ] in a set",
+            "Character classes",
+            "Literal hyphen"
+          ],
+          "answer": [
+            {
+              "text": "[]^-]: put ] first and - last; \\ is literal"
+            },
+            {
+              "tags": [
+                "POSIX BRE"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first."
             }
           ]
         },
@@ -2357,20 +2605,70 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only in PCRE. Perl also matches letters and digits from every alphabet."
+            }
+          ]
+        },
+        {
+          "id": "word-char-js",
+          "label": "Shorthand class: word character",
+          "alt": [
+            "Shorthand character class",
+            "Alphanumeric",
+            "Letters and digits",
+            "Identifier",
+            "\\w"
+          ],
+          "answer": [
+            {
+              "text": "\\w"
+            },
+            {
+              "tags": [
                 "JavaScript",
-                "Python",
                 "Java",
-                ".NET/C#",
                 "Ruby",
-                "Go",
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only."
+            }
+          ]
+        },
+        {
+          "id": "word-char-python",
+          "label": "Shorthand class: word character",
+          "alt": [
+            "Shorthand character class",
+            "Alphanumeric",
+            "Letters and digits",
+            "Identifier",
+            "\\w"
+          ],
+          "answer": [
+            {
+              "text": "\\w"
+            },
+            {
+              "tags": [
+                "Python",
+                ".NET/C#",
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only in JavaScript, Java, PCRE, Ruby and Go. Unicode letters too in Python, .NET, Rust and Perl."
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nMatches letters and digits from every alphabet, such as é and ж."
             }
           ]
         },
@@ -2476,20 +2774,98 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nPerl also matches Unicode spaces, such as the non-breaking space. PCRE doesn't."
+            }
+          ]
+        },
+        {
+          "id": "whitespace-js",
+          "label": "Shorthand class: whitespace",
+          "alt": [
+            "Space",
+            "Spaces",
+            "Blank",
+            "Shorthand character class",
+            "Tab or newline",
+            "\\s"
+          ],
+          "answer": [
+            {
+              "text": "\\s"
+            },
+            {
+              "tags": [
                 "JavaScript",
                 "Python",
-                "Java",
                 ".NET/C#",
-                "Ruby",
-                "Go",
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nGo leaves out the vertical tab. JavaScript, Python, .NET, Rust and Perl also match Unicode spaces, such as the non-breaking space; Java, PCRE, Ruby and Go don't."
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nAlso matches Unicode spaces, such as the non-breaking space."
+            }
+          ]
+        },
+        {
+          "id": "whitespace-java",
+          "label": "Shorthand class: whitespace",
+          "alt": [
+            "Space",
+            "Spaces",
+            "Blank",
+            "Shorthand character class",
+            "Tab or newline",
+            "\\s"
+          ],
+          "answer": [
+            {
+              "text": "\\s"
+            },
+            {
+              "tags": [
+                "Java",
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nASCII only: not the non-breaking space."
+            }
+          ]
+        },
+        {
+          "id": "whitespace-go",
+          "label": "Shorthand class: whitespace",
+          "alt": [
+            "Space",
+            "Spaces",
+            "Blank",
+            "Shorthand character class",
+            "Tab or newline",
+            "\\s"
+          ],
+          "answer": [
+            {
+              "text": "\\s"
+            },
+            {
+              "tags": [
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nLeaves out the vertical tab. ASCII only: not the non-breaking space."
             }
           ]
         },
@@ -2976,14 +3352,38 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "Java",
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nJava from 9."
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji."
+            }
+          ]
+        },
+        {
+          "id": "grapheme-java",
+          "label": "One user-perceived character (grapheme cluster)",
+          "alt": [
+            "\\X",
+            "Grapheme",
+            "Combining characters",
+            "Emoji"
+          ],
+          "answer": [
+            {
+              "text": "\\X"
+            },
+            {
+              "tags": [
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nFrom Java 9."
             }
           ]
         },
@@ -3002,7 +3402,31 @@
             },
             {
               "tags": [
-                "JavaScript",
+                "JavaScript"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIntl.Segmenter splits text into graphemes."
+            }
+          ]
+        },
+        {
+          "id": "grapheme-python",
+          "label": "One user-perceived character (grapheme cluster)",
+          "alt": [
+            "\\X",
+            "Grapheme",
+            "Combining characters",
+            "Emoji"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
                 "Python",
                 ".NET/C#",
                 "Go",
@@ -3014,7 +3438,7 @@
           ],
           "detail": [
             {
-              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIn JavaScript, Intl.Segmenter splits text into graphemes."
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji."
             }
           ]
         },
@@ -3088,15 +3512,61 @@
             },
             {
               "tags": [
-                "Python",
-                ".NET/C#",
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII."
+            }
+          ]
+        },
+        {
+          "id": "unicode-digits-dotnet",
+          "label": "Shorthand class: does \\d match non-ASCII digits?",
+          "alt": [
+            "Unicode digits",
+            "Arabic digits",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "Yes, any Unicode digit"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: RegexOptions.ECMAScript."
+            }
+          ]
+        },
+        {
+          "id": "unicode-digits-rust",
+          "label": "Shorthand class: does \\d match non-ASCII digits?",
+          "alt": [
+            "Unicode digits",
+            "Arabic digits",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "Yes, any Unicode digit"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII in Python, RegexOptions.ECMAScript in .NET, [0-9] in Rust."
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: [0-9]."
             }
           ]
         },
@@ -3110,13 +3580,35 @@
           ],
           "answer": [
             {
+              "text": "PCRE: only 0–9, unless the pattern starts with (*UCP). Perl: any Unicode digit, unless /a"
+            },
+            {
+              "tags": [
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number."
+            }
+          ]
+        },
+        {
+          "id": "unicode-digits-js",
+          "label": "Shorthand class: does \\d match non-ASCII digits?",
+          "alt": [
+            "Unicode digits",
+            "Arabic digits",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
               "text": "No, only 0–9"
             },
             {
               "tags": [
-                "PCRE/Perl",
                 "JavaScript",
-                "Java",
                 "Ruby",
                 "Go"
               ]
@@ -3124,7 +3616,31 @@
           ],
           "detail": [
             {
-              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nJava: (?U) makes it Unicode. PCRE: start the pattern with (*UCP). Perl is the exception: its \\d is Unicode unless the /a flag is used."
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number."
+            }
+          ]
+        },
+        {
+          "id": "unicode-digits-java",
+          "label": "Shorthand class: does \\d match non-ASCII digits?",
+          "alt": [
+            "Unicode digits",
+            "Arabic digits",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "No, only 0–9"
+            },
+            {
+              "tags": [
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\n(?U) makes it Unicode."
             }
           ]
         },
@@ -3302,14 +3818,38 @@
             {
               "tags": [
                 "JavaScript",
-                "Python",
                 ".NET/C#"
               ]
             }
           ],
           "detail": [
             {
-              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies.\n\nWriting [[:alpha:]] isn't an error, but it's read as ordinary characters in brackets, so it doesn't match letters. Python gives a warning."
+              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies.\n\nWriting [[:alpha:]] isn't an error, but it's read as ordinary characters in brackets, so it doesn't match letters."
+            }
+          ]
+        },
+        {
+          "id": "posix-alphabets-python",
+          "label": "POSIX class: which alphabets they cover",
+          "alt": [
+            "POSIX character class",
+            "POSIX bracket expression",
+            "Unicode",
+            "Accented letters"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies.\n\nWriting [[:alpha:]] isn't an error, but it's read as ordinary characters in brackets, so it doesn't match letters. re gives a warning."
             }
           ]
         },
@@ -4560,8 +5100,6 @@
               "tags": [
                 "PCRE/Perl",
                 "Java",
-                ".NET/C#",
-                "Ruby",
                 "Go",
                 "Rust"
               ]
@@ -4569,7 +5107,61 @@
           ],
           "detail": [
             {
-              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nPCRE, Perl, Java, Go and Rust also take \\pL for one-letter names. Ruby also writes not-a-letter as \\p{^L}."
+              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nAlso \\pL for one-letter names."
+            }
+          ]
+        },
+        {
+          "id": "unicode-property-dotnet",
+          "label": "Unicode property class, such as any letter",
+          "alt": [
+            "Unicode category",
+            "Unicode property",
+            "Letter in any language",
+            "Accented letters",
+            "\\p{L}",
+            "\\P{L}"
+          ],
+          "answer": [
+            {
+              "text": "\\p{L}"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite."
+            }
+          ]
+        },
+        {
+          "id": "unicode-property-ruby",
+          "label": "Unicode property class, such as any letter",
+          "alt": [
+            "Unicode category",
+            "Unicode property",
+            "Letter in any language",
+            "Accented letters",
+            "\\p{L}",
+            "\\P{L}"
+          ],
+          "answer": [
+            {
+              "text": "\\p{L}"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nNot-a-letter can also be written \\p{^L}."
             }
           ]
         },
@@ -4927,7 +5519,6 @@
                 "Python",
                 "Java",
                 ".NET/C#",
-                "Ruby",
                 "Go",
                 "Rust"
               ]
@@ -4935,7 +5526,34 @@
           ],
           "detail": [
             {
-              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on. In Ruby, ^ is always the start of a line."
+              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on."
+            }
+          ]
+        },
+        {
+          "id": "start-of-string-ruby",
+          "label": "Anchor: start of the string",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "Beginning",
+            "\\A",
+            "Caret",
+            "^"
+          ],
+          "answer": [
+            {
+              "text": "\\A"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ is always the start of a line, not just the string."
             }
           ]
         },
@@ -5012,8 +5630,58 @@
               "tags": [
                 "PCRE/Perl",
                 "Java",
-                ".NET/C#",
-                "Ruby",
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too, but it also matches before a final newline."
+            }
+          ]
+        },
+        {
+          "id": "end-of-string-ruby",
+          "label": "Anchor: end of the string",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "\\z",
+            "Dollar",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "\\z"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\n$ is always the end of a line, not just the string."
+            }
+          ]
+        },
+        {
+          "id": "end-of-string-go",
+          "label": "Anchor: end of the string",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "\\z",
+            "Dollar",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "\\z"
+            },
+            {
+              "tags": [
                 "Go",
                 "Rust"
               ]
@@ -5021,7 +5689,7 @@
           ],
           "detail": [
             {
-              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too, but in PCRE, Perl, Java, .NET and Ruby it also matches before a final newline."
+              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too."
             }
           ]
         },
@@ -6049,7 +6717,31 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it between none and that many times.\n\nPCRE2 from 10.43, Perl from 5.34."
+            }
+          ]
+        },
+        {
+          "id": "up-to-n-python",
+          "label": "Quantifier: up to 5 times",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Interval",
+            "At most n times"
+          ],
+          "answer": [
+            {
+              "text": "{,5}"
+            },
+            {
+              "tags": [
                 "Python",
                 "Ruby"
               ]
@@ -6057,7 +6749,7 @@
           ],
           "detail": [
             {
-              "text": "Repeats the item before it between none and that many times.\n\nPCRE2 from 10.43, Perl from 5.34."
+              "text": "Repeats the item before it between none and that many times."
             }
           ]
         },
@@ -6162,7 +6854,6 @@
                 "Python",
                 "Java",
                 ".NET/C#",
-                "Ruby",
                 "Go",
                 "Rust"
               ]
@@ -6170,7 +6861,34 @@
           ],
           "detail": [
             {
-              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>.\n\nIn Ruby, {4}? means an optional {4}, not a lazy one."
+              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>."
+            }
+          ]
+        },
+        {
+          "id": "lazy-ruby",
+          "label": "Lazy quantifier: as few as possible",
+          "alt": [
+            "Lazy quantifier",
+            "Non-greedy",
+            "Reluctant",
+            "Ungreedy",
+            "Minimal match",
+            "Quantifier"
+          ],
+          "answer": [
+            {
+              "text": "*?  +?  ??  {2,5}?"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>.\n\n{4}? means an optional {4}, not a lazy one."
             }
           ]
         },
@@ -6244,14 +6962,38 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "Python",
                 "Java"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed.\n\nPython from 3.11."
+              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed."
+            }
+          ]
+        },
+        {
+          "id": "possessive-python",
+          "label": "Possessive quantifier: never give back",
+          "alt": [
+            "Possessive quantifier",
+            "Possessive quantifiers",
+            "No backtracking",
+            "Quantifier"
+          ],
+          "answer": [
+            {
+              "text": "*+  ++  ?+  {2,5}+"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed.\n\nFrom Python 3.11."
             }
           ]
         },
@@ -6556,19 +7298,115 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nAlso (?'name'…) and (?P<name>…)."
+            }
+          ]
+        },
+        {
+          "id": "named-group-js",
+          "label": "Named group",
+          "alt": [
+            "Named capture",
+            "Named capturing group",
+            "Named groups",
+            "Capture group"
+          ],
+          "answer": [
+            {
+              "text": "(?<name>…)"
+            },
+            {
+              "tags": [
                 "JavaScript",
-                "Java",
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year."
+            }
+          ]
+        },
+        {
+          "id": "named-group-dotnet",
+          "label": "Named group",
+          "alt": [
+            "Named capture",
+            "Named capturing group",
+            "Named groups",
+            "Capture group"
+          ],
+          "answer": [
+            {
+              "text": "(?<name>…)"
+            },
+            {
+              "tags": [
                 ".NET/C#",
-                "Ruby",
-                "Go",
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nAlso (?'name'…)."
+            }
+          ]
+        },
+        {
+          "id": "named-group-go",
+          "label": "Named group",
+          "alt": [
+            "Named capture",
+            "Named capturing group",
+            "Named groups",
+            "Capture group"
+          ],
+          "answer": [
+            {
+              "text": "(?<name>…)"
+            },
+            {
+              "tags": [
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nFrom Go 1.22. Also (?P<name>…)."
+            }
+          ]
+        },
+        {
+          "id": "named-group-rust",
+          "label": "Named group",
+          "alt": [
+            "Named capture",
+            "Named capturing group",
+            "Named groups",
+            "Capture group"
+          ],
+          "answer": [
+            {
+              "text": "(?<name>…)"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nGo from 1.22, Rust's regex from 1.9. PCRE, .NET and Ruby also take (?'name'…). PCRE, Go and Rust also take (?P<name>…)."
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nFrom regex 1.9. Also (?P<name>…)."
             }
           ]
         },
@@ -6795,8 +7633,54 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
-                "Python",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking.\n\nPCRE2 also spells it (*atomic:…)."
+            }
+          ]
+        },
+        {
+          "id": "atomic-group-python",
+          "label": "Atomic group",
+          "alt": [
+            "Atomic grouping",
+            "Independent subexpression",
+            "No backtracking"
+          ],
+          "answer": [
+            {
+              "text": "(?>…)"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking.\n\nFrom Python 3.11."
+            }
+          ]
+        },
+        {
+          "id": "atomic-group-java",
+          "label": "Atomic group",
+          "alt": [
+            "Atomic grouping",
+            "Independent subexpression",
+            "No backtracking"
+          ],
+          "answer": [
+            {
+              "text": "(?>…)"
+            },
+            {
+              "tags": [
                 "Java",
                 ".NET/C#",
                 "Ruby"
@@ -6805,7 +7689,7 @@
           ],
           "detail": [
             {
-              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking.\n\nPython from 3.11. PCRE2 also spells it (*atomic:…)."
+              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking."
             }
           ]
         },
@@ -7113,7 +7997,7 @@
           ],
           "detail": [
             {
-              "text": "Matches the exact text a group captured, again. (\\w)\\1 matches a doubled letter, such as the ll in hello. \\b(\\w+) \\1\\b finds a repeated word.\n\nGo and Rust guarantee linear time, which backreferences would break."
+              "text": "Matches the exact text a group captured, again. (\\w)\\1 matches a doubled letter, such as the ll in hello. \\b(\\w+) \\1\\b finds a repeated word.\n\nMatching is guaranteed to take linear time, which backreferences would break."
             }
           ]
         },
@@ -7211,9 +8095,57 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the exact text a named group captured, again.\n\nAlso \\k'name', \\k{name}, \\g{name} and (?P=name)."
+            }
+          ]
+        },
+        {
+          "id": "named-backreference-js",
+          "label": "Backreference to a named group",
+          "alt": [
+            "Named backreference",
+            "Backreference",
+            "Backreferences",
+            "\\k"
+          ],
+          "answer": [
+            {
+              "text": "\\k<name>"
+            },
+            {
+              "tags": [
                 "JavaScript",
-                "Java",
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the exact text a named group captured, again."
+            }
+          ]
+        },
+        {
+          "id": "named-backreference-dotnet",
+          "label": "Backreference to a named group",
+          "alt": [
+            "Named backreference",
+            "Backreference",
+            "Backreferences",
+            "\\k"
+          ],
+          "answer": [
+            {
+              "text": "\\k<name>"
+            },
+            {
+              "tags": [
                 ".NET/C#",
                 "Ruby"
               ]
@@ -7221,7 +8153,7 @@
           ],
           "detail": [
             {
-              "text": "Matches the exact text a named group captured, again.\n\nPCRE and Perl also take \\k'name', \\k{name}, \\g{name} and (?P=name). .NET and Ruby also take \\k'name'."
+              "text": "Matches the exact text a named group captured, again.\n\nAlso \\k'name'."
             }
           ]
         },
@@ -7301,7 +8233,33 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters.\n\nAlso spelt (*pla:…)."
+            }
+          ]
+        },
+        {
+          "id": "lookahead-js",
+          "label": "Lookahead: followed by",
+          "alt": [
+            "Lookahead",
+            "Positive lookahead",
+            "Lookaround",
+            "Look ahead",
+            "Zero-width assertion",
+            "Password rule"
+          ],
+          "answer": [
+            {
+              "text": "x(?=y)"
+            },
+            {
+              "tags": [
                 "JavaScript",
                 "Python",
                 "Java",
@@ -7312,7 +8270,7 @@
           ],
           "detail": [
             {
-              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters.\n\nPCRE2 and Perl also spell it (*pla:…)."
+              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters."
             }
           ]
         },
@@ -7362,7 +8320,32 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %.\n\nAlso spelt (*nla:…)."
+            }
+          ]
+        },
+        {
+          "id": "negative-lookahead-js",
+          "label": "Negative lookahead: not followed by",
+          "alt": [
+            "Negative lookahead",
+            "Lookahead",
+            "Lookaround",
+            "Look ahead",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "x(?!y)"
+            },
+            {
+              "tags": [
                 "JavaScript",
                 "Python",
                 "Java",
@@ -7373,7 +8356,7 @@
           ],
           "detail": [
             {
-              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %.\n\nPCRE2 and Perl also spell it (*nla:…)."
+              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %."
             }
           ]
         },
@@ -7422,18 +8405,118 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\ny can vary in length within a limit, such as a{1,3}, in PCRE2 from 10.43 and Perl from 5.30. Also spelt (*plb:…)."
+            }
+          ]
+        },
+        {
+          "id": "lookbehind-js",
+          "label": "Lookbehind: preceded by",
+          "alt": [
+            "Lookbehind",
+            "Positive lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<=y)x"
+            },
+            {
+              "tags": [
                 "JavaScript",
-                "Python",
-                "Java",
-                ".NET/C#",
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\ny can be any length."
+            }
+          ]
+        },
+        {
+          "id": "lookbehind-python",
+          "label": "Lookbehind: preceded by",
+          "alt": [
+            "Lookbehind",
+            "Positive lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<=y)x"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\ny must have a fixed length."
+            }
+          ]
+        },
+        {
+          "id": "lookbehind-java",
+          "label": "Lookbehind: preceded by",
+          "alt": [
+            "Lookbehind",
+            "Positive lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<=y)x"
+            },
+            {
+              "tags": [
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\ny can vary in length within a limit, such as a{1,3}."
+            }
+          ]
+        },
+        {
+          "id": "lookbehind-ruby",
+          "label": "Lookbehind: preceded by",
+          "alt": [
+            "Lookbehind",
+            "Positive lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<=y)x"
+            },
+            {
+              "tags": [
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\nHow long y can be: any length in JavaScript and .NET. A limited range, such as a{1,3}, in Java, in PCRE2 from 10.43 and in Perl from 5.30. Fixed in Python. In Ruby, each alternative can have its own fixed length. PCRE2 and Perl also spell it (*plb:…)."
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\nEach alternative in y can have its own fixed length."
             }
           ]
         },
@@ -7482,18 +8565,68 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…). Also spelt (*nlb:…)."
+            }
+          ]
+        },
+        {
+          "id": "negative-lookbehind-js",
+          "label": "Negative lookbehind: not preceded by",
+          "alt": [
+            "Negative lookbehind",
+            "Lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<!y)x"
+            },
+            {
+              "tags": [
                 "JavaScript",
                 "Python",
                 "Java",
-                ".NET/C#",
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…)."
+            }
+          ]
+        },
+        {
+          "id": "negative-lookbehind-ruby",
+          "label": "Negative lookbehind: not preceded by",
+          "alt": [
+            "Negative lookbehind",
+            "Lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "(?<!y)x"
+            },
+            {
+              "tags": [
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…). PCRE2 and Perl also spell it (*nlb:…). Ruby doesn't allow capturing groups inside."
+              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…). Capturing groups aren't allowed inside."
             }
           ]
         },
@@ -7540,14 +8673,37 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
-                "Ruby"
+                "PCRE/Perl"
               ]
             }
           ],
           "detail": [
             {
               "text": "Everything matched before \\K is dropped from the match. Like a lookbehind, but with no limit on length: \\w+=\\K.* matches the value in key=value.\n\nPCRE2 doesn't allow it inside a lookaround."
+            }
+          ]
+        },
+        {
+          "id": "keep-out-ruby",
+          "label": "\\K: leave what's matched so far out of the match",
+          "alt": [
+            "\\K",
+            "Keep out",
+            "Reset match start"
+          ],
+          "answer": [
+            {
+              "text": "y\\Kx"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything matched before \\K is dropped from the match. Like a lookbehind, but with no limit on length: \\w+=\\K.* matches the value in key=value."
             }
           ]
         },
@@ -7972,7 +9128,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left.\n\n(?<close-open>…) also captures the text between the pair."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left.\n\n(?<close-open>…) also captures the text between the pair."
             }
           ]
         },
@@ -7998,7 +9154,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
             }
           ]
         },
@@ -8029,7 +9185,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
             }
           ]
         },
@@ -8126,16 +9282,62 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(<name>)yes|no). PCRE also takes (?(name)yes|no)."
+            }
+          ]
+        },
+        {
+          "id": "conditional-python",
+          "label": "Conditional: if group 1 matched, this, else that",
+          "alt": [
+            "Conditional",
+            "Conditionals",
+            "If then else"
+          ],
+          "answer": [
+            {
+              "text": "(?(1)yes|no)"
+            },
+            {
+              "tags": [
                 "Python",
-                ".NET/C#",
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(name)yes|no)."
+            }
+          ]
+        },
+        {
+          "id": "conditional-ruby",
+          "label": "Conditional: if group 1 matched, this, else that",
+          "alt": [
+            "Conditional",
+            "Conditionals",
+            "If then else"
+          ],
+          "answer": [
+            {
+              "text": "(?(1)yes|no)"
+            },
+            {
+              "tags": [
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(<name>)yes|no) in PCRE, Perl and Ruby, and (?(name)yes|no) in PCRE, Python and .NET."
+              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(<name>)yes|no)."
             }
           ]
         },
@@ -8182,14 +9384,37 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Chooses between two patterns by checking what comes next first: (?(?=\\d)\\d{3}|[a-z]{2}) matches three digits or two letters.\n\nLookbehinds work too."
+            }
+          ]
+        },
+        {
+          "id": "conditional-lookaround-dotnet",
+          "label": "Conditional: if a lookahead matches, this, else that",
+          "alt": [
+            "Conditional",
+            "Lookahead conditional",
+            "If then else"
+          ],
+          "answer": [
+            {
+              "text": "(?(?=x)yes|no)"
+            },
+            {
+              "tags": [
                 ".NET/C#"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Chooses between two patterns by checking what comes next first: (?(?=\\d)\\d{3}|[a-z]{2}) matches three digits or two letters.\n\nLookbehinds work too. .NET also takes (?(x)yes|no) when x isn't a group name."
+              "text": "Chooses between two patterns by checking what comes next first: (?(?=\\d)\\d{3}|[a-z]{2}) matches three digits or two letters.\n\nLookbehinds work too. Also (?(x)yes|no) when x isn't a group name."
             }
           ]
         },
@@ -8723,8 +9948,6 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "Python",
-                ".NET/C#",
                 "Ruby",
                 "Go",
                 "Rust"
@@ -8733,7 +9956,63 @@
           ],
           "detail": [
             {
-              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. Python allows (?i) only at the very start. Python: re.I. .NET: RegexOptions.IgnoreCase."
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern."
+            }
+          ]
+        },
+        {
+          "id": "flag-ignore-case-python",
+          "label": "Flag: ignore case",
+          "alt": [
+            "Case-insensitive",
+            "Flag",
+            "Flags",
+            "Modifier",
+            "Modifiers",
+            "Option",
+            "i flag"
+          ],
+          "answer": [
+            {
+              "text": "(?i) at the start"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. (?i) must be at the very start. Or pass re.I."
+            }
+          ]
+        },
+        {
+          "id": "flag-ignore-case-dotnet",
+          "label": "Flag: ignore case",
+          "alt": [
+            "Case-insensitive",
+            "Flag",
+            "Flags",
+            "Modifier",
+            "Modifiers",
+            "Option",
+            "i flag"
+          ],
+          "answer": [
+            {
+              "text": "(?i) at the start"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. Or RegexOptions.IgnoreCase."
             }
           ]
         },
@@ -8841,9 +10120,7 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "Python",
                 "Java",
-                ".NET/C#",
                 "Go",
                 "Rust"
               ]
@@ -8851,7 +10128,63 @@
           ],
           "detail": [
             {
-              "text": "Makes . match a newline as well, so .* can run across lines.\n\n.NET calls it Singleline. Python: re.S or re.DOTALL."
+              "text": "Makes . match a newline as well, so .* can run across lines."
+            }
+          ]
+        },
+        {
+          "id": "flag-dot-all-python",
+          "label": "Flag: dot matches newlines too (dot-all)",
+          "alt": [
+            "Dot-all",
+            "Dotall",
+            "Single-line mode",
+            "Singleline",
+            "Flag",
+            "Modifier",
+            "s flag"
+          ],
+          "answer": [
+            {
+              "text": "(?s)"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes . match a newline as well, so .* can run across lines.\n\nOr re.S, or re.DOTALL."
+            }
+          ]
+        },
+        {
+          "id": "flag-dot-all-dotnet",
+          "label": "Flag: dot matches newlines too (dot-all)",
+          "alt": [
+            "Dot-all",
+            "Dotall",
+            "Single-line mode",
+            "Singleline",
+            "Flag",
+            "Modifier",
+            "s flag"
+          ],
+          "answer": [
+            {
+              "text": "(?s)"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes . match a newline as well, so .* can run across lines.\n\nCalled Singleline: RegexOptions.Singleline."
             }
           ]
         },
@@ -8907,7 +10240,7 @@
           ],
           "detail": [
             {
-              "text": "Makes . match a newline as well, so .* can run across lines.\n\nRuby's m is everyone else's s."
+              "text": "Makes . match a newline as well, so .* can run across lines.\n\nRuby's m means what s means elsewhere."
             }
           ]
         },
@@ -8957,7 +10290,6 @@
             {
               "tags": [
                 "PCRE/Perl",
-                "Python",
                 "Java",
                 ".NET/C#",
                 "Go",
@@ -8967,7 +10299,33 @@
           ],
           "detail": [
             {
-              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nPython: re.M or re.MULTILINE."
+              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text."
+            }
+          ]
+        },
+        {
+          "id": "flag-multiline-python",
+          "label": "Flag: ^ and $ match at every line (multi-line)",
+          "alt": [
+            "Multiline",
+            "Multi-line mode",
+            "m flag",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?m)"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nOr re.M, or re.MULTILINE."
             }
           ]
         },
@@ -9071,17 +10429,71 @@
             },
             {
               "tags": [
-                "Python",
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nOr re.X, or re.VERBOSE."
+            }
+          ]
+        },
+        {
+          "id": "flag-verbose-java",
+          "label": "Flag: spaces and # comments in the pattern (verbose)",
+          "alt": [
+            "Verbose",
+            "Extended mode",
+            "Free-spacing",
+            "x flag",
+            "Comments",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?x)"
+            },
+            {
+              "tags": [
                 "Java",
                 ".NET/C#",
-                "Ruby",
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space."
+            }
+          ]
+        },
+        {
+          "id": "flag-verbose-rust",
+          "label": "Flag: spaces and # comments in the pattern (verbose)",
+          "alt": [
+            "Verbose",
+            "Extended mode",
+            "Free-spacing",
+            "x flag",
+            "Comments",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?x)"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nPython: re.X or re.VERBOSE. Rust ignores spaces inside character classes too."
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nSpaces inside character classes are ignored too."
             }
           ]
         },
@@ -9260,11 +10672,36 @@
           ],
           "answer": [
             {
-              "text": "Perl: the /g flag. Others: a find-all function"
+              "text": "Perl: the /g flag. PHP: preg_match_all"
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Without it, matching stops at the first match.\n\nSee Code."
+            }
+          ]
+        },
+        {
+          "id": "flag-global-python",
+          "label": "Flag: find every match (global)",
+          "alt": [
+            "Global",
+            "g flag",
+            "All matches",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "A find-all function"
+            },
+            {
+              "tags": [
                 "Python",
                 "Java",
                 ".NET/C#",
@@ -9490,15 +10927,67 @@
             },
             {
               "tags": [
-                "Python",
-                ".NET/C#",
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nre.ASCII turns it off."
+            }
+          ]
+        },
+        {
+          "id": "flag-unicode-classes-dotnet",
+          "label": "Flag: \\w, \\d and \\b for every alphabet",
+          "alt": [
+            "Unicode classes",
+            "UCP",
+            "Unicode word characters",
+            "(?U)",
+            "(*UCP)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "On by default"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nRegexOptions.ECMAScript turns it off."
+            }
+          ]
+        },
+        {
+          "id": "flag-unicode-classes-rust",
+          "label": "Flag: \\w, \\d and \\b for every alphabet",
+          "alt": [
+            "Unicode classes",
+            "UCP",
+            "Unicode word characters",
+            "(?U)",
+            "(*UCP)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "On by default"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nPython: re.ASCII turns it off. .NET: RegexOptions.ECMAScript. Rust: (?-u)."
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\n(?-u) turns it off."
             }
           ]
         },
@@ -9654,15 +11143,63 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
-                "Python",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nPCRE2 from 10.43, and Perl."
+            }
+          ]
+        },
+        {
+          "id": "flag-ascii-python",
+          "label": "Flag: \\w, \\d and \\s for ASCII only",
+          "alt": [
+            "ASCII",
+            "Flag",
+            "(?a)",
+            "re.ASCII"
+          ],
+          "answer": [
+            {
+              "text": "(?a)"
+            },
+            {
+              "tags": [
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nOr re.A, or re.ASCII."
+            }
+          ]
+        },
+        {
+          "id": "flag-ascii-ruby",
+          "label": "Flag: \\w, \\d and \\s for ASCII only",
+          "alt": [
+            "ASCII",
+            "Flag",
+            "(?a)",
+            "re.ASCII"
+          ],
+          "answer": [
+            {
+              "text": "(?a)"
+            },
+            {
+              "tags": [
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nPCRE2 from 10.43, and Perl. Python: re.A or re.ASCII."
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9."
             }
           ]
         },
@@ -9756,14 +11293,38 @@
             },
             {
               "tags": [
-                "JavaScript",
+                "JavaScript"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\n\\s still matches Unicode spaces."
+            }
+          ]
+        },
+        {
+          "id": "flag-ascii-go",
+          "label": "Flag: \\w, \\d and \\s for ASCII only",
+          "alt": [
+            "ASCII",
+            "Flag",
+            "(?a)",
+            "re.ASCII"
+          ],
+          "answer": [
+            {
+              "text": "Already ASCII for \\w and \\d"
+            },
+            {
+              "tags": [
                 "Go"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nJavaScript's \\s still matches Unicode spaces."
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9."
             }
           ]
         },
@@ -9861,7 +11422,6 @@
               "tags": [
                 "JavaScript",
                 "Python",
-                "Java",
                 ".NET/C#",
                 "Ruby",
                 "POSIX ERE",
@@ -9871,7 +11431,32 @@
           ],
           "detail": [
             {
-              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\nJava's (?U) means something else: Unicode classes."
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again."
+            }
+          ]
+        },
+        {
+          "id": "flag-ungreedy-java",
+          "label": "Flag: swap greedy and lazy (ungreedy)",
+          "alt": [
+            "Ungreedy",
+            "U flag",
+            "Lazy by default",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\n(?U) means something else here: Unicode classes."
             }
           ]
         },
@@ -9890,14 +11475,38 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Only named groups capture; plain (…) groups act like (?:…).\n\nPCRE2 from 10.30, Perl from 5.22."
+            }
+          ]
+        },
+        {
+          "id": "flag-no-capture-dotnet",
+          "label": "Flag: plain groups don't capture (explicit capture)",
+          "alt": [
+            "Explicit capture",
+            "No auto capture",
+            "(?n)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "(?n)"
+            },
+            {
+              "tags": [
                 ".NET/C#"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Only named groups capture; plain (…) groups act like (?:…).\n\nPCRE2 from 10.30, Perl from 5.22. .NET: RegexOptions.ExplicitCapture."
+              "text": "Only named groups capture; plain (…) groups act like (?:…).\n\nOr RegexOptions.ExplicitCapture."
             }
           ]
         },
@@ -10261,7 +11870,32 @@
             },
             {
               "tags": [
-                "PCRE/Perl",
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nPHP also takes \\1 and ${1}."
+            }
+          ]
+        },
+        {
+          "id": "replace-group-js",
+          "label": "Replacement: group 1",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Backreference in replacement",
+            "$1"
+          ],
+          "answer": [
+            {
+              "text": "$1"
+            },
+            {
+              "tags": [
                 "JavaScript",
                 "Java",
                 ".NET/C#"
@@ -10270,7 +11904,7 @@
           ],
           "detail": [
             {
-              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nPHP also takes \\1 and ${1}."
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words."
             }
           ]
         },
@@ -10317,8 +11951,58 @@
             },
             {
               "tags": [
-                "Python",
-                "Ruby",
+                "Python"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nAlso \\g<1>."
+            }
+          ]
+        },
+        {
+          "id": "replace-group-ruby",
+          "label": "Replacement: group 1",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Backreference in replacement",
+            "$1"
+          ],
+          "answer": [
+            {
+              "text": "\\1"
+            },
+            {
+              "tags": [
+                "Ruby"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nIn a double-quoted string, write \"\\\\1\"."
+            }
+          ]
+        },
+        {
+          "id": "replace-group-ere",
+          "label": "Replacement: group 1",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Backreference in replacement",
+            "$1"
+          ],
+          "answer": [
+            {
+              "text": "\\1"
+            },
+            {
+              "tags": [
                 "POSIX ERE",
                 "POSIX BRE"
               ]
@@ -10326,7 +12010,7 @@
           ],
           "detail": [
             {
-              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nPython also takes \\g<1>. In a Ruby double-quoted string, write \"\\\\1\"."
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words."
             }
           ]
         },
@@ -10374,14 +12058,40 @@
             },
             {
               "tags": [
-                "Java",
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back everything the pattern matched. Replacing \\d+ with \"[whole match]\" wraps each number in brackets."
+            }
+          ]
+        },
+        {
+          "id": "replace-whole-dotnet",
+          "label": "Replacement: whole match",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Entire match",
+            "$0",
+            "$&"
+          ],
+          "answer": [
+            {
+              "text": "$0"
+            },
+            {
+              "tags": [
                 ".NET/C#"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Puts back everything the pattern matched. Replacing \\d+ with \"[whole match]\" wraps each number in brackets.\n\n.NET also takes $&."
+              "text": "Puts back everything the pattern matched. Replacing \\d+ with \"[whole match]\" wraps each number in brackets.\n\nAlso $&."
             }
           ]
         },
@@ -10563,7 +12273,31 @@
             {
               "tags": [
                 "Java",
-                ".NET/C#",
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back the text a named group captured."
+            }
+          ]
+        },
+        {
+          "id": "replace-named-go",
+          "label": "Replacement: named group",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Named capture"
+          ],
+          "answer": [
+            {
+              "text": "${name}"
+            },
+            {
+              "tags": [
                 "Go",
                 "Rust"
               ]
@@ -10571,7 +12305,7 @@
           ],
           "detail": [
             {
-              "text": "Puts back the text a named group captured.\n\nGo and Rust also take $name."
+              "text": "Puts back the text a named group captured.\n\nAlso $name."
             }
           ]
         },
@@ -12724,11 +14458,36 @@
           ],
           "answer": [
             {
-              "text": "grep -q 'p' file (add -E for ERE)"
+              "text": "grep -qE 'p' file"
             },
             {
               "tags": [
-                "POSIX ERE",
+                "POSIX ERE"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "True if the pattern matches anywhere in the text."
+            }
+          ]
+        },
+        {
+          "id": "code-test-bre",
+          "label": "Code: does it match?",
+          "alt": [
+            "Test",
+            "Is match",
+            "Contains",
+            "Search",
+            "Match"
+          ],
+          "answer": [
+            {
+              "text": "grep -q 'p' file"
+            },
+            {
+              "tags": [
                 "POSIX BRE"
               ]
             }
@@ -13426,11 +15185,35 @@
           ],
           "answer": [
             {
-              "text": "grep -o 'p' file (add -E for ERE)"
+              "text": "grep -oE 'p' file"
             },
             {
               "tags": [
-                "POSIX ERE",
+                "POSIX ERE"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gets every match in the text, in order."
+            }
+          ]
+        },
+        {
+          "id": "code-all-bre",
+          "label": "Code: every match",
+          "alt": [
+            "Find all",
+            "Global match",
+            "All matches",
+            "Scan"
+          ],
+          "answer": [
+            {
+              "text": "grep -o 'p' file"
+            },
+            {
+              "tags": [
                 "POSIX BRE"
               ]
             }
@@ -14156,11 +15939,35 @@
           ],
           "answer": [
             {
-              "text": "awk -F 'p', which reads p as ERE"
+              "text": "awk -F 'p'"
             },
             {
               "tags": [
-                "POSIX ERE",
+                "POSIX ERE"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Breaks the text into pieces wherever the pattern matches. Splitting on \\s*,\\s* turns \"a , b,c\" into a, b and c."
+            }
+          ]
+        },
+        {
+          "id": "code-split-bre",
+          "label": "Code: split on a pattern",
+          "alt": [
+            "Split",
+            "Tokenise",
+            "Tokenize",
+            "Separator"
+          ],
+          "answer": [
+            {
+              "text": "Not in BRE tools: awk -F 'p' splits, but reads p as ERE"
+            },
+            {
+              "tags": [
                 "POSIX BRE"
               ]
             }
@@ -14422,15 +16229,65 @@
                 "PCRE/Perl",
                 "JavaScript",
                 "Python",
-                "Java",
-                ".NET/C#",
+                "Java"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case."
+            }
+          ]
+        },
+        {
+          "id": "catastrophic-backtracking-dotnet",
+          "label": "Catastrophic backtracking: slow on some input",
+          "alt": [
+            "Catastrophic backtracking",
+            "ReDoS",
+            "Performance",
+            "Timeout",
+            "Exponential"
+          ],
+          "answer": [
+            {
+              "text": "Possible: avoid nested repeats such as (a+)+"
+            },
+            {
+              "tags": [
+                ".NET/C#"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\n.NET 7 and later can use RegexOptions.NonBacktracking."
+            }
+          ]
+        },
+        {
+          "id": "catastrophic-backtracking-ruby",
+          "label": "Catastrophic backtracking: slow on some input",
+          "alt": [
+            "Catastrophic backtracking",
+            "ReDoS",
+            "Performance",
+            "Timeout",
+            "Exponential"
+          ],
+          "answer": [
+            {
+              "text": "Possible: avoid nested repeats such as (a+)+"
+            },
+            {
+              "tags": [
                 "Ruby"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\n.NET 7 and later can use RegexOptions.NonBacktracking. Ruby 3.2 and later avoids most cases by itself."
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nRuby 3.2 and later avoids most cases by itself."
             }
           ]
         },
@@ -14457,7 +16314,7 @@
           ],
           "detail": [
             {
-              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nThat's why they have no backreferences or lookaround."
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nThat's why there are no backreferences or lookaround."
             }
           ]
         },
@@ -14578,14 +16435,38 @@
             },
             {
               "tags": [
-                "Go",
+                "Go"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a runaway match, so one bad pattern or input can't hang a program."
+            }
+          ]
+        },
+        {
+          "id": "match-limits-rust",
+          "label": "Limit how long a match can take",
+          "alt": [
+            "Timeout",
+            "Match limit",
+            "(*LIMIT_MATCH)",
+            "ReDoS"
+          ],
+          "answer": [
+            {
+              "text": "Not needed: matching takes linear time"
+            },
+            {
+              "tags": [
                 "Rust"
               ]
             }
           ],
           "detail": [
             {
-              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nRust limits the size of a compiled pattern instead: RegexBuilder::size_limit."
+              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nThe size of a compiled pattern is limited instead: RegexBuilder::size_limit."
             }
           ]
         },

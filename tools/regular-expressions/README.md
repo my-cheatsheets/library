@@ -22,6 +22,7 @@ node scripts/check.mjs
 - **Flavours:** each feature has one entry for each different syntax, tagged with the flavours that use it. Entries that read the same in every flavour carry all ten tags. Write a variant with `f()` and its ID gets the flavour's short name added, such as `lazy-pcre`. Don't change a published ID.
 - **Versions:** the versions the sheet describes are listed in the first section. Notes such as "PCRE2 from 10.43" come from PCRE2's ChangeLog and the Perl release notes.
 - **One-flavour sheets:** each keeps its flavour's entry for every feature, "Not supported" included, without the tags. Its IDs are the feature's ID, such as `lazy`, without the flavour's short name. The first two sections are written for each sheet: `FLAVOURS` holds each one's name, versions, description and tags.
+- **Notes:** a note only talks about the flavours its entry is tagged with. When part of a note applies to only some of a variant's flavours, give the note as `[[flavours, text], …]`, with `'*'` for text they share, and the variant is split into one entry per different note.
 - **Not supported:** a flavour without a feature gets an answer of "Not supported", with a note on the nearest thing it has.
 
 ## Checking the syntax

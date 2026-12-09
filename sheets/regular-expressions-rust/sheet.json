@@ -69,7 +69,7 @@
           ],
           "detail": [
             {
-              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived. Some notes mention other flavours, where they help to explain the difference."
+              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived."
             }
           ]
         }
@@ -134,7 +134,7 @@
           ],
           "detail": [
             {
-              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. JavaScript and Java also leave out \\r and the Unicode line separators. In sed, it matches a newline once lines have been joined with N."
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags."
             }
           ]
         },
@@ -245,7 +245,7 @@
           ],
           "detail": [
             {
-              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde.\n\nIn Ruby, codes above 7F stand for bytes, not characters: use \\u00A9 for ©."
+              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde."
             }
           ]
         },
@@ -267,7 +267,7 @@
           ],
           "detail": [
             {
-              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nJava and Rust also take \\u263A. PCRE2 and Perl also take \\N{U+263A}. Rust also takes \\u{263A} and \\U0001F600."
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nAlso \\u263A, \\u{263A} and \\U0001F600."
             }
           ]
         },
@@ -414,7 +414,7 @@
           ],
           "detail": [
             {
-              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. In Java, Ruby and Rust, escape [ as well. JavaScript with the v flag also needs ( ) [ ] { } / - \\ and | escaped."
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. Escape [ as well."
             }
           ]
         },
@@ -638,7 +638,7 @@
           ],
           "detail": [
             {
-              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only in JavaScript, Java, PCRE, Ruby and Go. Unicode letters too in Python, .NET, Rust and Perl."
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nMatches letters and digits from every alphabet, such as é and ж."
             }
           ]
         },
@@ -680,7 +680,7 @@
           ],
           "detail": [
             {
-              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nGo leaves out the vertical tab. JavaScript, Python, .NET, Rust and Perl also match Unicode spaces, such as the non-breaking space; Java, PCRE, Ruby and Go don't."
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nAlso matches Unicode spaces, such as the non-breaking space."
             }
           ]
         },
@@ -801,7 +801,7 @@
           ],
           "detail": [
             {
-              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIn JavaScript, Intl.Segmenter splits text into graphemes."
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji."
             }
           ]
         },
@@ -839,7 +839,7 @@
           ],
           "detail": [
             {
-              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII in Python, RegexOptions.ECMAScript in .NET, [0-9] in Rust."
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: [0-9]."
             }
           ]
         }
@@ -1174,7 +1174,7 @@
           ],
           "detail": [
             {
-              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nPCRE, Perl, Java, Go and Rust also take \\pL for one-letter names. Ruby also writes not-a-letter as \\p{^L}."
+              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nAlso \\pL for one-letter names."
             }
           ]
         },
@@ -1243,7 +1243,7 @@
           ],
           "detail": [
             {
-              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on. In Ruby, ^ is always the start of a line."
+              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on."
             }
           ]
         },
@@ -1264,7 +1264,7 @@
           ],
           "detail": [
             {
-              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too, but in PCRE, Perl, Java, .NET and Ruby it also matches before a final newline."
+              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too."
             }
           ]
         },
@@ -1583,7 +1583,7 @@
           ],
           "detail": [
             {
-              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>.\n\nIn Ruby, {4}? means an optional {4}, not a lazy one."
+              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>."
             }
           ]
         },
@@ -1690,7 +1690,7 @@
           ],
           "detail": [
             {
-              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nGo from 1.22, Rust's regex from 1.9. PCRE, .NET and Ruby also take (?'name'…). PCRE, Go and Rust also take (?P<name>…)."
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nFrom regex 1.9. Also (?P<name>…)."
             }
           ]
         },
@@ -1814,7 +1814,7 @@
           ],
           "detail": [
             {
-              "text": "Matches the exact text a group captured, again. (\\w)\\1 matches a doubled letter, such as the ll in hello. \\b(\\w+) \\1\\b finds a repeated word.\n\nGo and Rust guarantee linear time, which backreferences would break."
+              "text": "Matches the exact text a group captured, again. (\\w)\\1 matches a doubled letter, such as the ll in hello. \\b(\\w+) \\1\\b finds a repeated word.\n\nMatching is guaranteed to take linear time, which backreferences would break."
             }
           ]
         },
@@ -2089,7 +2089,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
             }
           ]
         },
@@ -2331,7 +2331,7 @@
           ],
           "detail": [
             {
-              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. Python allows (?i) only at the very start. Python: re.I. .NET: RegexOptions.IgnoreCase."
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern."
             }
           ]
         },
@@ -2354,7 +2354,7 @@
           ],
           "detail": [
             {
-              "text": "Makes . match a newline as well, so .* can run across lines.\n\n.NET calls it Singleline. Python: re.S or re.DOTALL."
+              "text": "Makes . match a newline as well, so .* can run across lines."
             }
           ]
         },
@@ -2375,7 +2375,7 @@
           ],
           "detail": [
             {
-              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nPython: re.M or re.MULTILINE."
+              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text."
             }
           ]
         },
@@ -2398,7 +2398,7 @@
           ],
           "detail": [
             {
-              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nPython: re.X or re.VERBOSE. Rust ignores spaces inside character classes too."
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nSpaces inside character classes are ignored too."
             }
           ]
         },
@@ -2434,7 +2434,7 @@
           ],
           "answer": [
             {
-              "text": "Perl: the /g flag. Others: a find-all function"
+              "text": "A find-all function"
             }
           ],
           "detail": [
@@ -2483,7 +2483,7 @@
           ],
           "detail": [
             {
-              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nPython: re.ASCII turns it off. .NET: RegexOptions.ECMAScript. Rust: (?-u)."
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\n(?-u) turns it off."
             }
           ]
         },
@@ -2674,7 +2674,7 @@
           ],
           "detail": [
             {
-              "text": "Puts back the text a named group captured.\n\nGo and Rust also take $name."
+              "text": "Puts back the text a named group captured.\n\nAlso $name."
             }
           ]
         },
@@ -3214,7 +3214,7 @@
           ],
           "detail": [
             {
-              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nThat's why they have no backreferences or lookaround."
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nThat's why there are no backreferences or lookaround."
             }
           ]
         },
@@ -3234,7 +3234,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nRust limits the size of a compiled pattern instead: RegexBuilder::size_limit."
+              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nThe size of a compiled pattern is limited instead: RegexBuilder::size_limit."
             }
           ]
         },

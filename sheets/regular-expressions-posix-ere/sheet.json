@@ -70,7 +70,7 @@
           ],
           "detail": [
             {
-              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived. Some notes mention other flavours, where they help to explain the difference."
+              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived."
             }
           ]
         }
@@ -126,7 +126,7 @@
           ],
           "detail": [
             {
-              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. JavaScript and Java also leave out \\r and the Unicode line separators. In sed, it matches a newline once lines have been joined with N."
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. In sed, it matches a newline once lines have been joined with N."
             }
           ]
         },
@@ -793,7 +793,7 @@
           ],
           "detail": [
             {
-              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIn JavaScript, Intl.Segmenter splits text into graphemes."
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji."
             }
           ]
         },
@@ -2081,7 +2081,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
             }
           ]
         },
@@ -2515,7 +2515,7 @@
           ],
           "detail": [
             {
-              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\nJava's (?U) means something else: Unicode classes."
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again."
             }
           ]
         },
@@ -2624,7 +2624,7 @@
           ],
           "detail": [
             {
-              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nPython also takes \\g<1>. In a Ruby double-quoted string, write \"\\\\1\"."
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words."
             }
           ]
         },
@@ -3031,7 +3031,7 @@
           ],
           "answer": [
             {
-              "text": "grep -q 'p' file (add -E for ERE)"
+              "text": "grep -qE 'p' file"
             }
           ],
           "detail": [
@@ -3091,7 +3091,7 @@
           ],
           "answer": [
             {
-              "text": "grep -o 'p' file (add -E for ERE)"
+              "text": "grep -oE 'p' file"
             }
           ],
           "detail": [
@@ -3154,7 +3154,7 @@
           ],
           "answer": [
             {
-              "text": "awk -F 'p', which reads p as ERE"
+              "text": "awk -F 'p'"
             }
           ],
           "detail": [

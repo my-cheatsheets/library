@@ -68,7 +68,7 @@
           ],
           "detail": [
             {
-              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived. Some notes mention other flavours, where they help to explain the difference."
+              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived."
             }
           ]
         }
@@ -115,7 +115,7 @@
           ],
           "detail": [
             {
-              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. JavaScript and Java also leave out \\r and the Unicode line separators. In sed, it matches a newline once lines have been joined with N."
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags."
             }
           ]
         },
@@ -226,7 +226,7 @@
           ],
           "detail": [
             {
-              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde.\n\nIn Ruby, codes above 7F stand for bytes, not characters: use \\u00A9 for ©."
+              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde."
             }
           ]
         },
@@ -288,7 +288,7 @@
           ],
           "detail": [
             {
-              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nPython from 3.8, Java from 9."
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nFrom Python 3.8."
             }
           ]
         },
@@ -395,7 +395,7 @@
           ],
           "detail": [
             {
-              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. In Java, Ruby and Rust, escape [ as well. JavaScript with the v flag also needs ( ) [ ] { } / - \\ and | escaped."
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last."
             }
           ]
         },
@@ -619,7 +619,7 @@
           ],
           "detail": [
             {
-              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only in JavaScript, Java, PCRE, Ruby and Go. Unicode letters too in Python, .NET, Rust and Perl."
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nMatches letters and digits from every alphabet, such as é and ж."
             }
           ]
         },
@@ -661,7 +661,7 @@
           ],
           "detail": [
             {
-              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nGo leaves out the vertical tab. JavaScript, Python, .NET, Rust and Perl also match Unicode spaces, such as the non-breaking space; Java, PCRE, Ruby and Go don't."
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nAlso matches Unicode spaces, such as the non-breaking space."
             }
           ]
         },
@@ -782,7 +782,7 @@
           ],
           "detail": [
             {
-              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIn JavaScript, Intl.Segmenter splits text into graphemes."
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji."
             }
           ]
         },
@@ -820,7 +820,7 @@
           ],
           "detail": [
             {
-              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII in Python, RegexOptions.ECMAScript in .NET, [0-9] in Rust."
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII."
             }
           ]
         }
@@ -846,7 +846,7 @@
           ],
           "detail": [
             {
-              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies.\n\nWriting [[:alpha:]] isn't an error, but it's read as ordinary characters in brackets, so it doesn't match letters. Python gives a warning."
+              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies.\n\nWriting [[:alpha:]] isn't an error, but it's read as ordinary characters in brackets, so it doesn't match letters. re gives a warning."
             }
           ]
         },
@@ -1224,7 +1224,7 @@
           ],
           "detail": [
             {
-              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on. In Ruby, ^ is always the start of a line."
+              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on."
             }
           ]
         },
@@ -1542,7 +1542,7 @@
           ],
           "detail": [
             {
-              "text": "Repeats the item before it between none and that many times.\n\nPCRE2 from 10.43, Perl from 5.34."
+              "text": "Repeats the item before it between none and that many times."
             }
           ]
         },
@@ -1564,7 +1564,7 @@
           ],
           "detail": [
             {
-              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>.\n\nIn Ruby, {4}? means an optional {4}, not a lazy one."
+              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>."
             }
           ]
         },
@@ -1584,7 +1584,7 @@
           ],
           "detail": [
             {
-              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed.\n\nPython from 3.11."
+              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed.\n\nFrom Python 3.11."
             }
           ]
         }
@@ -1728,7 +1728,7 @@
           ],
           "detail": [
             {
-              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking.\n\nPython from 3.11. PCRE2 also spells it (*atomic:…)."
+              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking.\n\nFrom Python 3.11."
             }
           ]
         },
@@ -1862,7 +1862,7 @@
           ],
           "detail": [
             {
-              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters.\n\nPCRE2 and Perl also spell it (*pla:…)."
+              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters."
             }
           ]
         },
@@ -1883,7 +1883,7 @@
           ],
           "detail": [
             {
-              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %.\n\nPCRE2 and Perl also spell it (*nla:…)."
+              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %."
             }
           ]
         },
@@ -1904,7 +1904,7 @@
           ],
           "detail": [
             {
-              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\nHow long y can be: any length in JavaScript and .NET. A limited range, such as a{1,3}, in Java, in PCRE2 from 10.43 and in Perl from 5.30. Fixed in Python. In Ruby, each alternative can have its own fixed length. PCRE2 and Perl also spell it (*plb:…)."
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\".\n\ny must have a fixed length."
             }
           ]
         },
@@ -1925,7 +1925,7 @@
           ],
           "detail": [
             {
-              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…). PCRE2 and Perl also spell it (*nlb:…). Ruby doesn't allow capturing groups inside."
+              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\".\n\nThe same length limits as for (?<=…)."
             }
           ]
         },
@@ -2070,7 +2070,7 @@
           ],
           "detail": [
             {
-              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+              "text": "A way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
             }
           ]
         },
@@ -2108,7 +2108,7 @@
           ],
           "detail": [
             {
-              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(<name>)yes|no) in PCRE, Perl and Ruby, and (?(name)yes|no) in PCRE, Python and .NET."
+              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word.\n\nA named group works too: (?(name)yes|no)."
             }
           ]
         },
@@ -2312,7 +2312,7 @@
           ],
           "detail": [
             {
-              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. Python allows (?i) only at the very start. Python: re.I. .NET: RegexOptions.IgnoreCase."
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. (?i) must be at the very start. Or pass re.I."
             }
           ]
         },
@@ -2335,7 +2335,7 @@
           ],
           "detail": [
             {
-              "text": "Makes . match a newline as well, so .* can run across lines.\n\n.NET calls it Singleline. Python: re.S or re.DOTALL."
+              "text": "Makes . match a newline as well, so .* can run across lines.\n\nOr re.S, or re.DOTALL."
             }
           ]
         },
@@ -2356,7 +2356,7 @@
           ],
           "detail": [
             {
-              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nPython: re.M or re.MULTILINE."
+              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nOr re.M, or re.MULTILINE."
             }
           ]
         },
@@ -2379,7 +2379,7 @@
           ],
           "detail": [
             {
-              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nPython: re.X or re.VERBOSE. Rust ignores spaces inside character classes too."
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nOr re.X, or re.VERBOSE."
             }
           ]
         },
@@ -2415,7 +2415,7 @@
           ],
           "answer": [
             {
-              "text": "Perl: the /g flag. Others: a find-all function"
+              "text": "A find-all function"
             }
           ],
           "detail": [
@@ -2464,7 +2464,7 @@
           ],
           "detail": [
             {
-              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nPython: re.ASCII turns it off. .NET: RegexOptions.ECMAScript. Rust: (?-u)."
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nre.ASCII turns it off."
             }
           ]
         },
@@ -2484,7 +2484,7 @@
           ],
           "detail": [
             {
-              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nPCRE2 from 10.43, and Perl. Python: re.A or re.ASCII."
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9.\n\nOr re.A, or re.ASCII."
             }
           ]
         },
@@ -2504,7 +2504,7 @@
           ],
           "detail": [
             {
-              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\nJava's (?U) means something else: Unicode classes."
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again."
             }
           ]
         },
@@ -2613,7 +2613,7 @@
           ],
           "detail": [
             {
-              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nPython also takes \\g<1>. In a Ruby double-quoted string, write \"\\\\1\"."
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\nAlso \\g<1>."
             }
           ]
         },
@@ -3195,7 +3195,7 @@
           ],
           "detail": [
             {
-              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\n.NET 7 and later can use RegexOptions.NonBacktracking. Ruby 3.2 and later avoids most cases by itself."
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case."
             }
           ]
         },

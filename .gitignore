@@ -4,3 +4,5 @@ _site/
 .idea/
 tools/planets-of-the-solar-system/photos/
 __pycache__/
+tools/us-presidents/photos/
+tools/us-presidents/pages/

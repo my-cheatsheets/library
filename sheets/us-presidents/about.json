@@ -1,0 +1,186 @@
+{
+  "group": "History",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Portrait of George Washington, traced from a painting by Gilbert Stuart (1803): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+    },
+    {
+      "text": "Portrait of John Adams, traced from a painting by Gilbert Stuart (about 1800–1815), National Gallery of Art: CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933.jpg"
+    },
+    {
+      "text": "Portrait of Thomas Jefferson, traced from a painting by Rembrandt Peale (1800): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg"
+    },
+    {
+      "text": "Portrait of James Madison, traced from a painting by John Vanderlyn (1816): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg"
+    },
+    {
+      "text": "Portrait of James Monroe, traced from a painting by Samuel F. B. Morse (about 1819): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Monroe_White_House_portrait_1819_(cropped)(2).jpg"
+    },
+    {
+      "text": "Portrait of John Quincy Adams, traced from a daguerreotype by Mathew Brady (about 1843–1848): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:JQA_Photo_Crop_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Andrew Jackson, traced from a painting by Ralph E. W. Earl: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Andrew_jackson_head_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Martin Van Buren, traced from a photo by Mathew Brady (about 1855–1858): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_by_Mathew_Brady_c1855-58-(4).jpg"
+    },
+    {
+      "text": "Portrait of William Henry Harrison, traced from a painting by Albert Gallatin Hoit (1840): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_crop.jpg"
+    },
+    {
+      "text": "Portrait of John Tyler, traced from a painting by George P. A. Healy (1842), National Portrait Gallery: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tyler,_John,_by_Healy_(1842,_NPG_2019_13)_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of James K. Polk, traced from a daguerreotype by Mathew Brady (1849): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:James_K._Polk_restored_(3x4_cropped).jpg"
+    },
+    {
+      "text": "Portrait of Zachary Taylor, traced from a daguerreotype, maker unknown (about 1843–1845): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Zachary_Taylor_restored_and_cropped_(3.5x4.5_cropped)_(2).jpg"
+    },
+    {
+      "text": "Portrait of Millard Fillmore, traced from a photo by Mathew Brady (about 1855–1865): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Millard_Fillmore_Better_Crop_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Franklin Pierce, traced from a photo, maker unknown (1858): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Franklin_Pierce_(1858).jpg"
+    },
+    {
+      "text": "Portrait of James Buchanan, traced from a photo from Mathew Brady's studio: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Buchanan_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Abraham Lincoln, traced from a photo by Alexander Gardner (1863): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+    },
+    {
+      "text": "Portrait of Andrew Johnson, traced from a photo by Mathew Brady (about 1870): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Andrew_Johnson_photo_portrait_head_and_shoulders,_c1870-1880-Edit1.jpg"
+    },
+    {
+      "text": "Portrait of Ulysses S. Grant, traced from a photo from the Brady-Handy collection, Library of Congress (1870s): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Rutherford B. Hayes, traced from a photo by Mathew Brady (1870s): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg"
+    },
+    {
+      "text": "Portrait of James A. Garfield, traced from a photo from the Brady-Handy collection, Library of Congress (1881): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Abram_Garfield,_photo_portrait_seated.jpg"
+    },
+    {
+      "text": "Portrait of Chester A. Arthur, traced from a photo by Abraham Bogardus (1880s), restored by Adam Cuerden: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Chester_A._Arthur_by_Abraham_Bogardus_(cropped)_(2).jpg"
+    },
+    {
+      "text": "Portrait of Grover Cleveland, traced from a photo by Napoleon Sarony (1892): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg"
+    },
+    {
+      "text": "Portrait of Benjamin Harrison, traced from a photo by the Pach Brothers (1896), restored by Adam Cuerden: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Pach_Brothers_-_Benjamin_Harrison_(cropped)_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of William McKinley, traced from a photo, maker unknown (about 1900): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:McKinley_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Theodore Roosevelt, traced from a photo by the Pach Brothers (1904), restored by Adam Cuerden: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg"
+    },
+    {
+      "text": "Portrait of William Howard Taft, traced from a photo by the Pach Brothers (1908), restored by Adam Cuerden: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Howard_Taft_by_Pach_Brothers_(3x4_ropped)_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Woodrow Wilson, traced from a photo by Harris & Ewing (1914): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg"
+    },
+    {
+      "text": "Portrait of Warren G. Harding, traced from a photo by Harris & Ewing: public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Warren_G._Harding_1920s_portrait_(3x4_cropped).jpg"
+    },
+    {
+      "text": "Portrait of Calvin Coolidge, traced from a photo by Harris & Ewing (about 1924): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Calvin_Coolidge,_1924_portrait_photograph_(3x4_cropped_2).jpeg"
+    },
+    {
+      "text": "Portrait of Herbert Hoover, traced from a photo by Underwood & Underwood (1928): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg"
+    },
+    {
+      "text": "Portrait of Franklin D. Roosevelt, traced from a photo by Leon Perskie (1944), FDR Presidential Library & Museum: CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg"
+    },
+    {
+      "text": "Portrait of Harry S. Truman, traced from a photo from the Harry S. Truman Library, National Archives (about 1947): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Dwight D. Eisenhower, traced from an official White House photo (1959): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg"
+    },
+    {
+      "text": "Portrait of John F. Kennedy, traced from an official White House photo by Cecil Stoughton (1963): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"
+    },
+    {
+      "text": "Portrait of Lyndon B. Johnson, traced from a photo by Arnold Newman for the White House (1964): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg"
+    },
+    {
+      "text": "Portrait of Richard Nixon, traced from an official portrait photo (1972): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg"
+    },
+    {
+      "text": "Portrait of Gerald Ford, traced from an official White House photo by David Hume Kennerly (1974): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gerald_Ford_presidential_portrait_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Jimmy Carter, traced from an official White House photo (1977): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg"
+    },
+    {
+      "text": "Portrait of Ronald Reagan, traced from an official White House photo by Michael Evans (1981): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg"
+    },
+    {
+      "text": "Portrait of George H. W. Bush, traced from an official White House photo by David Valdez (1989): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg"
+    },
+    {
+      "text": "Portrait of Bill Clinton, traced from an official White House photo by Bob McNeely (1993): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg"
+    },
+    {
+      "text": "Portrait of George W. Bush, traced from an official White House photo by Eric Draper (2003): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg"
+    },
+    {
+      "text": "Portrait of Barack Obama, traced from an official White House photo by Pete Souza (2012): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg"
+    },
+    {
+      "text": "Portrait of Donald Trump, traced from an official White House photo by Daniel Torok (2025): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+    },
+    {
+      "text": "Portrait of Joe Biden, traced from an official White House photo by Adam Schultz (2021): public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait_(3x4_cropped2).jpg"
+    }
+  ]
+}

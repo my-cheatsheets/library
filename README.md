@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [US Presidents](sheets/us-presidents/sheet.json) | Every president from Washington to Trump, by era, each with a portrait traced from an official or period portrait, their number, years, party, vice presidents and state of birth, and a few neutral facts about the term. Then why there are 47 presidencies but 45 presidents, lost parties, deaths in office and impeachments, the Electoral College, the two-term limit and the order of succession. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

@@ -1,0 +1,29 @@
+{
+  "cheatsheet": "~/Documents/Cheat sheets/Glossary.json",
+  "sheet": {
+    "title": "Glossary",
+    "description": "Acronyms and terms, with what they stand for. One entry per term for each source it's from, tagged with the source.",
+    "tags": ["glossary", "acronyms"]
+  },
+  "sections": [
+    { "id": "products", "title": "Products" },
+    { "id": "teams", "title": "Teams and functions" },
+    { "id": "tech", "title": "Tech terms" }
+  ],
+  "sources": {
+    "intranet": {
+      "type": "confluence",
+      "root": "https://confluence.example.com",
+      "credential": { "dpapi": "~/.confluence/pat.xml" },
+      "spaces": []
+    },
+    "wikipedia": {
+      "type": "wikipedia",
+      "root": "https://en.wikipedia.org"
+    },
+    "handbook": {
+      "instructions": "Search the handbook at https://handbook.example.com with the web-fetch agent. Its glossary page lists most acronyms.",
+      "tag": "team handbook"
+    }
+  }
+}

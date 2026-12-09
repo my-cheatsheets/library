@@ -7,6 +7,7 @@ These [Claude Code](https://claude.com/claude-code) skills show how a personal c
 | [ed-controls-cheatsheet](ed-controls-cheatsheet/SKILL.md) | An Elite Dangerous controls sheet, from the bindings the game is using, on Windows | When the bindings change |
 | [pl-squad-numbers-cheatsheet](pl-squad-numbers-cheatsheet/SKILL.md) | Premier League squad numbers, with each player's position, country, date of birth and squad registration | Before each season, and after each transfer window |
 | [festival-lineup-cheatsheet](festival-lineup-cheatsheet/SKILL.md) | A music festival's lineup: every act announced, with its style, genres, lineup, similar bands and top tracks | As more acts are announced, and when the days and stages come out |
+| [glossary-cheatsheet](glossary-cheatsheet/SKILL.md) | A glossary of acronyms and terms, looked up in the sources you configure, such as a Confluence site or Wikipedia, with one entry per term per source, tagged with the source | Each time a new term is looked up |
 
 ## What they show
 

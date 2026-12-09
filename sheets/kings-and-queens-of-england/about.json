@@ -1,0 +1,258 @@
+{
+  "group": "History",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Reign dates: Wikipedia, List of English monarchs (following the Handbook of British Chronology)",
+      "url": "https://en.wikipedia.org/wiki/List_of_English_monarchs"
+    },
+    {
+      "text": "Reign dates after 1707: Wikipedia, List of British monarchs",
+      "url": "https://en.wikipedia.org/wiki/List_of_British_monarchs"
+    },
+    {
+      "text": "Reign years checked against: The Royal Family, English Monarchs and United Kingdom Monarchs",
+      "url": "https://www.royal.uk/english-monarchs-ad-400-1603"
+    },
+    {
+      "text": "Portrait of Æthelstan, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%86thelstan_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Edmund I, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edmund_I_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Eadred, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Eadred_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Eadwig, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Eadwig_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Edgar, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edgar_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Edward the Martyr, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_the_Martyr_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Æthelred II, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%86thelred_the_Unready_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Sweyn Forkbeard, traced from a drawing by Matthew Paris, about 1240 (Cambridge University Library)",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweyn_Forkbeard_in_the_Cambridge_University_Library.jpg"
+    },
+    {
+      "text": "Portrait of Edmund II, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edmund_Ironside_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Cnut, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cnut_the_Great_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Harold I, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Harold_Harefoot_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Harthacnut, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Harthacnut_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Edward the Confessor, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_the_Confessor_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of Harold II, traced from a genealogical roll of the kings of England of about 1300 (British Library, Royal MS 14 B V)",
+      "url": "https://commons.wikimedia.org/wiki/File:Harold_Godwinson_-_MS_Royal_14_B_V.jpg"
+    },
+    {
+      "text": "Portrait of William I, traced from the Bayeux Tapestry, 1070s",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_William.jpg"
+    },
+    {
+      "text": "Portrait of William II, traced from Matthew Paris's Historia Anglorum, 1250s",
+      "url": "https://commons.wikimedia.org/wiki/File:William_II_of_England_Historia_Anglorum.png"
+    },
+    {
+      "text": "Portrait of Henry I, traced from a 13th-century manuscript",
+      "url": "https://commons.wikimedia.org/wiki/File:Henry_I_of_England.jpg"
+    },
+    {
+      "text": "Portrait of Stephen, traced from a drawing by Matthew Paris, 13th century",
+      "url": "https://commons.wikimedia.org/wiki/File:Stepan_Paris.jpg"
+    },
+    {
+      "text": "Portrait of Empress Matilda, traced from the Gospels of Henry the Lion, about 1188",
+      "url": "https://commons.wikimedia.org/wiki/File:Empress_Matilda.png"
+    },
+    {
+      "text": "Portrait of Henry II, traced from Matthew Paris's Historia Anglorum (British Library, Royal MS 14 C VII)",
+      "url": "https://commons.wikimedia.org/wiki/File:BL_MS_Royal_14_C_VII_f.9_%28Henry_II%29.jpg"
+    },
+    {
+      "text": "Portrait of Richard I, traced from Matthew Paris's Historia Anglorum (British Library, Royal MS 14 C VII)",
+      "url": "https://commons.wikimedia.org/wiki/File:BL_MS_Royal_14_C_VII_f.9_%28Richard_I%29_%28cropped%29.jpg"
+    },
+    {
+      "text": "Portrait of John, traced from Matthew Paris's Historia Anglorum (British Library, Royal MS 14 C VII)",
+      "url": "https://commons.wikimedia.org/wiki/File:BL_MS_Royal_14_C_VII_f.9_%28John%29_%28cropped%29.jpg"
+    },
+    {
+      "text": "Portrait of Henry III, traced from a manuscript of about 1280 to 1300 showing his coronation",
+      "url": "https://commons.wikimedia.org/wiki/File:HenryIII.jpg"
+    },
+    {
+      "text": "Portrait of Edward I, traced from a painting on the sedilia in Westminster Abbey",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_I_-_Westminster_Abbey_Sedilia.jpg"
+    },
+    {
+      "text": "Portrait of Edward II, traced from a chronicle of England of about 1307 to 1327 (British Library, Royal MS 20 A II)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_II_-_British_Library_Royal_20_A_ii_f10_%28detail%29.jpg"
+    },
+    {
+      "text": "Portrait of Edward III, traced from a manuscript by William Bruges, about 1430 to 1440",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_III_of_England_%28Order_of_the_Garter%29.jpg"
+    },
+    {
+      "text": "Portrait of Richard II, traced from the Westminster portrait, 1390s",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Westminster_Portrait_of_Richard_II_of_England_%281390s%29.jpg"
+    },
+    {
+      "text": "Portrait of Henry IV, traced from an initial in the records of the Duchy of Lancaster (The National Archives)",
+      "url": "https://commons.wikimedia.org/wiki/File:Illumination_of_Henry_IV_%28cropped%29.jpg"
+    },
+    {
+      "text": "Portrait of Henry V, traced from a manuscript miniature of about 1412",
+      "url": "https://commons.wikimedia.org/wiki/File:Henry_V_Miniature.jpg"
+    },
+    {
+      "text": "Portrait of Henry VI, traced from the Shrewsbury Book, 1444 to 1445",
+      "url": "https://commons.wikimedia.org/wiki/File:Henry_VI_of_England%2C_Shrewsbury_book.jpg"
+    },
+    {
+      "text": "Portrait of Edward IV, traced from a painting attributed to Lucas Horenbout, about 1520",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_IV_Plantagenet.jpg"
+    },
+    {
+      "text": "Portrait of Edward V, traced from a painting by an unknown artist (National Portrait Gallery)",
+      "url": "https://commons.wikimedia.org/wiki/File:King_Edward_V_from_NPG.jpg"
+    },
+    {
+      "text": "Portrait of Richard III, traced from a painting by an unknown artist, 1520s",
+      "url": "https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg"
+    },
+    {
+      "text": "Portrait of Henry VII, traced from a painting by an unknown artist, 1505",
+      "url": "https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra%2C_por_un_artista_an%C3%B3nimo.jpg"
+    },
+    {
+      "text": "Portrait of Henry VIII, traced from a painting by the workshop of Hans Holbein the Younger",
+      "url": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg"
+    },
+    {
+      "text": "Portrait of Edward VI, traced from a painting by the circle of William Scrots",
+      "url": "https://commons.wikimedia.org/wiki/File:Circle_of_William_Scrots_Edward_VI_of_England.jpg"
+    },
+    {
+      "text": "Portrait of Lady Jane Grey, traced from the Streatham portrait, 1590s",
+      "url": "https://commons.wikimedia.org/wiki/File:Streathamladyjayne.jpg"
+    },
+    {
+      "text": "Portrait of Mary I, traced from a painting by Antonis Mor, 1554",
+      "url": "https://commons.wikimedia.org/wiki/File:Anthonis_Mor_001.jpg"
+    },
+    {
+      "text": "Portrait of Elizabeth I, traced from a painting after Levina Teerlinc, about 1600",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_in_coronation_robes.jpg"
+    },
+    {
+      "text": "Portrait of James I, traced from a painting attributed to John de Critz, 1605",
+      "url": "https://commons.wikimedia.org/wiki/File:JamesIEngland.jpg"
+    },
+    {
+      "text": "Portrait of Charles I, traced from a painting by the workshop of Anthony van Dyck, 1636",
+      "url": "https://commons.wikimedia.org/wiki/File:King_Charles_I_after_original_by_van_Dyck.jpg"
+    },
+    {
+      "text": "Portrait of Oliver Cromwell, traced from a painting after Samuel Cooper",
+      "url": "https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_by_Samuel_Cooper.jpg"
+    },
+    {
+      "text": "Portrait of Richard Cromwell, traced from a painting by Gerard Soest",
+      "url": "https://commons.wikimedia.org/wiki/File:Richard_Cromwell_%281626-1712%29%2C_by_Gerard_Soest.jpg"
+    },
+    {
+      "text": "Portrait of Charles II, traced from a painting by John Michael Wright or his studio",
+      "url": "https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg"
+    },
+    {
+      "text": "Portrait of James II, traced from a painting by the school of Peter Lely",
+      "url": "https://commons.wikimedia.org/wiki/File:James_II_by_Peter_Lely.jpg"
+    },
+    {
+      "text": "Portrait of Mary II, traced from a painting by Godfrey Kneller, 1690",
+      "url": "https://commons.wikimedia.org/wiki/File:Mary_II_-_Kneller_1690.jpg"
+    },
+    {
+      "text": "Portrait of William III, traced from a painting by Godfrey Kneller, 1690",
+      "url": "https://commons.wikimedia.org/wiki/File:King_William_III_of_England.jpg"
+    },
+    {
+      "text": "Portrait of Anne, traced from a painting by the workshop of John Closterman, 1702",
+      "url": "https://commons.wikimedia.org/wiki/File:Closterman%2C_John_-_Queen_Anne_-_NPG_215.jpg"
+    },
+    {
+      "text": "Portrait of George I, traced from a painting by an unknown artist",
+      "url": "https://commons.wikimedia.org/wiki/File:George_I%2C_1660_-_1727._Reigned_1714_-_1727.jpg"
+    },
+    {
+      "text": "Portrait of George II, traced from a painting by the workshop of John Shackleton",
+      "url": "https://commons.wikimedia.org/wiki/File:Studio_of_John_Shackleton_%28d._1767%29_-_George_II_%281683-1760%29_-_RCIN_405310_-_Royal_Collection.jpg"
+    },
+    {
+      "text": "Portrait of George III, traced from a painting by Nathaniel Dance-Holland, 1768",
+      "url": "https://commons.wikimedia.org/wiki/File:Nathaniel_Dance-Holland_%281735-1811%29_-_George_III_%281738%E2%80%931820%29_-_138273_-_National_Trust.jpg"
+    },
+    {
+      "text": "Portrait of George IV, traced from a painting by Thomas Lawrence, 1821",
+      "url": "https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_%281769-1830%29_-_George_IV_%281762-1830%29_-_RCIN_405918_-_Royal_Collection.jpg"
+    },
+    {
+      "text": "Portrait of William IV, traced from a painting by William Beechey, 1830",
+      "url": "https://commons.wikimedia.org/wiki/File:WilliamIVbyBeechey_2.jpg"
+    },
+    {
+      "text": "Portrait of Victoria, traced from a painting by Franz Xaver Winterhalter, 1859",
+      "url": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_-_Winterhalter_1859.jpg"
+    },
+    {
+      "text": "Portrait of Edward VII, traced from a painting by Luke Fildes",
+      "url": "https://commons.wikimedia.org/wiki/File:King_Edward_VII_by_Sir_%28Samuel%29_Luke_Fildes.jpg"
+    },
+    {
+      "text": "Portrait of George V, traced from a painting by Frederick Howard Michael after Luke Fildes",
+      "url": "https://commons.wikimedia.org/wiki/File:Frederick_Howard_Michael_%281865%E2%80%931936%29_-_George_V_%281865%E2%80%931936%29_%28copy_after_Samuel_Luke_Fildes%29_-_0-775_-_Government_Art_Collection.jpg"
+    },
+    {
+      "text": "Portrait of Edward VIII, traced from a photograph published by the Bain News Service, as Prince of Wales (Library of Congress)",
+      "url": "https://commons.wikimedia.org/wiki/File:Prince_Edward_of_Wales_LCCN2014683615.jpg"
+    },
+    {
+      "text": "Portrait of George VI, traced from a photograph from the Matson Photo Service, 1938 (Library of Congress)",
+      "url": "https://commons.wikimedia.org/wiki/File:King_George_VI_LOC_matpc.14736_%28cleaned%29.jpg"
+    },
+    {
+      "text": "Portrait of Elizabeth II, traced from a photograph by Bill Ingalls, NASA, 2007",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_II_greets_NASA_GSFC_employees%2C_May_8%2C_2007_edit-cropped.jpg"
+    },
+    {
+      "text": "Portrait of Charles III, traced from a photograph published on GOV.UK, 2024. Contains public sector information licensed under the Open Government Licence v3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_III_parliamentary_procession_2024_%28cropped%29.jpg"
+    }
+  ]
+}

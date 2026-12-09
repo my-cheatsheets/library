@@ -25,7 +25,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). You can suggest a sheet in an issue, or 
 
 ## Make your own personal sheet
 
-Some [example skills](.claude/skills/README.md) show how Claude Code can make a personal cheat sheet, and keep it up to date now and then.
+Some [example skills](.claude/skills/README.md) show how Claude Code can make a personal cheat sheet, and keep it up to date now and then. Each one can be installed on its own, from this repository's Claude Code marketplace:
+
+```
+/plugin marketplace add my-cheatsheets/library
+/plugin install glossary-cheatsheet@my-cheatsheets
+```
 
 ## Licence
 

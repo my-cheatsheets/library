@@ -25,7 +25,7 @@ Builds `Premier League Squad Numbers.json`. It's for watching Premier League gam
 
 ## The data
 
-All in `data/` in this skill:
+All in a data folder, `data/` below:
 
 | File | What it holds |
 |---|---|
@@ -34,6 +34,13 @@ All in `data/` in this skill:
 | `overrides.json` | Kept from season to season. `match`: `{ "<club>\|<name>": "<listed name>" }`, for matches checked by eye. `noMatch`: `["<club>\|<name>"]`, for players whose only candidate is someone else. `alt`: `{ "<name>": ["<other name>"] }`. `bornMatch`: `{ "<club>|<name>": "<FPL first and second name>" }` and `bornNoMatch`: `["<club>|<name>"]`, the same for dates of birth. |
 
 The club names must be the same in both files, and the same as the Premier League's, such as "Brighton & Hove Albion" and "AFC Bournemouth".
+
+Git ignores `data/`, so it stays on the computer it was made on: premierleague.com's terms don't allow publishing what's read from it, and the dates of birth are personal data.
+
+**Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
+
+- If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Add `--data "<that folder>"` to `born.mjs` and `build.mjs`.
+- If it's still a variable's name, the skill was copied in, and the data is in its own `data/` folder.
 
 ## Sources
 
@@ -80,7 +87,7 @@ The club names must be the same in both files, and the same as the Premier Leagu
 
 ## Steps: a new season
 
-Do this before the season starts, once the squad numbers are out.
+Do this before the season starts, once the squad numbers are out, or whenever there's no `players.json` for the season yet, such as on a new computer.
 
 1. Make `data/<season>/`, such as `data/2027-28/`, and write `players.json` from the sources above. Promoted and relegated clubs come with the sources.
 2. Add the dates of birth with `born.mjs`, as in [Sources](#sources).
@@ -149,8 +156,6 @@ Do this after each window closes, or when you're told of a transfer.
    - the gaps you filled, and from which sources
    - the matches you decided by eye
    - where the file is, and where the backup is
-
-   Then commit the season's data and the overrides, so the next update starts from them. Ask before pushing.
 
 To compare any two versions of the sheet: `node <skill>/scripts/diff.mjs <old.json> <new.json>`.
 

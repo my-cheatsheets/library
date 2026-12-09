@@ -149,7 +149,10 @@ test("lists overrides that weren't used", () => {
   assert.deepEqual(r.unused, ["Club A|Nobody", "Club B|Gone"]);
 });
 
-test("rebuilds the 2026-27 sheet with 455 PL Squad and 151 PL U21, leaving out 22 on neither list", () => {
+// The season's data stays on the machine it was made on, as git ignores it.
+const noSeason = !existsSync(join(dataDir, "2026-27", "players.json")) && "there's no 2026-27 data on this machine";
+
+test("rebuilds the 2026-27 sheet with 455 PL Squad and 151 PL U21, leaving out 22 on neither list", { skip: noSeason }, () => {
   const read = (f) => JSON.parse(readFileSync(join(dataDir, f), "utf8"));
   const r = build({ players: read("2026-27/players.json"), lists: read("2026-27/lists.json"), overrides: read("overrides.json"), validator });
   assert.deepEqual(r.problems, []);

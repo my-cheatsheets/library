@@ -7,13 +7,18 @@ description: Look up what an acronym, abbreviation or term stands for, in a pers
 
 Keeps a glossary of acronyms and terms, each with what it stands for in each source it was found in. A term can mean different things in different places, and in the same place, so the glossary records the source of every meaning. The cheat sheet has one entry per term per source, tagged with the source.
 
-Everything personal is in this skill's `data/` folder, which git ignores:
+Everything personal is in a data folder, `data/` below:
 
 | File | What it holds |
 |---|---|
 | `data/config.json` | Where the cheat sheet goes, its title, its sections, and the sources. `config.example.json` shows every field. |
 | `data/glossary.json` | The glossary. Change it only through the script. |
 | `data/validate.mjs` | The website's validator, fetched again after a day |
+
+**Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
+
+- If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Add `--data "<that folder>"` to every command.
+- If it's still a variable's name, the skill was copied in, and the data is in its own `data/` folder, which git ignores.
 
 All commands are `node <skill>/scripts/glossary.mjs <command>`, where `<skill>` is this skill's folder. They need Node.js 24 or later. The header of `scripts/glossary.mjs` lists every command and exit code.
 

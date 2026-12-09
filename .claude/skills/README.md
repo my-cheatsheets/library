@@ -19,14 +19,41 @@ These [Claude Code](https://claude.com/claude-code) skills show how a personal c
 
 ## Using them
 
-Copy a skill's folder into `.claude/skills/` in your own project, or into `~/.claude/skills/`, then ask Claude Code for the sheet. Its `SKILL.md` says what it needs and what it does. The scripts need Node.js 24 or later, and the internet for the validator.
+Each skill is a plugin of its own, in this repository's Claude Code marketplace, so you can install just the one you want. In Claude Code:
 
-Expect to change them. The controls sheet names the buttons of one set of controllers, VKB Gladiator NXT EVO grips and an Xbox controller, in `scripts/names.mjs`. The skills don't say where to write the sheet: Claude Code asks, and remembers the folder.
+```
+/plugin marketplace add my-cheatsheets/library
+/plugin install glossary-cheatsheet@my-cheatsheets
+```
 
-## The football data
+Then ask Claude Code for the sheet. Its `SKILL.md` says what it needs and what it does. The scripts need Node.js 24 or later, and the internet for the validator. The skills don't say where to write the sheet: Claude Code asks, and remembers the folder.
 
-The Premier League skill includes the 2026-27 data it was built from, in `data/`: squad numbers, positions, countries, dates of birth and registration. It was read from premierleague.com and Fantasy Premier League between 3 and 7 December 2026, so it goes out of date with each transfer. You're welcome to use it.
+An installed skill keeps its data, such as your glossary, in the plugin's data folder, `~/.claude/plugins/data/<skill>-my-cheatsheets/`, as each update replaces the skill's own folder. Uninstalling it deletes the data too, unless you uninstall with `claude plugin uninstall <skill>@my-cheatsheets --keep-data`.
+
+Claude Code doesn't update the skills from this marketplace by itself, unless you turn that on in `/plugin`, under Marketplaces. To update one yourself, run these, then restart Claude Code:
+
+```
+claude plugin marketplace update my-cheatsheets
+claude plugin update glossary-cheatsheet@my-cheatsheets
+```
+
+### Changing a skill
+
+Expect to change them. The controls sheet names the buttons of one set of controllers, VKB Gladiator NXT EVO grips and an Xbox controller, in `scripts/names.mjs`.
+
+An update replaces an installed skill's folder, and your changes with it, so to change a skill, copy its folder instead, into `.claude/skills/` in your own project or into `~/.claude/skills/`. A copied skill keeps its data in its own `data/` folder.
+
+## Their data
+
+The skills come with no data. A skill makes its own from its sources the first time it runs, and git ignores it, so it stays on your computer. Some of it isn't ours to publish:
+
+- **The Premier League's squads and squad lists,** as premierleague.com's terms don't allow publishing them, and the players' dates of birth, which are personal data.
+- **The festival research,** which holds Wikipedia's text, under Wikipedia's own licence, and Deezer's data.
+
+## Adding or changing a skill here
+
+Each skill needs an entry in [`.claude-plugin/marketplace.json`](../../.claude-plugin/marketplace.json), like the others. When you change a skill, raise its `version` there, as installed copies are only updated when it goes up: the last number for a fix, such as `1.0.1`, and the middle one for anything new, such as `1.1.0`. `node scripts/skills.mjs --since origin/main` checks both, and so do the checks on a pull request.
 
 ## Licence
 
-The skills, their scripts and their data are under the [MIT licence](../../LICENSES/MIT.txt), like everything else outside `sheets/`.
+The skills and their scripts are under the [MIT licence](../../LICENSES/MIT.txt), like everything else outside `sheets/`. The data a skill fetches isn't: it's under its sources' own terms.

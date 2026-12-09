@@ -1,0 +1,3 @@
+# The data stays on the computer it was made on. research.json holds what Wikipedia, MusicBrainz and Deezer
+# gave, including Wikipedia's text, which isn't ours to publish. research.mjs makes it again.
+data/

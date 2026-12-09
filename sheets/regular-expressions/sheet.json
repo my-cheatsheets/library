@@ -3028,7 +3028,7 @@
           ],
           "answer": [
             {
-              "text": "\\C"
+              "text": "PCRE: \\C. Perl: not supported"
             },
             {
               "tags": [
@@ -3038,7 +3038,7 @@
           ],
           "detail": [
             {
-              "text": "Matches one unit of the encoding, such as one byte of UTF-8, even in the middle of a character. Easy to misuse: it can split a character in two.\n\nPCRE only: Perl dropped it in 5.24."
+              "text": "Matches one unit of the encoding, such as one byte of UTF-8, even in the middle of a character. Easy to misuse: it can split a character in two.\n\nPerl dropped it in 5.24."
             }
           ]
         },
@@ -7593,7 +7593,7 @@
           ],
           "answer": [
             {
-              "text": "(?*…), or (*napla:…)"
+              "text": "PCRE: (?*…), or (*napla:…). Perl: not supported"
             },
             {
               "tags": [
@@ -7603,7 +7603,7 @@
           ],
           "detail": [
             {
-              "text": "A lookahead the engine can come back into, to try another way of matching it if the rest of the pattern fails. An ordinary lookahead keeps its first success.\n\nPCRE2 from 10.34, not Perl. (?<*…) is the lookbehind version."
+              "text": "A lookahead the engine can come back into, to try another way of matching it if the rest of the pattern fails. An ordinary lookahead keeps its first success.\n\nPCRE2 from 10.34. (?<*…) is the lookbehind version."
             }
           ]
         },
@@ -7650,7 +7650,7 @@
           ],
           "answer": [
             {
-              "text": "(*scs:(1)…)"
+              "text": "PCRE: (*scs:(1)…). Perl: not supported"
             },
             {
               "tags": [
@@ -7660,7 +7660,7 @@
           ],
           "detail": [
             {
-              "text": "Matches a second pattern against just the text a group captured, from its start: \\b(\\w+)(*scs:(1).*rh) finds words containing rh.\n\nPCRE2 from 10.45, not Perl. Also spelt (*scan_substring:(1)…)."
+              "text": "Matches a second pattern against just the text a group captured, from its start: \\b(\\w+)(*scs:(1).*rh) finds words containing rh.\n\nPCRE2 from 10.45. Also spelt (*scan_substring:(1)…)."
             }
           ]
         },
@@ -9804,11 +9804,35 @@
           ],
           "answer": [
             {
+              "text": "PCRE: (?U). Perl: not supported"
+            },
+            {
+              "tags": [
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\nPHP: the U modifier."
+            }
+          ]
+        },
+        {
+          "id": "flag-ungreedy-go",
+          "label": "Flag: swap greedy and lazy (ungreedy)",
+          "alt": [
+            "Ungreedy",
+            "U flag",
+            "Lazy by default",
+            "Flag"
+          ],
+          "answer": [
+            {
               "text": "(?U)"
             },
             {
               "tags": [
-                "PCRE/Perl",
                 "Go",
                 "Rust"
               ]
@@ -9816,7 +9840,7 @@
           ],
           "detail": [
             {
-              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again.\n\nPCRE, not Perl. PHP: the U modifier."
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again."
             }
           ]
         },
@@ -9946,7 +9970,7 @@
           ],
           "answer": [
             {
-              "text": "(*LF), (*CR), (*CRLF), (*ANYCRLF), (*ANY) or (*NUL) at the start"
+              "text": "PCRE: (*LF), (*CR), (*CRLF), (*ANYCRLF), (*ANY) or (*NUL) at the start. Perl: always \\n"
             },
             {
               "tags": [
@@ -9956,7 +9980,7 @@
           ],
           "detail": [
             {
-              "text": "Decides what ^ and $ in multi-line mode, and the dot, treat as the end of a line.\n\nPCRE, not Perl. The default is set when PCRE2 is built, usually \\n."
+              "text": "Decides what ^ and $ in multi-line mode, and the dot, treat as the end of a line.\n\nWithout one, PCRE2 uses the default it was built with, usually \\n."
             }
           ]
         },
@@ -10169,7 +10193,7 @@
           ],
           "answer": [
             {
-              "text": "(*NOTEMPTY), or (*NOTEMPTY_ATSTART), at the start"
+              "text": "PCRE: (*NOTEMPTY), or (*NOTEMPTY_ATSTART), at the start. Perl: not supported"
             },
             {
               "tags": [
@@ -10179,7 +10203,7 @@
           ],
           "detail": [
             {
-              "text": "Rules out a match of no characters, so a pattern such as a* must match at least one a.\n\nPCRE, not Perl. The second rules out an empty match only at the start of the text."
+              "text": "Rules out a match of no characters, so a pattern such as a* must match at least one a.\n\nThe second rules out an empty match only at the start of the text."
             }
           ]
         },
@@ -14475,7 +14499,7 @@
           ],
           "answer": [
             {
-              "text": "(*LIMIT_MATCH=n), (*LIMIT_DEPTH=n) or (*LIMIT_HEAP=n) at the start"
+              "text": "PCRE: (*LIMIT_MATCH=n), (*LIMIT_DEPTH=n) or (*LIMIT_HEAP=n) at the start. Perl: not supported"
             },
             {
               "tags": [
@@ -14485,7 +14509,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nPCRE, not Perl, and only lower than the program's own limit. PHP: pcre.backtrack_limit."
+              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nPCRE2 can only set a limit lower than the program's own. PHP: pcre.backtrack_limit."
             }
           ]
         },
@@ -14629,7 +14653,7 @@
           ],
           "answer": [
             {
-              "text": "(*NO_AUTO_POSSESS), (*NO_START_OPT), (*NO_DOTSTAR_ANCHOR) or (*NO_JIT), at the start"
+              "text": "PCRE: (*NO_AUTO_POSSESS), (*NO_START_OPT), (*NO_DOTSTAR_ANCHOR) or (*NO_JIT), at the start. Perl: not supported"
             },
             {
               "tags": [
@@ -14639,7 +14663,7 @@
           ],
           "detail": [
             {
-              "text": "Switches off one of the engine's shortcuts, mostly for testing. With backtracking control verbs, results can change.\n\nPCRE, not Perl."
+              "text": "Switches off one of the engine's shortcuts, mostly for testing. With backtracking control verbs, results can change."
             }
           ]
         },

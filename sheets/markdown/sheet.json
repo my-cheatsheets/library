@@ -1,0 +1,1372 @@
+{
+  "schemaVersion": 1,
+  "title": "Markdown",
+  "description": "Markdown as you type it, based on CommonMark: text, headings, lists, links and images, code, quotes and tables, then the extras GitHub adds, such as task lists, footnotes, alerts and diagrams, and how to escape a character.",
+  "tags": [
+    "formatting",
+    "writing",
+    "readme",
+    "documentation",
+    "notes",
+    "syntax",
+    "developer"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "commonmark",
+          "label": "CommonMark: the standard",
+          "alt": [
+            "Which Markdown?",
+            "Markdown flavours",
+            "Markdown standard"
+          ],
+          "answer": [
+            {
+              "text": "Entries with no tag work in any tool that follows CommonMark"
+            }
+          ],
+          "detail": [
+            {
+              "text": "CommonMark describes Markdown exactly, which the original description of 2004 didn't, so tools had drifted apart. This sheet follows CommonMark 0.31.2. Most tools now follow it, though chat apps often support only part of it."
+            }
+          ]
+        },
+        {
+          "id": "gfm",
+          "label": "GFM: GitHub Flavored Markdown",
+          "alt": [
+            "GitHub Flavored Markdown",
+            "GFM tag"
+          ],
+          "answer": [
+            {
+              "text": "Tagged GFM: CommonMark plus tables, task lists, strikethrough and bare links"
+            }
+          ],
+          "detail": [
+            {
+              "text": "GitHub Flavored Markdown adds these four to CommonMark, and its rules are written down too. Many other tools, such as GitLab and Obsidian, support them, but check before you rely on one elsewhere."
+            }
+          ]
+        },
+        {
+          "id": "github-only",
+          "label": "Features of GitHub only",
+          "alt": [
+            "GitHub tag",
+            "GitHub extras"
+          ],
+          "answer": [
+            {
+              "text": "Tagged GitHub: works on github.com, but perhaps nowhere else"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Footnotes, alerts, emoji codes, @mentions, issue links, diagrams and maths are features of GitHub's site, not of a written standard. Other tools may have some of them, often with slightly different rules."
+            }
+          ]
+        },
+        {
+          "id": "files-and-comments",
+          "label": "Files and comments on GitHub",
+          "alt": [
+            "Issues",
+            "Pull requests",
+            "Comments",
+            ".md files"
+          ],
+          "answer": [
+            {
+              "text": "In issues, pull requests and comments, a single new line is a line break"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In .md files, as in CommonMark, it isn't: lines next to each other join into one paragraph. @mentions and issue numbers also become links only in issues, pull requests, discussions and comments, not in files."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "entries": [
+        {
+          "id": "paragraph",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line",
+            "Gap between paragraphs"
+          ],
+          "answer": [
+            {
+              "text": "Leave a blank line between paragraphs"
+            }
+          ],
+          "detail": [
+            {
+              "text": "First paragraph.\n\nSecond paragraph."
+            },
+            {
+              "text": "Lines with no blank line between them run together as one paragraph, so you can wrap long lines in a file without changing the result."
+            }
+          ]
+        },
+        {
+          "id": "single-new-line",
+          "label": "A single new line does nothing",
+          "alt": [
+            "Newline ignored",
+            "Line break not working",
+            "Soft line break",
+            "Lines joined together"
+          ],
+          "answer": [
+            {
+              "text": "Lines next to each other join up, with a space between"
+            }
+          ],
+          "detail": [
+            {
+              "text": "This is one\nparagraph."
+            },
+            {
+              "text": "Markdown treats a single new line as a space. To start a new line, use a line break, and for a gap, a blank line.\n\nGitHub is the exception: in issues, pull requests and comments, each new line is a line break. In .md files, it isn't."
+            }
+          ]
+        },
+        {
+          "id": "line-break",
+          "label": "Line break",
+          "alt": [
+            "Hard line break",
+            "New line",
+            "Two spaces",
+            "Trailing backslash",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "End the line with a backslash \\, or with two spaces"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Roses are red\\\nViolets are blue"
+            },
+            {
+              "text": "Either starts a new line without starting a new paragraph. Two or more spaces work, but you can't see them, and some editors remove them. Neither works at the end of a paragraph.\n\nWhere HTML is allowed, <br> works too, even in a table cell."
+            }
+          ]
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Double asterisks",
+            "**"
+          ],
+          "answer": [
+            {
+              "text": "**bold**"
+            }
+          ],
+          "detail": [
+            {
+              "text": "__bold__ works too, but underscores don't work inside a word: snake__case__name is left as it is. Asterisks do: un**believ**able."
+            }
+          ]
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Single asterisk",
+            "Underscore",
+            "*"
+          ],
+          "answer": [
+            {
+              "text": "*italic*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "_italic_ works too, with the same catch as bold: underscores inside a word, as in file_name_here, are left alone."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis and emphasis",
+            "***"
+          ],
+          "answer": [
+            {
+              "text": "***bold and italic***"
+            }
+          ],
+          "detail": [
+            {
+              "text": "___bold and italic___ and **_bold and italic_** work too. To make part of a bold phrase italic, put one inside the other: **bold with *italic* inside**."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike through",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~~strikethrough~~"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "GitHub also takes one tilde, ~like this~, but many other tools need two. Plain CommonMark shows the tildes as typed."
+            }
+          ]
+        },
+        {
+          "id": "underline-sub-sup",
+          "label": "Underline, subscript and superscript",
+          "alt": [
+            "Underline",
+            "Subscript",
+            "Superscript",
+            "Keyboard key",
+            "Highlight",
+            "<kbd>",
+            "<sub>",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "<ins>underlined</ins> H<sub>2</sub>O x<sup>2</sup>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Markdown has no syntax of its own for these, so use HTML tags, where the tool allows HTML. GitHub does. <kbd>Ctrl</kbd> shows a key, and <mark>text</mark> highlights."
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hide text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "<!-- Only seen by people editing the file -->"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An HTML comment is left out of the page, though anyone reading the Markdown can see it. It can run over several lines. Tools that don't allow HTML may show it as typed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "entries": [
+        {
+          "id": "heading",
+          "label": "Headings",
+          "alt": [
+            "Heading",
+            "ATX heading",
+            "Title",
+            "H1",
+            "H2",
+            "Hash",
+            "#"
+          ],
+          "answer": [
+            {
+              "text": "# Heading 1"
+            }
+          ],
+          "detail": [
+            {
+              "text": "# Heading 1\n## Heading 2\n### Heading 3\n#### Heading 4\n##### Heading 5\n###### Heading 6"
+            },
+            {
+              "text": "One # for the biggest, up to six, then a space. Without the space, #Heading is plain text, and so is a line with seven #s.\n\nYou can close a heading with #s, as in ## Heading ##, but they aren't shown. Use one level 1 heading for the title, and don't skip levels, so the outline makes sense to screen readers."
+            }
+          ]
+        },
+        {
+          "id": "underlined-heading",
+          "label": "Underlined headings",
+          "alt": [
+            "Setext heading",
+            "Underline style",
+            "=== heading",
+            "--- heading"
+          ],
+          "answer": [
+            {
+              "text": "Underline the text with = for level 1, or - for level 2"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Heading 1\n=========\n\nHeading 2\n---------"
+            },
+            {
+              "text": "Any number of = or - signs will do. Only these two levels can be written this way.\n\nA line of hyphens straight under a line of text makes it a heading, so leave a blank line above --- when you want a horizontal rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "entries": [
+        {
+          "id": "bulleted-list",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Unordered list",
+            "ul",
+            "Dash list",
+            "Asterisk list"
+          ],
+          "answer": [
+            {
+              "text": "- Item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "- Apples\n- Pears\n- Plums"
+            },
+            {
+              "text": "* and + work too, but changing the symbol starts a new list.\n\nA blank line between items makes each one a paragraph, which usually spreads the list out."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "ol",
+            "Numbers",
+            "1."
+          ],
+          "answer": [
+            {
+              "text": "1. Item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1. Mix\n2. Bake\n3. Eat"
+            },
+            {
+              "text": "1) works too. Only the first number counts: the rest are numbered in order, whatever you type, so 1. on every line is fine, and saves renumbering."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-start",
+          "label": "Numbered list from another number",
+          "alt": [
+            "Start numbering",
+            "List start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "7. Item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "7. Seventh\n8. Eighth"
+            },
+            {
+              "text": "The first item's number, up to 9 digits, sets where the list starts. A list can follow a line of text straight away only if it starts at 1, so leave a blank line above one that starts at another number."
+            }
+          ]
+        },
+        {
+          "id": "nested-list",
+          "label": "Nested list",
+          "alt": [
+            "Sub-list",
+            "Indented list",
+            "List inside a list",
+            "Sub-bullets"
+          ],
+          "answer": [
+            {
+              "text": "Indent the inner list to line up with the text of the item above"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1. Fruit\n   - Apples\n   - Pears\n2. Vegetables\n   - Carrots"
+            },
+            {
+              "text": "The inner list must start where the text above starts: two spaces in after \"- \", three after \"1. \" and four after \"10. \". With less, it isn't nested. Lists can nest as deep as you like."
+            }
+          ]
+        },
+        {
+          "id": "list-item-paragraphs",
+          "label": "More than one paragraph in an item",
+          "alt": [
+            "Paragraph in a list",
+            "Code block in a list",
+            "List continuation"
+          ],
+          "answer": [
+            {
+              "text": "Indent the extra paragraph to line up with the item's text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1. First step.\n\n   More about the first step.\n2. Second step."
+            },
+            {
+              "text": "The same goes for code blocks, quotes and pictures in an item. Without the indent, the paragraph ends the list."
+            }
+          ]
+        },
+        {
+          "id": "task-list",
+          "label": "Task list",
+          "alt": [
+            "Checkbox",
+            "Checklist",
+            "To-do list",
+            "Tick box",
+            "[ ]",
+            "[x]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] To do"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "- [x] Done\n- [ ] To do"
+            },
+            {
+              "text": "A space between the brackets for an empty box, or x for a ticked one. On GitHub, you can tick them by clicking, in an issue or pull request. To begin the text with a bracket, escape it: - [ ] \\(Optional) …"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Links and images",
+      "entries": [
+        {
+          "id": "link",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "Inline link",
+            "URL",
+            "[]()"
+          ],
+          "answer": [
+            {
+              "text": "[link text](https://example.com)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "No space between ] and (. If the address has spaces in it, put it in angle brackets, as in [notes](<my notes.md>), or write each space as %20."
+            }
+          ]
+        },
+        {
+          "id": "link-title",
+          "label": "Link with a title",
+          "alt": [
+            "Tooltip",
+            "Hover text",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "[link text](https://example.com \"Shown on hover\")"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The title is usually shown when the mouse rests on the link. Single quotes or round brackets around it work too."
+            }
+          ]
+        },
+        {
+          "id": "reference-link",
+          "label": "Reference-style link",
+          "alt": [
+            "Reference link",
+            "Link definition",
+            "Link at the bottom",
+            "[][]"
+          ],
+          "answer": [
+            {
+              "text": "[link text][ref]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Read [the guide][guide] or [the FAQ].\n\n[guide]: https://example.com/guide\n[the FAQ]: https://example.com/faq \"A title\""
+            },
+            {
+              "text": "The [ref]: address lines can go anywhere, and aren't shown. Case doesn't matter in the labels. When the link text is the label, as with [the FAQ], it's enough on its own. Handy for long addresses, and ones used more than once."
+            }
+          ]
+        },
+        {
+          "id": "automatic-link",
+          "label": "Automatic link",
+          "alt": [
+            "Autolink",
+            "Bare URL",
+            "Clickable address",
+            "Email link",
+            "<>"
+          ],
+          "answer": [
+            {
+              "text": "<https://example.com>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The address becomes a link to itself. Email addresses work too: <me@example.com>.\n\nGFM also links bare addresses starting https://, http:// or www., without the angle brackets. Plain CommonMark doesn't."
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Alt text",
+            "Image size",
+            "![]()"
+          ],
+          "answer": [
+            {
+              "text": "![Alt text](picture.png)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like a link with ! in front. The alt text is read out by screen readers and shown if the picture doesn't load, so describe the picture. A title can follow the address, as with links.\n\nTo set the size, use HTML where it's allowed: <img src=\"picture.png\" width=\"200\" alt=\"Alt text\">"
+            }
+          ]
+        },
+        {
+          "id": "image-link",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Badge",
+            "Linked image"
+          ],
+          "answer": [
+            {
+              "text": "[![Alt text](picture.png)](https://example.com)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A picture as a link's text: clicking the picture opens the address. The badges at the top of many READMEs are made this way."
+            }
+          ]
+        },
+        {
+          "id": "heading-link",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Section link",
+            "Jump to heading",
+            "Table of contents",
+            "#"
+          ],
+          "answer": [
+            {
+              "text": "[See Setup](#setup)"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "GitHub gives each heading an ID: lower case, with hyphens for spaces and other punctuation left out, so ## Set up: step 2! gets #set-up-step-2. A second heading with the same text gets -1 on the end.\n\nOther tools make IDs their own way, and plain CommonMark doesn't make them."
+            }
+          ]
+        },
+        {
+          "id": "relative-link",
+          "label": "Link to another file",
+          "alt": [
+            "Relative link",
+            "Link to a file in the repository",
+            "Path"
+          ],
+          "answer": [
+            {
+              "text": "[Contributing](docs/CONTRIBUTING.md)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An address without https:// is relative to the page it's on, so links keep working in a copy of the repository. ../ goes up a folder. On GitHub, one starting with / starts at the top of the repository."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "inline-code",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Backticks",
+            "Code span",
+            "`"
+          ],
+          "answer": [
+            {
+              "text": "`code`"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shown in a fixed-width font, exactly as typed: Markdown, escapes and HTML inside it aren't acted on. Good for file names, commands and values."
+            }
+          ]
+        },
+        {
+          "id": "backticks-in-code",
+          "label": "Backticks inside inline code",
+          "alt": [
+            "Escape a backtick",
+            "Literal backtick",
+            "Double backticks",
+            "``"
+          ],
+          "answer": [
+            {
+              "text": "`` Use `npm` here ``"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap the code in more backticks than it has in a row. If it starts or ends with a backtick, put a space inside each end: `` `code` `` shows `code`. One space at each end is taken off."
+            }
+          ]
+        },
+        {
+          "id": "code-block",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Fence",
+            "Multi-line code",
+            "Triple backticks",
+            "```",
+            "~~~"
+          ],
+          "answer": [
+            {
+              "text": "Put ``` on a line of its own above and below the code"
+            }
+          ],
+          "detail": [
+            {
+              "text": "```\nnpm install\nnpm test\n```"
+            },
+            {
+              "text": "Everything between the fences is shown as typed, spaces and line breaks too. Without a closing fence, the block runs to the end of the document. ~~~ works as a fence too."
+            }
+          ]
+        },
+        {
+          "id": "code-block-language",
+          "label": "Code block with syntax highlighting",
+          "alt": [
+            "Language",
+            "Syntax highlighting",
+            "Colour code",
+            "Info string",
+            "diff"
+          ],
+          "answer": [
+            {
+              "text": "```python"
+            }
+          ],
+          "detail": [
+            {
+              "text": "```python\ndef greet(name):\n    print(f\"Hello, {name}\")\n```"
+            },
+            {
+              "text": "Put the language's name straight after the opening fence. The tool decides whether to colour it: GitHub does, for hundreds of languages. Common ones are bash, js, ts, python, json, yaml, html, css and sql.\n\nWith diff, lines starting + and - are coloured as added and taken away."
+            }
+          ]
+        },
+        {
+          "id": "code-block-in-code-block",
+          "label": "Code block inside a code block",
+          "alt": [
+            "Nested code block",
+            "Show backticks in a code block",
+            "Four backticks",
+            "````"
+          ],
+          "answer": [
+            {
+              "text": "Use a longer fence outside: four backticks, or ~~~"
+            }
+          ],
+          "detail": [
+            {
+              "text": "````markdown\n```js\nlet x = 1;\n```\n````"
+            },
+            {
+              "text": "A fence ends only at a line with at least as many of the same character, so the inner ``` lines are shown as text. Handy for writing about Markdown itself."
+            }
+          ]
+        },
+        {
+          "id": "indented-code-block",
+          "label": "Indented code block",
+          "alt": [
+            "Four spaces",
+            "Indent code",
+            "Code by indenting"
+          ],
+          "answer": [
+            {
+              "text": "Indent every line by four spaces"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Run these:\n\n    npm install\n    npm test"
+            },
+            {
+              "text": "It needs a blank line above it, as an indented line just carries on a paragraph. It can't name a language, so fences are usually better. In a list item, indent four spaces more than the item's text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes and rules",
+      "entries": [
+        {
+          "id": "blockquote",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Quoting",
+            "Indented text",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "> Quoted text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "> Markdown works in here:\n> **bold**, lists and all.\n>\n> A second paragraph."
+            },
+            {
+              "text": "Start each line with >. A line with just > on it carries the quote across a blank line. Leaving the > off a line that carries on a paragraph also works, but is easy to misread."
+            }
+          ]
+        },
+        {
+          "id": "nested-quote",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested blockquote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": ">> Quote inside a quote"
+            }
+          ],
+          "detail": [
+            {
+              "text": "> The original message\n>\n> > A reply inside it"
+            },
+            {
+              "text": "One > for each level. Any other Markdown works inside a quote too, such as lists, headings and code blocks."
+            }
+          ]
+        },
+        {
+          "id": "horizontal-rule",
+          "label": "Horizontal rule",
+          "alt": [
+            "Thematic break",
+            "Divider",
+            "Line across",
+            "hr",
+            "***",
+            "___"
+          ],
+          "answer": [
+            {
+              "text": "---"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Three or more -, * or _ on a line of their own, with spaces between them if you like. Leave a blank line above ---, or the text above becomes a heading."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "table",
+          "label": "Table",
+          "alt": [
+            "Grid",
+            "Columns",
+            "Rows",
+            "Pipe table",
+            "|"
+          ],
+          "answer": [
+            {
+              "text": "Put | between the cells, and a row of - under the header"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "| Name | Score |\n| --- | --- |\n| Ada | 92 |\n| Alan | 87 |"
+            },
+            {
+              "text": "The header row is required, and the row under it needs hyphens for each column: GitHub's guide asks for three, though one will do. The | at each end of a row is optional, and the columns needn't line up. Leave a blank line above the table."
+            }
+          ]
+        },
+        {
+          "id": "table-alignment",
+          "label": "Align table columns",
+          "alt": [
+            "Centre a column",
+            "Right align",
+            "Left align",
+            "Table alignment",
+            ":---:"
+          ],
+          "answer": [
+            {
+              "text": "| :--- | :---: | ---: |"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In the row under the header, a colon on the left aligns that column left, one on both sides centres it, and one on the right aligns it right, which suits numbers. With no colon, the tool decides, usually left."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe",
+          "label": "Pipe | inside a table cell",
+          "alt": [
+            "Escape a pipe",
+            "Vertical bar in a table",
+            "\\|"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Put a backslash before it, even in inline code in a cell: `a \\| b` shows a | b. Otherwise the pipe starts a new cell."
+            }
+          ]
+        },
+        {
+          "id": "table-line-break",
+          "label": "New line inside a table cell",
+          "alt": [
+            "Line break in a table",
+            "Multi-line cell",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "First line<br>Second line"
+            },
+            {
+              "tags": [
+                "GFM"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each row must be on one line, so a new line in a cell needs HTML's <br>. Markdown lists and code blocks can't go in a cell, but bold, links and inline code can."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "title": "Extras on GitHub",
+      "entries": [
+        {
+          "id": "footnote",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Reference note",
+            "Citation",
+            "[^1]"
+          ],
+          "answer": [
+            {
+              "text": "A claim.[^1]"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Here's a claim.[^1]\n\n[^1]: Where it comes from."
+            },
+            {
+              "text": "The note can go anywhere in the file, but is always shown at the bottom, with a link back. Labels can be words, such as [^source], but are shown as numbers, in the order they're used. Not in GitHub wikis. Many other tools, such as Obsidian, have footnotes too."
+            }
+          ]
+        },
+        {
+          "id": "alert",
+          "label": "Alert",
+          "alt": [
+            "Callout",
+            "Admonition",
+            "Note box",
+            "Warning box",
+            "[!NOTE]",
+            "[!TIP]",
+            "[!WARNING]"
+          ],
+          "answer": [
+            {
+              "text": "> [!NOTE]"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "> [!WARNING]\n> Back up your data first."
+            },
+            {
+              "text": "A quote with a coloured bar, an icon and a heading. The five kinds are NOTE, TIP, IMPORTANT, WARNING and CAUTION. [!NOTE] goes alone on the first line. Alerts can't go inside anything else, such as a list.\n\nObsidian has much the same, which it calls callouts."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-section",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Spoiler",
+            "Expand",
+            "Show more",
+            "Fold",
+            "<details>",
+            "<summary>"
+          ],
+          "answer": [
+            {
+              "text": "Use HTML: <details>, with a <summary> line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "<details>\n<summary>Show the full log</summary>\n\nAny **Markdown** here.\n\n</details>"
+            },
+            {
+              "text": "Only the summary shows until it's clicked. Write <details open> to start it open.\n\nLeave a blank line after </summary>: without one, the Markdown inside is shown as typed. It's HTML, so it works wherever HTML is allowed, GitHub included."
+            }
+          ]
+        },
+        {
+          "id": "emoji",
+          "label": "Emoji",
+          "alt": [
+            "Emoji code",
+            "Shortcode",
+            "Smiley",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ":tada:"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A name between colons becomes an emoji: :+1: becomes 👍 and :rocket: 🚀. On GitHub, type : and a few letters for suggestions. Slack and Discord use the same idea, though some names differ. Pasting the emoji itself works everywhere."
+            }
+          ]
+        },
+        {
+          "id": "mention",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Tag someone",
+            "Notify",
+            "Mention a team",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "@username"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to their profile, and notifies them if they can see the repository. @org/team-name notifies a whole team. Only in issues, pull requests, discussions and comments."
+            }
+          ]
+        },
+        {
+          "id": "issue-link",
+          "label": "Link to an issue or pull request",
+          "alt": [
+            "Issue reference",
+            "PR link",
+            "Commit link",
+            "Autolinked reference",
+            "#123"
+          ],
+          "answer": [
+            {
+              "text": "#123"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to issue or pull request 123 in the same repository. owner/repo#123 links to one in another repository, and a commit's full SHA links to the commit. Only in issues, pull requests, discussions and comments, not in files or wikis."
+            }
+          ]
+        },
+        {
+          "id": "diagram",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "Chart",
+            "Map",
+            "```mermaid"
+          ],
+          "answer": [
+            {
+              "text": "```mermaid"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "```mermaid\nflowchart LR\n    A[Write] --> B[Review] --> C[Merge]\n```"
+            },
+            {
+              "text": "GitHub draws a mermaid code block as a diagram, such as a flowchart, sequence diagram, pie chart or Gantt chart. A geojson or topojson block shows a map, and stl a 3D model. Other tools may show the code as it is."
+            }
+          ]
+        },
+        {
+          "id": "maths",
+          "label": "Maths",
+          "alt": [
+            "Math",
+            "Equation",
+            "Formula",
+            "LaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "$E = mc^2$"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "$$\n\\sum_{n=1}^{10} n = 55\n$$"
+            },
+            {
+              "text": "LaTeX between dollar signs: one for maths within a line, and two, on lines of their own, for a block. A code block named math also works. If the maths has characters Markdown would act on, write $`…`$ instead."
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "label": "Colour sample",
+          "alt": [
+            "Color",
+            "Colour swatch",
+            "Hex colour",
+            "RGB",
+            "HSL"
+          ],
+          "answer": [
+            {
+              "text": "`#0969DA`"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In issues, pull requests and discussions, a colour written as inline code gets a small dot of that colour beside it. rgb(…) and hsl(…) work too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escaping",
+      "title": "Escaping and HTML",
+      "entries": [
+        {
+          "id": "escape",
+          "label": "Show a symbol as it is",
+          "alt": [
+            "Escape",
+            "Backslash",
+            "Literal asterisk",
+            "Stop formatting",
+            "\\"
+          ],
+          "answer": [
+            {
+              "text": "\\*not italic\\*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A backslash before a punctuation mark shows the mark as typed, instead of as Markdown. Before a letter or number, the backslash is shown too. Inside inline code and code blocks, a backslash is just a backslash."
+            }
+          ]
+        },
+        {
+          "id": "escapable-characters",
+          "label": "Characters you may need to escape",
+          "alt": [
+            "Special characters",
+            "Reserved characters",
+            "Markdown symbols"
+          ],
+          "answer": [
+            {
+              "text": "\\ ` * _ { } [ ] < > ( ) # + - . ! |"
+            }
+          ],
+          "detail": [
+            {
+              "text": "These are the ones Markdown uses, though any ASCII punctuation can be escaped. Most only need it where they'd otherwise do something, such as * around a word, or # at the start of a line."
+            }
+          ]
+        },
+        {
+          "id": "escape-number",
+          "label": "Line starting with a number and a full stop",
+          "alt": [
+            "Accidental list",
+            "Year at the start of a line",
+            "Stop a list"
+          ],
+          "answer": [
+            {
+              "text": "1984\\. A good year."
+            }
+          ],
+          "detail": [
+            {
+              "text": "Without the backslash, it's a list starting at 1984. In the same way, escape a - or + that starts a line but isn't a list item, and a # that isn't a heading."
+            }
+          ]
+        },
+        {
+          "id": "html-entities",
+          "label": "HTML character codes",
+          "alt": [
+            "Entities",
+            "Character references",
+            "Non-breaking space",
+            "&nbsp;",
+            "&amp;"
+          ],
+          "answer": [
+            {
+              "text": "&copy; &mdash; &nbsp; &lt; &#169;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Named or numbered HTML codes are turned into their characters: &copy; and &#169; both give ©. &lt; and &amp; show < and & where they'd otherwise start a tag or a code. &nbsp; is a space that a line won't break at."
+            }
+          ]
+        },
+        {
+          "id": "html",
+          "label": "HTML in Markdown",
+          "alt": [
+            "Raw HTML",
+            "HTML tags",
+            "Centre an image",
+            "Allowed HTML"
+          ],
+          "answer": [
+            {
+              "text": "Usually allowed: the tags are passed through to the page"
+            }
+          ],
+          "detail": [
+            {
+              "text": "<p align=\"center\">\n  <img src=\"logo.png\" width=\"120\" alt=\"Logo\">\n</p>"
+            },
+            {
+              "text": "CommonMark lets any HTML through. A block of HTML runs until a blank line, so leave one before the Markdown carries on. GitHub takes out anything unsafe, such as <script> and style attributes. Chat apps and many forums don't allow HTML at all, and show the tags as typed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

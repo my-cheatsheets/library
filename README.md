@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [GCSE Physics Equations](sheets/gcse-physics-equations/sheet.json) | Every equation for GCSE Physics and Combined Science with AQA, Edexcel and OCR Gateway: what each letter stands for, its unit and a worked example, tagged learn or given, Higher only and Physics only. Then distance–time and velocity–time graphs, series and parallel circuits, and a table of units. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

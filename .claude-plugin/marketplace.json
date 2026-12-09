@@ -1,0 +1,51 @@
+{
+  "name": "my-cheatsheets",
+  "owner": {
+    "name": "My CheatSheets",
+    "email": "support@my-cheatsheets.com",
+    "url": "https://my-cheatsheets.com"
+  },
+  "description": "Claude Code skills that make a personal My CheatSheets cheat sheet, and keep it up to date",
+  "plugins": [
+    {
+      "name": "ed-controls-cheatsheet",
+      "description": "Makes an Elite Dangerous controls cheat sheet from the bindings the game is using. Windows only.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/my-cheatsheets/library/tree/main/.claude/skills/ed-controls-cheatsheet",
+      "source": "./.claude/skills/ed-controls-cheatsheet",
+      "strict": false,
+      "skills": ["./"]
+    },
+    {
+      "name": "festival-lineup-cheatsheet",
+      "description": "Makes a music festival lineup cheat sheet: every act announced, with its style, genres, lineup, similar bands and top tracks.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/my-cheatsheets/library/tree/main/.claude/skills/festival-lineup-cheatsheet",
+      "source": "./.claude/skills/festival-lineup-cheatsheet",
+      "strict": false,
+      "skills": ["./"]
+    },
+    {
+      "name": "glossary-cheatsheet",
+      "description": "Looks up acronyms and terms in sources you choose, such as Confluence or Wikipedia, and keeps them in a glossary cheat sheet.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/my-cheatsheets/library/tree/main/.claude/skills/glossary-cheatsheet",
+      "source": "./.claude/skills/glossary-cheatsheet",
+      "strict": false,
+      "skills": ["./"]
+    },
+    {
+      "name": "pl-squad-numbers-cheatsheet",
+      "description": "Makes a Premier League squad numbers cheat sheet, with each player's position, country, date of birth and squad registration.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/my-cheatsheets/library/tree/main/.claude/skills/pl-squad-numbers-cheatsheet",
+      "source": "./.claude/skills/pl-squad-numbers-cheatsheet",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}

@@ -42,6 +42,8 @@ In a data folder, `data/` below, with a folder for each festival, such as `data/
 
 A note's field wins over the research. Keep the research as fetched, and correct it in `notes.json`, so a refresh doesn't lose the fix.
 
+Git ignores `data/`, so it stays on the computer it was made on. `research.json` holds Wikipedia's text and Deezer's data, which aren't ours to publish. Where there's none, such as on a new computer, `research.mjs` looks up every act again.
+
 **Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
 
 - If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Add `--data "<that folder>"` to `research.mjs` and `build.mjs`.
@@ -114,8 +116,6 @@ It prints the count in each section and lists the gaps: acts with no style, genr
 - the gaps still left, and the matches you decided by eye
 - where the sheet is
 
-If `data/` is in a git repository, commit the festival's data, so the next update starts from it. Ask before pushing.
-
 ## Files
 
 | File | What it does |
@@ -130,4 +130,4 @@ If `data/` is in a git repository, commit the festival's data, so the next updat
 
 ## History
 
-**Download Festival 2027** (`data/download-2027/`) was first built on 7 December 2026, from the official A–Z list of 100 acts announced on 12 November 2026. Spiritbox and Wargasm are named by Rock News but weren't on the official list, so they're marked as not official. The overrides hold the matches settled by eye that day, such as Soil (the American band), SPEED (the Australian band), Dogma (the masked "nun" metal band) and Big Ass Truck I.E. (not the Memphis band Big Ass Truck).
+**Download Festival 2027** (`data/download-2027/`) was first built on 7 December 2026, from the official A–Z list of 100 acts announced on 12 November 2026. Spiritbox and Wargasm are named by Rock News but weren't on the official list, so they're marked as not official. The matches settled by eye that day included Soil (the American band), SPEED (the Australian band), Dogma (the masked "nun" metal band) and Big Ass Truck I.E. (not the Memphis band Big Ass Truck).

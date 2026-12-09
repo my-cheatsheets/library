@@ -43,9 +43,12 @@ Expect to change them. The controls sheet names the buttons of one set of contro
 
 An update replaces an installed skill's folder, and your changes with it, so to change a skill, copy its folder instead, into `.claude/skills/` in your own project or into `~/.claude/skills/`. A copied skill keeps its data in its own `data/` folder.
 
-## The football data
+## Their data
 
-The Premier League skill includes the 2026-27 data it was built from, in `data/`: squad numbers, positions, countries, dates of birth and registration. It was read from premierleague.com and Fantasy Premier League between 3 and 7 December 2026, so it goes out of date with each transfer. You're welcome to use it.
+The skills come with no data. A skill makes its own from its sources the first time it runs, and git ignores it, so it stays on your computer. Some of it isn't ours to publish:
+
+- **The Premier League's squads and squad lists,** as premierleague.com's terms don't allow publishing them, and the players' dates of birth, which are personal data.
+- **The festival research,** which holds Wikipedia's text, under Wikipedia's own licence, and Deezer's data.
 
 ## Adding or changing a skill here
 
@@ -53,4 +56,4 @@ Each skill needs an entry in [`.claude-plugin/marketplace.json`](../../.claude-p
 
 ## Licence
 
-The skills, their scripts and their data are under the [MIT licence](../../LICENSES/MIT.txt), like everything else outside `sheets/`.
+The skills and their scripts are under the [MIT licence](../../LICENSES/MIT.txt), like everything else outside `sheets/`. The data a skill fetches isn't: it's under its sources' own terms.

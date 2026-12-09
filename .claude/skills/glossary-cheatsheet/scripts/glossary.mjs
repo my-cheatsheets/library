@@ -1,5 +1,6 @@
 // The glossary: look terms up, search the sources, save what's found, and keep the cheat sheet up to date.
-// The glossary and the config are in data/ beside this folder, which git ignores. See SKILL.md.
+// The glossary and the config are in data/ beside this folder, which git ignores, or in the folder --data names.
+// Every command takes --data, as a skill installed as a plugin keeps them in the plugin's data folder. See SKILL.md.
 //
 //   node glossary.mjs init                                   make data/config.json, with Wikipedia as the only source
 //   node glossary.mjs config [--cheatsheet <file>] [--title <t>] [--description <d>]
@@ -31,9 +32,16 @@ import {
 } from "./store.mjs";
 
 const SKILL = join(dirname(fileURLToPath(import.meta.url)), "..");
-const DATA = process.env.GLOSSARY_DATA ? resolve(process.env.GLOSSARY_DATA) : join(SKILL, "data");
-const CONFIG = join(DATA, "config.json");
-const GLOSSARY = join(DATA, "glossary.json");
+let DATA, CONFIG, GLOSSARY, WITH_DATA;
+
+/** Where the glossary is kept: --data, then GLOSSARY_DATA, then data/ in this skill. See SKILL.md. */
+function useData(folder) {
+  DATA = resolve(folder || process.env.GLOSSARY_DATA || join(SKILL, "data"));
+  CONFIG = join(DATA, "config.json");
+  GLOSSARY = join(DATA, "glossary.json");
+  WITH_DATA = folder ? ` --data "${DATA}"` : "";
+}
+
 const USER_AGENT = "glossary-cheatsheet/1.0 (a personal cheat sheet builder)";
 
 class Stop extends Error {
@@ -61,7 +69,7 @@ const DEFAULT_CONFIG = {
 };
 
 function loadConfig() {
-  if (!existsSync(CONFIG)) throw new Stop(`There's no config yet. Run: node ${join(SKILL, "scripts", "glossary.mjs")} init`);
+  if (!existsSync(CONFIG)) throw new Stop(`There's no config in ${DATA} yet. Run: node ${join(SKILL, "scripts", "glossary.mjs")} init${WITH_DATA}`);
   const c = readJson(CONFIG);
   const problems = [];
   if (!c.sources || !Object.keys(c.sources).length) problems.push("No sources are configured.");
@@ -354,9 +362,10 @@ async function main() {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
     options: Object.fromEntries(
-      ["source", "stands-for", "synopsis", "ref", "url", "context", "section", "phrase", "limit", "cheatsheet", "title", "description"].map((k) => [k, { type: "string" }])
+      ["source", "stands-for", "synopsis", "ref", "url", "context", "section", "phrase", "limit", "cheatsheet", "title", "description", "data"].map((k) => [k, { type: "string" }])
     )
   });
+  useData(values.data);
   const [cmd, ...args] = positionals;
   if (!commands[cmd]) throw new Stop(`Commands: ${Object.keys(commands).join(", ")}. See the top of ${fileURLToPath(import.meta.url)}.`);
   return (await commands[cmd](args, values)) ?? 0;

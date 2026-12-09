@@ -31,7 +31,7 @@ Builds `<Festival> <year> Lineup.json`, one entry per act on the bill. It's for 
 
 ## The data
 
-In `data/<festival id>/` in this skill, such as `data/download-2027/`:
+In a data folder, `data/` below, with a folder for each festival, such as `data/download-2027/`:
 
 | File | What it holds | Written by |
 |---|---|---|
@@ -41,6 +41,11 @@ In `data/<festival id>/` in this skill, such as `data/download-2027/`:
 | `notes.json` | For each band: `style` (required for every act with any source), and when the research is wrong or missing: `genres`, `origin`, `formed`, `members` (`[{ name, roles }]`), `pastMembers`, `similar`, `solo: true`, and `sources` (`["<what>: <url>"]`) for anything not from the research | you |
 
 A note's field wins over the research. Keep the research as fetched, and correct it in `notes.json`, so a refresh doesn't lose the fix.
+
+**Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
+
+- If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Before anything else, run `node <skill>/scripts/data.mjs "<that folder>"`, which copies in the data the skill comes with, leaving any file already there as it is. Add `--data "<that folder>"` to `research.mjs` and `build.mjs`.
+- If it's still a variable's name, the skill was copied in, and the data is in its own `data/` folder.
 
 ## Sources
 
@@ -109,7 +114,7 @@ It prints the count in each section and lists the gaps: acts with no style, genr
 - the gaps still left, and the matches you decided by eye
 - where the sheet is
 
-Commit the festival's data, so the next update starts from it. Ask before pushing.
+If `data/` is in a git repository, commit the festival's data, so the next update starts from it. Ask before pushing.
 
 ## Files
 
@@ -120,6 +125,7 @@ Commit the festival's data, so the next update starts from it. Ask before pushin
 | `scripts/sheet.mjs` | Makes the sections and entries, and finds similar acts on the bill |
 | `scripts/build.mjs` | Checks the data, checks the sheet with the validator, and writes and reports the sheet |
 | `scripts/diff.mjs` | Lists what changed between two versions of a sheet: `node diff.mjs <old.json> <new.json>` |
+| `scripts/data.mjs` | Copies the data the skill comes with into a plugin's data folder |
 | `scripts/validator.mjs` | Fetches the website's validator and checks a sheet with it |
 | `scripts/*.test.mjs` | Tests: `node --test "<skill>/scripts/*.test.mjs"`. One fetches the validator, or set `VALIDATOR` to a copy. |
 

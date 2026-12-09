@@ -25,7 +25,7 @@ Builds `Premier League Squad Numbers.json`. It's for watching Premier League gam
 
 ## The data
 
-All in `data/` in this skill:
+All in a data folder, `data/` below:
 
 | File | What it holds |
 |---|---|
@@ -34,6 +34,11 @@ All in `data/` in this skill:
 | `overrides.json` | Kept from season to season. `match`: `{ "<club>\|<name>": "<listed name>" }`, for matches checked by eye. `noMatch`: `["<club>\|<name>"]`, for players whose only candidate is someone else. `alt`: `{ "<name>": ["<other name>"] }`. `bornMatch`: `{ "<club>|<name>": "<FPL first and second name>" }` and `bornNoMatch`: `["<club>|<name>"]`, the same for dates of birth. |
 
 The club names must be the same in both files, and the same as the Premier League's, such as "Brighton & Hove Albion" and "AFC Bournemouth".
+
+**Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
+
+- If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Before anything else, run `node <skill>/scripts/data.mjs "<that folder>"`, which copies in the data the skill comes with, leaving any file already there as it is. Add `--data "<that folder>"` to `born.mjs` and `build.mjs`.
+- If it's still a variable's name, the skill was copied in, and the data is in its own `data/` folder.
 
 ## Sources
 
@@ -150,7 +155,7 @@ Do this after each window closes, or when you're told of a transfer.
    - the matches you decided by eye
    - where the file is, and where the backup is
 
-   Then commit the season's data and the overrides, so the next update starts from them. Ask before pushing.
+   Then, if `data/` is in a git repository, commit the season's data and the overrides, so the next update starts from them. Ask before pushing.
 
 To compare any two versions of the sheet: `node <skill>/scripts/diff.mjs <old.json> <new.json>`.
 
@@ -163,6 +168,7 @@ To compare any two versions of the sheet: `node <skill>/scripts/diff.mjs <old.js
 | `scripts/sheet.mjs` | Makes the sheet's sections, entries and tags, and reads a sheet back |
 | `scripts/born.mjs` | Adds dates of birth to `players.json` from Fantasy Premier League |
 | `scripts/diff.mjs` | Lists who joined, left, moved club, or changed number, position, country, date of birth or registration |
+| `scripts/data.mjs` | Copies the data the skill comes with into a plugin's data folder |
 | `scripts/validator.mjs` | Fetches the website's validator and checks a sheet with it |
 | `scripts/*.test.mjs` | Tests: `node --test "<skill>/scripts/*.test.mjs"`. They fetch the validator, so they need the internet. |
 

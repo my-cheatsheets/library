@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [SI Units and Prefixes](sheets/si-units-and-prefixes/sheet.json) | The seven SI base units and the constants that fix them, all 22 derived units with special names, in base units with an everyday sense of size, all 24 prefixes from quetta to quecto, the units used alongside the SI, binary prefixes such as kibi, and how to write units correctly. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

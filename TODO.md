@@ -12,7 +12,7 @@ There are two Markdown sheets for issue #21. Choose one before reviewing #44 or 
 
 - [ ] **Choose between them:**
   - **A. Draft PR #44** (branch `markdown`, pushed): one CommonMark sheet with GitHub-only features marked, as the issue asked. It has `tools/markdown/entries.mjs` and `verify.mjs`. The questions to decide for it are under #44 below.
-  - **B. The flavour version** (branch `markdown-flavours`, commit `ed7381e`, made 2026-12-09). **It's only on this computer and has never been pushed**, so don't delete the branch until this is decided. Push it first if it needs a backup.
+  - **B. The flavour version** (branch `markdown-flavours`, commit `ed7381e`, made 2026-12-09). It's pushed to GitHub, but there's no PR for it yet.
 - [ ] **What B contains:** it's built the same way as Regular Expressions (PR #34).
   - A combined `sheets/markdown` sheet with 282 entries, each tagged with the flavours it works in. You chose the ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira.
   - Ten one-flavour sheets, from `sheets/markdown-commonmark` to `sheets/markdown-jira`, with about 64 entries each. They keep "Not supported" entries and drop the tags.

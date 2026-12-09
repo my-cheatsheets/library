@@ -1,10 +1,10 @@
 # Regular Expressions: build tools
 
-These scripts make [`sheets/regular-expressions`](../../sheets/regular-expressions). Edit them, not the sheet's JSON, so a rebuild doesn't lose your change.
+These scripts make [`sheets/regular-expressions`](../../sheets/regular-expressions), and the ten one-flavour sheets beside it, such as [`sheets/regular-expressions-python`](../../sheets/regular-expressions-python). Edit them, not the sheets' JSON, so a rebuild doesn't lose your change.
 
 | File | What it does |
 |---|---|
-| `build.mjs` | Holds the sheet's text, and writes `sheet.json` and `about.json`. It also checks that each feature covers all ten flavours. |
+| `build.mjs` | Holds the sheet's text, and writes `sheet.json` and `about.json` for the main sheet and each one-flavour sheet. It also checks that each feature covers all ten flavours. |
 | `checks.mjs` | About 440 checks. Each gives a pattern, some text to search, and the match it should find in the flavours it names, or that the pattern is refused. |
 | `verify.mjs` | Runs `checks.mjs` against the regex engines on this computer. |
 
@@ -21,6 +21,7 @@ node scripts/check.mjs
 
 - **Flavours:** each feature has one entry for each different syntax, tagged with the flavours that use it. Entries that read the same in every flavour carry all ten tags. Write a variant with `f()` and its ID gets the flavour's short name added, such as `lazy-pcre`. Don't change a published ID.
 - **Versions:** the versions the sheet describes are listed in the first section. Notes such as "PCRE2 from 10.43" come from PCRE2's ChangeLog and the Perl release notes.
+- **One-flavour sheets:** each keeps its flavour's entry for every feature, "Not supported" included, without the tags. Its IDs are the feature's ID, such as `lazy`, without the flavour's short name. The first two sections are written for each sheet: `FLAVOURS` holds each one's name, versions, description and tags.
 - **Not supported:** a flavour without a feature gets an answer of "Not supported", with a note on the nearest thing it has.
 
 ## Checking the syntax

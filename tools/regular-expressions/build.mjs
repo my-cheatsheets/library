@@ -24,6 +24,8 @@ const SLUG = { [P]: 'pcre', [JS]: 'js', [PY]: 'python', [J]: 'java', [N]: 'dotne
   [R]: 'ruby', [G]: 'go', [RS]: 'rust', [E]: 'ere', [B]: 'bre' };
 
 const ids = new Set();
+// The feature each variant belongs to, for the one-flavour sheets' IDs.
+const featureOf = new WeakMap();
 function entry(id, label, answer, tags, detail, alt) {
   if (!/^[a-z0-9][a-z0-9-]{0,39}$/.test(id)) throw new Error(`bad id: ${id}`);
   if (ids.has(id)) throw new Error(`repeated id: ${id}`);
@@ -43,8 +45,10 @@ function entry(id, label, answer, tags, detail, alt) {
 function f(id, label, alt, explain, ...variants) {
   return variants.map(([answer, tags, note]) => {
     const first = ALL.find((t) => tags.includes(t));
-    return entry(variants.length === 1 ? id : `${id}-${SLUG[first]}`, label, answer, tags,
+    const en = entry(variants.length === 1 ? id : `${id}-${SLUG[first]}`, label, answer, tags,
       [explain, note].filter(Boolean).join('\n\n'), alt);
+    featureOf.set(en, id);
+    return en;
   });
 }
 
@@ -942,18 +946,95 @@ const sheet = {
 };
 const about = { group: 'Computing', licence: 'CC-BY-4.0', credits: [] };
 
-const text = JSON.stringify(sheet, null, 2) + '\n';
-mkdirSync(SHEET_DIR, { recursive: true });
-writeFileSync(join(SHEET_DIR, 'sheet.json'), text);
-writeFileSync(join(SHEET_DIR, 'about.json'), JSON.stringify(about, null, 2) + '\n');
-console.log(`${sections.reduce((n, s) => n + s.entries.length, 0)} entries in ${sections.length} sections, ${Buffer.byteLength(text)} bytes`);
+// The one-flavour sheets, made from the same sections: each keeps its flavour's variant of
+// every feature, "Not supported" included, without the tags.
+const FLAVOURS = [
+  { tag: P, id: 'pcre-perl', name: 'PCRE and Perl', versions: 'PCRE2 10.49 and Perl 5.44',
+    long: 'PCRE2 and Perl, as used by PHP, grep -P, Excel and R with perl = TRUE',
+    tags: ['regex', 'regexp', 'pcre2', 'php', 'programming', 'patterns', 'find and replace', 'developer'] },
+  { tag: JS, id: 'javascript', name: 'JavaScript', versions: 'ECMAScript 2025',
+    long: 'JavaScript (ECMAScript), as used by TypeScript, Node.js, Deno, Bun and browsers',
+    tags: ['regex', 'regexp', 'ecmascript', 'typescript', 'node.js', 'programming', 'patterns', 'web development'] },
+  { tag: PY, id: 'python', name: 'Python', versions: 'Python 3.15',
+    long: 'Python\'s re module',
+    tags: ['regex', 'regexp', 're module', 'programming', 'patterns', 'find and replace', 'developer'] },
+  { tag: J, id: 'java', name: 'Java', versions: 'Java 25',
+    long: 'Java\'s java.util.regex, as used by Kotlin, Scala, Groovy and JetBrains IDEs',
+    tags: ['regex', 'regexp', 'kotlin', 'jvm', 'programming', 'patterns', 'find and replace', 'developer'] },
+  { tag: N, id: 'dotnet', name: '.NET', versions: '.NET 10',
+    long: '.NET\'s System.Text.RegularExpressions, as used by C#, F#, VB.NET and PowerShell',
+    tags: ['regex', 'regexp', 'c#', 'csharp', 'powershell', 'programming', 'patterns', 'developer'] },
+  { tag: R, id: 'ruby', name: 'Ruby', versions: 'Ruby 4.0',
+    long: 'Ruby, whose engine is Onigmo',
+    tags: ['regex', 'regexp', 'onigmo', 'rails', 'programming', 'patterns', 'find and replace', 'developer'] },
+  { tag: G, id: 'go', name: 'Go', versions: 'Go 1.27',
+    long: 'Go\'s regexp package, with the same syntax as RE2, Google Sheets and BigQuery',
+    tags: ['regex', 'regexp', 're2', 'golang', 'google sheets', 'bigquery', 'programming', 'patterns'] },
+  { tag: RS, id: 'rust', name: 'Rust', versions: 'Rust regex 1.13',
+    long: 'Rust\'s regex crate, as used by ripgrep',
+    tags: ['regex', 'regexp', 'ripgrep', 'regex crate', 'programming', 'patterns', 'find and replace', 'developer'] },
+  { tag: E, id: 'posix-ere', name: 'POSIX ERE', versions: 'POSIX 2024, with GNU grep 3.12 and GNU sed 4.10',
+    long: 'POSIX extended regular expressions (ERE), as used by grep -E, sed -E and awk',
+    tags: ['regex', 'regexp', 'grep', 'sed', 'awk', 'egrep', 'linux', 'command line', 'patterns'] },
+  { tag: B, id: 'posix-bre', name: 'POSIX BRE', versions: 'POSIX 2024, with GNU grep 3.12 and GNU sed 4.10',
+    long: 'POSIX basic regular expressions (BRE), as used by grep and sed without -E',
+    tags: ['regex', 'regexp', 'grep', 'sed', 'linux', 'command line', 'patterns', 'find and replace'] },
+];
+
+function flavourSheet(fl) {
+  const others = FLAVOURS.filter((o) => o !== fl).map((o) => o.name);
+  const reading = { id: 'reading', title: 'Reading this sheet', entries: [
+    entryPlain('flavour', 'Flavour', `${fl.name} only`,
+      `Every entry gives the ${fl.name} syntax. Other flavours have their own sheets: ${others.slice(0, -1).join(', ')} and ${others.at(-1)}. Regular Expressions compares all ten side by side.`),
+    entryPlain('not-supported', 'Not supported', `An answer of "Not supported" means ${fl.name} lacks the feature`,
+      'Those entries are kept so you can tell a missing feature from one the sheet leaves out. The note says the nearest thing that works.'),
+    entryPlain('searching', 'Searching by name', 'Search for the usual name, such as "lookahead", "quantifier" or "character class"',
+      'Each entry has its common names as alternative names, so the usual words find it.'),
+    entryPlain('versions', 'Versions', fl.versions,
+      'Older versions can lack newer features. Where a feature is recent, its entry says when it arrived. Some notes mention other flavours, where they help to explain the difference.'),
+  ] };
+  const rest = sections.filter((s) => s.id !== 'reading').map((s) => ({
+    id: s.id,
+    title: s.id === 'flavours' ? `Where ${fl.name} is used` : s.title,
+    entries: s.entries
+      .filter((en) => en.answer.find((p) => p.tags)?.tags.includes(fl.tag))
+      .map((en) => ({ id: featureOf.get(en) ?? en.id, label: en.label, ...(en.alt && { alt: en.alt }),
+        answer: en.answer.filter((p) => !p.tags), ...(en.detail && { detail: en.detail }) })),
+  })).filter((s) => s.entries.length);
+  return {
+    schemaVersion: 1,
+    title: `Regular Expressions: ${fl.name}`,
+    description: `Regex syntax in ${fl.long}. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features ${fl.name} lacks are listed as not supported.`,
+    tags: fl.tags,
+    sections: [reading, ...rest],
+  };
+}
+// An entry for a one-flavour sheet: not counted in the main sheet's IDs.
+function entryPlain(id, label, answer, detail) {
+  return { id, label, answer: [{ text: answer }], detail: [{ text: detail }] };
+}
 
 const validatorPath = resolve(process.argv[2] ?? join(ROOT, 'validate.mjs'));
-if (existsSync(validatorPath)) {
-  const { validate } = await import(pathToFileURL(validatorPath).href);
-  const result = validate(text);
-  console.log(result.valid ? 'Valid.' : `Not valid: ${JSON.stringify(result.errors ?? result).slice(0, 1500)}`);
-  if (!result.valid) process.exitCode = 1;
-} else {
-  console.log(`Not validated: no validator at ${validatorPath}`);
+const validator = existsSync(validatorPath) ? (await import(pathToFileURL(validatorPath).href)).validate : null;
+if (!validator) console.log(`Not validated: no validator at ${validatorPath}`);
+
+function write(dir, data) {
+  const text = JSON.stringify(data, null, 2) + '\n';
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'sheet.json'), text);
+  writeFileSync(join(dir, 'about.json'), JSON.stringify(about, null, 2) + '\n');
+  const ids = data.sections.flatMap((s) => s.entries.map((en) => en.id));
+  const dup = ids.filter((id, i) => ids.indexOf(id) !== i);
+  if (dup.length) { console.error(`${dir}: repeated IDs ${dup}`); process.exitCode = 1; }
+  let state = '';
+  if (validator) {
+    const result = validator(text);
+    state = result.valid ? ' Valid.' : ` Not valid: ${JSON.stringify(result.errors ?? result).slice(0, 1500)}`;
+    if (!result.valid) process.exitCode = 1;
+  }
+  console.log(`${data.title}: ${data.sections.reduce((n, s) => n + s.entries.length, 0)} entries in ${data.sections.length} sections, ${Buffer.byteLength(text)} bytes.${state}`);
 }
+
+const flavourSheets = FLAVOURS.map((fl) => [fl, flavourSheet(fl)]);
+write(SHEET_DIR, sheet);
+for (const [fl, data] of flavourSheets) write(join(ROOT, 'sheets', `regular-expressions-${fl.id}`), data);

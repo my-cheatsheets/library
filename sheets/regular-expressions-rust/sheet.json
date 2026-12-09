@@ -1,0 +1,3264 @@
+{
+  "schemaVersion": 1,
+  "title": "Regular Expressions: Rust",
+  "description": "Regex syntax in Rust's regex crate, as used by ripgrep. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Rust lacks are listed as not supported.",
+  "tags": [
+    "regex",
+    "regexp",
+    "ripgrep",
+    "regex crate",
+    "programming",
+    "patterns",
+    "find and replace",
+    "developer"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "flavour",
+          "label": "Flavour",
+          "answer": [
+            {
+              "text": "Rust only"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every entry gives the Rust syntax. Other flavours have their own sheets: PCRE and Perl, JavaScript, Python, Java, .NET, Ruby, Go, POSIX ERE and POSIX BRE. Regular Expressions compares all ten side by side."
+            }
+          ]
+        },
+        {
+          "id": "not-supported",
+          "label": "Not supported",
+          "answer": [
+            {
+              "text": "An answer of \"Not supported\" means Rust lacks the feature"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Those entries are kept so you can tell a missing feature from one the sheet leaves out. The note says the nearest thing that works."
+            }
+          ]
+        },
+        {
+          "id": "searching",
+          "label": "Searching by name",
+          "answer": [
+            {
+              "text": "Search for the usual name, such as \"lookahead\", \"quantifier\" or \"character class\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each entry has its common names as alternative names, so the usual words find it."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "answer": [
+            {
+              "text": "Rust regex 1.13"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older versions can lack newer features. Where a feature is recent, its entry says when it arrived. Some notes mention other flavours, where they help to explain the difference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flavours",
+      "title": "Where Rust is used",
+      "entries": [
+        {
+          "id": "rust",
+          "label": "Rust (regex crate)",
+          "answer": [
+            {
+              "text": "Rust"
+            }
+          ]
+        },
+        {
+          "id": "ripgrep",
+          "label": "ripgrep (rg)",
+          "answer": [
+            {
+              "text": "Rust's regex crate. With -P: PCRE2"
+            }
+          ]
+        },
+        {
+          "id": "vs-code",
+          "label": "VS Code",
+          "answer": [
+            {
+              "text": "Find in a file: JavaScript. Search across files: ripgrep"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Across files, it switches ripgrep to PCRE2 when the pattern uses lookaround or backreferences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "Characters and escapes",
+      "entries": [
+        {
+          "id": "any-character",
+          "label": "Wildcard: any one character",
+          "alt": [
+            "Wildcard",
+            "Dot",
+            "Period",
+            "Full stop",
+            "Any character"
+          ],
+          "answer": [
+            {
+              "text": "."
+            }
+          ],
+          "detail": [
+            {
+              "text": "The dot is a wildcard for exactly one character, except a newline. c.t matches cat, cot and c t. To match a real dot, write \\.\n\nDot-all mode makes it match a newline too: see Flags. JavaScript and Java also leave out \\r and the Unicode line separators. In sed, it matches a newline once lines have been joined with N."
+            }
+          ]
+        },
+        {
+          "id": "anything",
+          "label": "Wildcard: anything, any length",
+          "alt": [
+            "Wildcard",
+            "Dot star",
+            "Match anything",
+            "Everything"
+          ],
+          "answer": [
+            {
+              "text": ".*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Any run of characters, including none. Greedy, so it takes as much as it can: a.*z on \"a1z2z\" matches all of it. .*? takes as little as it can."
+            }
+          ]
+        },
+        {
+          "id": "escape",
+          "label": "Escape a special character",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Metacharacter",
+            "Metacharacters",
+            "Special characters",
+            "Backslash",
+            "Literal"
+          ],
+          "answer": [
+            {
+              "text": "\\. \\* \\+ \\? \\( \\[ \\{ \\| \\\\"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Characters with a special meaning, such as . * + ? ( ) [ ] { } | ^ $ and \\, are metacharacters. Escape one with \\ to match it as itself: 3\\.14 matches only 3.14, but 3.14 also matches 3514.\n\nA \\ before punctuation always makes it literal. Before a letter or digit it means something else, or is an error."
+            }
+          ]
+        },
+        {
+          "id": "tab-newline",
+          "label": "Escape sequence: tab, newline, carriage return",
+          "alt": [
+            "Escape sequence",
+            "Escape sequences",
+            "Control characters",
+            "Line feed",
+            "\\n",
+            "\\t",
+            "\\r"
+          ],
+          "answer": [
+            {
+              "text": "\\n  \\r  \\t"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\\n is a newline (line feed), \\r a carriage return, \\t a tab. Windows text ends lines with \\r\\n."
+            }
+          ]
+        },
+        {
+          "id": "control-characters",
+          "label": "Escape sequence: form feed, vertical tab, bell, escape",
+          "alt": [
+            "Escape sequence",
+            "Control characters",
+            "\\f",
+            "\\v",
+            "\\a",
+            "\\e",
+            "\\cX",
+            "Ctrl"
+          ],
+          "answer": [
+            {
+              "text": "\\f \\v \\a"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Escapes for the other control characters: \\f is a form feed, \\v a vertical tab, \\a the bell, and \\e escape (character 27). \\cM is Ctrl+M, a carriage return.\n\nNo \\e or \\cX: write \\x1B for escape."
+            }
+          ]
+        },
+        {
+          "id": "hex-code",
+          "label": "Character by hex code, two digits",
+          "alt": [
+            "Hex escape",
+            "Hexadecimal",
+            "\\x",
+            "Character code",
+            "ASCII code"
+          ],
+          "answer": [
+            {
+              "text": "\\x41"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the character with that code in hex: \\x41 is A, \\x20 a space, \\x7E a tilde.\n\nIn Ruby, codes above 7F stand for bytes, not characters: use \\u00A9 for ©."
+            }
+          ]
+        },
+        {
+          "id": "code-point",
+          "label": "Character by code point",
+          "alt": [
+            "Unicode escape",
+            "Hex escape",
+            "Emoji",
+            "Code point",
+            "\\u",
+            "\\x{…}"
+          ],
+          "answer": [
+            {
+              "text": "\\x{263A}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one character given by its Unicode number in hex: 263A is ☺, 1F600 is 😀.\n\nJava and Rust also take \\u263A. PCRE2 and Perl also take \\N{U+263A}. Rust also takes \\u{263A} and \\U0001F600."
+            }
+          ]
+        },
+        {
+          "id": "octal",
+          "label": "Character by octal code, and the null character",
+          "alt": [
+            "Octal escape",
+            "Null character",
+            "NUL",
+            "\\0",
+            "\\o"
+          ],
+          "answer": [
+            {
+              "text": "Off by default. RegexBuilder::octal(true) turns on \\101"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An older way to give a character code, in base 8: \\101 is A. \\0 is the null character, code 0."
+            }
+          ]
+        },
+        {
+          "id": "unicode-name",
+          "label": "Character by Unicode name",
+          "alt": [
+            "Named character",
+            "\\N{…}",
+            "Unicode name"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —."
+            }
+          ]
+        },
+        {
+          "id": "quote-literal",
+          "label": "Literal text inside a pattern (\\Q…\\E)",
+          "alt": [
+            "Quote",
+            "\\Q",
+            "Literal text",
+            "Quoted"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything between \\Q and \\E is matched as plain text, with nothing special: \\Q1+1=2\\E.\n\nEscape each character instead, or use the escape function: see Code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Character classes",
+      "entries": [
+        {
+          "id": "class",
+          "label": "Character class: one of a set",
+          "alt": [
+            "Character class",
+            "Character classes",
+            "Bracket expression",
+            "Character set",
+            "Square brackets"
+          ],
+          "answer": [
+            {
+              "text": "[abc]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A character class matches one character from the list in square brackets. gr[ae]y matches gray and grey. Most metacharacters are literal inside: [.*] matches a dot or a star."
+            }
+          ]
+        },
+        {
+          "id": "negated-class",
+          "label": "Negated character class: not in a set",
+          "alt": [
+            "Negated character class",
+            "Negated character classes",
+            "Negated set",
+            "Exclude characters"
+          ],
+          "answer": [
+            {
+              "text": "[^abc]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A ^ straight after [ negates the class: it matches one character that isn't listed, including a newline. [^,]+ matches everything up to the next comma."
+            }
+          ]
+        },
+        {
+          "id": "range",
+          "label": "Range in a character class",
+          "alt": [
+            "Character range",
+            "Range",
+            "Character classes",
+            "Letters a to z"
+          ],
+          "answer": [
+            {
+              "text": "[a-z]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A hyphen between two characters in a class is a range. [a-z] is a lower-case ASCII letter, [0-9A-Fa-f] a hex digit. For a literal hyphen, put it first or last: [a-z-]. Take care with [A-z]: it also takes in [ \\ ] ^ _ and `, which come between Z and a."
+            }
+          ]
+        },
+        {
+          "id": "class-specials",
+          "label": "Special characters in a character class",
+          "alt": [
+            "Escape in a character class",
+            "Literal ] in a set",
+            "Character classes",
+            "Literal hyphen"
+          ],
+          "answer": [
+            {
+              "text": "[\\]\\\\^-]: escape ] and \\ with \\"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inside a class, only ] \\ ^ and - are special, and ^ only first.\n\nEscape - and ^ too if they're not first or last. In Java, Ruby and Rust, escape [ as well. JavaScript with the v flag also needs ( ) [ ] { } / - \\ and | escaped."
+            }
+          ]
+        },
+        {
+          "id": "class-union",
+          "label": "Character class inside a class (union)",
+          "alt": [
+            "Nested character class",
+            "Union",
+            "Set operations",
+            "Character classes"
+          ],
+          "answer": [
+            {
+              "text": "[a-d[m-p]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A class can hold another class, adding its characters: [a-d[m-p]] is the same as [a-dm-p]."
+            }
+          ]
+        },
+        {
+          "id": "class-intersection",
+          "label": "Character class intersection: in both sets",
+          "alt": [
+            "Intersection",
+            "Set operations",
+            "Character classes",
+            "&&"
+          ],
+          "answer": [
+            {
+              "text": "[a-z&&[def]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches a character that's in both sets. [a-z&&[def]] matches only d, e or f, and [\\w&&[^\\d]] is a word character that isn't a digit."
+            }
+          ]
+        },
+        {
+          "id": "class-subtraction",
+          "label": "Character class subtraction: one set minus another",
+          "alt": [
+            "Subtraction",
+            "Set operations",
+            "Character classes",
+            "Consonants"
+          ],
+          "answer": [
+            {
+              "text": "[a-z--[aeiou]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches a character in one set but not another, such as a lower-case consonant.\n\nAlso [a-z&&[^aeiou]]."
+            }
+          ]
+        },
+        {
+          "id": "class-symmetric",
+          "label": "Character class symmetric difference: in one set, not both",
+          "alt": [
+            "Symmetric difference",
+            "Set operations",
+            "Character classes",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "[a-g~~b-h]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches a character that's in either set but not in both: [a-g~~b-h] matches only a and h."
+            }
+          ]
+        },
+        {
+          "id": "class-strings",
+          "label": "Strings in a character class",
+          "alt": [
+            "\\q",
+            "Multi-character",
+            "Emoji sequence",
+            "Character classes"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A class that can match a string of several characters as one of its choices: [\\q{abc|d}x] matches abc, d or x. Useful for emoji made of several code points.\n\nUse alternation instead: abc|[dx]."
+            }
+          ]
+        },
+        {
+          "id": "backspace",
+          "label": "Backspace character",
+          "alt": [
+            "[\\b]",
+            "Backspace",
+            "\\x08"
+          ],
+          "answer": [
+            {
+              "text": "\\x08"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inside a class, \\b means the backspace character, code 8. Outside, it's a word boundary."
+            }
+          ]
+        },
+        {
+          "id": "collating-element",
+          "label": "Collating element in a class",
+          "alt": [
+            "[[.x.]]",
+            "Collating symbol",
+            "Bracket expression"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names a character inside brackets, or a group of characters the locale treats as one letter: [[.-.]] is a hyphen."
+            }
+          ]
+        },
+        {
+          "id": "equivalence-class",
+          "label": "Equivalence class in a class",
+          "alt": [
+            "[[=x=]]",
+            "Accents",
+            "Bracket expression"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches every character the locale sorts as the same letter as the one named: in some locales, [[=e=]] also matches é and è."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shorthand",
+      "title": "Shorthand classes",
+      "entries": [
+        {
+          "id": "digit",
+          "label": "Shorthand class: digit",
+          "alt": [
+            "Shorthand character class",
+            "Number",
+            "Numeric",
+            "0-9",
+            "\\d"
+          ],
+          "answer": [
+            {
+              "text": "\\d"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One digit. \\d is one of the shorthand character classes, like a ready-made [0-9]. \\d{3} matches three digits. Whether it includes non-ASCII digits varies: see below."
+            }
+          ]
+        },
+        {
+          "id": "not-digit",
+          "label": "Shorthand class: not a digit",
+          "alt": [
+            "Shorthand character class",
+            "Non-digit",
+            "\\D"
+          ],
+          "answer": [
+            {
+              "text": "\\D"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character that isn't a digit, including a newline."
+            }
+          ]
+        },
+        {
+          "id": "word-char",
+          "label": "Shorthand class: word character",
+          "alt": [
+            "Shorthand character class",
+            "Alphanumeric",
+            "Letters and digits",
+            "Identifier",
+            "\\w"
+          ],
+          "answer": [
+            {
+              "text": "\\w"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One letter, digit or underscore, as in a variable name. \\w+ matches a word.\n\nASCII only in JavaScript, Java, PCRE, Ruby and Go. Unicode letters too in Python, .NET, Rust and Perl."
+            }
+          ]
+        },
+        {
+          "id": "not-word-char",
+          "label": "Shorthand class: not a word character",
+          "alt": [
+            "Shorthand character class",
+            "Non-word",
+            "Punctuation",
+            "\\W"
+          ],
+          "answer": [
+            {
+              "text": "\\W"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character that isn't a letter, digit or underscore, such as a space or punctuation."
+            }
+          ]
+        },
+        {
+          "id": "whitespace",
+          "label": "Shorthand class: whitespace",
+          "alt": [
+            "Space",
+            "Spaces",
+            "Blank",
+            "Shorthand character class",
+            "Tab or newline",
+            "\\s"
+          ],
+          "answer": [
+            {
+              "text": "\\s"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One whitespace character: space, tab, newline, carriage return, form feed or vertical tab. \\s+ matches a run of them.\n\nGo leaves out the vertical tab. JavaScript, Python, .NET, Rust and Perl also match Unicode spaces, such as the non-breaking space; Java, PCRE, Ruby and Go don't."
+            }
+          ]
+        },
+        {
+          "id": "not-whitespace",
+          "label": "Shorthand class: not whitespace",
+          "alt": [
+            "Shorthand character class",
+            "Non-space",
+            "Visible",
+            "\\S"
+          ],
+          "answer": [
+            {
+              "text": "\\S"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character that isn't whitespace. \\S+ matches a run of anything but spaces, such as a word with its punctuation."
+            }
+          ]
+        },
+        {
+          "id": "horizontal-space",
+          "label": "Shorthand class: space or tab (horizontal whitespace)",
+          "alt": [
+            "Horizontal whitespace",
+            "Blank",
+            "Space or tab",
+            "\\h",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "[ \\t], or [^\\S\\r\\n] for any whitespace but a line break"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A space or a tab, or another space that isn't a line break, such as the non-breaking space. \\H is the opposite."
+            }
+          ]
+        },
+        {
+          "id": "vertical-space",
+          "label": "Shorthand class: line-break character (vertical whitespace)",
+          "alt": [
+            "Vertical whitespace",
+            "Line break",
+            "\\v",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "[\\n\\r\\f\\v]: \\v is just a vertical tab here"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character that ends a line: newline, carriage return, vertical tab, form feed, or a Unicode line break. \\V is the opposite."
+            }
+          ]
+        },
+        {
+          "id": "hex-digit",
+          "label": "Shorthand class: hex digit",
+          "alt": [
+            "Hexadecimal digit",
+            "xdigit",
+            "[:xdigit:]",
+            "Shorthand character class",
+            "POSIX class"
+          ],
+          "answer": [
+            {
+              "text": "[[:xdigit:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One of 0–9, a–f or A–F."
+            }
+          ]
+        },
+        {
+          "id": "not-newline",
+          "label": "Any character except a newline, whatever the flags",
+          "alt": [
+            "\\N",
+            "Not a newline",
+            "Dot"
+          ],
+          "answer": [
+            {
+              "text": "[^\\n]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like the dot without dot-all mode, but flags can't change it."
+            }
+          ]
+        },
+        {
+          "id": "grapheme",
+          "label": "One user-perceived character (grapheme cluster)",
+          "alt": [
+            "\\X",
+            "Grapheme",
+            "Combining characters",
+            "Emoji"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches what a reader sees as one character, even when it's made of several code points, such as e plus a combining accent, or a flag emoji.\n\nIn JavaScript, Intl.Segmenter splits text into graphemes."
+            }
+          ]
+        },
+        {
+          "id": "code-unit",
+          "label": "One byte, even inside a character",
+          "alt": [
+            "\\C",
+            "Single byte",
+            "Code unit"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one unit of the encoding, such as one byte of UTF-8, even in the middle of a character. Easy to misuse: it can split a character in two."
+            }
+          ]
+        },
+        {
+          "id": "unicode-digits",
+          "label": "Shorthand class: does \\d match non-ASCII digits?",
+          "alt": [
+            "Unicode digits",
+            "Arabic digits",
+            "Shorthand character class"
+          ],
+          "answer": [
+            {
+              "text": "Yes, any Unicode digit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Some flavours count digits from other scripts, such as ٣ (Arabic-Indic three), as \\d. That matters when checking input such as a phone number.\n\nTo limit it to 0–9: re.ASCII in Python, RegexOptions.ECMAScript in .NET, [0-9] in Rust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "posix-classes",
+      "title": "POSIX classes",
+      "entries": [
+        {
+          "id": "posix-alphabets",
+          "label": "POSIX class: which alphabets they cover",
+          "alt": [
+            "POSIX character class",
+            "POSIX bracket expression",
+            "Unicode",
+            "Accented letters"
+          ],
+          "answer": [
+            {
+              "text": "ASCII only"
+            }
+          ],
+          "detail": [
+            {
+              "text": "POSIX classes go inside square brackets: [[:alpha:]] on its own, or [[:alpha:]_-] with other characters. Whether they include letters beyond ASCII, such as é and ж, varies."
+            }
+          ]
+        },
+        {
+          "id": "posix-alpha",
+          "label": "POSIX class: letters",
+          "alt": [
+            "[:alpha:]",
+            "POSIX character class",
+            "Letters",
+            "Alphabetic"
+          ],
+          "answer": [
+            {
+              "text": "[[:alpha:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A letter."
+            }
+          ]
+        },
+        {
+          "id": "posix-alnum",
+          "label": "POSIX class: letters and digits",
+          "alt": [
+            "[:alnum:]",
+            "POSIX character class",
+            "Alphanumeric",
+            "Letters and digits"
+          ],
+          "answer": [
+            {
+              "text": "[[:alnum:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A letter or a digit."
+            }
+          ]
+        },
+        {
+          "id": "posix-digit",
+          "label": "POSIX class: digits",
+          "alt": [
+            "[:digit:]",
+            "POSIX character class",
+            "Digits",
+            "Numbers"
+          ],
+          "answer": [
+            {
+              "text": "[[:digit:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A digit, 0–9."
+            }
+          ]
+        },
+        {
+          "id": "posix-upper",
+          "label": "POSIX class: capital letters",
+          "alt": [
+            "[:upper:]",
+            "POSIX character class",
+            "Upper case",
+            "Capitals",
+            "Uppercase"
+          ],
+          "answer": [
+            {
+              "text": "[[:upper:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An upper-case letter."
+            }
+          ]
+        },
+        {
+          "id": "posix-lower",
+          "label": "POSIX class: small letters",
+          "alt": [
+            "[:lower:]",
+            "POSIX character class",
+            "Lower case",
+            "Lowercase"
+          ],
+          "answer": [
+            {
+              "text": "[[:lower:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A lower-case letter."
+            }
+          ]
+        },
+        {
+          "id": "posix-space",
+          "label": "POSIX class: whitespace",
+          "alt": [
+            "[:space:]",
+            "POSIX character class",
+            "Whitespace",
+            "Spaces"
+          ],
+          "answer": [
+            {
+              "text": "[[:space:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A space, tab, newline, carriage return, form feed or vertical tab."
+            }
+          ]
+        },
+        {
+          "id": "posix-blank",
+          "label": "POSIX class: space or tab",
+          "alt": [
+            "[:blank:]",
+            "POSIX character class",
+            "Blank",
+            "Space or tab",
+            "Horizontal whitespace"
+          ],
+          "answer": [
+            {
+              "text": "[[:blank:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A space or a tab: whitespace that doesn't end a line."
+            }
+          ]
+        },
+        {
+          "id": "posix-punct",
+          "label": "POSIX class: punctuation and symbols",
+          "alt": [
+            "[:punct:]",
+            "POSIX character class",
+            "Punctuation",
+            "Symbols"
+          ],
+          "answer": [
+            {
+              "text": "[[:punct:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A visible character that's not a letter or digit: ! \" # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \\ ] ^ _ ` { | } ~"
+            }
+          ]
+        },
+        {
+          "id": "posix-graph",
+          "label": "POSIX class: visible characters",
+          "alt": [
+            "[:graph:]",
+            "POSIX character class",
+            "Graphical",
+            "Visible",
+            "Printable without space"
+          ],
+          "answer": [
+            {
+              "text": "[[:graph:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A character that prints as a mark: a letter, digit, punctuation or symbol. Not a space."
+            }
+          ]
+        },
+        {
+          "id": "posix-print",
+          "label": "POSIX class: printable characters",
+          "alt": [
+            "[:print:]",
+            "POSIX character class",
+            "Printable",
+            "Print"
+          ],
+          "answer": [
+            {
+              "text": "[[:print:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A visible character or a space."
+            }
+          ]
+        },
+        {
+          "id": "posix-cntrl",
+          "label": "POSIX class: control characters",
+          "alt": [
+            "[:cntrl:]",
+            "POSIX character class",
+            "Control characters",
+            "Non-printing"
+          ],
+          "answer": [
+            {
+              "text": "[[:cntrl:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A control character: codes 0–31 and 127, such as tab and newline."
+            }
+          ]
+        },
+        {
+          "id": "posix-word",
+          "label": "POSIX class: word characters",
+          "alt": [
+            "[:word:]",
+            "POSIX character class",
+            "Word character"
+          ],
+          "answer": [
+            {
+              "text": "[[:word:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A letter, digit or underscore. Not in the POSIX standard, but some flavours have it."
+            }
+          ]
+        },
+        {
+          "id": "posix-ascii",
+          "label": "POSIX class: ASCII characters",
+          "alt": [
+            "[:ascii:]",
+            "POSIX character class",
+            "ASCII",
+            "Non-ASCII"
+          ],
+          "answer": [
+            {
+              "text": "[[:ascii:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A character with a code from 0 to 127. Negated, it finds anything beyond ASCII, such as accented letters, curly quotes and emoji.\n\nNegated: [[:^ascii:]] or [^[:ascii:]]."
+            }
+          ]
+        },
+        {
+          "id": "posix-negated",
+          "label": "POSIX class, negated",
+          "alt": [
+            "[:^alpha:]",
+            "POSIX character class",
+            "Not a letter"
+          ],
+          "answer": [
+            {
+              "text": "[[:^alpha:]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Any character not in the class, such as anything but a letter.\n\n[^[:alpha:]] also works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unicode",
+      "title": "Unicode",
+      "entries": [
+        {
+          "id": "unicode-property",
+          "label": "Unicode property class, such as any letter",
+          "alt": [
+            "Unicode category",
+            "Unicode property",
+            "Letter in any language",
+            "Accented letters",
+            "\\p{L}",
+            "\\P{L}"
+          ],
+          "answer": [
+            {
+              "text": "\\p{L}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character with a Unicode property. \\p{L} is a letter in any language, \\p{Lu} an upper-case letter, \\p{N} a number. \\P{L} is the opposite.\n\nPCRE, Perl, Java, Go and Rust also take \\pL for one-letter names. Ruby also writes not-a-letter as \\p{^L}."
+            }
+          ]
+        },
+        {
+          "id": "unicode-script",
+          "label": "Unicode script, such as Greek",
+          "alt": [
+            "Script",
+            "Writing system",
+            "Greek",
+            "Cyrillic",
+            "Han",
+            "Arabic"
+          ],
+          "answer": [
+            {
+              "text": "\\p{Greek}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One character from a writing system, such as Greek, Cyrillic, Han or Arabic."
+            }
+          ]
+        },
+        {
+          "id": "grapheme-boundary",
+          "label": "Boundary between user-perceived characters",
+          "alt": [
+            "\\b{g}",
+            "Grapheme boundary",
+            "Grapheme cluster"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A position between two graphemes, so it never splits a character from its accent or an emoji from its modifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anchors",
+      "title": "Anchors and boundaries",
+      "entries": [
+        {
+          "id": "start-of-string",
+          "label": "Anchor: start of the string",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "Beginning",
+            "\\A",
+            "Caret",
+            "^"
+          ],
+          "answer": [
+            {
+              "text": "\\A"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Anchors match a position, not a character. ^cat matches cat only at the very start.\n\n^ does the same unless multi-line mode is on. In Ruby, ^ is always the start of a line."
+            }
+          ]
+        },
+        {
+          "id": "end-of-string",
+          "label": "Anchor: end of the string",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "\\z",
+            "Dollar",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "\\z"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches only at the very end. \\.txt\\z checks a name ends .txt.\n\nWithout multi-line mode, $ is the end too, but in PCRE, Perl, Java, .NET and Ruby it also matches before a final newline."
+            }
+          ]
+        },
+        {
+          "id": "end-before-newline",
+          "label": "Anchor: end of the string, or before a final newline",
+          "alt": [
+            "Anchor",
+            "\\Z",
+            "Trailing newline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported: put \\n? before the end anchor"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches at the very end, or just before a newline that ends the text, so text read with its newline still counts."
+            }
+          ]
+        },
+        {
+          "id": "start-of-line",
+          "label": "Anchor: start of a line",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "Caret",
+            "^",
+            "Multiline"
+          ],
+          "answer": [
+            {
+              "text": "^ in multi-line mode"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches at the start of the text and just after each newline. ^# finds lines that start with #.\n\nMulti-line mode: (?m), or the m flag. See Flags."
+            }
+          ]
+        },
+        {
+          "id": "end-of-line",
+          "label": "Anchor: end of a line",
+          "alt": [
+            "Anchor",
+            "Anchors",
+            "Dollar",
+            "$",
+            "Multiline"
+          ],
+          "answer": [
+            {
+              "text": "$ in multi-line mode"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches at the end of the text and just before each newline. \\s+$ finds trailing spaces."
+            }
+          ]
+        },
+        {
+          "id": "word-boundary",
+          "label": "Anchor: word boundary",
+          "alt": [
+            "Anchor",
+            "Whole word",
+            "Word anchor",
+            "\\b"
+          ],
+          "answer": [
+            {
+              "text": "\\b"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The position between a word character and anything else. \\bcat\\b matches cat, but not the cat in concatenate."
+            }
+          ]
+        },
+        {
+          "id": "not-word-boundary",
+          "label": "Anchor: not a word boundary",
+          "alt": [
+            "Anchor",
+            "Non-word boundary",
+            "Inside a word",
+            "\\B"
+          ],
+          "answer": [
+            {
+              "text": "\\B"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Anywhere that isn't a word boundary, such as between two letters. \\Bcat\\B finds cat only inside a longer word, as in concatenate."
+            }
+          ]
+        },
+        {
+          "id": "word-start-end",
+          "label": "Anchor: start of a word, end of a word",
+          "alt": [
+            "Anchor",
+            "Start of word",
+            "End of word",
+            "\\<",
+            "\\>",
+            "Word boundary"
+          ],
+          "answer": [
+            {
+              "text": "\\< and \\>, or \\b{start} and \\b{end}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like \\b, but only where a word starts, or only where one ends.\n\nFrom regex 1.10. Also \\b{start-half} and \\b{end-half}, which check only the outer side."
+            }
+          ]
+        },
+        {
+          "id": "last-match-end",
+          "label": "Anchor: where the last match ended",
+          "alt": [
+            "Anchor",
+            "Contiguous matches",
+            "Sticky",
+            "\\G"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes each match start exactly where the previous one ended, with no gaps. Useful for tokenising."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantifiers",
+      "title": "Repeats",
+      "entries": [
+        {
+          "id": "zero-or-more",
+          "label": "Quantifier: zero or more",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Star",
+            "Asterisk",
+            "Kleene star",
+            "Repeat"
+          ],
+          "answer": [
+            {
+              "text": "*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quantifiers repeat the item before them. They're greedy: they take as much as they can, then give back if the rest of the pattern fails. ab*c matches ac, abc and abbbc."
+            }
+          ]
+        },
+        {
+          "id": "one-or-more",
+          "label": "Quantifier: one or more",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Plus",
+            "Repeat"
+          ],
+          "answer": [
+            {
+              "text": "+"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it at least once. \\d+ matches 7 and 2026."
+            }
+          ]
+        },
+        {
+          "id": "optional",
+          "label": "Quantifier: optional (zero or one)",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Zero or one",
+            "Question mark",
+            "Maybe"
+          ],
+          "answer": [
+            {
+              "text": "?"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes the item before it optional. colou?r matches color and colour."
+            }
+          ]
+        },
+        {
+          "id": "exactly-n",
+          "label": "Quantifier: exactly 4 times",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Interval",
+            "Braces",
+            "Exactly n times",
+            "Curly brackets"
+          ],
+          "answer": [
+            {
+              "text": "{4}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it exactly that many times. \\d{4} matches a four-digit year."
+            }
+          ]
+        },
+        {
+          "id": "n-or-more",
+          "label": "Quantifier: 2 or more times",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Interval",
+            "Braces",
+            "At least n times"
+          ],
+          "answer": [
+            {
+              "text": "{2,}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it at least that many times. \\d{2,} matches 10 and 2026, but not 7."
+            }
+          ]
+        },
+        {
+          "id": "between-n-and-m",
+          "label": "Quantifier: between 2 and 5 times",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Interval",
+            "Braces",
+            "Range of times",
+            "Curly brackets"
+          ],
+          "answer": [
+            {
+              "text": "{2,5}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it at least the first number of times and at most the second. \\d{2,5} matches 2 to 5 digits."
+            }
+          ]
+        },
+        {
+          "id": "up-to-n",
+          "label": "Quantifier: up to 5 times",
+          "alt": [
+            "Quantifier",
+            "Quantifiers",
+            "Interval",
+            "At most n times"
+          ],
+          "answer": [
+            {
+              "text": "{0,5}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the item before it between none and that many times.\n\nHere {,5} is an error or matches as plain text."
+            }
+          ]
+        },
+        {
+          "id": "lazy",
+          "label": "Lazy quantifier: as few as possible",
+          "alt": [
+            "Lazy quantifier",
+            "Non-greedy",
+            "Reluctant",
+            "Ungreedy",
+            "Minimal match",
+            "Quantifier"
+          ],
+          "answer": [
+            {
+              "text": "*?  +?  ??  {2,5}?"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Adding ? makes a quantifier lazy: it takes as little as it can. On <b>bold</b>, <.+> greedily matches the whole thing, but <.+?> matches just <b>.\n\nIn Ruby, {4}? means an optional {4}, not a lazy one."
+            }
+          ]
+        },
+        {
+          "id": "possessive",
+          "label": "Possessive quantifier: never give back",
+          "alt": [
+            "Possessive quantifier",
+            "Possessive quantifiers",
+            "No backtracking",
+            "Quantifier"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Adding + makes a quantifier possessive: it takes as much as it can and never gives any back, even if that makes the match fail. Mainly for speed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "groups",
+      "title": "Groups and alternatives",
+      "entries": [
+        {
+          "id": "capturing-group",
+          "label": "Capturing group",
+          "alt": [
+            "Capture group",
+            "Capture groups",
+            "Parentheses",
+            "Brackets",
+            "Submatch"
+          ],
+          "answer": [
+            {
+              "text": "(…)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Parentheses group items, so a quantifier applies to them all: (ha)+ matches hahaha. They also capture the text they matched, numbered from 1 by their opening bracket, for backreferences and replacements."
+            }
+          ]
+        },
+        {
+          "id": "non-capturing-group",
+          "label": "Non-capturing group",
+          "alt": [
+            "Non-capturing groups",
+            "Passive group",
+            "Grouping only"
+          ],
+          "answer": [
+            {
+              "text": "(?:…)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Groups items without capturing, so the group numbers stay as they were. (?:ha)+ repeats ha."
+            }
+          ]
+        },
+        {
+          "id": "alternation",
+          "label": "Alternation: either or",
+          "alt": [
+            "Alternation",
+            "Or",
+            "Pipe",
+            "Vertical bar",
+            "Alternatives"
+          ],
+          "answer": [
+            {
+              "text": "cat|dog"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches what's on either side. It binds most loosely, so ^cat|dog$ means ^cat or dog$. Write ^(cat|dog)$ to anchor both."
+            }
+          ]
+        },
+        {
+          "id": "named-group",
+          "label": "Named group",
+          "alt": [
+            "Named capture",
+            "Named capturing group",
+            "Named groups",
+            "Capture group"
+          ],
+          "answer": [
+            {
+              "text": "(?<name>…)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A capturing group with a name as well as a number, so code and replacements can refer to it by name. (?<year>\\d{4}) captures a year.\n\nGo from 1.22, Rust's regex from 1.9. PCRE, .NET and Ruby also take (?'name'…). PCRE, Go and Rust also take (?P<name>…)."
+            }
+          ]
+        },
+        {
+          "id": "duplicate-names",
+          "label": "Two groups with the same name",
+          "alt": [
+            "Duplicate group names",
+            "Named group",
+            "Same name"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lets two alternatives capture into one name, such as a date written either way round."
+            }
+          ]
+        },
+        {
+          "id": "branch-reset",
+          "label": "Branch reset: alternatives share group numbers",
+          "alt": [
+            "Branch reset",
+            "(?|",
+            "Group numbering"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In (?|(\\d+)|(\\w+)), both groups are group 1, so code can read group 1 whichever alternative matched."
+            }
+          ]
+        },
+        {
+          "id": "atomic-group",
+          "label": "Atomic group",
+          "alt": [
+            "Atomic grouping",
+            "Independent subexpression",
+            "No backtracking"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Once the group has matched, the engine never goes back into it to try another way. Mainly for speed, and to stop catastrophic backtracking."
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "label": "Comment in the pattern",
+          "alt": [
+            "Comment",
+            "Comments",
+            "Inline comment",
+            "Note"
+          ],
+          "answer": [
+            {
+              "text": "Not supported: use (?x) and # comments"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text the engine ignores, to explain part of a pattern.\n\nSee Flags."
+            }
+          ]
+        },
+        {
+          "id": "absence",
+          "label": "Anything that doesn't contain a string (absence operator)",
+          "alt": [
+            "Absence operator",
+            "Absent operator",
+            "Not containing",
+            "(?~"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches text that doesn't contain the string anywhere in it. /\\*(?~\\*/)\\*/ matches a C comment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backreferences",
+      "title": "Backreferences",
+      "entries": [
+        {
+          "id": "backreference",
+          "label": "Backreference to group 1",
+          "alt": [
+            "Backreference",
+            "Backreferences",
+            "Back reference",
+            "Repeat a group",
+            "\\1"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the exact text a group captured, again. (\\w)\\1 matches a doubled letter, such as the ll in hello. \\b(\\w+) \\1\\b finds a repeated word.\n\nGo and Rust guarantee linear time, which backreferences would break."
+            }
+          ]
+        },
+        {
+          "id": "relative-backreference",
+          "label": "Backreference to the group before (relative)",
+          "alt": [
+            "Relative backreference",
+            "Backreference",
+            "\\g{-1}"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Counts back from where it's written, so the pattern still works when a group is added in front. (\\w)\\g{-1} matches a doubled letter."
+            }
+          ]
+        },
+        {
+          "id": "named-backreference",
+          "label": "Backreference to a named group",
+          "alt": [
+            "Named backreference",
+            "Backreference",
+            "Backreferences",
+            "\\k"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches the exact text a named group captured, again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lookaround",
+      "title": "Lookahead and lookbehind",
+      "entries": [
+        {
+          "id": "lookahead",
+          "label": "Lookahead: followed by",
+          "alt": [
+            "Lookahead",
+            "Positive lookahead",
+            "Lookaround",
+            "Look ahead",
+            "Zero-width assertion",
+            "Password rule"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes next, without making it part of the match. \\d+(?= kg) matches the 5 in \"5 kg\".\n\nSeveral at the start check rules in any order: ^(?=.*\\d)(?=.*[a-z]).{8,}$ needs a digit, a lower-case letter and at least 8 characters."
+            }
+          ]
+        },
+        {
+          "id": "negative-lookahead",
+          "label": "Negative lookahead: not followed by",
+          "alt": [
+            "Negative lookahead",
+            "Lookahead",
+            "Lookaround",
+            "Look ahead",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks that what comes next doesn't match. q(?!u) matches the q in Iraq, but not in queen.\n\nWatch for backtracking: on \"50%\", \\d+(?!%) still matches the 5. \\b\\d+\\b(?!%) matches only numbers not followed by %."
+            }
+          ]
+        },
+        {
+          "id": "lookbehind",
+          "label": "Lookbehind: preceded by",
+          "alt": [
+            "Lookbehind",
+            "Positive lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks what comes just before, without making it part of the match. (?<=£)\\d+ matches the 20 in \"£20\"."
+            }
+          ]
+        },
+        {
+          "id": "negative-lookbehind",
+          "label": "Negative lookbehind: not preceded by",
+          "alt": [
+            "Negative lookbehind",
+            "Lookbehind",
+            "Lookaround",
+            "Look behind",
+            "Zero-width assertion"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Checks that what comes just before doesn't match. (?<!\\$)\\b\\d+ matches 20 in \"20\" but not in \"$20\"."
+            }
+          ]
+        },
+        {
+          "id": "keep-out",
+          "label": "\\K: leave what's matched so far out of the match",
+          "alt": [
+            "\\K",
+            "Keep out",
+            "Reset match start"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything matched before \\K is dropped from the match. Like a lookbehind, but with no limit on length: \\w+=\\K.* matches the value in key=value."
+            }
+          ]
+        },
+        {
+          "id": "non-atomic-lookahead",
+          "label": "Non-atomic lookahead",
+          "alt": [
+            "Non-atomic assertion",
+            "Lookahead",
+            "(?*",
+            "napla"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A lookahead the engine can come back into, to try another way of matching it if the rest of the pattern fails. An ordinary lookahead keeps its first success."
+            }
+          ]
+        },
+        {
+          "id": "scan-substring",
+          "label": "Check a group's text against another pattern",
+          "alt": [
+            "Scan substring",
+            "(*scs:",
+            "Subpattern on a group"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches a second pattern against just the text a group captured, from its start: \\b(\\w+)(*scs:(1).*rh) finds words containing rh."
+            }
+          ]
+        },
+        {
+          "id": "script-run",
+          "label": "Script run: all from one writing system",
+          "alt": [
+            "Script run",
+            "(*sr:",
+            "Spoofing",
+            "Look-alike characters"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches only if every character it covers comes from the same script. That catches look-alike spoofing, such as a Cyrillic а hidden in a Latin word."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recursion",
+      "title": "Recursion and conditionals",
+      "entries": [
+        {
+          "id": "recursion",
+          "label": "Recursion",
+          "alt": [
+            "Recursive pattern",
+            "Nested brackets",
+            "Balanced parentheses",
+            "(?R)"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lets a pattern contain itself, to match nested structures such as balanced brackets."
+            }
+          ]
+        },
+        {
+          "id": "subroutine-call",
+          "label": "Reuse a group's pattern (subroutine call)",
+          "alt": [
+            "Subroutine call",
+            "Subexpression call",
+            "Recursion",
+            "Reuse a group",
+            "(?1)"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches group 1's pattern again, not its text: (\\d+)-(?1) matches 1-23, where (\\d+)-\\1 needs 1-1."
+            }
+          ]
+        },
+        {
+          "id": "balancing-group",
+          "label": "Balancing group: count opening and closing",
+          "alt": [
+            "Balancing group",
+            "Balanced parentheses",
+            "Nested brackets",
+            "Stack"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A .NET way to match nested pairs. (?<open>\\() pushes onto a stack named open, and (?<-open>\\)) takes one off, failing if it's empty. (?(open)(?!)) at the end fails if any are left."
+            }
+          ]
+        },
+        {
+          "id": "define",
+          "label": "Define patterns to use later",
+          "alt": [
+            "DEFINE",
+            "Named subpatterns",
+            "Subroutine"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Holds named patterns that match nothing where they're written, ready to be called by name: (?(DEFINE)(?<byte>25[0-5]|2[0-4]\\d|1?\\d?\\d)) then (?&byte)(?:\\.(?&byte)){3} for an IP address."
+            }
+          ]
+        },
+        {
+          "id": "conditional",
+          "label": "Conditional: if group 1 matched, this, else that",
+          "alt": [
+            "Conditional",
+            "Conditionals",
+            "If then else"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one pattern if a group took part in the match, and another if not. (<)?\\w+(?(1)>) matches word and <word>, but not <word."
+            }
+          ]
+        },
+        {
+          "id": "conditional-lookaround",
+          "label": "Conditional: if a lookahead matches, this, else that",
+          "alt": [
+            "Conditional",
+            "Lookahead conditional",
+            "If then else"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Chooses between two patterns by checking what comes next first: (?(?=\\d)\\d{3}|[a-z]{2}) matches three digits or two letters."
+            }
+          ]
+        },
+        {
+          "id": "conditional-recursion",
+          "label": "Conditional: if inside a recursion",
+          "alt": [
+            "Conditional",
+            "Recursion",
+            "(?(R)"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches one pattern while the engine is inside a recursion, and another at the top level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Backtracking control",
+      "entries": [
+        {
+          "id": "verb-fail",
+          "label": "Fail at this point",
+          "alt": [
+            "(*FAIL)",
+            "(*F)",
+            "Backtracking control verb",
+            "Always fail"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Forces a failure here, so the engine backtracks and tries something else."
+            }
+          ]
+        },
+        {
+          "id": "verb-accept",
+          "label": "Succeed at this point",
+          "alt": [
+            "(*ACCEPT)",
+            "Backtracking control verb",
+            "End match"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ends the match at once as a success, even in the middle of a group."
+            }
+          ]
+        },
+        {
+          "id": "verb-commit",
+          "label": "No second chances after this point",
+          "alt": [
+            "(*COMMIT)",
+            "Backtracking control verb"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Once passed, a later failure fails the whole search: the engine neither backtracks past it nor tries later starting points."
+            }
+          ]
+        },
+        {
+          "id": "verb-prune",
+          "label": "Give up this starting point if the rest fails",
+          "alt": [
+            "(*PRUNE)",
+            "Backtracking control verb"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "If the rest of the pattern fails, the engine stops trying from this starting point and moves on to the next one."
+            }
+          ]
+        },
+        {
+          "id": "verb-skip",
+          "label": "Skip ahead if the rest fails",
+          "alt": [
+            "(*SKIP)",
+            "Backtracking control verb",
+            "Skip fail"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "If the rest fails, the next attempt starts where (*SKIP) was reached. With (*FAIL) it skips over text you never want matched: \"[^\"]*\"(*SKIP)(*FAIL)|\\w+ finds words outside double quotes."
+            }
+          ]
+        },
+        {
+          "id": "verb-then",
+          "label": "Try the next alternative if the rest fails",
+          "alt": [
+            "(*THEN)",
+            "Backtracking control verb"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "If the rest of this alternative fails, the engine goes straight to the next alternative of the enclosing group."
+            }
+          ]
+        },
+        {
+          "id": "verb-mark",
+          "label": "Name a point in the pattern",
+          "alt": [
+            "(*MARK)",
+            "Backtracking control verb",
+            "Which alternative matched"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Records a name as the match passes it, so code can tell which route matched. (*SKIP:name) skips to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flags",
+      "title": "Flags",
+      "entries": [
+        {
+          "id": "flag-ignore-case",
+          "label": "Flag: ignore case",
+          "alt": [
+            "Case-insensitive",
+            "Flag",
+            "Flags",
+            "Modifier",
+            "Modifiers",
+            "Option",
+            "i flag"
+          ],
+          "answer": [
+            {
+              "text": "(?i) at the start"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Flags change how the whole pattern matches. They're set inline, as (?i), or outside the pattern, as an option or letters after /…/. With ignore case, cat matches Cat and CAT.\n\n(?i:…) for part of the pattern. Python allows (?i) only at the very start. Python: re.I. .NET: RegexOptions.IgnoreCase."
+            }
+          ]
+        },
+        {
+          "id": "flag-dot-all",
+          "label": "Flag: dot matches newlines too (dot-all)",
+          "alt": [
+            "Dot-all",
+            "Dotall",
+            "Single-line mode",
+            "Singleline",
+            "Flag",
+            "Modifier",
+            "s flag"
+          ],
+          "answer": [
+            {
+              "text": "(?s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes . match a newline as well, so .* can run across lines.\n\n.NET calls it Singleline. Python: re.S or re.DOTALL."
+            }
+          ]
+        },
+        {
+          "id": "flag-multiline",
+          "label": "Flag: ^ and $ match at every line (multi-line)",
+          "alt": [
+            "Multiline",
+            "Multi-line mode",
+            "m flag",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?m)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes ^ and $ match at the start and end of each line, not just the whole text.\n\nPython: re.M or re.MULTILINE."
+            }
+          ]
+        },
+        {
+          "id": "flag-verbose",
+          "label": "Flag: spaces and # comments in the pattern (verbose)",
+          "alt": [
+            "Verbose",
+            "Extended mode",
+            "Free-spacing",
+            "x flag",
+            "Comments",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?x)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spaces and line breaks in the pattern are ignored, and # starts a comment, so a long pattern can be laid out and explained. Write [ ] or \\  for a real space.\n\nPython: re.X or re.VERBOSE. Rust ignores spaces inside character classes too."
+            }
+          ]
+        },
+        {
+          "id": "flag-off",
+          "label": "Flag: turn a flag off",
+          "alt": [
+            "Unset flag",
+            "Scoped flag",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "(?-i), or (?-i:…) for part"
+            }
+          ],
+          "detail": [
+            {
+              "text": "(?-i) turns ignore case off from there on. (?i:…) turns it on only inside, and (?-i:…) off only inside."
+            }
+          ]
+        },
+        {
+          "id": "flag-global",
+          "label": "Flag: find every match (global)",
+          "alt": [
+            "Global",
+            "g flag",
+            "All matches",
+            "Flag",
+            "Modifier"
+          ],
+          "answer": [
+            {
+              "text": "Perl: the /g flag. Others: a find-all function"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Without it, matching stops at the first match.\n\nSee Code."
+            }
+          ]
+        },
+        {
+          "id": "flag-unicode",
+          "label": "Flag: Unicode mode",
+          "alt": [
+            "u flag",
+            "v flag",
+            "Unicode",
+            "UTF-8",
+            "Emoji",
+            "(*UTF)"
+          ],
+          "answer": [
+            {
+              "text": "Always on"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Treats the text as whole characters, so . and classes see an emoji such as 😀 as one character, not two."
+            }
+          ]
+        },
+        {
+          "id": "flag-unicode-classes",
+          "label": "Flag: \\w, \\d and \\b for every alphabet",
+          "alt": [
+            "Unicode classes",
+            "UCP",
+            "Unicode word characters",
+            "(?U)",
+            "(*UCP)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "On by default"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes the shorthand classes and \\b follow Unicode, so \\w matches é and ж.\n\nPython: re.ASCII turns it off. .NET: RegexOptions.ECMAScript. Rust: (?-u)."
+            }
+          ]
+        },
+        {
+          "id": "flag-ascii",
+          "label": "Flag: \\w, \\d and \\s for ASCII only",
+          "alt": [
+            "ASCII",
+            "Flag",
+            "(?a)",
+            "re.ASCII"
+          ],
+          "answer": [
+            {
+              "text": "(?-u)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps the shorthand classes to ASCII, so \\d means only 0–9."
+            }
+          ]
+        },
+        {
+          "id": "flag-ungreedy",
+          "label": "Flag: swap greedy and lazy (ungreedy)",
+          "alt": [
+            "Ungreedy",
+            "U flag",
+            "Lazy by default",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "(?U)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes every quantifier lazy, so * is like *?, and adding ? makes one greedy again."
+            }
+          ]
+        },
+        {
+          "id": "flag-no-capture",
+          "label": "Flag: plain groups don't capture (explicit capture)",
+          "alt": [
+            "Explicit capture",
+            "No auto capture",
+            "(?n)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Only named groups capture; plain (…) groups act like (?:…)."
+            }
+          ]
+        },
+        {
+          "id": "flag-line-endings",
+          "label": "Flag: which characters end a line",
+          "alt": [
+            "Newline",
+            "Line endings",
+            "CRLF",
+            "Unix lines",
+            "(*CRLF)",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "(?R) to count \\r\\n as well as \\n"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Decides what ^ and $ in multi-line mode, and the dot, treat as the end of a line.\n\nIn multi-line mode, ^ and $ then never split a \\r\\n."
+            }
+          ]
+        },
+        {
+          "id": "flag-canonical",
+          "label": "Flag: é typed two ways counts as the same",
+          "alt": [
+            "Canonical equivalence",
+            "CANON_EQ",
+            "Combining accent",
+            "Normalisation",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "é can be one character, or e followed by a combining accent. This makes the two forms match each other.\n\nNormalise the text and the pattern first, such as to NFC."
+            }
+          ]
+        },
+        {
+          "id": "flag-not-empty",
+          "label": "Flag: never match an empty string",
+          "alt": [
+            "(*NOTEMPTY)",
+            "Empty match",
+            "Flag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rules out a match of no characters, so a pattern such as a* must match at least one a.\n\nWrite the pattern so it can't match nothing: a+ rather than a*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "replacement",
+      "title": "In the replacement",
+      "entries": [
+        {
+          "id": "replace-group",
+          "label": "Replacement: group 1",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Backreference in replacement",
+            "$1"
+          ],
+          "answer": [
+            {
+              "text": "${1}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In a search and replace, puts back the text group 1 captured. Replacing (\\w+) (\\w+) with \"group 2, group 1\" swaps two words.\n\n$1 works too, but $1a means a group named 1a."
+            }
+          ]
+        },
+        {
+          "id": "replace-whole",
+          "label": "Replacement: whole match",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Entire match",
+            "$0",
+            "$&"
+          ],
+          "answer": [
+            {
+              "text": "${0}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back everything the pattern matched. Replacing \\d+ with \"[whole match]\" wraps each number in brackets.\n\n$0 works too."
+            }
+          ]
+        },
+        {
+          "id": "replace-named",
+          "label": "Replacement: named group",
+          "alt": [
+            "Substitution",
+            "Replace",
+            "Search and replace",
+            "Named capture"
+          ],
+          "answer": [
+            {
+              "text": "${name}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back the text a named group captured.\n\nGo and Rust also take $name."
+            }
+          ]
+        },
+        {
+          "id": "replace-dollar",
+          "label": "Replacement: a literal $",
+          "alt": [
+            "Substitution",
+            "Dollar sign",
+            "Escape in replacement",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "$$"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Writes a $ sign without it starting a group reference."
+            }
+          ]
+        },
+        {
+          "id": "replace-before",
+          "label": "Replacement: the text before the match",
+          "alt": [
+            "Substitution",
+            "Prematch",
+            "$`"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts in everything in the text before the match."
+            }
+          ]
+        },
+        {
+          "id": "replace-after",
+          "label": "Replacement: the text after the match",
+          "alt": [
+            "Substitution",
+            "Postmatch",
+            "$'"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts in everything in the text after the match."
+            }
+          ]
+        },
+        {
+          "id": "replace-last-group",
+          "label": "Replacement: the last group that matched",
+          "alt": [
+            "Substitution",
+            "Last group",
+            "$+"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back the highest-numbered group that took part in the match. Handy with alternatives that each have one group."
+            }
+          ]
+        },
+        {
+          "id": "replace-input",
+          "label": "Replacement: the whole input text",
+          "alt": [
+            "Substitution",
+            "Entire input",
+            "$_"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts in all of the text being searched."
+            }
+          ]
+        },
+        {
+          "id": "replace-case",
+          "label": "Replacement: change to upper or lower case",
+          "alt": [
+            "Substitution",
+            "Upper case",
+            "Lower case",
+            "Capitalise",
+            "\\U",
+            "\\L",
+            "Callback"
+          ],
+          "answer": [
+            {
+              "text": "re.replace_all(s, |c: &Captures| c[0].to_uppercase())"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Changes the case of the text it puts back. Most flavours do it with a function as the replacement."
+            }
+          ]
+        },
+        {
+          "id": "replace-newline",
+          "label": "Replacement: a newline or tab",
+          "alt": [
+            "Substitution",
+            "Newline in replacement",
+            "Tab",
+            "\\n"
+          ],
+          "answer": [
+            {
+              "text": "\\n and \\t in an ordinary string"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts a line break or tab into the replaced text.\n\nNot in a raw or single-quoted string, where they stay as \\ and a letter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "title": "Useful patterns",
+      "entries": [
+        {
+          "id": "pattern-whole-word",
+          "label": "Pattern: a whole word",
+          "alt": [
+            "Whole word",
+            "Word",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "\\bcat\\b"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Finds cat as a word on its own, not inside concatenate."
+            }
+          ]
+        },
+        {
+          "id": "pattern-blank-line",
+          "label": "Pattern: an empty or blank line",
+          "alt": [
+            "Blank line",
+            "Empty line",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "^[ \\t]*$ in multi-line mode"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line with nothing on it, or only spaces and tabs."
+            }
+          ]
+        },
+        {
+          "id": "pattern-trailing-space",
+          "label": "Pattern: spaces at the end of a line",
+          "alt": [
+            "Trailing whitespace",
+            "Trailing spaces",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "[ \\t]+$ in multi-line mode"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spaces or tabs at the end of a line. Replace them with nothing to tidy a file. With Windows line endings a \\r comes before each newline, so allow for it with [ \\t]+(\\r?)$ and put the group back."
+            }
+          ]
+        },
+        {
+          "id": "pattern-iso-date",
+          "label": "Pattern: a date, such as 2026-12-09",
+          "alt": [
+            "Date",
+            "ISO 8601",
+            "YYYY-MM-DD",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A year, month and day in ISO order. It checks the month is 01–12 and the day 01–31, but not that the day exists: 2026-02-31 gets through, so check real dates in code. For dates such as 09/12/2026, swap the parts round and use \\/ between them."
+            }
+          ]
+        },
+        {
+          "id": "pattern-uk-postcode",
+          "label": "Pattern: a UK postcode",
+          "alt": [
+            "Postcode",
+            "Post code",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "[A-Z]{1,2}\\d[A-Z\\d]? ?\\d[A-Z]{2}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Fits the shapes of UK postcodes, such as SW1A 1AA, M1 1AE and B33 8TH, in capitals with an optional space. Add ^ and $ to check a whole field. It accepts some that don't exist, and misses the odd one out, GIR 0AA. A postcode lookup is the only sure check."
+            }
+          ]
+        },
+        {
+          "id": "pattern-hex-colour",
+          "label": "Pattern: a hex colour, such as #1a2b3c",
+          "alt": [
+            "Colour",
+            "Color",
+            "CSS",
+            "Hex colour",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "#(?:[0-9A-Fa-f]{3}){1,2}\\b"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A CSS colour such as #1a2b3c, or the short form #abc. The \\b stops it matching the start of a longer run, such as #abcd. It leaves out the 4- and 8-digit forms with transparency."
+            }
+          ]
+        },
+        {
+          "id": "pattern-email",
+          "label": "Pattern: an email address, roughly",
+          "alt": [
+            "Email",
+            "E-mail",
+            "Email address",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "[^@\\s]+@[^@\\s]+\\.[^@\\s]+"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Something@something.something, with no spaces. Real addresses allow far more than any short pattern: quoted parts, + tags, new domain endings and letters from any alphabet. Even a huge pattern can't tell you the address exists. Use a loose check like this, then send a confirmation email."
+            }
+          ]
+        },
+        {
+          "id": "pattern-number",
+          "label": "Pattern: a number, with optional sign and decimals",
+          "alt": [
+            "Number",
+            "Decimal",
+            "Integer",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "[-+]?\\d+(?:\\.\\d+)?"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches 42, -7 and 3.14, but not 1e6, .5 or 1,000."
+            }
+          ]
+        },
+        {
+          "id": "pattern-line-without",
+          "label": "Pattern: a line that doesn't contain a word",
+          "alt": [
+            "Does not contain",
+            "Exclude",
+            "Negative",
+            "Example"
+          ],
+          "answer": [
+            {
+              "text": "Not supported: filter the lines in code"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Matches whole lines that don't contain cat anywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "code-write",
+          "label": "Code: write a pattern",
+          "alt": [
+            "Regex literal",
+            "Raw string",
+            "Delimiters",
+            "Escaping backslashes",
+            "Compile"
+          ],
+          "answer": [
+            {
+              "text": "r\"\\d+\" (a raw string)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "How to put a pattern in code without the language eating the backslashes. Each example is \\d+."
+            }
+          ]
+        },
+        {
+          "id": "code-test",
+          "label": "Code: does it match?",
+          "alt": [
+            "Test",
+            "Is match",
+            "Contains",
+            "Search",
+            "Match"
+          ],
+          "answer": [
+            {
+              "text": "Regex::new(p)?.is_match(s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "True if the pattern matches anywhere in the text."
+            }
+          ]
+        },
+        {
+          "id": "code-full-match",
+          "label": "Code: does the whole text match?",
+          "alt": [
+            "Full match",
+            "Validate",
+            "Entire string",
+            "Matches"
+          ],
+          "answer": [
+            {
+              "text": "Regex::new(r\"^(?:p)$\")?.is_match(s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "True only if the pattern covers all of the text, as when checking a form field. Without this, a pattern for a number also passes \"abc 42 xyz\"."
+            }
+          ]
+        },
+        {
+          "id": "code-group",
+          "label": "Code: first match's group 1",
+          "alt": [
+            "Extract",
+            "Capture",
+            "Get group",
+            "First match"
+          ],
+          "answer": [
+            {
+              "text": "re.captures(s).and_then(|c| c.get(1))"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gets the text group 1 captured in the first match.\n\nGives an Option; .as_str() on the match gets its text."
+            }
+          ]
+        },
+        {
+          "id": "code-all",
+          "label": "Code: every match",
+          "alt": [
+            "Find all",
+            "Global match",
+            "All matches",
+            "Scan"
+          ],
+          "answer": [
+            {
+              "text": "re.find_iter(s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gets every match in the text, in order."
+            }
+          ]
+        },
+        {
+          "id": "code-positions",
+          "label": "Code: where a match or group is",
+          "alt": [
+            "Index",
+            "Offset",
+            "Position",
+            "Start and end",
+            "d flag",
+            "Indices"
+          ],
+          "answer": [
+            {
+              "text": "c.get(1).map(|m| m.range())"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gets where in the text a group starts and ends, not just its text.\n\nc is a Captures. Positions are in bytes."
+            }
+          ]
+        },
+        {
+          "id": "code-replace",
+          "label": "Code: replace every match",
+          "alt": [
+            "Substitute",
+            "Substitution",
+            "Search and replace",
+            "sub",
+            "gsub"
+          ],
+          "answer": [
+            {
+              "text": "re.replace_all(s, r)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Replaces each match with the replacement text, which can refer to groups. See In the replacement."
+            }
+          ]
+        },
+        {
+          "id": "code-split",
+          "label": "Code: split on a pattern",
+          "alt": [
+            "Split",
+            "Tokenise",
+            "Tokenize",
+            "Separator"
+          ],
+          "answer": [
+            {
+              "text": "re.split(s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Breaks the text into pieces wherever the pattern matches. Splitting on \\s*,\\s* turns \"a , b,c\" into a, b and c."
+            }
+          ]
+        },
+        {
+          "id": "code-escape",
+          "label": "Code: escape a string to match it literally",
+          "alt": [
+            "Quote",
+            "Escape",
+            "Literal string",
+            "User input"
+          ],
+          "answer": [
+            {
+              "text": "regex::escape(s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Escapes every metacharacter in some text, so it can go in a pattern and match only itself. Always do this with text a user typed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "title": "Speed",
+      "entries": [
+        {
+          "id": "catastrophic-backtracking",
+          "label": "Catastrophic backtracking: slow on some input",
+          "alt": [
+            "Catastrophic backtracking",
+            "ReDoS",
+            "Performance",
+            "Timeout",
+            "Exponential"
+          ],
+          "answer": [
+            {
+              "text": "Never: linear time is guaranteed"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Backtracking engines try every way to match before giving up, which can take years on a short string. (a+)+$ against \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaab\" is the classic case.\n\nThat's why they have no backreferences or lookaround."
+            }
+          ]
+        },
+        {
+          "id": "match-limits",
+          "label": "Limit how long a match can take",
+          "alt": [
+            "Timeout",
+            "Match limit",
+            "(*LIMIT_MATCH)",
+            "ReDoS"
+          ],
+          "answer": [
+            {
+              "text": "Not needed: matching takes linear time"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a runaway match, so one bad pattern or input can't hang a program.\n\nRust limits the size of a compiled pattern instead: RegexBuilder::size_limit."
+            }
+          ]
+        },
+        {
+          "id": "no-optimisations",
+          "label": "Turn off an optimisation",
+          "alt": [
+            "(*NO_JIT)",
+            "(*NO_START_OPT)",
+            "Optimisation",
+            "Debugging"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Switches off one of the engine's shortcuts, mostly for testing. With backtracking control verbs, results can change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

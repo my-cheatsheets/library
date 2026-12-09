@@ -4,15 +4,29 @@ All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Each PR's de
 
 Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40) and two add **History** (#49, #50), so expect small conflict fixes as earlier ones merge.
 
+**How to pick one up:** start here, then read the PR's "For you to decide" section, then open any proof sheet linked below. Each sheet's build script is in its PR under `tools/<sheet-id>/`, so it can be rebuilt after a decision. Local branches are named by sheet ID (the Git sheet's branch is `git`).
+
+## Decisions already made
+
+- **Order:** computing sheets were built last, as they're the code block candidates.
+- **Groups:** a new **Maths** group (units #11, area and volume #12, Roman numerals #15), **History** (#26, #27) and **Food and drink** (#24). SI units #13 and physics #14 stay in **Science**.
+- **Kings and queens (#26)** starts at Æthelstan, 927.
+- **All 15 PRs are drafts,** to review and finish off over time.
+
+## Rules for images
+
+Sheets with images should use suitably licensed SVGs, or images traced or drawn for the sheet. Whichever route, check the licence suits the sheet's licence, and credit anything taken from elsewhere in `about.json`. Where there are several good options, prepare a private proof sheet comparing them, link it in the PR, and use the best one in the meantime.
+
 ## Code block sheets: convert before approving
 
-These five wait for the code block feature (being built in another session). Each PR lists the entries to convert.
+These five should use the **code block** feature (being built in another session) before their PRs are approved. Decided 2026-12-09: convert before approval, not after. When reviewing one, check whether the feature has landed. If it has, convert first. If not, it's still blocked. Each PR lists the entries to convert.
 
-- [ ] #44 Markdown
-- [ ] #45 Git
-- [ ] #46 SQL
-- [ ] #47 Vim
-- [ ] #48 Python basics
+- [ ] #44 Markdown: the answer is what you type, including fenced blocks
+- [ ] #45 Git: commands and multi-line workflows (undo recipes, branching)
+- [ ] #46 SQL: every entry's answer is an example query
+- [ ] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
+- [ ] #48 Python basics: every entry's answer is a short Python snippet
+- [ ] Later, as a follow-up PR (not a blocker): consider the code block for the merged Regular Expressions sheets' "code to use them in each language" entries
 
 ## PRs
 

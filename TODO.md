@@ -93,6 +93,9 @@ These five should use the **code block** feature (being built in another session
 - [ ] Tag `GitHub` or `GitHub only`? Should `<details>` have a tag?
 - [ ] Section title "Extras on GitHub": OK?
 - [ ] Extras beyond the issue (maths, colour samples, HTML character codes): keep?
+- [ ] **Flavour version, not pushed:** local branch `markdown-flavours` (ed7381e) rebuilds the sheet the way Regular Expressions was built: a combined sheet tagged with ten flavours (CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams, Jira), plus a sheet for each flavour, all from `tools/markdown/build.mjs`. It clashes with #44 (same `sheets/markdown` and `tools/markdown` paths): pick one, or bring #44's entries and checks into the flavour build
+  - [ ] Discord, Reddit and Jira wiki markup entries weren't checked against their help pages, which refused automated fetches. GitHub, GitLab, CommonMark, Pandoc and Obsidian are from knowledge too
+  - [ ] Least sure of: Teams nesting with Tab and code-snippet languages, GitLab `[!note]` alerts and `{width=200}`, Discord lists starting at 5, Reddit `\|` in a table cell, Jira `*_text_*` and `[!image.png!|url]`
 
 ### [ ] #45 Git (closes #17): code block sheet
 - [ ] Convert to code blocks before approving

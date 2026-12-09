@@ -6,6 +6,34 @@ Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40)
 
 **How to pick one up:** start here, then read the PR's "For you to decide" section, then open any proof sheet linked below. Each sheet's build script is in its PR under `tools/<sheet-id>/`, so it can be rebuilt after a decision. Local branches are named by sheet ID (the Git sheet's branch is `git`).
 
+## Priority 1: choose the Markdown implementation
+
+There are two Markdown sheets for issue #21. Choose one before reviewing #44 or anything else Markdown.
+
+- [ ] **Choose between them:**
+  - **A. Draft PR #44** (branch `markdown`, pushed): one CommonMark sheet with GitHub-only features marked, as the issue asked. It has `tools/markdown/entries.mjs` and `verify.mjs`. The questions to decide for it are under #44 below.
+  - **B. The flavour version** (branch `markdown-flavours`, commit `ed7381e`, made 2026-12-09). **It's only on this computer and has never been pushed**, so don't delete the branch until this is decided. Push it first if it needs a backup.
+- [ ] **What B contains:** it's built the same way as Regular Expressions (PR #34).
+  - A combined `sheets/markdown` sheet with 282 entries, each tagged with the flavours it works in. You chose the ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira.
+  - Ten one-flavour sheets, from `sheets/markdown-commonmark` to `sheets/markdown-jira`, with about 64 entries each. They keep "Not supported" entries and drop the tags.
+  - All 11 sheets are written by `tools/markdown/build.mjs`, which also checks that each feature covers all ten flavours. There's a `tools/markdown/README.md` and 11 README rows. All sheets passed `node scripts/check.mjs`.
+  - Its sections: Text, Headings, Lists, Links and images, Code, Quotes/lines/boxes, Tables, Mentions/emoji/notes, and Escaping and HTML.
+  - Jira's entries give its wiki markup, with a note wherever Jira Cloud's editor takes Markdown instead.
+- [ ] **They clash:** both use `sheets/markdown`, `tools/markdown` and the README's Markdown row. Choosing B means closing #44 or replacing its contents, and could bring in #44's `verify.mjs` checks. Choosing A means deleting `markdown-flavours`.
+- [ ] **Either way, convert to code blocks before approving:** see Code block sheets below. B's multi-line answers, such as fenced blocks and tables, are written on one line with an example in the detail, because answers can't contain line breaks.
+- [ ] **If B: what's verified.** Checked against official help pages:
+  - **Teams:** `*bold*`, `_italic_`, `~strike~`, `#`–`###` headings and `[text](url)`. It can't be typed on a phone.
+  - **Slack:** typed markup needs Preferences, Advanced, Format messages with markup. It covers `*bold*`, `_italic_`, `~strike~`, `>quote` and `[text](url)`, with lists from `* ` or `1. ` and Shift+Enter for a new line.
+  - **Jira Cloud's editor:** `**bold**`, `#` headings, `[] ` task items, `---` and `[text](url)`. `**` doesn't nest lists: use Tab instead.
+- [ ] **If B: still to check.** Discord, Reddit and Jira wiki markup refused automated fetches, so they're from knowledge. So are GitHub, GitLab, CommonMark, Pandoc and Obsidian. The claims I'm least sure of:
+  - Teams: nesting with Tab, and code-snippet languages
+  - GitLab: `[!note]` alerts, and `{width=200}` on images
+  - Discord: a list starting at 5
+  - Reddit: `\|` in a table cell
+  - Jira: `*_text_*` and `[!image.png!|url]`
+- [ ] **If B: open a PR.** Its description should follow PR #34's, and it closes #21.
+- Note: pushing to main gives "Bypassed rule violations" (it should go through a PR, and "Check the sheets" doesn't run). That's fine for TODO edits.
+
 ## Decisions already made
 
 - **Order:** computing sheets were built last, as they're the code block candidates.
@@ -93,9 +121,7 @@ These five should use the **code block** feature (being built in another session
 - [ ] Tag `GitHub` or `GitHub only`? Should `<details>` have a tag?
 - [ ] Section title "Extras on GitHub": OK?
 - [ ] Extras beyond the issue (maths, colour samples, HTML character codes): keep?
-- [ ] **Flavour version, not pushed:** local branch `markdown-flavours` (ed7381e) rebuilds the sheet the way Regular Expressions was built: a combined sheet tagged with ten flavours (CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams, Jira), plus a sheet for each flavour, all from `tools/markdown/build.mjs`. It clashes with #44 (same `sheets/markdown` and `tools/markdown` paths): pick one, or bring #44's entries and checks into the flavour build
-  - [ ] Discord, Reddit and Jira wiki markup entries weren't checked against their help pages, which refused automated fetches. GitHub, GitLab, CommonMark, Pandoc and Obsidian are from knowledge too
-  - [ ] Least sure of: Teams nesting with Tab and code-snippet languages, GitLab `[!note]` alerts and `{width=200}`, Discord lists starting at 5, Reddit `\|` in a table cell, Jira `*_text_*` and `[!image.png!|url]`
+- [ ] First, choose between this and the flavour version: see Priority 1 at the top
 
 ### [ ] #45 Git (closes #17): code block sheet
 - [ ] Convert to code blocks before approving

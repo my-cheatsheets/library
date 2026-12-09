@@ -35,6 +35,8 @@ All in a data folder, `data/` below:
 
 The club names must be the same in both files, and the same as the Premier League's, such as "Brighton & Hove Albion" and "AFC Bournemouth".
 
+Git ignores the season folders, so they stay on the computer they were made on: premierleague.com's terms don't allow publishing what's read from it, and the dates of birth are personal data. Only `overrides.json` is committed.
+
 **Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
 
 - If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Before anything else, run `node <skill>/scripts/data.mjs "<that folder>"`, which copies in the data the skill comes with, leaving any file already there as it is. Add `--data "<that folder>"` to `born.mjs` and `build.mjs`.
@@ -85,7 +87,7 @@ The club names must be the same in both files, and the same as the Premier Leagu
 
 ## Steps: a new season
 
-Do this before the season starts, once the squad numbers are out.
+Do this before the season starts, once the squad numbers are out, or whenever there's no `players.json` for the season yet, such as on a new computer.
 
 1. Make `data/<season>/`, such as `data/2027-28/`, and write `players.json` from the sources above. Promoted and relegated clubs come with the sources.
 2. Add the dates of birth with `born.mjs`, as in [Sources](#sources).
@@ -155,7 +157,7 @@ Do this after each window closes, or when you're told of a transfer.
    - the matches you decided by eye
    - where the file is, and where the backup is
 
-   Then, if `data/` is in a git repository, commit the season's data and the overrides, so the next update starts from them. Ask before pushing.
+   Then, if `data/` is in a git repository, commit the overrides, so the next update starts from them. Git ignores the season's data. Ask before pushing.
 
 To compare any two versions of the sheet: `node <skill>/scripts/diff.mjs <old.json> <new.json>`.
 

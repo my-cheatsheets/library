@@ -42,6 +42,8 @@ In a data folder, `data/` below, with a folder for each festival, such as `data/
 
 A note's field wins over the research. Keep the research as fetched, and correct it in `notes.json`, so a refresh doesn't lose the fix.
 
+Git ignores `research.json`, so it stays on the computer it was made on, as it holds Wikipedia's text and Deezer's data, which aren't ours to publish. Where there's none, such as on a new computer, `research.mjs` looks up every act again.
+
 **Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
 
 - If that's a path, the skill is installed as a plugin. Each update replaces the skill's own folder, so the data is kept in that one instead. Before anything else, run `node <skill>/scripts/data.mjs "<that folder>"`, which copies in the data the skill comes with, leaving any file already there as it is. Add `--data "<that folder>"` to `research.mjs` and `build.mjs`.
@@ -114,7 +116,7 @@ It prints the count in each section and lists the gaps: acts with no style, genr
 - the gaps still left, and the matches you decided by eye
 - where the sheet is
 
-If `data/` is in a git repository, commit the festival's data, so the next update starts from it. Ask before pushing.
+If `data/` is in a git repository, commit the festival's lineup, notes and overrides, so the next update starts from them. Git ignores `research.json`. Ask before pushing.
 
 ## Files
 

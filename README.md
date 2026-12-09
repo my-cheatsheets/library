@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [SQL](sheets/sql/sheet.json) | Selecting, filtering, sorting, joins (with a diagram for each), grouping, subqueries and CTEs, window functions, set operations, changing data, transactions and upserts, and making tables, all on one small sample database, with where PostgreSQL, MySQL, SQL Server, SQLite and Oracle differ. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

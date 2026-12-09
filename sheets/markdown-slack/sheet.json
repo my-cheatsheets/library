@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": 1,
+  "title": "Markdown: Slack",
+  "description": "Formatting in Slack messages, typed with markup turned on. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Slack lacks are listed as not supported.",
+  "tags": [
+    "markdown",
+    "mrkdwn",
+    "formatting",
+    "chat",
+    "messages",
+    "work"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "flavour",
+          "label": "Flavour",
+          "answer": [
+            {
+              "text": "Slack only"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every entry gives what to type in Slack. Other flavours have their own sheets: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Microsoft Teams and Jira. Markdown compares all ten side by side."
+            }
+          ]
+        },
+        {
+          "id": "not-supported",
+          "label": "Not supported",
+          "answer": [
+            {
+              "text": "An answer of \"Not supported\" means Slack lacks the feature"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Those entries are kept so you can tell a missing feature from one the sheet leaves out. The note says the nearest thing that works."
+            }
+          ]
+        },
+        {
+          "id": "what-you-type",
+          "label": "Answers",
+          "answer": [
+            {
+              "text": "The answer is what you type"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Where it takes more than one line, such as a code block or a table, the answer says what goes on each line and the detail shows an example."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "answer": [
+            {
+              "text": "Slack in December 2026"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Apps change their formatting from time to time. Where a feature is recent, its entry says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flavours",
+      "title": "Where Slack is used",
+      "entries": [
+        {
+          "id": "slack",
+          "label": "Slack",
+          "answer": [
+            {
+              "text": "Slack's own markup"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Type it with Format messages with markup turned on, in Preferences, Advanced. Otherwise use the toolbar. The formatting is applied when you send."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "entries": [
+        {
+          "id": "paragraph",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line"
+          ],
+          "answer": [
+            {
+              "text": "Shift+Enter twice"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new block of text.\n\nEnter sends the message."
+            }
+          ]
+        },
+        {
+          "id": "line-break",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Shift+Enter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph."
+            }
+          ]
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "*text*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold."
+            }
+          ]
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "_text_"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "*_text_*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~text~"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text."
+            }
+          ]
+        },
+        {
+          "id": "underline",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "Not in markup: the toolbar's Underline button"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "highlight",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "superscript",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x².\n\nType the character itself, such as ², if there is one."
+            }
+          ]
+        },
+        {
+          "id": "subscript",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O.\n\nType the character itself, such as ₂, if there is one."
+            }
+          ]
+        },
+        {
+          "id": "inline-code",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Monospaced",
+            "Backtick",
+            "Backticks",
+            "Code span"
+          ],
+          "answer": [
+            {
+              "text": "`code`"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end.\n\nUse a code block instead."
+            }
+          ]
+        },
+        {
+          "id": "spoiler",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked."
+            }
+          ]
+        },
+        {
+          "id": "subtext",
+          "label": "Small text",
+          "alt": [
+            "Subtext",
+            "Small print",
+            "Fine print",
+            "-#"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small grey text, for an aside."
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "entries": [
+        {
+          "id": "heading",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nBold text is the nearest. Canvases do have headings."
+            }
+          ]
+        },
+        {
+          "id": "heading-underline",
+          "label": "Heading: the underline style",
+          "alt": [
+            "Setext heading",
+            "Underlined heading",
+            "===",
+            "---"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Another way to write a level 1 or 2 heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-id",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "entries": [
+        {
+          "id": "bulleted-list",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "* then a space starts the list"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. then a space starts the list"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3."
+            }
+          ]
+        },
+        {
+          "id": "list-start",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1."
+            }
+          ]
+        },
+        {
+          "id": "nested-list",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "Tab, in a list"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in.\n\nShift+Tab goes back out."
+            }
+          ]
+        },
+        {
+          "id": "task-list",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item."
+            }
+          ]
+        },
+        {
+          "id": "definition-list",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Links and images",
+      "entries": [
+        {
+          "id": "link",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked.\n\nWith markup turned on. Otherwise use the toolbar's link button."
+            }
+          ]
+        },
+        {
+          "id": "link-title",
+          "label": "Link with a hover title",
+          "alt": [
+            "Tooltip",
+            "Title attribute",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows the title when the pointer rests on the link."
+            }
+          ]
+        },
+        {
+          "id": "reference-link",
+          "label": "Link with the address further down",
+          "alt": [
+            "Reference link",
+            "Reference-style link",
+            "Link reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere."
+            }
+          ]
+        },
+        {
+          "id": "bare-url",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text."
+            }
+          ]
+        },
+        {
+          "id": "link-heading",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            }
+          ]
+        },
+        {
+          "id": "link-page",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes."
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "Not in Markdown: attach or paste the image"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load."
+            }
+          ]
+        },
+        {
+          "id": "image-size",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is."
+            }
+          ]
+        },
+        {
+          "id": "image-link",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "code-block",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "```, then the code, then ```"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-language",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nThe code isn't coloured."
+            }
+          ]
+        },
+        {
+          "id": "indented-code",
+          "label": "Code block by indenting",
+          "alt": [
+            "Indented code block",
+            "Four spaces",
+            "Indent"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The older way to write a code block."
+            }
+          ]
+        },
+        {
+          "id": "diagram",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B."
+            }
+          ]
+        },
+        {
+          "id": "math-inline",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes, lines and boxes",
+      "entries": [
+        {
+          "id": "quote",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "> text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "> at the start of every line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            }
+          ]
+        },
+        {
+          "id": "nested-quote",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested quote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quote within a quote, as in a reply to a reply."
+            }
+          ]
+        },
+        {
+          "id": "callout",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning."
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections."
+            }
+          ]
+        },
+        {
+          "id": "collapsible",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "table",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nCanvases do have tables."
+            }
+          ]
+        },
+        {
+          "id": "table-align",
+          "label": "Table: align a column",
+          "alt": [
+            "Alignment",
+            "Right align",
+            "Centre",
+            "Center",
+            "Left align"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets each column to the left, the centre or the right."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column."
+            }
+          ]
+        },
+        {
+          "id": "table-newline",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "title": "Mentions, emoji and notes",
+      "entries": [
+        {
+          "id": "mention",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "@name, picked from the list"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them."
+            }
+          ]
+        },
+        {
+          "id": "issue-link",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "#channel"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "emoji",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ":smile:"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons."
+            }
+          ]
+        },
+        {
+          "id": "footnote",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            }
+          ]
+        },
+        {
+          "id": "tag",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels a note, so notes can be found by topic."
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown."
+            }
+          ]
+        },
+        {
+          "id": "toc",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escaping",
+      "title": "Escaping and HTML",
+      "entries": [
+        {
+          "id": "escape",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nPut the text in `code` to show it as typed."
+            }
+          ]
+        },
+        {
+          "id": "html",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text.\n\nTags are shown as typed."
+            }
+          ]
+        },
+        {
+          "id": "kbd",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard.\n\nUse `Ctrl+C` instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": 1,
+  "title": "Markdown: Obsidian",
+  "description": "Formatting in Obsidian notes, with wikilinks, callouts, embeds and tags. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Obsidian lacks are listed as not supported.",
+  "tags": [
+    "markdown",
+    "formatting",
+    "notes",
+    "note taking",
+    "wikilinks",
+    "writing",
+    "knowledge base"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "flavour",
+          "label": "Flavour",
+          "answer": [
+            {
+              "text": "Obsidian only"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every entry gives what to type in Obsidian. Other flavours have their own sheets: CommonMark, GitHub, GitLab, Pandoc, Discord, Reddit, Slack, Microsoft Teams and Jira. Markdown compares all ten side by side."
+            }
+          ]
+        },
+        {
+          "id": "not-supported",
+          "label": "Not supported",
+          "answer": [
+            {
+              "text": "An answer of \"Not supported\" means Obsidian lacks the feature"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Those entries are kept so you can tell a missing feature from one the sheet leaves out. The note says the nearest thing that works."
+            }
+          ]
+        },
+        {
+          "id": "what-you-type",
+          "label": "Answers",
+          "answer": [
+            {
+              "text": "The answer is what you type"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Where it takes more than one line, such as a code block or a table, the answer says what goes on each line and the detail shows an example."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "answer": [
+            {
+              "text": "Obsidian in December 2026"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Apps change their formatting from time to time. Where a feature is recent, its entry says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flavours",
+      "title": "Where Obsidian is used",
+      "entries": [
+        {
+          "id": "obsidian",
+          "label": "Obsidian",
+          "answer": [
+            {
+              "text": "CommonMark and GitHub's extras, plus its own"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "entries": [
+        {
+          "id": "paragraph",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line"
+          ],
+          "answer": [
+            {
+              "text": "A blank line between paragraphs"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new block of text."
+            }
+          ]
+        },
+        {
+          "id": "line-break",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Just press Enter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph.\n\nUnless Strict line breaks is turned on, in Settings, Editor. Then end the line with two spaces."
+            }
+          ]
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "**text** or __text__"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold.\n\n__ only works at the edges of a word."
+            }
+          ]
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "*text* or _text_"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic.\n\n_ only works at the edges of a word, so snake_case_name stays as it is."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "***text***"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~~text~~"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text."
+            }
+          ]
+        },
+        {
+          "id": "underline",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "<u>text</u> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "highlight",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "==text=="
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "superscript",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "<sup>text</sup> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x²."
+            }
+          ]
+        },
+        {
+          "id": "subscript",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "<sub>text</sub> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O."
+            }
+          ]
+        },
+        {
+          "id": "inline-code",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Monospaced",
+            "Backtick",
+            "Backticks",
+            "Code span"
+          ],
+          "answer": [
+            {
+              "text": "`code`"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "`` a ` b ``"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end."
+            }
+          ]
+        },
+        {
+          "id": "spoiler",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked."
+            }
+          ]
+        },
+        {
+          "id": "subtext",
+          "label": "Small text",
+          "alt": [
+            "Subtext",
+            "Small print",
+            "Fine print",
+            "-#"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small grey text, for an aside."
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "<span style=\"color: red\">text</span> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "entries": [
+        {
+          "id": "heading",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "# Heading, ## Heading, and so on to ###### Heading"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nPut a space after the #s."
+            }
+          ]
+        },
+        {
+          "id": "heading-underline",
+          "label": "Heading: the underline style",
+          "alt": [
+            "Setext heading",
+            "Underlined heading",
+            "===",
+            "---"
+          ],
+          "answer": [
+            {
+              "text": "The heading, then === on the next line for level 1, or --- for level 2"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Another way to write a level 1 or 2 heading.\n\nAny number of = or - works. A --- under text is read as this, not as a line: see Horizontal line."
+            }
+          ]
+        },
+        {
+          "id": "heading-id",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nLink to the heading by its text: see Link to a heading."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "entries": [
+        {
+          "id": "bulleted-list",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "- item, * item or + item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line.\n\nPut a space after the marker. Use one marker for the whole list: changing it starts a new list."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3.\n\nThe numbers after the first don't matter: 1. 1. 1. counts 1, 2, 3. 1) item works too."
+            }
+          ]
+        },
+        {
+          "id": "list-start",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Start it at that number: 5. item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1.\n\nOnly the first number counts. The rest follow on from it."
+            }
+          ]
+        },
+        {
+          "id": "nested-list",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "Indent the inner item to line up with the outer item's text: 2 spaces under -, 3 under 1."
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in.\n\nFour spaces works under either."
+            }
+          ]
+        },
+        {
+          "id": "task-list",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] to do, and - [x] done"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item.\n\nClick a box to tick it."
+            }
+          ]
+        },
+        {
+          "id": "definition-list",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "<dl><dt>Term</dt><dd>Definition</dd></dl> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Links and images",
+      "entries": [
+        {
+          "id": "link",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked."
+            }
+          ]
+        },
+        {
+          "id": "link-title",
+          "label": "Link with a hover title",
+          "alt": [
+            "Tooltip",
+            "Title attribute",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com \"The title\")"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows the title when the pointer rests on the link."
+            }
+          ]
+        },
+        {
+          "id": "reference-link",
+          "label": "Link with the address further down",
+          "alt": [
+            "Reference link",
+            "Reference-style link",
+            "Link reference"
+          ],
+          "answer": [
+            {
+              "text": "[text][ref], then [ref]: https://example.com on a line of its own"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere.\n\nThe ref is any name and ignores case. [text][] or just [text] uses the text as the ref."
+            }
+          ]
+        },
+        {
+          "id": "bare-url",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text."
+            }
+          ]
+        },
+        {
+          "id": "link-heading",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "[[#Heading text]], or [[Note name#Heading text]] in another note"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            }
+          ]
+        },
+        {
+          "id": "link-page",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "[[Note name]], or [[Note name|shown text]]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nRenaming a note updates the links to it."
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "![alt text](image.png)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\n![[image.png]] shows an image from the vault."
+            }
+          ]
+        },
+        {
+          "id": "image-size",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "![[image.png|200]], or ![alt|200](image.png)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is.\n\n200 is the width in pixels. 200x100 sets both."
+            }
+          ]
+        },
+        {
+          "id": "image-link",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "[![alt](image.png)](https://example.com)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "code-block",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "``` on its own line, then the code, then ``` on its own line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\n~~~ works too."
+            }
+          ]
+        },
+        {
+          "id": "code-language",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "```python on the first line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+            }
+          ]
+        },
+        {
+          "id": "indented-code",
+          "label": "Code block by indenting",
+          "alt": [
+            "Indented code block",
+            "Four spaces",
+            "Indent"
+          ],
+          "answer": [
+            {
+              "text": "Indent each line 4 spaces, with a blank line before it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The older way to write a code block."
+            }
+          ]
+        },
+        {
+          "id": "diagram",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "A ```mermaid code block"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B."
+            }
+          ]
+        },
+        {
+          "id": "math-inline",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "$x^2$"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "$$ before and after it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes, lines and boxes",
+      "entries": [
+        {
+          "id": "quote",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "> text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "> at the start of every line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph.\n\nA line on its own with just > keeps the quote going across a blank line."
+            }
+          ]
+        },
+        {
+          "id": "nested-quote",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested quote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": ">> text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quote within a quote, as in a reply to a reply."
+            }
+          ]
+        },
+        {
+          "id": "callout",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "> [!note] as the first line of a quote"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nThere are many types, such as tip, warning and question. A title can follow, as in > [!tip] Try this. [!note]- starts folded, and [!note]+ open but foldable."
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "--- or *** on its own line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections.\n\nLeave a blank line above ---, or it turns the text above into a heading."
+            }
+          ]
+        },
+        {
+          "id": "collapsible",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "A folded box: > [!note]- Title"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nSee Note or warning box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "table",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "| A | B |, then | --- | --- |, then a line like | 1 | 2 | per row"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nThe pipes at each end can be left out, and the columns needn't line up."
+            }
+          ]
+        },
+        {
+          "id": "table-align",
+          "label": "Table: align a column",
+          "alt": [
+            "Alignment",
+            "Right align",
+            "Centre",
+            "Center",
+            "Left align"
+          ],
+          "answer": [
+            {
+              "text": "Colons in the line under the header: :--- left, :---: centre, ---: right"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets each column to the left, the centre or the right."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column.\n\nAlso in a link in a cell: [[Note\\|shown text]]."
+            }
+          ]
+        },
+        {
+          "id": "table-newline",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "<br>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "title": "Mentions, emoji and notes",
+      "entries": [
+        {
+          "id": "mention",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them."
+            }
+          ]
+        },
+        {
+          "id": "issue-link",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "emoji",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons.\n\nType or paste the emoji itself."
+            }
+          ]
+        },
+        {
+          "id": "footnote",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Text[^1], then [^1]: The note. on a line of its own"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page.\n\nA short one can go inline: Text^[The note.]"
+            }
+          ]
+        },
+        {
+          "id": "tag",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "#tag, anywhere in a note"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels a note, so notes can be found by topic.\n\nAlso tags: in the properties at the top."
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "%% hidden %%"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown.\n\n<!-- hidden --> works too."
+            }
+          ]
+        },
+        {
+          "id": "toc",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one.\n\nThe Outline view lists a note's headings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escaping",
+      "title": "Escaping and HTML",
+      "entries": [
+        {
+          "id": "escape",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "\\ before it: \\* \\_ \\# \\[ \\`"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+            }
+          ]
+        },
+        {
+          "id": "html",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Allowed, but scripts and some tags are removed"
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text."
+            }
+          ]
+        },
+        {
+          "id": "kbd",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "<kbd>Ctrl</kbd>+<kbd>C</kbd> (HTML)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

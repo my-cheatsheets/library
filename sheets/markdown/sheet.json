@@ -1,0 +1,7485 @@
+{
+  "schemaVersion": 1,
+  "title": "Markdown",
+  "description": "Markdown in ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira. Each entry gives what you type, tagged with the flavours it works in.",
+  "tags": [
+    "markdown",
+    "formatting",
+    "github",
+    "writing",
+    "readme",
+    "documentation",
+    "notes",
+    "commonmark",
+    "chat"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "flavour-tags",
+          "label": "Flavour tags",
+          "answer": [
+            {
+              "text": "Each entry is tagged with every flavour it works in"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Where flavours differ, there's one entry for each way of writing it, all with the same label. Between them they cover all ten flavours, so an entry saying \"Not supported\" tells you a flavour lacks the feature."
+            }
+          ]
+        },
+        {
+          "id": "one-flavour",
+          "label": "Only one flavour",
+          "answer": [
+            {
+              "text": "Add its name to a search, as in \"discord spoiler\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "The flavour's name on its own, such as \"obsidian\", lists every entry for it."
+            }
+          ]
+        },
+        {
+          "id": "what-you-type",
+          "label": "Answers",
+          "answer": [
+            {
+              "text": "The answer is what you type"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Where it takes more than one line, such as a code block or a table, the answer says what goes on each line and the detail shows an example."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "answer": [
+            {
+              "text": "CommonMark 0.31.2. The others as they were in December 2026"
+            }
+          ],
+          "detail": [
+            {
+              "text": "GitHub follows its GitHub Flavored Markdown spec, which is CommonMark plus tables, task lists, strikethrough and links from bare addresses. Pandoc means its own markdown format, with the extensions it turns on by default."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flavours",
+      "title": "Which flavour?",
+      "entries": [
+        {
+          "id": "commonmark-apps",
+          "label": "Stack Overflow, Discourse, markdown-it, commonmark.js",
+          "alt": [
+            "Stack Overflow",
+            "Discourse",
+            "markdown-it"
+          ],
+          "answer": [
+            {
+              "text": "CommonMark"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Most of them add a few extras, such as tables. Stack Overflow has had tables since 2020."
+            }
+          ]
+        },
+        {
+          "id": "vs-code",
+          "label": "VS Code's Markdown preview",
+          "alt": [
+            "VS Code"
+          ],
+          "answer": [
+            {
+              "text": "CommonMark, plus tables and strikethrough"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "It uses markdown-it."
+            }
+          ]
+        },
+        {
+          "id": "github",
+          "label": "GitHub: READMEs, issues, pull requests, wikis, gists",
+          "alt": [
+            "GFM",
+            "README"
+          ],
+          "answer": [
+            {
+              "text": "GitHub Flavored Markdown (GFM)"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Comments get extras that files don't, such as @mentions, issue links and a newline being a line break."
+            }
+          ]
+        },
+        {
+          "id": "azure-bitbucket",
+          "label": "Azure DevOps, Bitbucket, Gitea",
+          "alt": [
+            "Azure DevOps",
+            "Bitbucket",
+            "Gitea"
+          ],
+          "answer": [
+            {
+              "text": "Close to GitHub's, with their own extras"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each differs in the extras, such as mentions, diagrams and maths."
+            }
+          ]
+        },
+        {
+          "id": "gitlab",
+          "label": "GitLab",
+          "alt": [
+            "GLFM"
+          ],
+          "answer": [
+            {
+              "text": "GitLab Flavored Markdown (GLFM)"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pandoc",
+          "label": "Pandoc, R Markdown, Quarto",
+          "alt": [
+            "R Markdown",
+            "Quarto"
+          ],
+          "answer": [
+            {
+              "text": "Pandoc's Markdown"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Pandoc turns Markdown into HTML, Word, PDF and many other formats. R Markdown and Quarto use it underneath."
+            }
+          ]
+        },
+        {
+          "id": "obsidian",
+          "label": "Obsidian",
+          "answer": [
+            {
+              "text": "CommonMark and GitHub's extras, plus its own"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "discord",
+          "label": "Discord",
+          "answer": [
+            {
+              "text": "Discord's own Markdown"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reddit",
+          "label": "Reddit",
+          "answer": [
+            {
+              "text": "Reddit's own Markdown"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Use it in the Markdown editor. The default rich text editor shows the symbols as typed."
+            }
+          ]
+        },
+        {
+          "id": "slack",
+          "label": "Slack",
+          "answer": [
+            {
+              "text": "Slack's own markup"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Type it with Format messages with markup turned on, in Preferences, Advanced. Otherwise use the toolbar. The formatting is applied when you send."
+            }
+          ]
+        },
+        {
+          "id": "teams",
+          "label": "Microsoft Teams",
+          "answer": [
+            {
+              "text": "Teams' own Markdown"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Formatting shows as you type, and Ctrl+Z undoes it. On a phone, you can see it but not type it."
+            }
+          ]
+        },
+        {
+          "id": "jira",
+          "label": "Jira, and Confluence's wiki markup",
+          "alt": [
+            "Confluence",
+            "Wiki markup"
+          ],
+          "answer": [
+            {
+              "text": "Jira wiki markup, which isn't Markdown"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jira Cloud's editor turns typed Markdown, such as **bold**, into formatting instead. Where that differs, the Jira entry says so."
+            }
+          ]
+        },
+        {
+          "id": "not-covered",
+          "label": "Not covered",
+          "answer": [
+            {
+              "text": "Notion, WhatsApp, MultiMarkdown, kramdown, AsciiDoc, reStructuredText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "entries": [
+        {
+          "id": "paragraph-commonmark",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line"
+          ],
+          "answer": [
+            {
+              "text": "A blank line between paragraphs"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new block of text."
+            }
+          ]
+        },
+        {
+          "id": "paragraph-discord",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line"
+          ],
+          "answer": [
+            {
+              "text": "Shift+Enter twice"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new block of text.\n\nEnter sends the message."
+            }
+          ]
+        },
+        {
+          "id": "line-break-commonmark",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Two spaces at the end of the line, or a \\ at the end"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitLab",
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph.\n\nA single newline on its own does nothing: the two lines are joined with a space."
+            }
+          ]
+        },
+        {
+          "id": "line-break-github",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "In a comment, just press Enter. In a file, two spaces or a \\ at the end of the line"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph.\n\nIn .md files a single newline does nothing: the two lines are joined with a space."
+            }
+          ]
+        },
+        {
+          "id": "line-break-obsidian",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Just press Enter"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph.\n\nUnless Strict line breaks is turned on, in Settings, Editor. Then end the line with two spaces."
+            }
+          ]
+        },
+        {
+          "id": "line-break-reddit",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Two spaces at the end of the line"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph.\n\nA single newline on its own does nothing."
+            }
+          ]
+        },
+        {
+          "id": "line-break-discord",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Shift+Enter"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph."
+            }
+          ]
+        },
+        {
+          "id": "line-break-jira",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break",
+            "Two spaces",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Just press Enter, or type \\\\ to force one"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line without starting a new paragraph."
+            }
+          ]
+        },
+        {
+          "id": "bold-commonmark",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "**text** or __text__"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold.\n\n__ only works at the edges of a word."
+            }
+          ]
+        },
+        {
+          "id": "bold-discord",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "**text**"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold.\n\n__text__ underlines instead."
+            }
+          ]
+        },
+        {
+          "id": "bold-slack",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "*text*"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold."
+            }
+          ]
+        },
+        {
+          "id": "bold-jira",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "*text*"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold.\n\nIn Jira Cloud's editor, type **text**."
+            }
+          ]
+        },
+        {
+          "id": "italic-commonmark",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "*text* or _text_"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic.\n\n_ only works at the edges of a word, so snake_case_name stays as it is."
+            }
+          ]
+        },
+        {
+          "id": "italic-discord",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "*text* or _text_"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic."
+            }
+          ]
+        },
+        {
+          "id": "italic-slack",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "_text_"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic."
+            }
+          ]
+        },
+        {
+          "id": "italic-jira",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "_text_"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic.\n\nJira Cloud's editor also takes *text*, which is bold in wiki markup."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic-commonmark",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "***text***"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Discord",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic-slack",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "*_text_*"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic-teams",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "Select the text, then Ctrl+B and Ctrl+I"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough-github",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~~text~~"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text.\n\nGitHub also takes ~text~."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough-gitlab",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~~text~~"
+            },
+            {
+              "tags": [
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Discord",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough-commonmark",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text.\n\nUse the HTML <del>text</del>, if the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough-slack",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "~text~"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough-jira",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "-text-"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text.\n\nIn Jira Cloud's editor, ~~text~~."
+            }
+          ]
+        },
+        {
+          "id": "underline-discord",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "__text__"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-pandoc",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "[text]{.underline}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-github",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "<ins>text</ins> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-commonmark",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "<u>text</u> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "underline-obsidian",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "<u>text</u> (HTML)"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-jira",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "+text+"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link.\n\nIn Jira Cloud's editor, Ctrl+U."
+            }
+          ]
+        },
+        {
+          "id": "underline-reddit",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-slack",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "Not in markup: the toolbar's Underline button"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "underline-teams",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "Not in Markdown: Ctrl+U"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link."
+            }
+          ]
+        },
+        {
+          "id": "highlight-obsidian",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "==text=="
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "highlight-pandoc",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "[text]{.mark}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "highlight-commonmark",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "<mark>text</mark> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "highlight-github",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "<mark>text</mark> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "highlight-discord",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen."
+            }
+          ]
+        },
+        {
+          "id": "highlight-jira",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen.\n\nColour the text instead: see Colour."
+            }
+          ]
+        },
+        {
+          "id": "superscript-pandoc",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "^text^"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x²."
+            }
+          ]
+        },
+        {
+          "id": "superscript-reddit",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "^word, or ^(several words)"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x²."
+            }
+          ]
+        },
+        {
+          "id": "superscript-commonmark",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "<sup>text</sup> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x².\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "superscript-github",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "<sup>text</sup> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x²."
+            }
+          ]
+        },
+        {
+          "id": "superscript-discord",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x².\n\nType the character itself, such as ², if there is one."
+            }
+          ]
+        },
+        {
+          "id": "subscript-pandoc",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "~text~"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O."
+            }
+          ]
+        },
+        {
+          "id": "subscript-commonmark",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "<sub>text</sub> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "subscript-github",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "<sub>text</sub> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O."
+            }
+          ]
+        },
+        {
+          "id": "subscript-discord",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O.\n\nType the character itself, such as ₂, if there is one."
+            }
+          ]
+        },
+        {
+          "id": "inline-code-commonmark",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Monospaced",
+            "Backtick",
+            "Backticks",
+            "Code span"
+          ],
+          "answer": [
+            {
+              "text": "`code`"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+            }
+          ]
+        },
+        {
+          "id": "inline-code-jira",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Monospaced",
+            "Backtick",
+            "Backticks",
+            "Code span"
+          ],
+          "answer": [
+            {
+              "text": "{{code}}"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick-commonmark",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "`` a ` b ``"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Discord",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick-slack",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end.\n\nUse a code block instead."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick-jira",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "{{a ` b}}"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end.\n\nA backtick needs nothing special in wiki markup."
+            }
+          ]
+        },
+        {
+          "id": "spoiler-discord",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "||text||"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked.\n\nA spoiler around a link hides its preview too."
+            }
+          ]
+        },
+        {
+          "id": "spoiler-reddit",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": ">!text!<"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked."
+            }
+          ]
+        },
+        {
+          "id": "spoiler-github",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked.\n\nA collapsible section can hide it: see Collapsible section."
+            }
+          ]
+        },
+        {
+          "id": "spoiler-commonmark",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Pandoc",
+                "Obsidian",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked."
+            }
+          ]
+        },
+        {
+          "id": "subtext-discord",
+          "label": "Small text",
+          "alt": [
+            "Subtext",
+            "Small print",
+            "Fine print",
+            "-#"
+          ],
+          "answer": [
+            {
+              "text": "-# text, at the start of a line"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small grey text, for an aside.\n\nSubtext. Put a space after -#."
+            }
+          ]
+        },
+        {
+          "id": "subtext-commonmark",
+          "label": "Small text",
+          "alt": [
+            "Subtext",
+            "Small print",
+            "Fine print",
+            "-#"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small grey text, for an aside."
+            }
+          ]
+        },
+        {
+          "id": "colour-jira",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "{color:red}text{color}"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nA hex code works too: {color:#ff0000}."
+            }
+          ]
+        },
+        {
+          "id": "colour-pandoc",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "[text]{style=\"color: red\"}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nIn HTML output only."
+            }
+          ]
+        },
+        {
+          "id": "colour-commonmark",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "<span style=\"color: red\">text</span> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "colour-obsidian",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "<span style=\"color: red\">text</span> (HTML)"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour."
+            }
+          ]
+        },
+        {
+          "id": "colour-github",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nStyles are removed. A colour in backticks, such as `#0969DA`, shows a swatch of it beside the code. The swatch is in issues, pull requests and discussions only."
+            }
+          ]
+        },
+        {
+          "id": "colour-gitlab",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nStyles are removed. A colour in backticks, such as `#0969DA`, shows a swatch of it beside the code."
+            }
+          ]
+        },
+        {
+          "id": "colour-discord",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour.\n\nAn ```ansi code block can colour text with ANSI escape codes."
+            }
+          ]
+        },
+        {
+          "id": "colour-reddit",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "entries": [
+        {
+          "id": "heading-commonmark",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "# Heading, ## Heading, and so on to ###### Heading"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nPut a space after the #s."
+            }
+          ]
+        },
+        {
+          "id": "heading-pandoc",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "# Heading, ## Heading, and so on to ###### Heading"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nPut a space after the #s. Pandoc also needs a blank line before the heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-discord",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "# Heading, ## Heading or ### Heading"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nThree levels only. The space after the #s is needed."
+            }
+          ]
+        },
+        {
+          "id": "heading-teams",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "# Heading, ## Heading or ### Heading"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nThree levels only."
+            }
+          ]
+        },
+        {
+          "id": "heading-slack",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nBold text is the nearest. Canvases do have headings."
+            }
+          ]
+        },
+        {
+          "id": "heading-jira",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "h1. Heading, h2. Heading, and so on to h6. Heading"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest.\n\nIn Jira Cloud's editor, # Heading to ###### Heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-underline-commonmark",
+          "label": "Heading: the underline style",
+          "alt": [
+            "Setext heading",
+            "Underlined heading",
+            "===",
+            "---"
+          ],
+          "answer": [
+            {
+              "text": "The heading, then === on the next line for level 1, or --- for level 2"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Another way to write a level 1 or 2 heading.\n\nAny number of = or - works. A --- under text is read as this, not as a line: see Horizontal line."
+            }
+          ]
+        },
+        {
+          "id": "heading-underline-discord",
+          "label": "Heading: the underline style",
+          "alt": [
+            "Setext heading",
+            "Underlined heading",
+            "===",
+            "---"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Another way to write a level 1 or 2 heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-pandoc",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "# Heading {#my-id}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nWithout one, Pandoc makes an ID from the heading's text."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-jira",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "{anchor:my-id} in the heading's line"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nLink to it with [#my-id]."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-github",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nEach heading gets an ID made from its text: see Link to a heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-obsidian",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nLink to the heading by its text: see Link to a heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-commonmark",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it.\n\nCommonMark gives headings no IDs. Some apps make them from the text."
+            }
+          ]
+        },
+        {
+          "id": "heading-id-discord",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "entries": [
+        {
+          "id": "bulleted-list-commonmark",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "- item, * item or + item"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line.\n\nPut a space after the marker. Use one marker for the whole list: changing it starts a new list."
+            }
+          ]
+        },
+        {
+          "id": "bulleted-list-discord",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "- item or * item"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            }
+          ]
+        },
+        {
+          "id": "bulleted-list-slack",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "* then a space starts the list"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            }
+          ]
+        },
+        {
+          "id": "bulleted-list-jira",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "* item or - item"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-commonmark",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. item"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3.\n\nThe numbers after the first don't matter: 1. 1. 1. counts 1, 2, 3. 1) item works too."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-pandoc",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. item"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3.\n\nThe numbers after the first don't matter: 1. 1. 1. counts 1, 2, 3."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-discord",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. item"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-slack",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "1. then a space starts the list"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3."
+            }
+          ]
+        },
+        {
+          "id": "numbered-list-jira",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "# item"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3.\n\nIn Jira Cloud's editor, 1. item."
+            }
+          ]
+        },
+        {
+          "id": "list-start-commonmark",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Start it at that number: 5. item"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1.\n\nOnly the first number counts. The rest follow on from it."
+            }
+          ]
+        },
+        {
+          "id": "list-start-discord",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1."
+            }
+          ]
+        },
+        {
+          "id": "list-start-jira",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1.\n\nA # list always starts at 1."
+            }
+          ]
+        },
+        {
+          "id": "nested-list-commonmark",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "Indent the inner item to line up with the outer item's text: 2 spaces under -, 3 under 1."
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in.\n\nFour spaces works under either."
+            }
+          ]
+        },
+        {
+          "id": "nested-list-discord",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "Indent the inner item with spaces"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in."
+            }
+          ]
+        },
+        {
+          "id": "nested-list-slack",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "Tab, in a list"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in.\n\nShift+Tab goes back out."
+            }
+          ]
+        },
+        {
+          "id": "nested-list-jira",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "** item, or ## item"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in.\n\nMix them: #* is a bullet inside a numbered item. In Jira Cloud's editor, Tab indents and ** doesn't."
+            }
+          ]
+        },
+        {
+          "id": "task-list-github",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] to do, and - [x] done"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item.\n\nTicking a box in an issue or pull request edits the text for you."
+            }
+          ]
+        },
+        {
+          "id": "task-list-gitlab",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] to do, and - [x] done"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item.\n\n- [~] marks an item as not applicable."
+            }
+          ]
+        },
+        {
+          "id": "task-list-pandoc",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] to do, and - [x] done"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item."
+            }
+          ]
+        },
+        {
+          "id": "task-list-obsidian",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "- [ ] to do, and - [x] done"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item.\n\nClick a box to tick it."
+            }
+          ]
+        },
+        {
+          "id": "task-list-jira",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "Not in wiki markup. In Jira Cloud's editor, [] then a space"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item."
+            }
+          ]
+        },
+        {
+          "id": "task-list-commonmark",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item."
+            }
+          ]
+        },
+        {
+          "id": "definition-list-pandoc",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "The term, then : and the definition on the next line"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it.\n\nExample:\nMarkdown\n: A way to format plain text."
+            }
+          ]
+        },
+        {
+          "id": "definition-list-commonmark",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "<dl><dt>Term</dt><dd>Definition</dd></dl> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "definition-list-github",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "<dl><dt>Term</dt><dd>Definition</dd></dl> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it."
+            }
+          ]
+        },
+        {
+          "id": "definition-list-discord",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Links and images",
+      "entries": [
+        {
+          "id": "link-commonmark",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com)"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked."
+            }
+          ]
+        },
+        {
+          "id": "link-discord",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com)"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked.\n\nA masked link. Discord asks before opening it."
+            }
+          ]
+        },
+        {
+          "id": "link-slack",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com)"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked.\n\nWith markup turned on. Otherwise use the toolbar's link button."
+            }
+          ]
+        },
+        {
+          "id": "link-jira",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text|https://example.com]"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked.\n\nIn Jira Cloud's editor, [text](https://example.com)."
+            }
+          ]
+        },
+        {
+          "id": "link-title-commonmark",
+          "label": "Link with a hover title",
+          "alt": [
+            "Tooltip",
+            "Title attribute",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "[text](https://example.com \"The title\")"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows the title when the pointer rests on the link."
+            }
+          ]
+        },
+        {
+          "id": "link-title-discord",
+          "label": "Link with a hover title",
+          "alt": [
+            "Tooltip",
+            "Title attribute",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows the title when the pointer rests on the link."
+            }
+          ]
+        },
+        {
+          "id": "reference-link-commonmark",
+          "label": "Link with the address further down",
+          "alt": [
+            "Reference link",
+            "Reference-style link",
+            "Link reference"
+          ],
+          "answer": [
+            {
+              "text": "[text][ref], then [ref]: https://example.com on a line of its own"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere.\n\nThe ref is any name and ignores case. [text][] or just [text] uses the text as the ref."
+            }
+          ]
+        },
+        {
+          "id": "reference-link-discord",
+          "label": "Link with the address further down",
+          "alt": [
+            "Reference link",
+            "Reference-style link",
+            "Link reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-github",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text.\n\nSo does www.example.com. In comments, so do email addresses."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-gitlab",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text.\n\nSo does www.example.com."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-obsidian",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            },
+            {
+              "tags": [
+                "Obsidian",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-discord",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text.\n\n<https://example.com> links it without a preview."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-commonmark",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "<https://example.com>"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text.\n\nA bare address stays as plain text."
+            }
+          ]
+        },
+        {
+          "id": "bare-url-pandoc",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "<https://example.com>"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text.\n\nA bare address stays as plain text. Unless the autolink_bare_uris extension is turned on."
+            }
+          ]
+        },
+        {
+          "id": "link-heading-github",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "[text](#heading-text)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page.\n\nThe ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run."
+            }
+          ]
+        },
+        {
+          "id": "link-heading-obsidian",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "[[#Heading text]], or [[Note name#Heading text]] in another note"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            }
+          ]
+        },
+        {
+          "id": "link-heading-jira",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "[#anchor-name], with {anchor:anchor-name} at the heading"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            }
+          ]
+        },
+        {
+          "id": "link-heading-commonmark",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page.\n\nCommonMark gives headings no IDs. Some apps make them from the text."
+            }
+          ]
+        },
+        {
+          "id": "link-heading-discord",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            }
+          ]
+        },
+        {
+          "id": "link-page-commonmark",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "[text](other-page.md)"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitLab",
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nA relative link: the path from this file."
+            }
+          ]
+        },
+        {
+          "id": "link-page-github",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "[text](other-page.md). In a wiki, [[Page name]] too"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nIn a wiki, [[shown text|Page name]] shows other text."
+            }
+          ]
+        },
+        {
+          "id": "link-page-obsidian",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "[[Note name]], or [[Note name|shown text]]"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nRenaming a note updates the links to it."
+            }
+          ]
+        },
+        {
+          "id": "link-page-discord",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes."
+            }
+          ]
+        },
+        {
+          "id": "link-page-jira",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nType an issue's key to link it: see Link to an issue, channel or community."
+            }
+          ]
+        },
+        {
+          "id": "image-commonmark",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "![alt text](image.png)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load."
+            }
+          ]
+        },
+        {
+          "id": "image-github",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "![alt text](image.png)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\nPasting or dragging an image into a comment uploads it and writes this for you."
+            }
+          ]
+        },
+        {
+          "id": "image-pandoc",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "![alt text](image.png)"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\nAn image on its own in a paragraph becomes a figure, with the alt text as its caption."
+            }
+          ]
+        },
+        {
+          "id": "image-obsidian",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "![alt text](image.png)"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\n![[image.png]] shows an image from the vault."
+            }
+          ]
+        },
+        {
+          "id": "image-reddit",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "Not in Markdown: use the image button"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load."
+            }
+          ]
+        },
+        {
+          "id": "image-discord",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "Not in Markdown: attach or paste the image"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load."
+            }
+          ]
+        },
+        {
+          "id": "image-jira",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "!image.png!, or !https://example.com/image.png!"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\nimage.png is a file attached to the issue. In Jira Cloud's editor, ![alt](https://example.com/image.png)."
+            }
+          ]
+        },
+        {
+          "id": "image-size-pandoc",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "![alt](image.png){width=50%}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is."
+            }
+          ]
+        },
+        {
+          "id": "image-size-gitlab",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "![alt](image.png){width=200}"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is.\n\nOr the HTML <img src=\"image.png\" width=\"200\">."
+            }
+          ]
+        },
+        {
+          "id": "image-size-obsidian",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "![[image.png|200]], or ![alt|200](image.png)"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is.\n\n200 is the width in pixels. 200x100 sets both."
+            }
+          ]
+        },
+        {
+          "id": "image-size-commonmark",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "<img src=\"image.png\" width=\"200\"> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "image-size-github",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "<img src=\"image.png\" width=\"200\"> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is."
+            }
+          ]
+        },
+        {
+          "id": "image-size-jira",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "!image.png|width=200!"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is.\n\n!image.png|thumbnail! shows a small version."
+            }
+          ]
+        },
+        {
+          "id": "image-size-discord",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is."
+            }
+          ]
+        },
+        {
+          "id": "image-link-commonmark",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "[![alt](image.png)](https://example.com)"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            }
+          ]
+        },
+        {
+          "id": "image-link-jira",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "[!image.png!|https://example.com]"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            }
+          ]
+        },
+        {
+          "id": "image-link-discord",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "code-block-commonmark",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "``` on its own line, then the code, then ``` on its own line"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\n~~~ works too."
+            }
+          ]
+        },
+        {
+          "id": "code-block-discord",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "``` on its own line, then the code, then ``` on its own line"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-block-reddit",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "``` on its own line, then the code, then ``` on its own line"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\nOld Reddit doesn't show these: indent each line 4 spaces instead."
+            }
+          ]
+        },
+        {
+          "id": "code-block-slack",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "```, then the code, then ```"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-block-teams",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "```, then the code, then ```"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\nType ```, then paste the code."
+            }
+          ]
+        },
+        {
+          "id": "code-block-jira",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "{code} on its own line, then the code, then {code}"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\n{noformat} … {noformat} shows it as plain text, not coloured. In Jira Cloud's editor, ```."
+            }
+          ]
+        },
+        {
+          "id": "code-language-github",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "```python on the first line"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian",
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-language-commonmark",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "```python on the first line"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nCommonMark only passes the language on: the app does the colouring."
+            }
+          ]
+        },
+        {
+          "id": "code-language-pandoc",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "```python, or ``` {.python}"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-language-jira",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "{code:python}, then the code, then {code}"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nWithout a language, the code is coloured as Java."
+            }
+          ]
+        },
+        {
+          "id": "code-language-teams",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "Not by typing: insert a code snippet and pick the language"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+            }
+          ]
+        },
+        {
+          "id": "code-language-reddit",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Reddit",
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nThe code isn't coloured."
+            }
+          ]
+        },
+        {
+          "id": "indented-code-commonmark",
+          "label": "Code block by indenting",
+          "alt": [
+            "Indented code block",
+            "Four spaces",
+            "Indent"
+          ],
+          "answer": [
+            {
+              "text": "Indent each line 4 spaces, with a blank line before it"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The older way to write a code block."
+            }
+          ]
+        },
+        {
+          "id": "indented-code-discord",
+          "label": "Code block by indenting",
+          "alt": [
+            "Indented code block",
+            "Four spaces",
+            "Indent"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The older way to write a code block."
+            }
+          ]
+        },
+        {
+          "id": "diagram-github",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "A ```mermaid code block"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B.\n\nAlso ```geojson and ```topojson for maps, and ```stl for 3D models."
+            }
+          ]
+        },
+        {
+          "id": "diagram-obsidian",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "A ```mermaid code block"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B."
+            }
+          ]
+        },
+        {
+          "id": "diagram-gitlab",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "A ```mermaid code block"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B.\n\nAlso ```plantuml and ```kroki, if the server has them turned on."
+            }
+          ]
+        },
+        {
+          "id": "diagram-pandoc",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B.\n\nFilters such as mermaid-filter add it."
+            }
+          ]
+        },
+        {
+          "id": "diagram-jira",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B.\n\nMarketplace apps add it."
+            }
+          ]
+        },
+        {
+          "id": "diagram-commonmark",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B."
+            }
+          ]
+        },
+        {
+          "id": "math-inline-github",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "$x^2$, or $`x^2`$"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX.\n\nThe second form is safer when the formula has symbols Markdown uses."
+            }
+          ]
+        },
+        {
+          "id": "math-inline-gitlab",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "$`x^2`$, or $x^2$"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-inline-pandoc",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "$x^2$"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-inline-commonmark",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block-github",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "$$ on lines before and after it, or a ```math code block"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block-pandoc",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "$$ before and after it"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block-commonmark",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes, lines and boxes",
+      "entries": [
+        {
+          "id": "quote-commonmark",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "> text"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side."
+            }
+          ]
+        },
+        {
+          "id": "quote-discord",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "> text"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side.\n\nIt quotes one line: see Quote over several lines."
+            }
+          ]
+        },
+        {
+          "id": "quote-jira",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "bq. text"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side.\n\nIn Jira Cloud's editor, > text."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines-commonmark",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "> at the start of every line"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph.\n\nA line on its own with just > keeps the quote going across a blank line."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines-slack",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "> at the start of every line"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines-gitlab",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "> on every line, or >>> on lines before and after"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines-discord",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": ">>> at the start: the rest of the message is quoted"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines-jira",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "{quote} on lines before and after"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            }
+          ]
+        },
+        {
+          "id": "nested-quote-commonmark",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested quote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": ">> text"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quote within a quote, as in a reply to a reply."
+            }
+          ]
+        },
+        {
+          "id": "nested-quote-discord",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested quote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quote within a quote, as in a reply to a reply."
+            }
+          ]
+        },
+        {
+          "id": "callout-github",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "> [!NOTE] as the first line of a quote"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nAlso [!TIP], [!IMPORTANT], [!WARNING] and [!CAUTION]. Each line of the box starts with >."
+            }
+          ]
+        },
+        {
+          "id": "callout-gitlab",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "> [!note] as the first line of a quote"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nAlso [!tip], [!important], [!caution] and [!warning]. Each line of the box starts with >."
+            }
+          ]
+        },
+        {
+          "id": "callout-obsidian",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "> [!note] as the first line of a quote"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nThere are many types, such as tip, warning and question. A title can follow, as in > [!tip] Try this. [!note]- starts folded, and [!note]+ open but foldable."
+            }
+          ]
+        },
+        {
+          "id": "callout-pandoc",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "::: note on the line before, and ::: on the line after"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nA fenced div with the class note. How it looks depends on the output's styles."
+            }
+          ]
+        },
+        {
+          "id": "callout-jira",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "{panel:title=Note} on the line before, and {panel} on the line after"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nIn Jira Cloud's editor, add a panel from the / menu."
+            }
+          ]
+        },
+        {
+          "id": "callout-commonmark",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning."
+            }
+          ]
+        },
+        {
+          "id": "rule-commonmark",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "--- or *** on its own line"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections.\n\nLeave a blank line above ---, or it turns the text above into a heading."
+            }
+          ]
+        },
+        {
+          "id": "rule-jira",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "----"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections.\n\nIn Jira Cloud's editor, ---."
+            }
+          ]
+        },
+        {
+          "id": "rule-discord",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-github",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "<details><summary>Title</summary> … </details> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nLeave a blank line after </summary>, or Markdown inside isn't formatted."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-commonmark",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "<details><summary>Title</summary> … </details> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-pandoc",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "<details><summary>Title</summary> … </details> (HTML)"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nIn HTML output only."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-obsidian",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "A folded box: > [!note]- Title"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nSee Note or warning box."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-discord",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nA spoiler hides text until it's clicked: see Spoiler."
+            }
+          ]
+        },
+        {
+          "id": "collapsible-slack",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "table-github",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "| A | B |, then | --- | --- |, then a line like | 1 | 2 | per row"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nThe pipes at each end can be left out, and the columns needn't line up."
+            }
+          ]
+        },
+        {
+          "id": "table-pandoc",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "| A | B |, then | --- | --- |, then a line like | 1 | 2 | per row"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nThe pipes at each end can be left out, and the columns needn't line up. Pandoc also has simple, multiline and grid tables."
+            }
+          ]
+        },
+        {
+          "id": "table-commonmark",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nUse an HTML <table>, if the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "table-discord",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nLine columns up with spaces in a code block."
+            }
+          ]
+        },
+        {
+          "id": "table-teams",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "Not in Markdown: insert one from the format options"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |"
+            }
+          ]
+        },
+        {
+          "id": "table-slack",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nCanvases do have tables."
+            }
+          ]
+        },
+        {
+          "id": "table-jira",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "||A||B|| for the header, then |1|2| per row"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nIn Jira Cloud's editor, insert one from the / menu."
+            }
+          ]
+        },
+        {
+          "id": "table-align-github",
+          "label": "Table: align a column",
+          "alt": [
+            "Alignment",
+            "Right align",
+            "Centre",
+            "Center",
+            "Left align"
+          ],
+          "answer": [
+            {
+              "text": "Colons in the line under the header: :--- left, :---: centre, ---: right"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets each column to the left, the centre or the right."
+            }
+          ]
+        },
+        {
+          "id": "table-align-commonmark",
+          "label": "Table: align a column",
+          "alt": [
+            "Alignment",
+            "Right align",
+            "Centre",
+            "Center",
+            "Left align"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets each column to the left, the centre or the right."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe-github",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column.\n\nInside `code` in a cell too."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe-pandoc",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Reddit",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe-obsidian",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column.\n\nAlso in a link in a cell: [[Note\\|shown text]]."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe-commonmark",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column."
+            }
+          ]
+        },
+        {
+          "id": "table-newline-github",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "<br>"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        },
+        {
+          "id": "table-newline-pandoc",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Use a grid table, which allows several lines in a cell"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        },
+        {
+          "id": "table-newline-jira",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "\\\\"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        },
+        {
+          "id": "table-newline-commonmark",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "title": "Mentions, emoji and notes",
+      "entries": [
+        {
+          "id": "mention-github",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "@username"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them.\n\n@org/team mentions a team."
+            }
+          ]
+        },
+        {
+          "id": "mention-gitlab",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "@username"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them.\n\n@group mentions a group."
+            }
+          ]
+        },
+        {
+          "id": "mention-discord",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "@name, picked from the list"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them."
+            }
+          ]
+        },
+        {
+          "id": "mention-reddit",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "u/username"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them."
+            }
+          ]
+        },
+        {
+          "id": "mention-jira",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "[~username]"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them.\n\nIn Jira Cloud's editor, @name."
+            }
+          ]
+        },
+        {
+          "id": "mention-commonmark",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-github",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "#123 for an issue or pull request, or owner/repo#123 in another repository"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself.\n\nA commit's SHA links too."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-gitlab",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "#123 for an issue, !123 for a merge request"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself.\n\nAlso ~label, %milestone and &epic."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-jira",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "ABC-123: the issue's key on its own"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-discord",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "#channel"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-reddit",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "r/name for a community"
+            },
+            {
+              "tags": [
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-teams",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "@ then the channel's name"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "issue-link-commonmark",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "emoji-github",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ":smile:"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Discord",
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons."
+            }
+          ]
+        },
+        {
+          "id": "emoji-teams",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ": then a name, picked from the list"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons."
+            }
+          ]
+        },
+        {
+          "id": "emoji-jira",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ":) or (y)"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons.\n\nEmoticons. In Jira Cloud's editor, : then a name."
+            }
+          ]
+        },
+        {
+          "id": "emoji-commonmark",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Obsidian",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons.\n\nType or paste the emoji itself."
+            }
+          ]
+        },
+        {
+          "id": "emoji-pandoc",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons.\n\nType the emoji itself. The emoji extension adds :smile:."
+            }
+          ]
+        },
+        {
+          "id": "footnote-github",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Text[^1], then [^1]: The note. on a line of its own"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            }
+          ]
+        },
+        {
+          "id": "footnote-pandoc",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Text[^1], then [^1]: The note. on a line of its own"
+            },
+            {
+              "tags": [
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page.\n\nA short one can go inline: Text^[The note.]"
+            }
+          ]
+        },
+        {
+          "id": "footnote-commonmark",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            }
+          ]
+        },
+        {
+          "id": "tag-obsidian",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "#tag, anywhere in a note"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels a note, so notes can be found by topic.\n\nAlso tags: in the properties at the top."
+            }
+          ]
+        },
+        {
+          "id": "tag-gitlab",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "~label"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels a note, so notes can be found by topic.\n\nLinks to the label in issues and merge requests."
+            }
+          ]
+        },
+        {
+          "id": "tag-commonmark",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "Pandoc",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels a note, so notes can be found by topic."
+            }
+          ]
+        },
+        {
+          "id": "comment-commonmark",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "<!-- hidden -->"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "comment-github",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "<!-- hidden -->"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown."
+            }
+          ]
+        },
+        {
+          "id": "comment-obsidian",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "%% hidden %%"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown.\n\n<!-- hidden --> works too."
+            }
+          ]
+        },
+        {
+          "id": "comment-discord",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown."
+            }
+          ]
+        },
+        {
+          "id": "toc-gitlab",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "[[_TOC_]] or [TOC] on a line of its own"
+            },
+            {
+              "tags": [
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one."
+            }
+          ]
+        },
+        {
+          "id": "toc-pandoc",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "pandoc --toc, when converting"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one."
+            }
+          ]
+        },
+        {
+          "id": "toc-github",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one.\n\nThe Outline button above a .md file lists its headings."
+            }
+          ]
+        },
+        {
+          "id": "toc-obsidian",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one.\n\nThe Outline view lists a note's headings."
+            }
+          ]
+        },
+        {
+          "id": "toc-commonmark",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escaping",
+      "title": "Escaping and HTML",
+      "entries": [
+        {
+          "id": "escape-commonmark",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "\\ before it: \\* \\_ \\# \\[ \\`"
+            },
+            {
+              "tags": [
+                "CommonMark",
+                "GitHub",
+                "GitLab",
+                "Pandoc",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+            }
+          ]
+        },
+        {
+          "id": "escape-discord",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "\\ before it: \\* \\_ \\# \\[ \\`"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed."
+            }
+          ]
+        },
+        {
+          "id": "escape-jira",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "\\ before it: \\* \\_ \\# \\[ \\`"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nIn wiki markup, \\ also escapes { and |."
+            }
+          ]
+        },
+        {
+          "id": "escape-teams",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "Press Ctrl+Z straight after it formats"
+            },
+            {
+              "tags": [
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed."
+            }
+          ]
+        },
+        {
+          "id": "escape-slack",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Slack"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nPut the text in `code` to show it as typed."
+            }
+          ]
+        },
+        {
+          "id": "html-commonmark",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Allowed"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text.\n\nApps often filter it or turn it off."
+            }
+          ]
+        },
+        {
+          "id": "html-github",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Some tags: <details>, <sup>, <sub>, <kbd>, <br>, <img> and others"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text.\n\nScripts, styles and most attributes are removed."
+            }
+          ]
+        },
+        {
+          "id": "html-pandoc",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Allowed, and kept in HTML output"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text.\n\nRaw LaTeX is allowed too, and kept in PDF output."
+            }
+          ]
+        },
+        {
+          "id": "html-obsidian",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Allowed, but scripts and some tags are removed"
+            },
+            {
+              "tags": [
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text."
+            }
+          ]
+        },
+        {
+          "id": "html-discord",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text.\n\nTags are shown as typed."
+            }
+          ]
+        },
+        {
+          "id": "html-jira",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text."
+            }
+          ]
+        },
+        {
+          "id": "kbd-commonmark",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "<kbd>Ctrl</kbd>+<kbd>C</kbd> (HTML)"
+            },
+            {
+              "tags": [
+                "CommonMark"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard.\n\nIf the app lets HTML through."
+            }
+          ]
+        },
+        {
+          "id": "kbd-github",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "<kbd>Ctrl</kbd>+<kbd>C</kbd> (HTML)"
+            },
+            {
+              "tags": [
+                "GitHub",
+                "GitLab",
+                "Obsidian"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard."
+            }
+          ]
+        },
+        {
+          "id": "kbd-pandoc",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "<kbd>Ctrl</kbd>+<kbd>C</kbd> (HTML)"
+            },
+            {
+              "tags": [
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard.\n\nIn HTML output only."
+            }
+          ]
+        },
+        {
+          "id": "kbd-discord",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            },
+            {
+              "tags": [
+                "Discord",
+                "Reddit",
+                "Slack",
+                "Microsoft Teams",
+                "Jira"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard.\n\nUse `Ctrl+C` instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

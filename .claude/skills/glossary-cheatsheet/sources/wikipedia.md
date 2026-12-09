@@ -24,5 +24,3 @@ node <skill>/scripts/glossary.mjs read wikipedia "Xyz Service"
 Each result's ref is its page title, for `read`, which gives the page's intro. Save the page title as the meaning's `--ref`, and its address as `--url`.
 
 A disambiguation page can list many meanings. Save only the ones the user's question is about, or the most common, and say which you left out.
-
-Write the synopsis in your own words: don't copy Wikipedia's sentences.

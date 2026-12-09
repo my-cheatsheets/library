@@ -72,7 +72,7 @@ The user may name a source ("what's XS in intranet?"). If they don't, every conf
 
 - **Facts only.** Save only a meaning a source states. If the evidence only suggests it, such as a team name that probably matches, don't save it, or save it with the doubt stated in the synopsis ("No page spells out XS itself..."), and tell the user it's unconfirmed.
 - **Don't save what you know from memory** as if a source said it. If no source has it, say so, and save nothing. If the user wants general knowledge recorded, that's a source of its own: suggest adding one, such as `general` with instructions to use well-known public facts.
-- Keep synopses short: one or two sentences in everyday words, written in your own words, not copied.
+- Keep synopses short: one or two sentences in everyday words. A source's own sentence is fine when it says it well, as the sheet is for personal use.
 - Don't put people's names in entries.
 - Never show a credential, ask for one in the chat, or read one other than through the script.
 - To search the glossary by meaning instead of by term: `search "<text>" [--source <name>]`. To see it all: `list [--source <name>]`.

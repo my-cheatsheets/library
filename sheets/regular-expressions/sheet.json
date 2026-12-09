@@ -1156,11 +1156,34 @@
           ],
           "answer": [
             {
+              "text": "Perl: \\N{EM DASH}. PCRE: not supported"
+            },
+            {
+              "tags": [
+                "PCRE/Perl"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nPCRE2 takes only a code: \\N{U+2014} or \\x{2014}."
+            }
+          ]
+        },
+        {
+          "id": "unicode-name-python",
+          "label": "Character by Unicode name",
+          "alt": [
+            "Named character",
+            "\\N{…}",
+            "Unicode name"
+          ],
+          "answer": [
+            {
               "text": "\\N{EM DASH}"
             },
             {
               "tags": [
-                "PCRE/Perl",
                 "Python",
                 "Java"
               ]
@@ -1168,7 +1191,7 @@
           ],
           "detail": [
             {
-              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nPerl, not PCRE. Python from 3.8, Java from 9."
+              "text": "Names a character instead of giving its code: \\N{EM DASH} is —.\n\nPython from 3.8, Java from 9."
             }
           ]
         },
@@ -4832,7 +4855,7 @@
           ],
           "answer": [
             {
-              "text": "\\b{gcb}"
+              "text": "Perl: \\b{gcb}. PCRE: not supported"
             },
             {
               "tags": [
@@ -4842,7 +4865,7 @@
           ],
           "detail": [
             {
-              "text": "A position between two graphemes, so it never splits a character from its accent or an emoji from its modifier.\n\nPerl, not PCRE. Perl also has \\b{wb}, a word boundary that follows Unicode's rules."
+              "text": "A position between two graphemes, so it never splits a character from its accent or an emoji from its modifier.\n\nPerl also has \\b{wb}, a word boundary that follows Unicode's rules."
             }
           ]
         },

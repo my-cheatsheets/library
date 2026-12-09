@@ -135,7 +135,8 @@ const sections = [
       ['GNU sed: \\o101, or \\d065 in decimal. Not in grep', POSIX]),
     ...f('unicode-name', 'Character by Unicode name', ['Named character', '\\N{…}', 'Unicode name'],
       'Names a character instead of giving its code: \\N{EM DASH} is —.',
-      ['\\N{EM DASH}', [P, PY, J], 'Perl, not PCRE. Python from 3.8, Java from 9.'],
+      ['Perl: \\N{EM DASH}. PCRE: not supported', [P], 'PCRE2 takes only a code: \\N{U+2014} or \\x{2014}.'],
+      ['\\N{EM DASH}', [PY, J], 'Python from 3.8, Java from 9.'],
       [NONE, but(P, PY, J)]),
     ...f('quote-literal', 'Literal text inside a pattern (\\Q…\\E)', ['Quote', '\\Q', 'Literal text', 'Quoted'],
       'Everything between \\Q and \\E is matched as plain text, with nothing special: \\Q1+1=2\\E.',
@@ -329,7 +330,7 @@ const sections = [
     ...f('grapheme-boundary', 'Boundary between user-perceived characters', ['\\b{g}', 'Grapheme boundary', 'Grapheme cluster'],
       'A position between two graphemes, so it never splits a character from its accent or an emoji from its modifier.',
       ['\\b{g}', [J], 'Java from 9.'],
-      ['\\b{gcb}', [P], 'Perl, not PCRE. Perl also has \\b{wb}, a word boundary that follows Unicode\'s rules.'],
+      ['Perl: \\b{gcb}. PCRE: not supported', [P], 'Perl also has \\b{wb}, a word boundary that follows Unicode\'s rules.'],
       [NONE, but(J, P)]),
   ] },
   { id: 'anchors', title: 'Anchors and boundaries', entries: [

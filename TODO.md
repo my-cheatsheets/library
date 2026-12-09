@@ -86,7 +86,6 @@ These five wait for the code block feature (being built in another session). Eac
 - [ ] Keep the "four places" drawing, which has no labels?
 - [ ] Title just "Git"?
 - [ ] Keep the added "How Git keeps your work" section?
-- Branch is `git` on GitHub, but the local branch is still `sheet-git`
 
 ### [ ] #46 SQL (closes #20): code block sheet
 - [ ] Convert to code blocks before approving
@@ -130,5 +129,4 @@ These five wait for the code block feature (being built in another session). Eac
 - [ ] Dates that vary between sources (e.g. James II's reign ending 23 vs 11 December 1688)
 
 ## Housekeeping
-- [ ] Remove the 15 agent worktrees under `.claude/worktrees/` once you're done with them (`git worktree remove …`)
 - [ ] After merging, resolve the README and `groups.json` conflicts on the later PRs

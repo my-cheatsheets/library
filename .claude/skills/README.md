@@ -2,15 +2,16 @@
 
 These [Claude Code](https://claude.com/claude-code) skills show how a personal cheat sheet can be made with Claude Code, then kept up to date now and then: when something changes, or a few times a year. They're examples to learn from and adapt, not part of the library. The sheets they build are their author's own, and aren't published here.
 
-| Skill | What it builds | When it's updated |
-|---|---|---|
-| [ed-controls-cheatsheet](ed-controls-cheatsheet/SKILL.md) | An Elite Dangerous controls sheet, from the bindings the game is using, on Windows | When the bindings change |
-| [pl-squad-numbers-cheatsheet](pl-squad-numbers-cheatsheet/SKILL.md) | Premier League squad numbers, with each player's position, country, date of birth and squad registration | Before each season, and after each transfer window |
-| [festival-lineup-cheatsheet](festival-lineup-cheatsheet/SKILL.md) | A music festival's lineup: every act announced, with its style, genres, lineup, similar bands and top tracks | As more acts are announced, and when the days and stages come out |
+| Skill | What it builds | Where its facts come from | When it's updated |
+|---|---|---|---|
+| [ed-controls-cheatsheet](ed-controls-cheatsheet/SKILL.md) | An Elite Dangerous controls sheet, on Windows | The bindings the game is using, from its own files | When the bindings change |
+| [pl-squad-numbers-cheatsheet](pl-squad-numbers-cheatsheet/SKILL.md) | Premier League squad numbers, with each player's position, country, date of birth and squad registration | premierleague.com and its Fantasy Premier League data, recorded for each player | Before each season, and after each transfer window |
+| [festival-lineup-cheatsheet](festival-lineup-cheatsheet/SKILL.md) | A music festival's lineup: every act announced, with its style, genres, lineup, similar bands and top tracks | The festival's own site for the lineup, then Wikipedia, MusicBrainz and Deezer for each act, with a link to each | As more acts are announced, and when the days and stages come out |
+| [glossary-cheatsheet](glossary-cheatsheet/SKILL.md) | A glossary of acronyms and terms, with one entry per term per source, tagged with the source | The sources you configure, such as a Confluence site or Wikipedia, recorded for each meaning | Each time a new term is looked up |
 
 ## What they show
 
-- **Facts come from sources, never from memory.** The controls come from the game's own files. The football data comes from premierleague.com and its Fantasy Premier League data, and each player records where his came from. The festival lineup comes from the festival's own site, and each act's details from Wikipedia, MusicBrainz and Deezer, with a link to each.
+- **Facts come from sources, never from memory.** Each skill reads its facts from the sources in the table above, and records where they came from, so they can be checked.
 - **A script builds the sheet,** so the same data always gives the same sheet, and an update changes only what it should.
 - **The website's validator checks the sheet before it's written.** The scripts fetch it from [my-cheatsheets.com/validate.mjs](https://my-cheatsheets.com/validate.mjs), so they always follow the format's current rules. If the sheet isn't valid, the last good one stays.
 - **Decisions made by eye are kept,** such as which listed player a name matches, so the next update starts from them and doesn't ask again.

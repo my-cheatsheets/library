@@ -1,0 +1,10 @@
+{
+  "group": "Science",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Dates and colours: International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06, from its chart data (CC BY 4.0). Cohen, K.M., Harper, D.A.T., Gibbard, P.L. & Car, N. (2025, updated), Episodes 48: 105–115",
+      "url": "https://github.com/i-c-stratigraphy/chart"
+    }
+  ]
+}

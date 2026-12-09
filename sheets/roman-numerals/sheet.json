@@ -1,0 +1,1750 @@
+{
+  "schemaVersion": 1,
+  "title": "Roman Numerals",
+  "description": "The seven symbols and the rules for using them, 1 to 20, the tens, hundreds and thousands, how to read a long numeral, every year from 1800 to 2039, where you'll see them, and oddities such as IIII on clocks and the bar that multiplies by 1,000.",
+  "tags": [
+    "maths",
+    "numbers",
+    "history",
+    "latin",
+    "dates"
+  ],
+  "images": [
+    {
+      "id": "clock-iiii",
+      "svg": "<svg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg' width='240' height='240'><circle cx='120' cy='120' r='116' fill='#fbf7ec' stroke='#222222' stroke-width='4'/><circle cx='120' cy='120' r='104' fill='none' stroke='#222222' stroke-width='1.2'/><circle cx='120' cy='120' r='68' fill='none' stroke='#222222' stroke-width='1.2'/><path d='M120,14 L120,7 M131.34,12.09 L131.81,7.62 M142.56,13.87 L143.49,9.47 M153.53,16.81 L154.92,12.53 M164.13,20.88 L165.96,16.77 M173,28.2 L176.5,22.14 M183.77,32.22 L186.42,28.58 M192.6,39.37 L195.61,36.02 M200.63,47.4 L203.98,44.39 M207.78,56.23 L211.42,53.58 M211.8,67 L217.86,63.5 M219.12,75.87 L223.23,74.04 M223.19,86.47 L227.47,85.08 M226.13,97.44 L230.53,96.51 M227.91,108.66 L232.38,108.19 M226,120 L233,120 M227.91,131.34 L232.38,131.81 M226.13,142.56 L230.53,143.49 M223.19,153.53 L227.47,154.92 M219.12,164.13 L223.23,165.96 M211.8,173 L217.86,176.5 M207.78,183.77 L211.42,186.42 M200.63,192.6 L203.98,195.61 M192.6,200.63 L195.61,203.98 M183.77,207.78 L186.42,211.42 M173,211.8 L176.5,217.86 M164.13,219.12 L165.96,223.23 M153.53,223.19 L154.92,227.47 M142.56,226.13 L143.49,230.53 M131.34,227.91 L131.81,232.38 M120,226 L120,233 M108.66,227.91 L108.19,232.38 M97.44,226.13 L96.51,230.53 M86.47,223.19 L85.08,227.47 M75.87,219.12 L74.04,223.23 M67,211.8 L63.5,217.86 M56.23,207.78 L53.58,211.42 M47.4,200.63 L44.39,203.98 M39.37,192.6 L36.02,195.61 M32.22,183.77 L28.58,186.42 M28.2,173 L22.14,176.5 M20.88,164.13 L16.77,165.96 M16.81,153.53 L12.53,154.92 M13.87,142.56 L9.47,143.49 M12.09,131.34 L7.62,131.81 M14,120 L7,120 M12.09,108.66 L7.62,108.19 M13.87,97.44 L9.47,96.51 M16.81,86.47 L12.53,85.08 M20.88,75.87 L16.77,74.04 M28.2,67 L22.14,63.5 M32.22,56.23 L28.58,53.58 M39.37,47.4 L36.02,44.39 M47.4,39.37 L44.39,36.02 M56.23,32.22 L53.58,28.58 M67,28.2 L63.5,22.14 M75.87,20.88 L74.04,16.77 M86.47,16.81 L85.08,12.53 M97.44,13.87 L96.51,9.47 M108.66,12.09 L108.19,7.62' stroke='#222222' stroke-width='1.6' fill='none'/><g fill='#222222'><g transform='rotate(0 120 120) translate(102.75 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L65,100 L47,100 Z M52.5,0 L59.5,0 L17.5,100 L10.5,100 Z M2,0 L30,0 L30,5 L2,5 Z M45,0 L67,0 L67,5 L45,5 Z M3,95 L25,95 L25,100 L3,100 Z M42,95 L70,95 L70,100 L42,100 Z'/><path transform='translate(78 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(112 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(30 120 120) translate(116.75 23) scale(0.25)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(60 120 120) translate(112.5 23) scale(0.25)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(34 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(90 120 120) translate(108.25 23) scale(0.25)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(34 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(68 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(120 120 120) translate(104 23) scale(0.25)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(34 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(68 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(102 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(150 120 120) translate(111 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/></g><g transform='rotate(180 120 120) translate(106.75 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/><path transform='translate(80 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(210 120 120) translate(102.5 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/><path transform='translate(80 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(114 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(240 120 120) translate(98.25 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/><path transform='translate(80 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(114 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(148 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g><g transform='rotate(270 120 120) translate(107 23) scale(0.25)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(34 0)' d='M7,0 L25,0 L65,100 L47,100 Z M52.5,0 L59.5,0 L17.5,100 L10.5,100 Z M2,0 L30,0 L30,5 L2,5 Z M45,0 L67,0 L67,5 L45,5 Z M3,95 L25,95 L25,100 L3,100 Z M42,95 L70,95 L70,100 L42,100 Z'/></g><g transform='rotate(300 120 120) translate(111.25 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L65,100 L47,100 Z M52.5,0 L59.5,0 L17.5,100 L10.5,100 Z M2,0 L30,0 L30,5 L2,5 Z M45,0 L67,0 L67,5 L45,5 Z M3,95 L25,95 L25,100 L3,100 Z M42,95 L70,95 L70,100 L42,100 Z'/></g><g transform='rotate(330 120 120) translate(107 23) scale(0.25)'><path transform='translate(0 0)' d='M7,0 L25,0 L65,100 L47,100 Z M52.5,0 L59.5,0 L17.5,100 L10.5,100 Z M2,0 L30,0 L30,5 L2,5 Z M45,0 L67,0 L67,5 L45,5 Z M3,95 L25,95 L25,100 L3,100 Z M42,95 L70,95 L70,100 L42,100 Z'/><path transform='translate(78 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/></g></g><path transform='rotate(120 120 120)' d='M116.5,134 L116.5,72 L120,62 L123.5,72 L123.5,134 Z' fill='#222222'/><path transform='rotate(0 120 120)' d='M117.75,138 L117.75,38 L120,28 L122.25,38 L122.25,138 Z' fill='#222222'/><circle cx='120' cy='120' r='6' fill='#222222'/><circle cx='120' cy='120' r='2' fill='#fbf7ec'/></svg>",
+      "description": "A clock face with Roman numerals, showing IIII for 4, its hands at four o'clock",
+      "size": "240px",
+      "position": "centre"
+    },
+    {
+      "id": "vinculum",
+      "svg": "<svg viewBox='0 0 358 108' xmlns='http://www.w3.org/2000/svg' width='358' height='108'><rect x='1' y='1' width='356' height='106' rx='8' fill='#fbf7ec' stroke='#9e9e9e' stroke-width='1.5'/><g fill='#222222'><path d='M20,22 L60,22 L60,27 L20,27 Z'/><g transform='translate(22 36) scale(0.5)'><path transform='translate(0 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/></g><path d='M102,22 L141,22 L141,27 L102,27 Z'/><g transform='translate(104 36) scale(0.5)'><path transform='translate(0 0)' d='M7,0 L25,0 L65,100 L47,100 Z M52.5,0 L59.5,0 L17.5,100 L10.5,100 Z M2,0 L30,0 L30,5 L2,5 Z M45,0 L67,0 L67,5 L45,5 Z M3,95 L25,95 L25,100 L3,100 Z M42,95 L70,95 L70,100 L42,100 Z'/></g><path d='M183,22 L240,22 L240,27 L183,27 Z'/><g transform='translate(185 36) scale(0.5)'><path transform='translate(0 0)' d='M5,0 L21,0 L21,100 L5,100 Z M0,0 L26,0 L26,5 L0,5 Z M0,95 L26,95 L26,100 L0,100 Z'/><path transform='translate(34 0)' d='M7,0 L25,0 L37.5,100 L34.5,100 Z M56.5,0 L63.5,0 L37.5,100 L34.5,100 Z M1,0 L31,0 L31,5 L1,5 Z M49,0 L71,0 L71,5 L49,5 Z'/></g><path d='M282,22 L338,22 L338,27 L282,27 Z'/><g transform='translate(284 36) scale(0.5)'><path transform='translate(0 0)' d='M10.5,0 L17.5,0 L15.5,100 L8.5,100 Z M8,0 L26,0 L53.5,100 L50.5,100 Z M82.5,0 L89.5,0 L53.5,100 L50.5,100 Z M80,0 L96,0 L98,100 L82,100 Z M5,0 L23,0 L23,5 L5,5 Z M1,95 L23,95 L23,100 L1,100 Z M77,0 L99,0 L99,5 L77,5 Z M76,95 L104,95 L104,100 L76,100 Z'/></g></g></svg>",
+      "description": "The numerals V, X, IV and M, each with a bar over it",
+      "size": "320px",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "symbols",
+      "title": "The seven symbols",
+      "entries": [
+        {
+          "id": "i",
+          "label": "I",
+          "answer": [
+            {
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "id": "v",
+          "label": "V",
+          "answer": [
+            {
+              "text": "5"
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "label": "X",
+          "answer": [
+            {
+              "text": "10"
+            }
+          ]
+        },
+        {
+          "id": "l",
+          "label": "L",
+          "answer": [
+            {
+              "text": "50"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "answer": [
+            {
+              "text": "100"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like centum, Latin for a hundred, which helps to remember it. Think of a century."
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "label": "D",
+          "answer": [
+            {
+              "text": "500"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It started as half of an old symbol for 1,000, written CIↃ."
+            }
+          ]
+        },
+        {
+          "id": "m",
+          "label": "M",
+          "answer": [
+            {
+              "text": "1,000"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like mille, Latin for a thousand. Think of a millennium."
+            }
+          ]
+        },
+        {
+          "id": "remember-the-order",
+          "label": "Remembering the order",
+          "answer": [
+            {
+              "text": "I Value Xylophones Like Cows Dig Milk"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The first letters give I, V, X, L, C, D, M, from smallest to largest. Each symbol is 5 or 2 times the one before: 1, 5, 10, 50, 100, 500, 1,000."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "The rules",
+      "entries": [
+        {
+          "id": "largest-first",
+          "label": "Largest first, then add",
+          "answer": [
+            {
+              "text": "Write the symbols from largest to smallest, and add them up"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Right: CLXVI is 100 + 50 + 10 + 5 + 1 = 166."
+            },
+            {
+              "text": "Wrong: IVX for 16. Write XVI, 10 + 5 + 1. A smaller symbol in front of a larger one means something else: see the next rule."
+            }
+          ]
+        },
+        {
+          "id": "smaller-before-larger",
+          "label": "Smaller before larger",
+          "alt": [
+            "Subtractive notation"
+          ],
+          "answer": [
+            {
+              "text": "A smaller symbol in front of a larger one is taken away from it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Right: IV is 5 − 1 = 4, and IX is 10 − 1 = 9."
+            },
+            {
+              "text": "Compare VI, 5 + 1 = 6, and XI, 10 + 1 = 11."
+            }
+          ]
+        },
+        {
+          "id": "six-pairs",
+          "label": "The six subtractive pairs",
+          "answer": [
+            {
+              "text": "IV 4, IX 9, XL 40, XC 90, CD 400, CM 900"
+            }
+          ],
+          "detail": [
+            {
+              "text": "These are the only pairs where a symbol is taken away."
+            },
+            {
+              "text": "Wrong: IC for 99. Write XCIX, 90 + 9."
+            },
+            {
+              "text": "Wrong: IL for 49. Write XLIX, 40 + 9."
+            },
+            {
+              "text": "Wrong: IM for 999. Write CMXCIX, 900 + 90 + 9."
+            }
+          ]
+        },
+        {
+          "id": "which-subtract",
+          "label": "Which symbols can be taken away?",
+          "answer": [
+            {
+              "text": "Only I, X and C, and only from the next two symbols up"
+            }
+          ],
+          "detail": [
+            {
+              "text": "I from V and X. X from L and C. C from D and M."
+            },
+            {
+              "text": "Wrong: XD for 490. Write CDXC, 400 + 90."
+            }
+          ]
+        },
+        {
+          "id": "one-at-a-time",
+          "label": "One at a time",
+          "answer": [
+            {
+              "text": "Take away only one symbol, never two"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Right: VIII for 8."
+            },
+            {
+              "text": "Wrong: IIX for 8."
+            },
+            {
+              "text": "Wrong: XXC for 80. Write LXXX."
+            }
+          ]
+        },
+        {
+          "id": "three-in-a-row",
+          "label": "Three in a row at most",
+          "answer": [
+            {
+              "text": "Don't repeat a symbol more than three times"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Right: III for 3, XXX for 30, CCC for 300."
+            },
+            {
+              "text": "Wrong: XXXX for 40. Write XL."
+            },
+            {
+              "text": "Wrong: CCCC for 400. Write CD."
+            },
+            {
+              "text": "IIII for 4 is still common on clock faces. See Oddities."
+            }
+          ]
+        },
+        {
+          "id": "v-l-d-not-repeated",
+          "label": "V, L and D are never repeated",
+          "answer": [
+            {
+              "text": "There is a symbol for twice each of them"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrong: VV for 10. Write X."
+            },
+            {
+              "text": "Wrong: LL for 100. Write C."
+            },
+            {
+              "text": "Wrong: DD for 1,000. Write M."
+            }
+          ]
+        },
+        {
+          "id": "v-l-d-not-subtracted",
+          "label": "V, L and D are never taken away",
+          "answer": [
+            {
+              "text": "Only I, X and C go in front of a larger symbol"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrong: VX for 5. Write V."
+            },
+            {
+              "text": "Wrong: VL for 45. Write XLV, 40 + 5."
+            },
+            {
+              "text": "Wrong: LC for 50. Write L."
+            }
+          ]
+        },
+        {
+          "id": "no-zero",
+          "label": "Zero",
+          "answer": [
+            {
+              "text": "There is no symbol for zero"
+            }
+          ],
+          "detail": [
+            {
+              "text": "You never need one, because there are no columns to keep in place. 105 is just CV, and 2026 is MMXXVI."
+            }
+          ]
+        },
+        {
+          "id": "biggest-number",
+          "label": "Biggest number",
+          "answer": [
+            {
+              "text": "3,999: MMMCMXCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "With these rules, 3,999 is the largest number you can write, because M can't be repeated more than three times."
+            },
+            {
+              "text": "For bigger numbers, a bar over a numeral multiplies it by 1,000. See Oddities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-to-twenty",
+      "title": "1 to 20",
+      "entries": [
+        {
+          "id": "n-1",
+          "label": "1",
+          "answer": [
+            {
+              "text": "I"
+            }
+          ]
+        },
+        {
+          "id": "n-2",
+          "label": "2",
+          "answer": [
+            {
+              "text": "II"
+            }
+          ]
+        },
+        {
+          "id": "n-3",
+          "label": "3",
+          "answer": [
+            {
+              "text": "III"
+            }
+          ]
+        },
+        {
+          "id": "n-4",
+          "label": "4",
+          "answer": [
+            {
+              "text": "IV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "5 − 1. On many clock faces, IIII."
+            }
+          ]
+        },
+        {
+          "id": "n-5",
+          "label": "5",
+          "answer": [
+            {
+              "text": "V"
+            }
+          ]
+        },
+        {
+          "id": "n-6",
+          "label": "6",
+          "answer": [
+            {
+              "text": "VI"
+            }
+          ]
+        },
+        {
+          "id": "n-7",
+          "label": "7",
+          "answer": [
+            {
+              "text": "VII"
+            }
+          ]
+        },
+        {
+          "id": "n-8",
+          "label": "8",
+          "answer": [
+            {
+              "text": "VIII"
+            }
+          ]
+        },
+        {
+          "id": "n-9",
+          "label": "9",
+          "answer": [
+            {
+              "text": "IX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "10 − 1."
+            }
+          ]
+        },
+        {
+          "id": "n-10",
+          "label": "10",
+          "answer": [
+            {
+              "text": "X"
+            }
+          ]
+        },
+        {
+          "id": "n-11",
+          "label": "11",
+          "answer": [
+            {
+              "text": "XI"
+            }
+          ]
+        },
+        {
+          "id": "n-12",
+          "label": "12",
+          "answer": [
+            {
+              "text": "XII"
+            }
+          ]
+        },
+        {
+          "id": "n-13",
+          "label": "13",
+          "answer": [
+            {
+              "text": "XIII"
+            }
+          ]
+        },
+        {
+          "id": "n-14",
+          "label": "14",
+          "answer": [
+            {
+              "text": "XIV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "10 + (5 − 1)."
+            }
+          ]
+        },
+        {
+          "id": "n-15",
+          "label": "15",
+          "answer": [
+            {
+              "text": "XV"
+            }
+          ]
+        },
+        {
+          "id": "n-16",
+          "label": "16",
+          "answer": [
+            {
+              "text": "XVI"
+            }
+          ]
+        },
+        {
+          "id": "n-17",
+          "label": "17",
+          "answer": [
+            {
+              "text": "XVII"
+            }
+          ]
+        },
+        {
+          "id": "n-18",
+          "label": "18",
+          "answer": [
+            {
+              "text": "XVIII"
+            }
+          ]
+        },
+        {
+          "id": "n-19",
+          "label": "19",
+          "answer": [
+            {
+              "text": "XIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "10 + (10 − 1)."
+            }
+          ]
+        },
+        {
+          "id": "n-20",
+          "label": "20",
+          "answer": [
+            {
+              "text": "XX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tens",
+      "title": "Tens",
+      "entries": [
+        {
+          "id": "tens-10",
+          "label": "10",
+          "answer": [
+            {
+              "text": "X"
+            }
+          ]
+        },
+        {
+          "id": "tens-20",
+          "label": "20",
+          "answer": [
+            {
+              "text": "XX"
+            }
+          ]
+        },
+        {
+          "id": "tens-30",
+          "label": "30",
+          "answer": [
+            {
+              "text": "XXX"
+            }
+          ]
+        },
+        {
+          "id": "tens-40",
+          "label": "40",
+          "answer": [
+            {
+              "text": "XL"
+            }
+          ],
+          "detail": [
+            {
+              "text": "50 − 10."
+            }
+          ]
+        },
+        {
+          "id": "tens-50",
+          "label": "50",
+          "answer": [
+            {
+              "text": "L"
+            }
+          ]
+        },
+        {
+          "id": "tens-60",
+          "label": "60",
+          "answer": [
+            {
+              "text": "LX"
+            }
+          ]
+        },
+        {
+          "id": "tens-70",
+          "label": "70",
+          "answer": [
+            {
+              "text": "LXX"
+            }
+          ]
+        },
+        {
+          "id": "tens-80",
+          "label": "80",
+          "answer": [
+            {
+              "text": "LXXX"
+            }
+          ]
+        },
+        {
+          "id": "tens-90",
+          "label": "90",
+          "answer": [
+            {
+              "text": "XC"
+            }
+          ],
+          "detail": [
+            {
+              "text": "100 − 10."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hundreds",
+      "title": "Hundreds",
+      "entries": [
+        {
+          "id": "hundreds-100",
+          "label": "100",
+          "answer": [
+            {
+              "text": "C"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-200",
+          "label": "200",
+          "answer": [
+            {
+              "text": "CC"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-300",
+          "label": "300",
+          "answer": [
+            {
+              "text": "CCC"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-400",
+          "label": "400",
+          "answer": [
+            {
+              "text": "CD"
+            }
+          ],
+          "detail": [
+            {
+              "text": "500 − 100."
+            }
+          ]
+        },
+        {
+          "id": "hundreds-500",
+          "label": "500",
+          "answer": [
+            {
+              "text": "D"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-600",
+          "label": "600",
+          "answer": [
+            {
+              "text": "DC"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-700",
+          "label": "700",
+          "answer": [
+            {
+              "text": "DCC"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-800",
+          "label": "800",
+          "answer": [
+            {
+              "text": "DCCC"
+            }
+          ]
+        },
+        {
+          "id": "hundreds-900",
+          "label": "900",
+          "answer": [
+            {
+              "text": "CM"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1,000 − 100."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thousands",
+      "title": "Thousands",
+      "entries": [
+        {
+          "id": "thousands-1000",
+          "label": "1,000",
+          "answer": [
+            {
+              "text": "M"
+            }
+          ]
+        },
+        {
+          "id": "thousands-2000",
+          "label": "2,000",
+          "answer": [
+            {
+              "text": "MM"
+            }
+          ]
+        },
+        {
+          "id": "thousands-3000",
+          "label": "3,000",
+          "answer": [
+            {
+              "text": "MMM"
+            }
+          ]
+        },
+        {
+          "id": "thousands-3999",
+          "label": "3,999",
+          "answer": [
+            {
+              "text": "MMMCMXCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The largest standard numeral: MMM + CM + XC + IX."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-writing",
+      "title": "Reading and writing long numerals",
+      "entries": [
+        {
+          "id": "read-a-numeral",
+          "label": "Reading a long numeral",
+          "answer": [
+            {
+              "steps": [
+                "Thousands: each M at the start is 1,000",
+                "Hundreds: CM, CD, or a D and up to three Cs",
+                "Tens: XC, XL, or an L and up to three Xs",
+                "Units: IX, IV, or a V and up to three Is",
+                "Add the four parts"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "MCMLXXXIV: M + CM + LXXX + IV = 1,000 + 900 + 80 + 4 = 1984."
+            },
+            {
+              "text": "MMDCCXLIX: MM + DCC + XL + IX = 2,000 + 700 + 40 + 9 = 2,749."
+            }
+          ]
+        },
+        {
+          "id": "quick-check",
+          "label": "A quick way to read one",
+          "answer": [
+            {
+              "text": "Go left to right. Take away a symbol if the next one is larger; otherwise add it"
+            }
+          ],
+          "detail": [
+            {
+              "text": "XLIX: X is less than L, so −10 + 50 − 1 + 10 = 49."
+            },
+            {
+              "text": "MCMXCIV: 1,000 − 100 + 1,000 − 10 + 100 − 1 + 5 = 1994."
+            }
+          ]
+        },
+        {
+          "id": "write-a-number",
+          "label": "Writing a number",
+          "answer": [
+            {
+              "steps": [
+                "Split it into thousands, hundreds, tens and units",
+                "Write each part from the tables above",
+                "Put them side by side, largest first"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "2,749 is 2,000 + 700 + 40 + 9: MM + DCC + XL + IX = MMDCCXLIX."
+            },
+            {
+              "text": "Never take away across places. 99 is XC + IX = XCIX, not IC."
+            }
+          ]
+        },
+        {
+          "id": "longest",
+          "label": "The longest numeral",
+          "answer": [
+            {
+              "text": "3,888: MMMDCCCLXXXVIII, with 15 symbols"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The longest year so far is 1888: MDCCCLXXXVIII, with 13."
+            }
+          ]
+        },
+        {
+          "id": "every-symbol-once",
+          "label": "Every symbol once",
+          "answer": [
+            {
+              "text": "1666: MDCLXVI"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each of the seven symbols, once, from largest to smallest. The year of the Great Fire of London."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famous-years",
+      "title": "Famous years",
+      "entries": [
+        {
+          "id": "year-1066",
+          "label": "1066",
+          "answer": [
+            {
+              "text": "MLXVI"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Battle of Hastings and the Norman Conquest of England."
+            }
+          ]
+        },
+        {
+          "id": "year-1215",
+          "label": "1215",
+          "answer": [
+            {
+              "text": "MCCXV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Magna Carta is sealed."
+            }
+          ]
+        },
+        {
+          "id": "year-1492",
+          "label": "1492",
+          "answer": [
+            {
+              "text": "MCDXCII"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Columbus reaches the Americas."
+            }
+          ]
+        },
+        {
+          "id": "year-1588",
+          "label": "1588",
+          "answer": [
+            {
+              "text": "MDLXXXVIII"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Spanish Armada."
+            }
+          ]
+        },
+        {
+          "id": "year-1605",
+          "label": "1605",
+          "answer": [
+            {
+              "text": "MDCV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Gunpowder Plot."
+            }
+          ]
+        },
+        {
+          "id": "year-1666",
+          "label": "1666",
+          "answer": [
+            {
+              "text": "MDCLXVI"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Great Fire of London."
+            }
+          ]
+        },
+        {
+          "id": "year-1776",
+          "label": "1776",
+          "answer": [
+            {
+              "text": "MDCCLXXVI"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The American Declaration of Independence."
+            }
+          ]
+        },
+        {
+          "id": "year-1815",
+          "label": "1815",
+          "answer": [
+            {
+              "text": "MDCCCXV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Battle of Waterloo."
+            }
+          ]
+        },
+        {
+          "id": "year-1914",
+          "label": "1914",
+          "answer": [
+            {
+              "text": "MCMXIV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The First World War begins."
+            }
+          ]
+        },
+        {
+          "id": "year-1918",
+          "label": "1918",
+          "answer": [
+            {
+              "text": "MCMXVIII"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The First World War ends."
+            }
+          ]
+        },
+        {
+          "id": "year-1939",
+          "label": "1939",
+          "answer": [
+            {
+              "text": "MCMXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Second World War begins."
+            }
+          ]
+        },
+        {
+          "id": "year-1945",
+          "label": "1945",
+          "answer": [
+            {
+              "text": "MCMXLV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The Second World War ends."
+            }
+          ]
+        },
+        {
+          "id": "year-1966",
+          "label": "1966",
+          "answer": [
+            {
+              "text": "MCMLXVI"
+            }
+          ],
+          "detail": [
+            {
+              "text": "England win the football World Cup."
+            }
+          ]
+        },
+        {
+          "id": "year-1969",
+          "label": "1969",
+          "answer": [
+            {
+              "text": "MCMLXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The first people land on the Moon."
+            }
+          ]
+        },
+        {
+          "id": "year-1984",
+          "label": "1984",
+          "answer": [
+            {
+              "text": "MCMLXXXIV"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The title of George Orwell's novel."
+            }
+          ]
+        },
+        {
+          "id": "year-1999",
+          "label": "1999",
+          "answer": [
+            {
+              "text": "MCMXCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The last year of the 1900s, which all start MCM. No year starts that way again until 2900."
+            }
+          ]
+        },
+        {
+          "id": "year-2000",
+          "label": "2000",
+          "answer": [
+            {
+              "text": "MM"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The millennium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "years-by-decade",
+      "title": "Every year from 1800 to 2039",
+      "entries": [
+        {
+          "id": "decade-1800s",
+          "label": "1800s",
+          "answer": [
+            {
+              "text": "MDCCC to MDCCCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1800: MDCCC\n1801: MDCCCI\n1802: MDCCCII\n1803: MDCCCIII\n1804: MDCCCIV\n1805: MDCCCV\n1806: MDCCCVI\n1807: MDCCCVII\n1808: MDCCCVIII\n1809: MDCCCIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1810s",
+          "label": "1810s",
+          "answer": [
+            {
+              "text": "MDCCCX to MDCCCXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1810: MDCCCX\n1811: MDCCCXI\n1812: MDCCCXII\n1813: MDCCCXIII\n1814: MDCCCXIV\n1815: MDCCCXV\n1816: MDCCCXVI\n1817: MDCCCXVII\n1818: MDCCCXVIII\n1819: MDCCCXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1820s",
+          "label": "1820s",
+          "answer": [
+            {
+              "text": "MDCCCXX to MDCCCXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1820: MDCCCXX\n1821: MDCCCXXI\n1822: MDCCCXXII\n1823: MDCCCXXIII\n1824: MDCCCXXIV\n1825: MDCCCXXV\n1826: MDCCCXXVI\n1827: MDCCCXXVII\n1828: MDCCCXXVIII\n1829: MDCCCXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1830s",
+          "label": "1830s",
+          "answer": [
+            {
+              "text": "MDCCCXXX to MDCCCXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1830: MDCCCXXX\n1831: MDCCCXXXI\n1832: MDCCCXXXII\n1833: MDCCCXXXIII\n1834: MDCCCXXXIV\n1835: MDCCCXXXV\n1836: MDCCCXXXVI\n1837: MDCCCXXXVII\n1838: MDCCCXXXVIII\n1839: MDCCCXXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1840s",
+          "label": "1840s",
+          "answer": [
+            {
+              "text": "MDCCCXL to MDCCCXLIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1840: MDCCCXL\n1841: MDCCCXLI\n1842: MDCCCXLII\n1843: MDCCCXLIII\n1844: MDCCCXLIV\n1845: MDCCCXLV\n1846: MDCCCXLVI\n1847: MDCCCXLVII\n1848: MDCCCXLVIII\n1849: MDCCCXLIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1850s",
+          "label": "1850s",
+          "answer": [
+            {
+              "text": "MDCCCL to MDCCCLIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1850: MDCCCL\n1851: MDCCCLI\n1852: MDCCCLII\n1853: MDCCCLIII\n1854: MDCCCLIV\n1855: MDCCCLV\n1856: MDCCCLVI\n1857: MDCCCLVII\n1858: MDCCCLVIII\n1859: MDCCCLIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1860s",
+          "label": "1860s",
+          "answer": [
+            {
+              "text": "MDCCCLX to MDCCCLXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1860: MDCCCLX\n1861: MDCCCLXI\n1862: MDCCCLXII\n1863: MDCCCLXIII\n1864: MDCCCLXIV\n1865: MDCCCLXV\n1866: MDCCCLXVI\n1867: MDCCCLXVII\n1868: MDCCCLXVIII\n1869: MDCCCLXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1870s",
+          "label": "1870s",
+          "answer": [
+            {
+              "text": "MDCCCLXX to MDCCCLXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1870: MDCCCLXX\n1871: MDCCCLXXI\n1872: MDCCCLXXII\n1873: MDCCCLXXIII\n1874: MDCCCLXXIV\n1875: MDCCCLXXV\n1876: MDCCCLXXVI\n1877: MDCCCLXXVII\n1878: MDCCCLXXVIII\n1879: MDCCCLXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1880s",
+          "label": "1880s",
+          "answer": [
+            {
+              "text": "MDCCCLXXX to MDCCCLXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1880: MDCCCLXXX\n1881: MDCCCLXXXI\n1882: MDCCCLXXXII\n1883: MDCCCLXXXIII\n1884: MDCCCLXXXIV\n1885: MDCCCLXXXV\n1886: MDCCCLXXXVI\n1887: MDCCCLXXXVII\n1888: MDCCCLXXXVIII\n1889: MDCCCLXXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1890s",
+          "label": "1890s",
+          "answer": [
+            {
+              "text": "MDCCCXC to MDCCCXCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1890: MDCCCXC\n1891: MDCCCXCI\n1892: MDCCCXCII\n1893: MDCCCXCIII\n1894: MDCCCXCIV\n1895: MDCCCXCV\n1896: MDCCCXCVI\n1897: MDCCCXCVII\n1898: MDCCCXCVIII\n1899: MDCCCXCIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1900s",
+          "label": "1900s",
+          "answer": [
+            {
+              "text": "MCM to MCMIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1900: MCM\n1901: MCMI\n1902: MCMII\n1903: MCMIII\n1904: MCMIV\n1905: MCMV\n1906: MCMVI\n1907: MCMVII\n1908: MCMVIII\n1909: MCMIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1910s",
+          "label": "1910s",
+          "answer": [
+            {
+              "text": "MCMX to MCMXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1910: MCMX\n1911: MCMXI\n1912: MCMXII\n1913: MCMXIII\n1914: MCMXIV\n1915: MCMXV\n1916: MCMXVI\n1917: MCMXVII\n1918: MCMXVIII\n1919: MCMXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1920s",
+          "label": "1920s",
+          "answer": [
+            {
+              "text": "MCMXX to MCMXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1920: MCMXX\n1921: MCMXXI\n1922: MCMXXII\n1923: MCMXXIII\n1924: MCMXXIV\n1925: MCMXXV\n1926: MCMXXVI\n1927: MCMXXVII\n1928: MCMXXVIII\n1929: MCMXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1930s",
+          "label": "1930s",
+          "answer": [
+            {
+              "text": "MCMXXX to MCMXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1930: MCMXXX\n1931: MCMXXXI\n1932: MCMXXXII\n1933: MCMXXXIII\n1934: MCMXXXIV\n1935: MCMXXXV\n1936: MCMXXXVI\n1937: MCMXXXVII\n1938: MCMXXXVIII\n1939: MCMXXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1940s",
+          "label": "1940s",
+          "answer": [
+            {
+              "text": "MCMXL to MCMXLIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1940: MCMXL\n1941: MCMXLI\n1942: MCMXLII\n1943: MCMXLIII\n1944: MCMXLIV\n1945: MCMXLV\n1946: MCMXLVI\n1947: MCMXLVII\n1948: MCMXLVIII\n1949: MCMXLIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1950s",
+          "label": "1950s",
+          "answer": [
+            {
+              "text": "MCML to MCMLIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1950: MCML\n1951: MCMLI\n1952: MCMLII\n1953: MCMLIII\n1954: MCMLIV\n1955: MCMLV\n1956: MCMLVI\n1957: MCMLVII\n1958: MCMLVIII\n1959: MCMLIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1960s",
+          "label": "1960s",
+          "answer": [
+            {
+              "text": "MCMLX to MCMLXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1960: MCMLX\n1961: MCMLXI\n1962: MCMLXII\n1963: MCMLXIII\n1964: MCMLXIV\n1965: MCMLXV\n1966: MCMLXVI\n1967: MCMLXVII\n1968: MCMLXVIII\n1969: MCMLXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1970s",
+          "label": "1970s",
+          "answer": [
+            {
+              "text": "MCMLXX to MCMLXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1970: MCMLXX\n1971: MCMLXXI\n1972: MCMLXXII\n1973: MCMLXXIII\n1974: MCMLXXIV\n1975: MCMLXXV\n1976: MCMLXXVI\n1977: MCMLXXVII\n1978: MCMLXXVIII\n1979: MCMLXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1980s",
+          "label": "1980s",
+          "answer": [
+            {
+              "text": "MCMLXXX to MCMLXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1980: MCMLXXX\n1981: MCMLXXXI\n1982: MCMLXXXII\n1983: MCMLXXXIII\n1984: MCMLXXXIV\n1985: MCMLXXXV\n1986: MCMLXXXVI\n1987: MCMLXXXVII\n1988: MCMLXXXVIII\n1989: MCMLXXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-1990s",
+          "label": "1990s",
+          "answer": [
+            {
+              "text": "MCMXC to MCMXCIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1990: MCMXC\n1991: MCMXCI\n1992: MCMXCII\n1993: MCMXCIII\n1994: MCMXCIV\n1995: MCMXCV\n1996: MCMXCVI\n1997: MCMXCVII\n1998: MCMXCVIII\n1999: MCMXCIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-2000s",
+          "label": "2000s",
+          "answer": [
+            {
+              "text": "MM to MMIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2000: MM\n2001: MMI\n2002: MMII\n2003: MMIII\n2004: MMIV\n2005: MMV\n2006: MMVI\n2007: MMVII\n2008: MMVIII\n2009: MMIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-2010s",
+          "label": "2010s",
+          "answer": [
+            {
+              "text": "MMX to MMXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2010: MMX\n2011: MMXI\n2012: MMXII\n2013: MMXIII\n2014: MMXIV\n2015: MMXV\n2016: MMXVI\n2017: MMXVII\n2018: MMXVIII\n2019: MMXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-2020s",
+          "label": "2020s",
+          "answer": [
+            {
+              "text": "MMXX to MMXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2020: MMXX\n2021: MMXXI\n2022: MMXXII\n2023: MMXXIII\n2024: MMXXIV\n2025: MMXXV\n2026: MMXXVI\n2027: MMXXVII\n2028: MMXXVIII\n2029: MMXXIX"
+            }
+          ]
+        },
+        {
+          "id": "decade-2030s",
+          "label": "2030s",
+          "answer": [
+            {
+              "text": "MMXXX to MMXXXIX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2030: MMXXX\n2031: MMXXXI\n2032: MMXXXII\n2033: MMXXXIII\n2034: MMXXXIV\n2035: MMXXXV\n2036: MMXXXVI\n2037: MMXXXVII\n2038: MMXXXVIII\n2039: MMXXXIX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-you-see-them",
+      "title": "Where you'll see them",
+      "entries": [
+        {
+          "id": "monarchs-popes",
+          "label": "Kings, queens and popes",
+          "alt": [
+            "Regnal numbers"
+          ],
+          "answer": [
+            {
+              "text": "The number of the monarch or pope with that name: Henry VIII, Elizabeth II, Charles III"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Say \"the\": Henry the Eighth, Elizabeth the Second."
+            },
+            {
+              "text": "Popes too: Pope Leo XIV, elected in 2025, is the fourteenth Pope Leo."
+            }
+          ]
+        },
+        {
+          "id": "film-copyright",
+          "label": "Film and TV copyright years",
+          "answer": [
+            {
+              "text": "The year at the end of the credits, such as MCMXCVII for 1997"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Split it after the M: M, then CM for 900, then the rest. See \"Every year from 1800 to 2039\" for each year."
+            }
+          ]
+        },
+        {
+          "id": "super-bowl",
+          "label": "Super Bowl",
+          "answer": [
+            {
+              "text": "Each game's number, such as Super Bowl LX (60), played in 2026"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Super Bowl 50, in 2016, was the one exception, written with ordinary numbers. The numerals came back the next year."
+            }
+          ]
+        },
+        {
+          "id": "olympics",
+          "label": "Olympic Games",
+          "answer": [
+            {
+              "text": "The number of the Olympiad: Paris 2024 hosted the Games of the XXXIII Olympiad (33rd)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Olympiads are counted every four years, including those whose Games were cancelled by war, in 1916, 1940 and 1944."
+            }
+          ]
+        },
+        {
+          "id": "front-matter",
+          "label": "Book page numbers",
+          "answer": [
+            {
+              "text": "Pages before the main text, such as the contents and preface, are numbered i, ii, iii"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The main text then starts again at page 1, so the front pages can be added to without renumbering the book."
+            }
+          ]
+        },
+        {
+          "id": "lists",
+          "label": "Lists and outlines",
+          "answer": [
+            {
+              "text": "Lower case for items in a list: (i), (ii), (iii), (iv)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Common in legal documents and exam papers, usually inside a list that uses letters or numbers."
+            }
+          ]
+        },
+        {
+          "id": "chapters-acts",
+          "label": "Chapters, acts and scenes",
+          "answer": [
+            {
+              "text": "Chapter IX, Act III, Scene ii"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Plays often use capitals for acts and lower case for scenes."
+            }
+          ]
+        },
+        {
+          "id": "sequels",
+          "label": "Sequels and series",
+          "answer": [
+            {
+              "text": "Rocky IV, Star Wars: Episode IV, Final Fantasy VII, Grand Theft Auto V"
+            }
+          ]
+        },
+        {
+          "id": "buildings",
+          "label": "Foundation stones and buildings",
+          "answer": [
+            {
+              "text": "The year built or opened, carved over a door or on a stone"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Usually from the 1700s, 1800s or 1900s. Split it after the M: MDCCCLXXXVIII is M + DCCC + LXXX + VIII, 1888."
+            }
+          ]
+        },
+        {
+          "id": "clocks",
+          "label": "Clocks and watches",
+          "answer": [
+            {
+              "text": "The hours on a traditional dial, often with IIII for 4. See Oddities"
+            }
+          ]
+        },
+        {
+          "id": "centuries",
+          "label": "Centuries in French, Spanish and Italian",
+          "answer": [
+            {
+              "text": "le XXIe siècle, el siglo XXI, il XXI secolo: the 21st century"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oddities",
+      "title": "Oddities",
+      "entries": [
+        {
+          "id": "clock-iiii",
+          "label": "IIII on clock faces",
+          "alt": [
+            "Watchmaker's four"
+          ],
+          "answer": [
+            {
+              "image": "clock-iiii"
+            },
+            {
+              "text": "Many clocks show 4 as IIII, but 9 as IX"
+            }
+          ],
+          "detail": [
+            {
+              "text": "No one is sure why. The most common explanation is that IIII balances VIII on the other side of the dial."
+            },
+            {
+              "text": "Not every clock does it. The Great Clock of the Elizabeth Tower in London, whose bell is Big Ben, uses IV."
+            }
+          ]
+        },
+        {
+          "id": "romans-iiii",
+          "label": "Did the Romans write IIII?",
+          "answer": [
+            {
+              "text": "Often. The rules were only fixed long after the Romans"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The numbered entrances of the Colosseum in Rome use IIII, not IV, and one is XLIIII for 44."
+            },
+            {
+              "text": "Irregular forms carried on long after. Admiralty Arch in London gives the year 1910 as MDCCCCX, not MCMX."
+            }
+          ]
+        },
+        {
+          "id": "vinculum",
+          "label": "A bar over a numeral",
+          "alt": [
+            "Vinculum",
+            "Overline"
+          ],
+          "answer": [
+            {
+              "image": "vinculum"
+            },
+            {
+              "text": "Multiplies it by 1,000"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shown: V̅ 5,000, X̅ 10,000, I̅V̅ 4,000 and M̅ 1,000,000."
+            },
+            {
+              "text": "Mix them with ordinary numerals: X̅V̅CC is 15,200."
+            }
+          ]
+        },
+        {
+          "id": "box",
+          "label": "A bar and two sides",
+          "answer": [
+            {
+              "text": "A numeral framed by a bar and two lines down its sides is multiplied by 100,000"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Mainly found in Roman inscriptions, for very large sums."
+            }
+          ]
+        },
+        {
+          "id": "apostrophus",
+          "label": "CIↃ and IↃ",
+          "alt": [
+            "Apostrophus"
+          ],
+          "answer": [
+            {
+              "text": "Old ways to write 1,000 and 500"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An I between a C and a backwards C was 1,000. Half of it, IↃ, was 500, and became D."
+            },
+            {
+              "text": "Adding another C and Ↄ on each side multiplied by ten: CCIↃↃ was 10,000."
+            }
+          ]
+        },
+        {
+          "id": "final-j",
+          "label": "A j at the end",
+          "answer": [
+            {
+              "text": "Old documents often end a numeral with j instead of i: iij for 3, vj for 6"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It made it hard to add another i afterwards. Doctors still wrote it in prescriptions into the early 20th century."
+            }
+          ]
+        },
+        {
+          "id": "nulla",
+          "label": "Writing nothing",
+          "answer": [
+            {
+              "text": "The Latin word nulla, meaning none, or just N"
+            }
+          ],
+          "detail": [
+            {
+              "text": "There was no symbol for zero. Around 725, Bede, or someone working with him, used N in a table for working out the date of Easter."
+            }
+          ]
+        },
+        {
+          "id": "fractions",
+          "label": "Fractions",
+          "answer": [
+            {
+              "text": "Romans counted fractions in twelfths, with S for a half"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A dot stood for each twelfth, and S, for semis, for six twelfths."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [Roman Numerals](sheets/roman-numerals/sheet.json) | The seven symbols and the rules for combining them, every number from 1 to 20, the tens, hundreds and thousands, how to read a long numeral, every year from 1800 to 2039, where you'll see them, and oddities such as IIII on clocks and the bar that multiplies by 1,000. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

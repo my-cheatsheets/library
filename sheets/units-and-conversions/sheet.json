@@ -1,0 +1,1712 @@
+{
+  "schemaVersion": 1,
+  "title": "Units and Conversions: Metric and Imperial",
+  "description": "Everyday imperial, US and metric units of length, area, weight, volume, temperature, speed, pressure and fuel economy: each one's exact value, a handy round figure and a quick rule, with UK and US units kept apart.",
+  "tags": [
+    "metric",
+    "imperial",
+    "measurement",
+    "maths",
+    "miles",
+    "stone",
+    "us customary",
+    "converter"
+  ],
+  "images": [
+    {
+      "id": "ruler-inches-cm",
+      "svg": "<svg viewBox='0 0 400 132' xmlns='http://www.w3.org/2000/svg' width='400' height='132'><rect x='10' y='20' width='380' height='92' rx='4' fill='#fdf6e3' stroke='#9e9e9e' stroke-width='1.2'/><line x1='10' y1='66' x2='390' y2='66' stroke='#9e9e9e' stroke-width='0.8'/><line x1='20' y1='20' x2='20' y2='40' stroke='#1c1c1c' stroke-width='1.3'/><line x1='25.72' y1='20' x2='25.72' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='31.43' y1='20' x2='31.43' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='37.14' y1='20' x2='37.14' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='42.86' y1='20' x2='42.86' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='48.58' y1='20' x2='48.58' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='54.29' y1='20' x2='54.29' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='60.01' y1='20' x2='60.01' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='65.72' y1='20' x2='65.72' y2='34' stroke='#1c1c1c' stroke-width='0.7'/><line x1='71.44' y1='20' x2='71.44' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='77.15' y1='20' x2='77.15' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='82.87' y1='20' x2='82.87' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='88.58' y1='20' x2='88.58' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='94.3' y1='20' x2='94.3' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='100.01' y1='20' x2='100.01' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='105.73' y1='20' x2='105.73' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='111.44' y1='20' x2='111.44' y2='40' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(108.14 43) scale(1.1)' d='M1.2,2.2 L3.6,0 V10' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='117.16' y1='20' x2='117.16' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='122.87' y1='20' x2='122.87' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='128.58' y1='20' x2='128.58' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='134.3' y1='20' x2='134.3' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='140.01' y1='20' x2='140.01' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='145.73' y1='20' x2='145.73' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='151.45' y1='20' x2='151.45' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='157.16' y1='20' x2='157.16' y2='34' stroke='#1c1c1c' stroke-width='0.7'/><line x1='162.88' y1='20' x2='162.88' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='168.59' y1='20' x2='168.59' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='174.31' y1='20' x2='174.31' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='180.02' y1='20' x2='180.02' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='185.74' y1='20' x2='185.74' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='191.45' y1='20' x2='191.45' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='197.17' y1='20' x2='197.17' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='202.88' y1='20' x2='202.88' y2='40' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(199.58 43) scale(1.1)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='208.6' y1='20' x2='208.6' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='214.31' y1='20' x2='214.31' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='220.03' y1='20' x2='220.03' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='225.74' y1='20' x2='225.74' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='231.46' y1='20' x2='231.46' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='237.17' y1='20' x2='237.17' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='242.89' y1='20' x2='242.89' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='248.6' y1='20' x2='248.6' y2='34' stroke='#1c1c1c' stroke-width='0.7'/><line x1='254.32' y1='20' x2='254.32' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='260.03' y1='20' x2='260.03' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='265.75' y1='20' x2='265.75' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='271.46' y1='20' x2='271.46' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='277.18' y1='20' x2='277.18' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='282.89' y1='20' x2='282.89' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='288.61' y1='20' x2='288.61' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='294.32' y1='20' x2='294.32' y2='40' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(291.02 43) scale(1.1)' d='M0.3,1 C1,0.3 2,0 3,0 C4.7,0 5.6,1 5.6,2.4 C5.6,3.9 4.4,4.8 2.6,4.8 C4.8,4.8 6,5.9 6,7.4 C6,9 4.6,10 3,10 C1.8,10 0.8,9.6 0,8.8' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='300.03' y1='20' x2='300.03' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='305.75' y1='20' x2='305.75' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='311.46' y1='20' x2='311.46' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='317.18' y1='20' x2='317.18' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='322.9' y1='20' x2='322.9' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='328.61' y1='20' x2='328.61' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='334.33' y1='20' x2='334.33' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='340.04' y1='20' x2='340.04' y2='34' stroke='#1c1c1c' stroke-width='0.7'/><line x1='345.76' y1='20' x2='345.76' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='351.47' y1='20' x2='351.47' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='357.19' y1='20' x2='357.19' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='362.9' y1='20' x2='362.9' y2='30' stroke='#1c1c1c' stroke-width='0.7'/><line x1='368.62' y1='20' x2='368.62' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='374.33' y1='20' x2='374.33' y2='27' stroke='#1c1c1c' stroke-width='0.7'/><line x1='380.05' y1='20' x2='380.05' y2='24' stroke='#1c1c1c' stroke-width='0.7'/><line x1='20' y1='112' x2='20' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><line x1='23.6' y1='112' x2='23.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='27.2' y1='112' x2='27.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='30.8' y1='112' x2='30.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='34.4' y1='112' x2='34.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='38' y1='112' x2='38' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='41.6' y1='112' x2='41.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='45.2' y1='112' x2='45.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='48.8' y1='112' x2='48.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='52.4' y1='112' x2='52.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='56' y1='112' x2='56' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(52.7 78) scale(1.1)' d='M1.2,2.2 L3.6,0 V10' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='59.6' y1='112' x2='59.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='63.2' y1='112' x2='63.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='66.8' y1='112' x2='66.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='70.4' y1='112' x2='70.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='74' y1='112' x2='74' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='77.6' y1='112' x2='77.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='81.2' y1='112' x2='81.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='84.8' y1='112' x2='84.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='88.4' y1='112' x2='88.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='92' y1='112' x2='92' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(88.7 78) scale(1.1)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='95.6' y1='112' x2='95.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='99.2' y1='112' x2='99.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='102.8' y1='112' x2='102.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='106.4' y1='112' x2='106.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='110' y1='112' x2='110' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='113.6' y1='112' x2='113.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='117.2' y1='112' x2='117.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='120.8' y1='112' x2='120.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='124.4' y1='112' x2='124.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='128' y1='112' x2='128' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(124.7 78) scale(1.1)' d='M0.3,1 C1,0.3 2,0 3,0 C4.7,0 5.6,1 5.6,2.4 C5.6,3.9 4.4,4.8 2.6,4.8 C4.8,4.8 6,5.9 6,7.4 C6,9 4.6,10 3,10 C1.8,10 0.8,9.6 0,8.8' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='131.6' y1='112' x2='131.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='135.2' y1='112' x2='135.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='138.8' y1='112' x2='138.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='142.4' y1='112' x2='142.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='146' y1='112' x2='146' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='149.6' y1='112' x2='149.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='153.2' y1='112' x2='153.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='156.8' y1='112' x2='156.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='160.4' y1='112' x2='160.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='164' y1='112' x2='164' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(160.7 78) scale(1.1)' d='M4.6,10 V0 L0,7 H6' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='167.6' y1='112' x2='167.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='171.2' y1='112' x2='171.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='174.8' y1='112' x2='174.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='178.4' y1='112' x2='178.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='182' y1='112' x2='182' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='185.6' y1='112' x2='185.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='189.2' y1='112' x2='189.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='192.8' y1='112' x2='192.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='196.4' y1='112' x2='196.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='200' y1='112' x2='200' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(196.7 78) scale(1.1)' d='M5.6,0 H1 L0.5,4.5 C1.2,3.9 2.1,3.6 3,3.6 C4.9,3.6 6,4.9 6,6.7 C6,8.6 4.7,10 2.9,10 C1.7,10 0.8,9.5 0,8.7' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='203.6' y1='112' x2='203.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='207.2' y1='112' x2='207.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='210.8' y1='112' x2='210.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='214.4' y1='112' x2='214.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='218' y1='112' x2='218' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='221.6' y1='112' x2='221.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='225.2' y1='112' x2='225.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='228.8' y1='112' x2='228.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='232.4' y1='112' x2='232.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='236' y1='112' x2='236' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(232.7 78) scale(1.1)' d='M5.3,0.8 C4.7,0.3 4,0 3.2,0 C1.2,0 0,2.2 0,5.5 C0,8.5 1.3,10 3.1,10 C4.8,10 6,8.8 6,6.9 C6,5 4.8,3.9 3.2,3.9 C1.8,3.9 0.6,4.7 0,6' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='239.6' y1='112' x2='239.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='243.2' y1='112' x2='243.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='246.8' y1='112' x2='246.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='250.4' y1='112' x2='250.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='254' y1='112' x2='254' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='257.6' y1='112' x2='257.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='261.2' y1='112' x2='261.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='264.8' y1='112' x2='264.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='268.4' y1='112' x2='268.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='272' y1='112' x2='272' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(268.7 78) scale(1.1)' d='M0,0 H6 L2.2,10' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='275.6' y1='112' x2='275.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='279.2' y1='112' x2='279.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='282.8' y1='112' x2='282.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='286.4' y1='112' x2='286.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='290' y1='112' x2='290' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='293.6' y1='112' x2='293.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='297.2' y1='112' x2='297.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='300.8' y1='112' x2='300.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='304.4' y1='112' x2='304.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='308' y1='112' x2='308' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(304.7 78) scale(1.1)' d='M3,4.7 C1.4,4.7 0.4,3.8 0.4,2.4 C0.4,1 1.5,0 3,0 C4.5,0 5.6,1 5.6,2.4 C5.6,3.8 4.6,4.7 3,4.7 C1.2,4.7 0,5.8 0,7.3 C0,8.9 1.3,10 3,10 C4.7,10 6,8.9 6,7.3 C6,5.8 4.8,4.7 3,4.7 Z' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='311.6' y1='112' x2='311.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='315.2' y1='112' x2='315.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='318.8' y1='112' x2='318.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='322.4' y1='112' x2='322.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='326' y1='112' x2='326' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='329.6' y1='112' x2='329.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='333.2' y1='112' x2='333.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='336.8' y1='112' x2='336.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='340.4' y1='112' x2='340.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='344' y1='112' x2='344' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(340.7 78) scale(1.1)' d='M0.7,9.2 C1.3,9.7 2,10 2.8,10 C4.8,10 6,7.8 6,4.5 C6,1.5 4.7,0 2.9,0 C1.2,0 0,1.2 0,3.1 C0,5 1.2,6.1 2.8,6.1 C4.2,6.1 5.4,5.3 6,4' fill='none' stroke='#1c1c1c' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/><line x1='347.6' y1='112' x2='347.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='351.2' y1='112' x2='351.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='354.8' y1='112' x2='354.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='358.4' y1='112' x2='358.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='362' y1='112' x2='362' y2='99' stroke='#1c1c1c' stroke-width='0.6'/><line x1='365.6' y1='112' x2='365.6' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='369.2' y1='112' x2='369.2' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='372.8' y1='112' x2='372.8' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='376.4' y1='112' x2='376.4' y2='105' stroke='#1c1c1c' stroke-width='0.6'/><line x1='380' y1='112' x2='380' y2='92' stroke='#1c1c1c' stroke-width='1.3'/><path transform='translate(24 44) scale(1)' d='M0.8,4 V10 M0.8,1.5 V1.7 M3.6 4 V10 M3.6 5.8 C4.1 4.6 5 4 6 4 C7.2 4 8 4.8 8 6 V10' fill='none' stroke='#c62828' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/><path transform='translate(24 79) scale(1)' d='M5,5.2 C4.5,4.4 3.8,4 3,4 C1.5,4 0.4,5.2 0.4,7 C0.4,8.8 1.5,10 3,10 C3.8,10 4.5,9.6 5,8.8 M6.9 4 V10 M6.9 5.6 C7.3 4.5 8 4 8.8 4 C9.6 4 10 4.6 10 5.6 V10 M10 5.6 C10.4 4.5 11.1 4 11.9 4 C12.7 4 13.2 4.6 13.2 5.6 V10' fill='none' stroke='#1565c0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "A ruler marked in inches along the top and centimetres along the bottom, to the same scale",
+      "size": "fill",
+      "position": "centre"
+    },
+    {
+      "id": "thermometer-c-f",
+      "svg": "<svg viewBox='0 0 260 530' xmlns='http://www.w3.org/2000/svg' width='260' height='530'><rect x='121' y='24' width='18' height='460' rx='9' fill='#ffffff' stroke='#9e9e9e' stroke-width='1.5'/><circle cx='130' cy='500' r='20' fill='#c62828' stroke='#9e9e9e' stroke-width='1.5'/><rect x='126' y='249.27' width='8' height='234.73' fill='#c62828'/><line x1='118' y1='470' x2='100' y2='470' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(75.82 465.5) scale(0.9)' d='M0.6,5.5 H4.4 M11.2 10 V0 L6.6 7 H12.6 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='455.67' x2='108' y2='455.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='441.33' x2='100' y2='441.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(75.82 436.83) scale(0.9)' d='M0.6,5.5 H4.4 M6.9 1 C7.6 0.3 8.6 0 9.6 0 C11.3 0 12.2 1 12.2 2.4 C12.2 3.9 11 4.8 9.2 4.8 C11.4 4.8 12.6 5.9 12.6 7.4 C12.6 9 11.2 10 9.6 10 C8.4 10 7.4 9.6 6.6 8.8 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='427' x2='108' y2='427' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='412.67' x2='100' y2='412.67' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(75.82 408.17) scale(0.9)' d='M0.6,5.5 H4.4 M6.9 2.2 C7.4 0.6 8.5 0 9.6 0 C11.4 0 12.4 1.2 12.4 2.7 C12.4 4.6 10.2 6 6.8 10 H12.6 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='398.33' x2='108' y2='398.33' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='384' x2='100' y2='384' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(75.82 379.5) scale(0.9)' d='M0.6,5.5 H4.4 M7.8 2.2 L10.2 0 V10 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='369.67' x2='108' y2='369.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='355.33' x2='100' y2='355.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(88.6 350.83) scale(0.9)' d='M3,0 C0.6,0 0,3 0,5 C0,7 0.6,10 3,10 C5.4,10 6,7 6,5 C6,3 5.4,0 3,0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='341' x2='108' y2='341' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='326.67' x2='100' y2='326.67' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 322.17) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='312.33' x2='108' y2='312.33' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='298' x2='100' y2='298' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 293.5) scale(0.9)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='283.67' x2='108' y2='283.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='269.33' x2='100' y2='269.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 264.83) scale(0.9)' d='M0.3,1 C1,0.3 2,0 3,0 C4.7,0 5.6,1 5.6,2.4 C5.6,3.9 4.4,4.8 2.6,4.8 C4.8,4.8 6,5.9 6,7.4 C6,9 4.6,10 3,10 C1.8,10 0.8,9.6 0,8.8 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='255' x2='108' y2='255' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='240.67' x2='100' y2='240.67' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 236.17) scale(0.9)' d='M4.6,10 V0 L0,7 H6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='226.33' x2='108' y2='226.33' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='212' x2='100' y2='212' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 207.5) scale(0.9)' d='M5.6,0 H1 L0.5,4.5 C1.2,3.9 2.1,3.6 3,3.6 C4.9,3.6 6,4.9 6,6.7 C6,8.6 4.7,10 2.9,10 C1.7,10 0.8,9.5 0,8.7 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='197.67' x2='108' y2='197.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='183.33' x2='100' y2='183.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 178.83) scale(0.9)' d='M5.3,0.8 C4.7,0.3 4,0 3.2,0 C1.2,0 0,2.2 0,5.5 C0,8.5 1.3,10 3.1,10 C4.8,10 6,8.8 6,6.9 C6,5 4.8,3.9 3.2,3.9 C1.8,3.9 0.6,4.7 0,6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='169' x2='108' y2='169' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='154.67' x2='100' y2='154.67' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 150.17) scale(0.9)' d='M0,0 H6 L2.2,10 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='140.33' x2='108' y2='140.33' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='126' x2='100' y2='126' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 121.5) scale(0.9)' d='M3,4.7 C1.4,4.7 0.4,3.8 0.4,2.4 C0.4,1 1.5,0 3,0 C4.5,0 5.6,1 5.6,2.4 C5.6,3.8 4.6,4.7 3,4.7 C1.2,4.7 0,5.8 0,7.3 C0,8.9 1.3,10 3,10 C4.7,10 6,8.9 6,7.3 C6,5.8 4.8,4.7 3,4.7 Z M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='111.67' x2='108' y2='111.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='97.33' x2='100' y2='97.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(81.76 92.83) scale(0.9)' d='M0.7,9.2 C1.3,9.7 2,10 2.8,10 C4.8,10 6,7.8 6,4.5 C6,1.5 4.7,0 2.9,0 C1.2,0 0,1.2 0,3.1 C0,5 1.2,6.1 2.8,6.1 C4.2,6.1 5.4,5.3 6,4 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='83' x2='108' y2='83' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='68.67' x2='100' y2='68.67' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(74.92 64.17) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='118' y1='54.33' x2='108' y2='54.33' stroke='#1c1c1c' stroke-width='0.9'/><line x1='118' y1='40' x2='100' y2='40' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(74.92 35.5) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M8.8 2.2 L11.2 0 V10 M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='470' x2='160' y2='470' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 465.5) scale(0.9)' d='M0.6,5.5 H4.4 M11.2 10 V0 L6.6 7 H12.6 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='454.07' x2='152' y2='454.07' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='438.15' x2='160' y2='438.15' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 433.65) scale(0.9)' d='M0.6,5.5 H4.4 M6.9 2.2 C7.4 0.6 8.5 0 9.6 0 C11.4 0 12.4 1.2 12.4 2.7 C12.4 4.6 10.2 6 6.8 10 H12.6 M17.2 0 C14.8 0 14.2 3 14.2 5 C14.2 7 14.8 10 17.2 10 C19.6 10 20.2 7 20.2 5 C20.2 3 19.6 0 17.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='422.22' x2='152' y2='422.22' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='406.3' x2='160' y2='406.3' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 401.8) scale(0.9)' d='M3,0 C0.6,0 0,3 0,5 C0,7 0.6,10 3,10 C5.4,10 6,7 6,5 C6,3 5.4,0 3,0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='390.37' x2='152' y2='390.37' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='374.44' x2='160' y2='374.44' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 369.94) scale(0.9)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='358.52' x2='152' y2='358.52' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='342.59' x2='160' y2='342.59' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 338.09) scale(0.9)' d='M4.6,10 V0 L0,7 H6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='326.67' x2='152' y2='326.67' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='310.74' x2='160' y2='310.74' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 306.24) scale(0.9)' d='M5.3,0.8 C4.7,0.3 4,0 3.2,0 C1.2,0 0,2.2 0,5.5 C0,8.5 1.3,10 3.1,10 C4.8,10 6,8.8 6,6.9 C6,5 4.8,3.9 3.2,3.9 C1.8,3.9 0.6,4.7 0,6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='294.81' x2='152' y2='294.81' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='278.89' x2='160' y2='278.89' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 274.39) scale(0.9)' d='M3,4.7 C1.4,4.7 0.4,3.8 0.4,2.4 C0.4,1 1.5,0 3,0 C4.5,0 5.6,1 5.6,2.4 C5.6,3.8 4.6,4.7 3,4.7 C1.2,4.7 0,5.8 0,7.3 C0,8.9 1.3,10 3,10 C4.7,10 6,8.9 6,7.3 C6,5.8 4.8,4.7 3,4.7 Z M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='262.96' x2='152' y2='262.96' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='247.04' x2='160' y2='247.04' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 242.54) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='231.11' x2='152' y2='231.11' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='215.19' x2='160' y2='215.19' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 210.69) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M7.9 2.2 C8.4 0.6 9.5 0 10.6 0 C12.4 0 13.4 1.2 13.4 2.7 C13.4 4.6 11.2 6 7.8 10 H13.6 M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='199.26' x2='152' y2='199.26' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='183.33' x2='160' y2='183.33' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 178.83) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M12.2 10 V0 L7.6 7 H13.6 M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='167.41' x2='152' y2='167.41' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='151.48' x2='160' y2='151.48' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 146.98) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M12.9 0.8 C12.3 0.3 11.6 0 10.8 0 C8.8 0 7.6 2.2 7.6 5.5 C7.6 8.5 8.9 10 10.7 10 C12.4 10 13.6 8.8 13.6 6.9 C13.6 5 12.4 3.9 10.8 3.9 C9.4 3.9 8.2 4.7 7.6 6 M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='135.56' x2='152' y2='135.56' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='119.63' x2='160' y2='119.63' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 115.13) scale(0.9)' d='M1.2,2.2 L3.6,0 V10 M10.6 4.7 C9 4.7 8 3.8 8 2.4 C8 1 9.1 0 10.6 0 C12.1 0 13.2 1 13.2 2.4 C13.2 3.8 12.2 4.7 10.6 4.7 C8.8 4.7 7.6 5.8 7.6 7.3 C7.6 8.9 8.9 10 10.6 10 C12.3 10 13.6 8.9 13.6 7.3 C13.6 5.8 12.4 4.7 10.6 4.7 Z M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='103.7' x2='152' y2='103.7' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='87.78' x2='160' y2='87.78' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 83.28) scale(0.9)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6 M10.6 0 C8.2 0 7.6 3 7.6 5 C7.6 7 8.2 10 10.6 10 C13 10 13.6 7 13.6 5 C13.6 3 13 0 10.6 0 Z M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='71.85' x2='152' y2='71.85' stroke='#1c1c1c' stroke-width='0.9'/><line x1='142' y1='55.93' x2='160' y2='55.93' stroke='#1c1c1c' stroke-width='1.4'/><path transform='translate(166 51.43) scale(0.9)' d='M0.3,2.2 C0.8,0.6 1.9,0 3,0 C4.8,0 5.8,1.2 5.8,2.7 C5.8,4.6 3.6,6 0.2,10 H6 M7.9 2.2 C8.4 0.6 9.5 0 10.6 0 C12.4 0 13.4 1.2 13.4 2.7 C13.4 4.6 11.2 6 7.8 10 H13.6 M18.2 0 C15.8 0 15.2 3 15.2 5 C15.2 7 15.8 10 18.2 10 C20.6 10 21.2 7 21.2 5 C21.2 3 20.6 0 18.2 0 Z' fill='none' stroke='#1c1c1c' stroke-width='1.22' stroke-linecap='round' stroke-linejoin='round'/><line x1='142' y1='40' x2='152' y2='40' stroke='#1c1c1c' stroke-width='0.9'/><path transform='translate(81.24 11) scale(1.1)' d='M0.4,1.6 a1.3,1.3 0 1,0 2.6,0 a1.3,1.3 0 1,0 -2.6,0 Z M11.4 1.6 C10.7 0.6 9.7 0 8.6 0 C6.8 0 5.6 2.2 5.6 5 C5.6 7.8 6.8 10 8.6 10 C9.7 10 10.7 9.4 11.4 8.4' fill='none' stroke='#1565c0' stroke-width='1.36' stroke-linecap='round' stroke-linejoin='round'/><path transform='translate(166 11) scale(1.1)' d='M0.4,1.6 a1.3,1.3 0 1,0 2.6,0 a1.3,1.3 0 1,0 -2.6,0 Z M11.1 0 H5.9 V10 M5.9 4.8 H10.2' fill='none' stroke='#c62828' stroke-width='1.36' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "A thermometer marked in degrees Celsius on the left and Fahrenheit on the right",
+      "size": "260px",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "length",
+      "title": "Length",
+      "entries": [
+        {
+          "id": "ruler",
+          "label": "Inches and centimetres side by side",
+          "answer": [
+            {
+              "image": "ruler-inches-cm"
+            },
+            {
+              "text": "1 inch is exactly 2.54 cm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Drawn to scale: the inches above, in sixteenths, and the centimetres below, in millimetres."
+            },
+            {
+              "text": "So 4 inches is 10.16 cm, and 10 cm is about 3.94 inches."
+            }
+          ]
+        },
+        {
+          "id": "inch",
+          "label": "Inch (in)",
+          "alt": [
+            "in",
+            "″"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 25.4 mm"
+            },
+            {
+              "text": "About 2.5 cm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: inches × 2.5 for centimetres, or centimetres × 4 ÷ 10 for inches."
+            },
+            {
+              "text": "12 inches make a foot. The symbol ″ is sometimes used, as in 5′ 9″."
+            },
+            {
+              "text": "1 cm is about 0.394 inches. TV and phone screens are still sold by the inch, measured corner to corner: a 55-inch TV is 140 cm across its diagonal."
+            }
+          ]
+        },
+        {
+          "id": "foot",
+          "label": "Foot (ft)",
+          "alt": [
+            "ft",
+            "′"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 30.48 cm (0.3048 m)"
+            },
+            {
+              "text": "About 30 cm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 10 feet is about 3 metres."
+            },
+            {
+              "text": "12 inches, or a third of a yard. The symbol ′ is sometimes used."
+            },
+            {
+              "text": "1 metre is about 3.28 feet, or 3 ft 3.37 in, near enough 3 ft 3⅜ in."
+            },
+            {
+              "text": "The US survey foot, a hair longer, was used for some American land surveys until it was retired at the end of 2022. Everyday feet are the same in the UK and the US."
+            }
+          ]
+        },
+        {
+          "id": "yard",
+          "label": "Yard (yd)",
+          "alt": [
+            "yd"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 0.9144 m"
+            },
+            {
+              "text": "About 91 cm, a little less than a metre"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: a metre is about a yard and 3 inches. 100 m is about 109 yards."
+            },
+            {
+              "text": "3 feet, or 36 inches."
+            },
+            {
+              "text": "The yard is the base unit the others are defined from: since 1959, the UK, the US and others have agreed it is exactly 0.9144 m."
+            },
+            {
+              "text": "UK road signs give short distances in yards, such as 'Services 300 yds'."
+            }
+          ]
+        },
+        {
+          "id": "mile",
+          "label": "Mile (mi)",
+          "alt": [
+            "mi",
+            "Statute mile"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1.609344 km"
+            },
+            {
+              "text": "About 1.6 km"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 5 miles is about 8 km. Multiply miles by 8 and divide by 5. The other way, 1 km is about 0.62 miles, a little under two thirds of a mile."
+            },
+            {
+              "text": "1,760 yards, or 5,280 feet. The same in the UK and the US."
+            },
+            {
+              "steps": [
+                "1 mile = 1.61 km",
+                "5 miles = 8.0 km",
+                "10 miles = 16.1 km",
+                "100 miles = 161 km",
+                "5 km = 3.11 miles",
+                "10 km = 6.21 miles",
+                "100 km = 62.1 miles",
+                "A marathon, 42.195 km = 26.22 miles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nautical-mile",
+          "label": "Nautical mile (nmi)",
+          "alt": [
+            "nmi",
+            "NM",
+            "Sea mile"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1,852 m"
+            },
+            {
+              "text": "About 1.15 miles"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used at sea and in the air. It was based on one minute of latitude, a sixtieth of a degree, so charts double as a scale."
+            },
+            {
+              "text": "A knot is a speed of one nautical mile an hour. 1 km is about 0.54 nautical miles."
+            },
+            {
+              "text": "Not to be confused with the ordinary (statute) mile."
+            }
+          ]
+        },
+        {
+          "id": "centimetre",
+          "label": "Centimetre (cm)",
+          "alt": [
+            "cm"
+          ],
+          "answer": [
+            {
+              "text": "About 0.394 inches"
+            },
+            {
+              "text": "About 2/5 of an inch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "10 mm make 1 cm, and 100 cm make 1 m."
+            },
+            {
+              "text": "Quick rule: centimetres ÷ 2.5 for inches. 30 cm is about a foot."
+            }
+          ]
+        },
+        {
+          "id": "metre",
+          "label": "Metre (m)",
+          "alt": [
+            "m"
+          ],
+          "answer": [
+            {
+              "text": "About 39.37 inches"
+            },
+            {
+              "text": "About 3.28 feet, or 1.094 yards"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: a metre is a long stride, a yard plus 3 inches."
+            },
+            {
+              "text": "Since 1983 it is defined by the speed of light: the distance light travels in 1/299,792,458 of a second."
+            }
+          ]
+        },
+        {
+          "id": "kilometre",
+          "label": "Kilometre (km)",
+          "alt": [
+            "km"
+          ],
+          "answer": [
+            {
+              "text": "About 0.6214 miles"
+            },
+            {
+              "text": "About 5/8 of a mile"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: kilometres × 5 ÷ 8 for miles. 8 km is about 5 miles."
+            },
+            {
+              "text": "1,000 metres, or about 1,094 yards."
+            }
+          ]
+        },
+        {
+          "id": "height",
+          "label": "Height: feet and inches in centimetres",
+          "alt": [
+            "Height in cm",
+            "How tall in feet"
+          ],
+          "answer": [
+            {
+              "text": "Height in inches × 2.54 = centimetres"
+            },
+            {
+              "text": "5 ft 9 in = 69 inches = 175.3 cm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Work out the total in inches first: feet × 12, plus the inches. Each line here is rounded to the nearest centimetre."
+            },
+            {
+              "steps": [
+                "4 ft 10 in = 147 cm",
+                "5 ft 0 in = 152 cm",
+                "5 ft 2 in = 157 cm",
+                "5 ft 4 in = 163 cm",
+                "5 ft 6 in = 168 cm",
+                "5 ft 8 in = 173 cm",
+                "5 ft 10 in = 178 cm",
+                "6 ft 0 in = 183 cm",
+                "6 ft 2 in = 188 cm",
+                "6 ft 4 in = 193 cm",
+                "6 ft 6 in = 198 cm"
+              ]
+            },
+            {
+              "text": "The other way: centimetres ÷ 2.54 = inches, then ÷ 12 for feet. 170 cm is 5 ft 7 in, 180 cm is 5 ft 11 in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "title": "Area",
+      "entries": [
+        {
+          "id": "square-foot",
+          "label": "Square foot (sq ft)",
+          "alt": [
+            "sq ft",
+            "ft²"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 0.09290304 m²"
+            },
+            {
+              "text": "About 0.093 m², or 930 cm²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 1 m² is about 10.76 sq ft, so divide square feet by about 10.8 for square metres."
+            },
+            {
+              "text": "A square a foot each way. Homes are often advertised by floor area: 1,000 sq ft is about 93 m²."
+            }
+          ]
+        },
+        {
+          "id": "square-yard",
+          "label": "Square yard (sq yd)",
+          "alt": [
+            "sq yd",
+            "yd²"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 0.83612736 m²"
+            },
+            {
+              "text": "About 0.84 m²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 1 m² is about 1.2 sq yd, about a fifth more."
+            },
+            {
+              "text": "9 square feet. Carpet and turf were sold by the square yard."
+            }
+          ]
+        },
+        {
+          "id": "acre",
+          "label": "Acre",
+          "alt": [
+            "ac"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 4,046.8564224 m²"
+            },
+            {
+              "text": "About 0.4 hectares"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 1 hectare is about 2.5 acres, so 5 acres is about 2 hectares."
+            },
+            {
+              "text": "4,840 square yards, or 43,560 square feet. A square acre is about 63.6 m (69.6 yards) each side."
+            },
+            {
+              "text": "Farms and land in the UK and US are still often measured in acres."
+            }
+          ]
+        },
+        {
+          "id": "hectare",
+          "label": "Hectare (ha)",
+          "alt": [
+            "ha"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 10,000 m²"
+            },
+            {
+              "text": "About 2.471 acres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A square 100 m each way. 100 hectares make 1 km²."
+            },
+            {
+              "text": "Quick rule: hectares × 2.5 for acres, near enough."
+            }
+          ]
+        },
+        {
+          "id": "square-metre",
+          "label": "Square metre (m²)",
+          "alt": [
+            "m²",
+            "sq m"
+          ],
+          "answer": [
+            {
+              "text": "About 10.76 square feet"
+            },
+            {
+              "text": "About 1.2 square yards"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A room 4 m by 5 m is 20 m², about 215 sq ft."
+            }
+          ]
+        },
+        {
+          "id": "square-mile",
+          "label": "Square mile (sq mi)",
+          "alt": [
+            "sq mi",
+            "mi²"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 2.589988110336 km²"
+            },
+            {
+              "text": "About 2.6 km², or 259 hectares"
+            }
+          ],
+          "detail": [
+            {
+              "text": "640 acres. 1 km² is about 0.386 square miles."
+            },
+            {
+              "text": "Quick rule: square miles × 2.6 for square kilometres."
+            }
+          ]
+        },
+        {
+          "id": "football-pitch",
+          "label": "A football pitch, for scale",
+          "alt": [
+            "Football field",
+            "Soccer pitch"
+          ],
+          "answer": [
+            {
+              "text": "105 m × 68 m = 7,140 m²"
+            },
+            {
+              "text": "About 0.71 hectares, or 1.76 acres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "105 m by 68 m is the size used at many top grounds. The Laws of the Game allow a range, so a local pitch may be smaller."
+            },
+            {
+              "text": "So a hectare is about 1.4 pitches, and an acre is a little over half of one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "title": "Weight and mass",
+      "entries": [
+        {
+          "id": "ounce",
+          "label": "Ounce (oz)",
+          "alt": [
+            "oz"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 28.349523125 g"
+            },
+            {
+              "text": "About 28 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 1 oz is about 30 g for rough work, and 100 g is about 3½ oz."
+            },
+            {
+              "text": "16 ounces make a pound. This is the everyday (avoirdupois) ounce, the same in the UK and US. Gold and silver use the heavier troy ounce."
+            }
+          ]
+        },
+        {
+          "id": "pound",
+          "label": "Pound (lb)",
+          "alt": [
+            "lb",
+            "lbs"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 0.45359237 kg"
+            },
+            {
+              "text": "About 0.45 kg, or 454 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 1 kg is about 2.2 lb. Double the kilograms and add a tenth: 50 kg ≈ 100 + 10 = 110 lb (it's 110.2)."
+            },
+            {
+              "text": "16 ounces. The same in the UK and the US. The pound is defined from the kilogram, by an agreement of 1959."
+            }
+          ]
+        },
+        {
+          "id": "stone",
+          "label": "Stone (st)",
+          "alt": [
+            "st"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 6.35029318 kg"
+            },
+            {
+              "text": "About 6.35 kg"
+            }
+          ],
+          "detail": [
+            {
+              "text": "14 pounds. Used in the UK and Ireland for body weight, as stone and pounds, such as 11 st 4 lb. Not used in the US, where body weight is in pounds only."
+            },
+            {
+              "text": "Quick rule: stone × 6.35 for kilograms, or kilograms ÷ 6.35 for stone. Roughly, 1 st is about 6⅓ kg."
+            }
+          ]
+        },
+        {
+          "id": "body-weight-stone",
+          "label": "Body weight: stone and pounds in kilograms",
+          "alt": [
+            "Weight in kg",
+            "Stone to kg"
+          ],
+          "answer": [
+            {
+              "text": "Stone × 14 + pounds = pounds; × 0.4536 = kilograms"
+            },
+            {
+              "text": "11 st 4 lb = 158 lb = 71.7 kg"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each line is rounded to the nearest 0.1 kg. 1 lb is about 0.45 kg, so add about half a kilogram per pound."
+            },
+            {
+              "steps": [
+                "7 st = 98 lb = 44.5 kg",
+                "8 st = 112 lb = 50.8 kg",
+                "9 st = 126 lb = 57.2 kg",
+                "10 st = 140 lb = 63.5 kg",
+                "11 st = 154 lb = 69.9 kg",
+                "12 st = 168 lb = 76.2 kg",
+                "13 st = 182 lb = 82.6 kg",
+                "14 st = 196 lb = 88.9 kg",
+                "15 st = 210 lb = 95.3 kg",
+                "16 st = 224 lb = 101.6 kg",
+                "17 st = 238 lb = 108.0 kg",
+                "18 st = 252 lb = 114.3 kg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body-weight-kg",
+          "label": "Body weight: kilograms in stone and pounds",
+          "alt": [
+            "Weight in stone",
+            "kg to stone"
+          ],
+          "answer": [
+            {
+              "text": "Kilograms ÷ 0.4536 = pounds; ÷ 14 = stone, with pounds left over"
+            },
+            {
+              "text": "70 kg = 154 lb = 11 st 0 lb"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each line is rounded to the nearest pound."
+            },
+            {
+              "steps": [
+                "50 kg = 7 st 12 lb (110 lb)",
+                "55 kg = 8 st 9 lb (121 lb)",
+                "60 kg = 9 st 6 lb (132 lb)",
+                "65 kg = 10 st 3 lb (143 lb)",
+                "70 kg = 11 st 0 lb (154 lb)",
+                "75 kg = 11 st 11 lb (165 lb)",
+                "80 kg = 12 st 8 lb (176 lb)",
+                "85 kg = 13 st 5 lb (187 lb)",
+                "90 kg = 14 st 2 lb (198 lb)",
+                "95 kg = 14 st 13 lb (209 lb)",
+                "100 kg = 15 st 10 lb (220 lb)",
+                "110 kg = 17 st 5 lb (243 lb)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hundredweight",
+          "label": "Hundredweight (cwt): UK and US differ",
+          "alt": [
+            "cwt"
+          ],
+          "answer": [
+            {
+              "text": "UK (long): 112 lb, 50.8 kg"
+            },
+            {
+              "text": "US (short): 100 lb, 45.36 kg"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Twenty hundredweight make a ton, in each country, which is why the two tons differ too. Rarely used now in the UK. In the US, livestock and grain are still often priced per hundredweight."
+            }
+          ]
+        },
+        {
+          "id": "long-ton",
+          "label": "Ton (UK, long ton)",
+          "alt": [
+            "Long ton",
+            "Imperial ton",
+            "UK ton"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1,016.0469088 kg"
+            },
+            {
+              "text": "About 1.02 tonnes"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2,240 pounds, or 160 stone. The traditional UK ton."
+            },
+            {
+              "text": "It's about 1.6% heavier than a tonne, and 12% heavier than a US ton."
+            }
+          ]
+        },
+        {
+          "id": "short-ton",
+          "label": "Ton (US, short ton)",
+          "alt": [
+            "Short ton",
+            "US ton"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 907.18474 kg"
+            },
+            {
+              "text": "About 0.91 tonnes"
+            }
+          ],
+          "detail": [
+            {
+              "text": "2,000 pounds. What \"ton\" means in the US."
+            },
+            {
+              "text": "About 9% lighter than a tonne."
+            }
+          ]
+        },
+        {
+          "id": "tonne",
+          "label": "Tonne (t)",
+          "alt": [
+            "t",
+            "Metric ton"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1,000 kg"
+            },
+            {
+              "text": "About 2,204.6 lb"
+            }
+          ],
+          "detail": [
+            {
+              "text": "About 0.984 UK (long) tons, or 1.102 US (short) tons."
+            },
+            {
+              "text": "Also called a metric ton. The UK ton, the US ton and the tonne are all close, so check which one is meant."
+            }
+          ]
+        },
+        {
+          "id": "gram",
+          "label": "Gram (g)",
+          "alt": [
+            "g"
+          ],
+          "answer": [
+            {
+              "text": "About 0.0353 ounces"
+            }
+          ],
+          "detail": [
+            {
+              "text": "100 g is about 3.5 oz, and 500 g about 1.1 lb."
+            }
+          ]
+        },
+        {
+          "id": "kilogram",
+          "label": "Kilogram (kg)",
+          "alt": [
+            "kg",
+            "Kilo"
+          ],
+          "answer": [
+            {
+              "text": "About 2.2046 pounds"
+            },
+            {
+              "text": "About 2.2 lb, or 2 lb 3 oz"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: kilograms × 2.2 for pounds. Pounds ÷ 2.2 (or × 0.45) for kilograms."
+            },
+            {
+              "text": "1,000 grams. 1 kg is 0.157 stone."
+            }
+          ]
+        },
+        {
+          "id": "troy-ounce",
+          "label": "Troy ounce (oz t)",
+          "alt": [
+            "oz t",
+            "ozt"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 31.1034768 g"
+            },
+            {
+              "text": "About 31 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used to weigh and price gold, silver and other precious metals."
+            },
+            {
+              "text": "About 10% heavier than an everyday ounce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "title": "Volume",
+      "entries": [
+        {
+          "id": "uk-fluid-ounce",
+          "label": "Fluid ounce (UK)",
+          "alt": [
+            "UK fl oz",
+            "Imperial fluid ounce"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 28.4130625 ml"
+            },
+            {
+              "text": "About 28 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A twentieth of a UK pint. About 4% smaller than a US fluid ounce."
+            }
+          ]
+        },
+        {
+          "id": "us-fluid-ounce",
+          "label": "Fluid ounce (US)",
+          "alt": [
+            "US fl oz"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 29.5735295625 ml"
+            },
+            {
+              "text": "About 30 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A sixteenth of a US pint. US drinks cans and bottles are labelled in fluid ounces: 12 US fl oz is 355 ml."
+            },
+            {
+              "text": "Food labels in the US round it to 30 ml."
+            }
+          ]
+        },
+        {
+          "id": "uk-pint",
+          "label": "Pint (UK)",
+          "alt": [
+            "UK pint",
+            "Imperial pint",
+            "pt"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 568.26125 ml"
+            },
+            {
+              "text": "About 568 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "20 UK fluid ounces, an eighth of a UK gallon."
+            },
+            {
+              "text": "Quick rule: 1 litre is about 1¾ UK pints (1.76)."
+            },
+            {
+              "text": "Beer and cider on draught, and milk in returnable bottles, are still sold by the pint in the UK."
+            },
+            {
+              "text": "A UK pint is about 20% bigger than a US pint."
+            }
+          ]
+        },
+        {
+          "id": "us-pint",
+          "label": "Pint (US)",
+          "alt": [
+            "US pint"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 473.176473 ml"
+            },
+            {
+              "text": "About 473 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "16 US fluid ounces, an eighth of a US gallon."
+            },
+            {
+              "text": "1 litre is about 2.11 US pints."
+            },
+            {
+              "text": "This is the US liquid pint. The US also has a dry pint, about 551 ml, for things like berries."
+            }
+          ]
+        },
+        {
+          "id": "uk-quart",
+          "label": "Quart (UK and US)",
+          "alt": [
+            "qt"
+          ],
+          "answer": [
+            {
+              "text": "UK: exactly 1.1365225 litres, 2 UK pints"
+            },
+            {
+              "text": "US: exactly 0.946352946 litres, 2 US pints"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quarter of a gallon in each country. A US quart is a little under a litre, a UK quart a little over."
+            }
+          ]
+        },
+        {
+          "id": "uk-gallon",
+          "label": "Gallon (UK)",
+          "alt": [
+            "Imperial gallon",
+            "UK gal"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 4.54609 litres"
+            },
+            {
+              "text": "About 4.5 litres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "8 UK pints. Defined in litres by UK law."
+            },
+            {
+              "text": "Quick rule: litres × 0.22 for UK gallons. 50 litres of petrol is about 11 UK gallons."
+            },
+            {
+              "text": "1.201 US gallons."
+            }
+          ]
+        },
+        {
+          "id": "us-gallon",
+          "label": "Gallon (US)",
+          "alt": [
+            "US gal"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 3.785411784 litres"
+            },
+            {
+              "text": "About 3.8 litres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "8 US pints, or 231 cubic inches."
+            },
+            {
+              "text": "Quick rule: litres × 0.26 for US gallons. A US gallon is 0.833 UK gallons, about five sixths."
+            },
+            {
+              "text": "US petrol (gas) prices are per US gallon."
+            }
+          ]
+        },
+        {
+          "id": "litre",
+          "label": "Litre (l)",
+          "alt": [
+            "l",
+            "L",
+            "Liter"
+          ],
+          "answer": [
+            {
+              "text": "About 1.76 UK pints, or 2.113 US pints"
+            },
+            {
+              "text": "About 0.22 UK gallons, or 0.264 US gallons"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1,000 millilitres, or a cube 10 cm each way. 1 ml is 1 cm³."
+            },
+            {
+              "text": "100 ml is about 3.5 UK fl oz or 3.4 US fl oz."
+            }
+          ]
+        },
+        {
+          "id": "cubic-metre",
+          "label": "Cubic metre (m³)",
+          "alt": [
+            "m³",
+            "cu m"
+          ],
+          "answer": [
+            {
+              "text": "1,000 litres"
+            },
+            {
+              "text": "About 220 UK gallons, or 264 US gallons"
+            }
+          ],
+          "detail": [
+            {
+              "text": "About 35.3 cubic feet. UK water meters, and newer gas meters, read in cubic metres."
+            },
+            {
+              "text": "1 m³ of water weighs about a tonne."
+            }
+          ]
+        },
+        {
+          "id": "cubic-foot",
+          "label": "Cubic foot (cu ft)",
+          "alt": [
+            "cu ft",
+            "ft³"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 28.316846592 litres"
+            },
+            {
+              "text": "About 28 litres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "1,728 cubic inches. In the US, fridges and freezers are measured in cubic feet: 10 cu ft is about 283 litres."
+            }
+          ]
+        },
+        {
+          "id": "cubic-inch",
+          "label": "Cubic inch (cu in)",
+          "alt": [
+            "cu in",
+            "in³",
+            "CID"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 16.387064 ml (cm³)"
+            },
+            {
+              "text": "About 16 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older American engine sizes are in cubic inches: a 350 cu in engine is 5.7 litres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperature",
+      "title": "Temperature",
+      "entries": [
+        {
+          "id": "thermometer",
+          "label": "Celsius and Fahrenheit side by side",
+          "alt": [
+            "Thermometer"
+          ],
+          "answer": [
+            {
+              "image": "thermometer-c-f"
+            },
+            {
+              "text": "Read across: °C on the left, °F on the right"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Drawn to scale from −40 °C to 110 °C. The red line stops at body temperature, 37 °C."
+            }
+          ]
+        },
+        {
+          "id": "celsius-to-fahrenheit",
+          "label": "Celsius to Fahrenheit",
+          "alt": [
+            "°C to °F",
+            "C to F"
+          ],
+          "answer": [
+            {
+              "text": "°F = °C × 9 ÷ 5 + 32"
+            },
+            {
+              "text": "°F = °C × 1.8 + 32"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: double it and add 30. Close between about 0 °C and 20 °C, then too high: 30 °C gives 90, but it's 86 °F."
+            },
+            {
+              "text": "Worked example: 25 °C × 1.8 = 45, + 32 = 77 °F."
+            },
+            {
+              "steps": [
+                "−20 °C = −4 °F",
+                "−10 °C = 14 °F",
+                "0 °C = 32 °F",
+                "5 °C = 41 °F",
+                "10 °C = 50 °F",
+                "15 °C = 59 °F",
+                "20 °C = 68 °F",
+                "25 °C = 77 °F",
+                "30 °C = 86 °F",
+                "35 °C = 95 °F",
+                "40 °C = 104 °F",
+                "100 °C = 212 °F"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fahrenheit-to-celsius",
+          "label": "Fahrenheit to Celsius",
+          "alt": [
+            "°F to °C",
+            "F to C"
+          ],
+          "answer": [
+            {
+              "text": "°C = (°F − 32) × 5 ÷ 9"
+            },
+            {
+              "text": "°C = (°F − 32) ÷ 1.8"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: take off 30 and halve. 70 °F gives 20; it's 21 °C."
+            },
+            {
+              "text": "Worked example: 98.6 °F − 32 = 66.6, ÷ 1.8 = 37 °C."
+            },
+            {
+              "steps": [
+                "0 °F = −17.8 °C",
+                "32 °F = 0 °C",
+                "50 °F = 10 °C",
+                "60 °F = 15.6 °C",
+                "70 °F = 21.1 °C",
+                "80 °F = 26.7 °C",
+                "90 °F = 32.2 °C",
+                "100 °F = 37.8 °C",
+                "212 °F = 100 °C"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "water-freezes",
+          "label": "Water freezes",
+          "alt": [
+            "Freezing point"
+          ],
+          "answer": [
+            {
+              "text": "0 °C = 32 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Fresh water, at sea-level pressure. Road salt lowers the freezing point of water on the road."
+            }
+          ]
+        },
+        {
+          "id": "room-temperature",
+          "label": "A comfortable room",
+          "answer": [
+            {
+              "text": "20 °C = 68 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Typical for a living room, or a mild spring day outside."
+            }
+          ]
+        },
+        {
+          "id": "hot-day",
+          "label": "A hot summer day",
+          "answer": [
+            {
+              "text": "30 °C = 86 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "35 °C is 95 °F. The UK's highest recorded temperature, 40.3 °C in July 2022, is 104.5 °F."
+            }
+          ]
+        },
+        {
+          "id": "body-temperature",
+          "label": "Body temperature",
+          "alt": [
+            "Normal body temperature"
+          ],
+          "answer": [
+            {
+              "text": "37 °C = 98.6 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Normal is about 37 °C, varying a little from person to person and through the day."
+            },
+            {
+              "text": "A high temperature, or fever, is usually 38 °C (100.4 °F) or above."
+            }
+          ]
+        },
+        {
+          "id": "water-boils",
+          "label": "Water boils",
+          "alt": [
+            "Boiling point"
+          ],
+          "answer": [
+            {
+              "text": "100 °C = 212 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "At sea-level pressure. It boils at a lower temperature high up, about 90 °C at 3,000 m."
+            },
+            {
+              "text": "180 °F between freezing and boiling, against 100 °C, which is where 9 ÷ 5 comes from."
+            }
+          ]
+        },
+        {
+          "id": "minus-forty",
+          "label": "Where the scales meet",
+          "alt": [
+            "-40"
+          ],
+          "answer": [
+            {
+              "text": "−40 °C = −40 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The only temperature that reads the same on both scales."
+            }
+          ]
+        },
+        {
+          "id": "kelvin",
+          "label": "Kelvin (K)",
+          "alt": [
+            "K",
+            "Absolute zero"
+          ],
+          "answer": [
+            {
+              "text": "K = °C + 273.15"
+            },
+            {
+              "text": "Absolute zero: 0 K = −273.15 °C = −459.67 °F"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The SI unit of temperature, used in science. A change of 1 K is the same as 1 °C. It is written without a degree sign: 300 K."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed-and-pressure",
+      "title": "Speed and pressure",
+      "entries": [
+        {
+          "id": "mph",
+          "label": "Miles per hour (mph)",
+          "alt": [
+            "mph",
+            "mi/h"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1.609344 km/h"
+            },
+            {
+              "text": "About 1.6 km/h"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: × 8 ÷ 5 for km/h. 50 mph is about 80 km/h."
+            },
+            {
+              "steps": [
+                "20 mph = 32 km/h",
+                "30 mph = 48 km/h",
+                "40 mph = 64 km/h",
+                "50 mph = 80 km/h",
+                "60 mph = 97 km/h",
+                "70 mph = 113 km/h"
+              ]
+            },
+            {
+              "text": "Those are the UK's common speed limits. UK and US road signs are in mph."
+            }
+          ]
+        },
+        {
+          "id": "kmh",
+          "label": "Kilometres per hour (km/h)",
+          "alt": [
+            "kph",
+            "km/hr"
+          ],
+          "answer": [
+            {
+              "text": "About 0.6214 mph"
+            },
+            {
+              "text": "About 5/8 of a mph"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: × 5 ÷ 8 for mph. 100 km/h is about 62 mph."
+            },
+            {
+              "steps": [
+                "30 km/h = 19 mph",
+                "50 km/h = 31 mph",
+                "80 km/h = 50 mph",
+                "90 km/h = 56 mph",
+                "100 km/h = 62 mph",
+                "110 km/h = 68 mph",
+                "120 km/h = 75 mph",
+                "130 km/h = 81 mph"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "knot",
+          "label": "Knot (kn)",
+          "alt": [
+            "kn",
+            "kt"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 1.852 km/h"
+            },
+            {
+              "text": "About 1.15 mph"
+            }
+          ],
+          "detail": [
+            {
+              "text": "One nautical mile an hour. Used for ships, aircraft and wind at sea."
+            },
+            {
+              "text": "Quick rule: knots × 1.15 for mph, or roughly double for km/h. 20 knots is 37 km/h, 23 mph."
+            }
+          ]
+        },
+        {
+          "id": "metres-per-second",
+          "label": "Metres per second (m/s)",
+          "alt": [
+            "m/s"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 3.6 km/h"
+            },
+            {
+              "text": "About 2.24 mph"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used in science and for wind speeds. 10 m/s is 36 km/h, 22 mph."
+            }
+          ]
+        },
+        {
+          "id": "psi",
+          "label": "Pounds per square inch (psi)",
+          "alt": [
+            "lbf/in²",
+            "PSI"
+          ],
+          "answer": [
+            {
+              "text": "About 6.895 kPa"
+            },
+            {
+              "text": "About 0.0689 bar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quick rule: 14.5 psi is about 1 bar, so psi ÷ 14.5 for bar. 1 bar is 14.5 psi."
+            },
+            {
+              "text": "The pressure of one pound-force on a square inch. Tyre pressures in the UK and US are often given in psi, sometimes alongside bar."
+            }
+          ]
+        },
+        {
+          "id": "tyre-pressures",
+          "label": "Tyre pressures",
+          "alt": [
+            "Tire pressures",
+            "psi to bar"
+          ],
+          "answer": [
+            {
+              "text": "psi ÷ 14.5 = bar"
+            },
+            {
+              "text": "psi × 6.9 = kPa"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Tyre gauges read the pressure above the air around them. Each line is rounded."
+            },
+            {
+              "steps": [
+                "26 psi = 1.8 bar = 179 kPa",
+                "28 psi = 1.9 bar = 193 kPa",
+                "30 psi = 2.1 bar = 207 kPa",
+                "32 psi = 2.2 bar = 221 kPa",
+                "34 psi = 2.3 bar = 234 kPa",
+                "36 psi = 2.5 bar = 248 kPa",
+                "38 psi = 2.6 bar = 262 kPa",
+                "40 psi = 2.8 bar = 276 kPa",
+                "42 psi = 2.9 bar = 290 kPa",
+                "44 psi = 3.0 bar = 303 kPa"
+              ]
+            },
+            {
+              "text": "Use the pressures in your car's handbook, or on the label inside the door or fuel flap."
+            }
+          ]
+        },
+        {
+          "id": "bar",
+          "label": "Bar",
+          "alt": [
+            "bar"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 100 kPa"
+            },
+            {
+              "text": "About 14.5 psi"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Close to the air pressure at sea level, which is 1.01325 bar. Weather charts use millibars: 1,000 mbar is 1 bar."
+            }
+          ]
+        },
+        {
+          "id": "kilopascal",
+          "label": "Kilopascal (kPa)",
+          "alt": [
+            "kPa",
+            "Pascal"
+          ],
+          "answer": [
+            {
+              "text": "About 0.145 psi"
+            },
+            {
+              "text": "100 kPa = 1 bar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The SI unit is the pascal, one newton on a square metre. 1 hPa (hectopascal) is the same as 1 millibar, the unit on UK weather charts."
+            }
+          ]
+        },
+        {
+          "id": "atmosphere",
+          "label": "Standard atmosphere (atm)",
+          "alt": [
+            "atm"
+          ],
+          "answer": [
+            {
+              "text": "Exactly 101.325 kPa"
+            },
+            {
+              "text": "About 14.7 psi, or 1.01 bar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Average air pressure at sea level: 1,013.25 hPa (millibars), or 29.92 inches of mercury."
+            },
+            {
+              "text": "Divers count each 10 m of sea water as about one more atmosphere."
+            }
+          ]
+        },
+        {
+          "id": "inches-of-mercury",
+          "label": "Inches of mercury (inHg)",
+          "alt": [
+            "inHg"
+          ],
+          "answer": [
+            {
+              "text": "About 33.86 hPa (millibars)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "US weather reports and aircraft altimeter settings give air pressure in inches of mercury. Standard sea-level pressure is 29.92 inHg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel-economy",
+      "title": "Fuel economy",
+      "entries": [
+        {
+          "id": "fuel-why",
+          "label": "Why fuel economy doesn't convert simply",
+          "alt": [
+            "mpg vs L/100 km"
+          ],
+          "answer": [
+            {
+              "text": "mpg is distance per fuel: higher is better"
+            },
+            {
+              "text": "L/100 km is fuel per distance: lower is better"
+            }
+          ],
+          "detail": [
+            {
+              "text": "So one is the other turned upside down. You divide a fixed number by the figure, rather than multiply."
+            },
+            {
+              "text": "UK and US mpg differ too, because their gallons do. The same car gets a higher mpg figure in the UK than in the US."
+            },
+            {
+              "text": "Saving is in fuel, not miles: going from 20 to 25 mpg saves a gallon every 100 miles, but 50 to 60 mpg saves only a third of a gallon."
+            }
+          ]
+        },
+        {
+          "id": "uk-mpg",
+          "label": "Miles per gallon (UK)",
+          "alt": [
+            "UK mpg",
+            "Imperial mpg"
+          ],
+          "answer": [
+            {
+              "text": "L/100 km = 282.48 ÷ UK mpg"
+            },
+            {
+              "text": "UK mpg = US mpg × 1.201"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Worked example: a car doing 45 mpg (UK) uses 282.48 ÷ 45 = 6.3 litres per 100 km."
+            },
+            {
+              "text": "The same number works the other way: 6 L/100 km is 282.48 ÷ 6 = 47 mpg (UK)."
+            },
+            {
+              "steps": [
+                "20 mpg (UK) = 14.1 L/100 km = 16.7 mpg (US)",
+                "25 mpg (UK) = 11.3 L/100 km = 20.8 mpg (US)",
+                "30 mpg (UK) = 9.4 L/100 km = 25.0 mpg (US)",
+                "35 mpg (UK) = 8.1 L/100 km = 29.1 mpg (US)",
+                "40 mpg (UK) = 7.1 L/100 km = 33.3 mpg (US)",
+                "45 mpg (UK) = 6.3 L/100 km = 37.5 mpg (US)",
+                "50 mpg (UK) = 5.6 L/100 km = 41.6 mpg (US)",
+                "55 mpg (UK) = 5.1 L/100 km = 45.8 mpg (US)",
+                "60 mpg (UK) = 4.7 L/100 km = 50.0 mpg (US)",
+                "70 mpg (UK) = 4.0 L/100 km = 58.3 mpg (US)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us-mpg",
+          "label": "Miles per gallon (US)",
+          "alt": [
+            "US mpg"
+          ],
+          "answer": [
+            {
+              "text": "L/100 km = 235.21 ÷ US mpg"
+            },
+            {
+              "text": "US mpg = UK mpg × 0.833"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Worked example: a car doing 30 mpg (US) uses 235.21 ÷ 30 = 7.8 litres per 100 km, and does 36 mpg in UK gallons."
+            },
+            {
+              "steps": [
+                "20 mpg (US) = 11.8 L/100 km = 24.0 mpg (UK)",
+                "25 mpg (US) = 9.4 L/100 km = 30.0 mpg (UK)",
+                "30 mpg (US) = 7.8 L/100 km = 36.0 mpg (UK)",
+                "35 mpg (US) = 6.7 L/100 km = 42.0 mpg (UK)",
+                "40 mpg (US) = 5.9 L/100 km = 48.0 mpg (UK)",
+                "45 mpg (US) = 5.2 L/100 km = 54.0 mpg (UK)",
+                "50 mpg (US) = 4.7 L/100 km = 60.0 mpg (UK)",
+                "55 mpg (US) = 4.3 L/100 km = 66.1 mpg (UK)",
+                "60 mpg (US) = 3.9 L/100 km = 72.1 mpg (UK)",
+                "70 mpg (US) = 3.4 L/100 km = 84.1 mpg (UK)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "litres-per-100km",
+          "label": "Litres per 100 km (L/100 km)",
+          "alt": [
+            "l/100km",
+            "Litres per hundred kilometres"
+          ],
+          "answer": [
+            {
+              "text": "UK mpg = 282.48 ÷ L/100 km"
+            },
+            {
+              "text": "US mpg = 235.21 ÷ L/100 km"
+            }
+          ],
+          "detail": [
+            {
+              "text": "How most of Europe gives fuel use, and UK official figures give it alongside mpg. Lower is better."
+            },
+            {
+              "steps": [
+                "4 L/100 km = 71 mpg (UK) = 59 mpg (US)",
+                "5 L/100 km = 56 mpg (UK) = 47 mpg (US)",
+                "6 L/100 km = 47 mpg (UK) = 39 mpg (US)",
+                "7 L/100 km = 40 mpg (UK) = 34 mpg (US)",
+                "8 L/100 km = 35 mpg (UK) = 29 mpg (US)",
+                "10 L/100 km = 28 mpg (UK) = 24 mpg (US)",
+                "12 L/100 km = 24 mpg (UK) = 20 mpg (US)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "km-per-litre",
+          "label": "Kilometres per litre (km/L)",
+          "alt": [
+            "km/l",
+            "kmpl"
+          ],
+          "answer": [
+            {
+              "text": "km/L = 100 ÷ L/100 km"
+            },
+            {
+              "text": "km/L = UK mpg × 0.354"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used in some countries, such as Japan and India. Higher is better, like mpg. 1 km/L is 2.82 mpg (UK) or 2.35 mpg (US)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -23,6 +23,7 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [Units and Conversions: Metric and Imperial](sheets/units-and-conversions/sheet.json) | Everyday units of length, area, weight, volume, temperature, speed, pressure and fuel economy, each with its exact metric value, a round figure and a quick rule, with UK and US pints, gallons, tons and mpg kept apart, and tables for height, body weight, tyre pressures and fuel use. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

@@ -1243,7 +1243,14 @@ SHEET = {
     "tags": ["database", "queries", "postgresql", "mysql", "sqlite", "sql server", "oracle", "data", "developer"],
 }
 
-ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": []}
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "select-columns", "case", "where", "like", "order-by", "limit", "inner-join", "left-join", "anti-join",
+    "group-by", "having", "exists", "cte", "row-number", "running-total", "union", "insert", "update",
+    "primary-key", "date-parts",
+]
+
+ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": [], "preview": PREVIEW}
 
 
 def strip(sections):

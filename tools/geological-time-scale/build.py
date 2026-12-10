@@ -510,6 +510,13 @@ SHEET = {
     "sections": SECTIONS,
 }
 
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "earth-history-to-scale", "archean", "mesozoic", "cambrian", "carboniferous", "jurassic", "quaternary",
+    "eocene", "pleistocene", "extinctions-to-scale", "end-cretaceous", "stegosaurus", "velociraptor",
+    "tyrannosaurus", "history-in-a-day",
+]
+
 ABOUT = {
     "group": "Science",
     "licence": "CC-BY-4.0",
@@ -517,6 +524,7 @@ ABOUT = {
         {"text": f"Dates and colours: International Commission on Stratigraphy, International Chronostratigraphic Chart {V}, from its chart data (CC BY 4.0). Cohen, K.M., Harper, D.A.T., Gibbard, P.L. & Car, N. (2025, updated), Episodes 48: 105–115",
          "url": units.DATA_URL},
     ],
+    "preview": PREVIEW,
 }
 
 

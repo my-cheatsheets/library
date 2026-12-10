@@ -538,6 +538,14 @@ def build():
     return sheet
 
 
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "george-washington", "thomas-jefferson", "andrew-jackson", "james-k-polk", "abraham-lincoln",
+    "ulysses-s-grant", "grover-cleveland-22", "theodore-roosevelt", "franklin-d-roosevelt", "john-f-kennedy",
+    "richard-nixon", "george-w-bush", "barack-obama", "died-in-office", "electoral-college",
+]
+
+
 def about():
     credits = json.load(open(os.path.join(HERE, "portraits.json")))
     return {
@@ -547,6 +555,7 @@ def about():
             {"text": f"Portrait of {c['name']}, traced from {c['what']}: {c['licence']}", "url": c["url"]}
             for c in credits
         ],
+        "preview": PREVIEW,
     }
 
 

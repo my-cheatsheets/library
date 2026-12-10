@@ -17,7 +17,7 @@ node tools/markdown/build.mjs
 node scripts/check.mjs
 ```
 
-- **Answers:** an entry gives `code`, what you type, when it fits on one line, or `say`, in words, when it doesn't. `block` holds a longer example, line by line, as the detail's first part, with nothing else in it, so it can become a code block later. `note` is the rest of the detail.
+- **Answers:** an entry gives `code`, what you type, when it fits on one line, or `say`, in words, when it doesn't. `block` is an example to copy, which becomes a code block at the start of the detail. `note` is the rest of the detail, which can have code blocks too. The comment at the top of `entries.mjs` gives the details.
 - **Tags:** `tag: 'GFM'` marks GitHub Flavored Markdown's extensions (tables, task lists, strikethrough, bare links), and `tag: 'GitHub'` features of GitHub's site only. An entry with no tag works in CommonMark.
 
 ## Checking the examples
@@ -29,4 +29,4 @@ node tools/markdown/verify.mjs cm       # CommonMark only
 
 - **CommonMark:** [commonmark.js](https://github.com/commonmark/commonmark.js) 0.31.2, the reference implementation of the spec the sheet follows, run with `npx`.
 - **GitHub:** `gh api markdown`, GitHub's own renderer. It needs the [GitHub CLI](https://cli.github.com/), signed in. Mode `markdown` renders as in a `.md` file, and `gfm` as in a comment, where mentions, issue links and alerts work.
-- **Not run:** each entry's `check` lists text the output must or mustn't contain. Entries with no `check` and no `block` are about the sheet itself, or were checked against GitHub's documentation only.
+- **Not run:** each entry's `check` lists text the output must or mustn't contain. What's rendered must include all the entry's code blocks. Entries with no `check` and no `block` are about the sheet itself, or were checked against GitHub's documentation only.

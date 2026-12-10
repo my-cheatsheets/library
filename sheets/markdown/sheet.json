@@ -117,7 +117,10 @@
           ],
           "detail": [
             {
-              "text": "First paragraph.\n\nSecond paragraph."
+              "code": {
+                "language": "markdown",
+                "text": "First paragraph.\n\nSecond paragraph."
+              }
             },
             {
               "text": "Lines with no blank line between them run together as one paragraph, so you can wrap long lines in a file without changing the result."
@@ -140,7 +143,10 @@
           ],
           "detail": [
             {
-              "text": "This is one\nparagraph."
+              "code": {
+                "language": "markdown",
+                "text": "This is one\nparagraph."
+              }
             },
             {
               "text": "Markdown treats a single new line as a space. To start a new line, use a line break, and for a gap, a blank line.\n\nGitHub is the exception: in issues, pull requests and comments, each new line is a line break. In .md files, it isn't."
@@ -164,7 +170,18 @@
           ],
           "detail": [
             {
-              "text": "Roses are red\\\nViolets are blue"
+              "code": {
+                "language": "markdown",
+                "text": "Roses are red\\\nViolets are blue",
+                "title": "With a backslash"
+              }
+            },
+            {
+              "code": {
+                "language": "markdown",
+                "text": "Roses are red  \nViolets are blue",
+                "title": "With two spaces"
+              }
             },
             {
               "text": "Either starts a new line without starting a new paragraph. Two or more spaces work, but you can't see them, and some editors remove them. Neither works at the end of a paragraph.\n\nWhere HTML is allowed, <br> works too, even in a table cell."
@@ -276,6 +293,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "html",
+                "text": "<ins>underlined</ins>\nH<sub>2</sub>O\nx<sup>2</sup>\n<kbd>Ctrl</kbd>\n<mark>text</mark>"
+              }
+            },
+            {
               "text": "Markdown has no syntax of its own for these, so use HTML tags, where the tool allows HTML. GitHub does. <kbd>Ctrl</kbd> shows a key, and <mark>text</mark> highlights."
             }
           ]
@@ -295,6 +318,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "html",
+                "text": "<!-- Only seen by people editing the file -->"
+              }
+            },
             {
               "text": "An HTML comment is left out of the page, though anyone reading the Markdown can see it. It can run over several lines. Tools that don't allow HTML may show it as typed."
             }
@@ -325,7 +354,10 @@
           ],
           "detail": [
             {
-              "text": "# Heading 1\n## Heading 2\n### Heading 3\n#### Heading 4\n##### Heading 5\n###### Heading 6"
+              "code": {
+                "language": "markdown",
+                "text": "# Heading 1\n## Heading 2\n### Heading 3\n#### Heading 4\n##### Heading 5\n###### Heading 6"
+              }
             },
             {
               "text": "One # for the biggest, up to six, then a space. Without the space, #Heading is plain text, and so is a line with seven #s.\n\nYou can close a heading with #s, as in ## Heading ##, but they aren't shown. Use one level 1 heading for the title, and don't skip levels, so the outline makes sense to screen readers."
@@ -348,7 +380,10 @@
           ],
           "detail": [
             {
-              "text": "Heading 1\n=========\n\nHeading 2\n---------"
+              "code": {
+                "language": "markdown",
+                "text": "Heading 1\n=========\n\nHeading 2\n---------"
+              }
             },
             {
               "text": "Any number of = or - signs will do. Only these two levels can be written this way.\n\nA line of hyphens straight under a line of text makes it a heading, so leave a blank line above --- when you want a horizontal rule."
@@ -378,7 +413,10 @@
           ],
           "detail": [
             {
-              "text": "- Apples\n- Pears\n- Plums"
+              "code": {
+                "language": "markdown",
+                "text": "- Apples\n- Pears\n- Plums"
+              }
             },
             {
               "text": "* and + work too, but changing the symbol starts a new list.\n\nA blank line between items makes each one a paragraph, which usually spreads the list out."
@@ -401,7 +439,10 @@
           ],
           "detail": [
             {
-              "text": "1. Mix\n2. Bake\n3. Eat"
+              "code": {
+                "language": "markdown",
+                "text": "1. Mix\n2. Bake\n3. Eat"
+              }
             },
             {
               "text": "1) works too. Only the first number counts: the rest are numbered in order, whatever you type, so 1. on every line is fine, and saves renumbering."
@@ -423,7 +464,10 @@
           ],
           "detail": [
             {
-              "text": "7. Seventh\n8. Eighth"
+              "code": {
+                "language": "markdown",
+                "text": "7. Seventh\n8. Eighth"
+              }
             },
             {
               "text": "The first item's number, up to 9 digits, sets where the list starts. A list can follow a line of text straight away only if it starts at 1, so leave a blank line above one that starts at another number."
@@ -446,7 +490,10 @@
           ],
           "detail": [
             {
-              "text": "1. Fruit\n   - Apples\n   - Pears\n2. Vegetables\n   - Carrots"
+              "code": {
+                "language": "markdown",
+                "text": "1. Fruit\n   - Apples\n   - Pears\n2. Vegetables\n   - Carrots"
+              }
             },
             {
               "text": "The inner list must start where the text above starts: two spaces in after \"- \", three after \"1. \" and four after \"10. \". With less, it isn't nested. Lists can nest as deep as you like."
@@ -468,7 +515,10 @@
           ],
           "detail": [
             {
-              "text": "1. First step.\n\n   More about the first step.\n2. Second step."
+              "code": {
+                "language": "markdown",
+                "text": "1. First step.\n\n   More about the first step.\n2. Second step."
+              }
             },
             {
               "text": "The same goes for code blocks, quotes and pictures in an item. Without the indent, the paragraph ends the list."
@@ -498,7 +548,10 @@
           ],
           "detail": [
             {
-              "text": "- [x] Done\n- [ ] To do"
+              "code": {
+                "language": "markdown",
+                "text": "- [x] Done\n- [ ] To do"
+              }
             },
             {
               "text": "A space between the brackets for an empty box, or x for a ticked one. On GitHub, you can tick them by clicking, in an issue or pull request. To begin the text with a bracket, escape it: - [ ] \\(Optional) …"
@@ -527,6 +580,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "[link text](https://example.com)\n[notes](<my notes.md>)\n[notes](my%20notes.md)"
+              }
+            },
+            {
               "text": "No space between ] and (. If the address has spaces in it, put it in angle brackets, as in [notes](<my notes.md>), or write each space as %20."
             }
           ]
@@ -545,6 +604,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "markdown",
+                "text": "[link text](https://example.com \"Shown on hover\")"
+              }
+            },
             {
               "text": "The title is usually shown when the mouse rests on the link. Single quotes or round brackets around it work too."
             }
@@ -566,7 +631,10 @@
           ],
           "detail": [
             {
-              "text": "Read [the guide][guide] or [the FAQ].\n\n[guide]: https://example.com/guide\n[the FAQ]: https://example.com/faq \"A title\""
+              "code": {
+                "language": "markdown",
+                "text": "Read [the guide][guide] or [the FAQ].\n\n[guide]: https://example.com/guide\n[the FAQ]: https://example.com/faq \"A title\""
+              }
             },
             {
               "text": "The [ref]: address lines can go anywhere, and aren't shown. Case doesn't matter in the labels. When the link text is the label, as with [the FAQ], it's enough on its own. Handy for long addresses, and ones used more than once."
@@ -612,7 +680,19 @@
           ],
           "detail": [
             {
-              "text": "Like a link with ! in front. The alt text is read out by screen readers and shown if the picture doesn't load, so describe the picture. A title can follow the address, as with links.\n\nTo set the size, use HTML where it's allowed: <img src=\"picture.png\" width=\"200\" alt=\"Alt text\">"
+              "code": {
+                "language": "markdown",
+                "text": "![Alt text](picture.png)\n![Alt text](picture.png \"A title\")"
+              }
+            },
+            {
+              "text": "Like a link with ! in front. The alt text is read out by screen readers and shown if the picture doesn't load, so describe the picture. A title can follow the address, as with links.\n\nTo set the size, use HTML where it's allowed:"
+            },
+            {
+              "code": {
+                "language": "html",
+                "text": "<img src=\"picture.png\" width=\"200\" alt=\"Alt text\">"
+              }
             }
           ]
         },
@@ -630,6 +710,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "markdown",
+                "text": "[![Alt text](picture.png)](https://example.com)"
+              }
+            },
             {
               "text": "A picture as a link's text: clicking the picture opens the address. The badges at the top of many READMEs are made this way."
             }
@@ -657,6 +743,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "## Set up: step 2!\n\n[See step 2](#set-up-step-2)"
+              }
+            },
+            {
               "text": "GitHub gives each heading an ID: lower case, with hyphens for spaces and other punctuation left out, so ## Set up: step 2! gets #set-up-step-2. A second heading with the same text gets -1 on the end.\n\nOther tools make IDs their own way, and plain CommonMark doesn't make them."
             }
           ]
@@ -675,6 +767,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "markdown",
+                "text": "[Contributing](docs/CONTRIBUTING.md)\n[Readme](../README.md)\n[Licence](/LICENSE.md)"
+              }
+            },
             {
               "text": "An address without https:// is relative to the page it's on, so links keep working in a copy of the repository. ../ goes up a folder. On GitHub, one starting with / starts at the top of the repository."
             }
@@ -723,6 +821,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "`` Use `npm` here ``\n`` `code` ``"
+              }
+            },
+            {
               "text": "Wrap the code in more backticks than it has in a row. If it starts or ends with a backtick, put a space inside each end: `` `code` `` shows `code`. One space at each end is taken off."
             }
           ]
@@ -745,7 +849,10 @@
           ],
           "detail": [
             {
-              "text": "```\nnpm install\nnpm test\n```"
+              "code": {
+                "language": "markdown",
+                "text": "```\nnpm install\nnpm test\n```"
+              }
             },
             {
               "text": "Everything between the fences is shown as typed, spaces and line breaks too. Without a closing fence, the block runs to the end of the document. ~~~ works as a fence too."
@@ -769,7 +876,10 @@
           ],
           "detail": [
             {
-              "text": "```python\ndef greet(name):\n    print(f\"Hello, {name}\")\n```"
+              "code": {
+                "language": "markdown",
+                "text": "```python\ndef greet(name):\n    print(f\"Hello, {name}\")\n```"
+              }
             },
             {
               "text": "Put the language's name straight after the opening fence. The tool decides whether to colour it: GitHub does, for hundreds of languages. Common ones are bash, js, ts, python, json, yaml, html, css and sql.\n\nWith diff, lines starting + and - are coloured as added and taken away."
@@ -792,7 +902,10 @@
           ],
           "detail": [
             {
-              "text": "````markdown\n```js\nlet x = 1;\n```\n````"
+              "code": {
+                "language": "markdown",
+                "text": "````markdown\n```js\nlet x = 1;\n```\n````"
+              }
             },
             {
               "text": "A fence ends only at a line with at least as many of the same character, so the inner ``` lines are shown as text. Handy for writing about Markdown itself."
@@ -814,7 +927,10 @@
           ],
           "detail": [
             {
-              "text": "Run these:\n\n    npm install\n    npm test"
+              "code": {
+                "language": "markdown",
+                "text": "Run these:\n\n    npm install\n    npm test"
+              }
             },
             {
               "text": "It needs a blank line above it, as an indented line just carries on a paragraph. It can't name a language, so fences are usually better. In a list item, indent four spaces more than the item's text."
@@ -843,7 +959,10 @@
           ],
           "detail": [
             {
-              "text": "> Markdown works in here:\n> **bold**, lists and all.\n>\n> A second paragraph."
+              "code": {
+                "language": "markdown",
+                "text": "> Markdown works in here:\n> **bold**, lists and all.\n>\n> A second paragraph."
+              }
             },
             {
               "text": "Start each line with >. A line with just > on it carries the quote across a blank line. Leaving the > off a line that carries on a paragraph also works, but is easy to misread."
@@ -865,7 +984,10 @@
           ],
           "detail": [
             {
-              "text": "> The original message\n>\n> > A reply inside it"
+              "code": {
+                "language": "markdown",
+                "text": "> The original message\n>\n> > A reply inside it"
+              }
             },
             {
               "text": "One > for each level. Any other Markdown works inside a quote too, such as lists, headings and code blocks."
@@ -922,7 +1044,10 @@
           ],
           "detail": [
             {
-              "text": "| Name | Score |\n| --- | --- |\n| Ada | 92 |\n| Alan | 87 |"
+              "code": {
+                "language": "markdown",
+                "text": "| Name | Score |\n| --- | --- |\n| Ada | 92 |\n| Alan | 87 |"
+              }
             },
             {
               "text": "The header row is required, and the row under it needs hyphens for each column: GitHub's guide asks for three, though one will do. The | at each end of a row is optional, and the columns needn't line up. Leave a blank line above the table."
@@ -951,6 +1076,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "| Left | Centre | Right |\n| :--- | :---: | ---: |\n| a | b | c |"
+              }
+            },
+            {
               "text": "In the row under the header, a colon on the left aligns that column left, one on both sides centres it, and one on the right aligns it right, which suits numbers. With no colon, the tool decides, usually left."
             }
           ]
@@ -975,6 +1106,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "| Code | Text |\n| --- | --- |\n| `a \\| b` | x \\| y |"
+              }
+            },
+            {
               "text": "Put a backslash before it, even in inline code in a cell: `a \\| b` shows a | b. Otherwise the pipe starts a new cell."
             }
           ]
@@ -998,6 +1135,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "markdown",
+                "text": "| Column |\n| --- |\n| First line<br>Second line |"
+              }
+            },
             {
               "text": "Each row must be on one line, so a new line in a cell needs HTML's <br>. Markdown lists and code blocks can't go in a cell, but bold, links and inline code can."
             }
@@ -1030,7 +1173,10 @@
           ],
           "detail": [
             {
-              "text": "Here's a claim.[^1]\n\n[^1]: Where it comes from."
+              "code": {
+                "language": "markdown",
+                "text": "Here's a claim.[^1]\n\n[^1]: Where it comes from."
+              }
             },
             {
               "text": "The note can go anywhere in the file, but is always shown at the bottom, with a link back. Labels can be words, such as [^source], but are shown as numbers, in the order they're used. Not in GitHub wikis. Many other tools, such as Obsidian, have footnotes too."
@@ -1061,7 +1207,10 @@
           ],
           "detail": [
             {
-              "text": "> [!WARNING]\n> Back up your data first."
+              "code": {
+                "language": "markdown",
+                "text": "> [!WARNING]\n> Back up your data first."
+              }
             },
             {
               "text": "A quote with a coloured bar, an icon and a heading. The five kinds are NOTE, TIP, IMPORTANT, WARNING and CAUTION. [!NOTE] goes alone on the first line. Alerts can't go inside anything else, such as a list.\n\nObsidian has much the same, which it calls callouts."
@@ -1087,7 +1236,10 @@
           ],
           "detail": [
             {
-              "text": "<details>\n<summary>Show the full log</summary>\n\nAny **Markdown** here.\n\n</details>"
+              "code": {
+                "language": "markdown",
+                "text": "<details>\n<summary>Show the full log</summary>\n\nAny **Markdown** here.\n\n</details>"
+              }
             },
             {
               "text": "Only the summary shows until it's clicked. Write <details open> to start it open.\n\nLeave a blank line after </summary>: without one, the Markdown inside is shown as typed. It's HTML, so it works wherever HTML is allowed, GitHub included."
@@ -1194,7 +1346,10 @@
           ],
           "detail": [
             {
-              "text": "```mermaid\nflowchart LR\n    A[Write] --> B[Review] --> C[Merge]\n```"
+              "code": {
+                "language": "markdown",
+                "text": "```mermaid\nflowchart LR\n    A[Write] --> B[Review] --> C[Merge]\n```"
+              }
             },
             {
               "text": "GitHub draws a mermaid code block as a diagram, such as a flowchart, sequence diagram, pie chart or Gantt chart. A geojson or topojson block shows a map, and stl a 3D model. Other tools may show the code as it is."
@@ -1224,7 +1379,10 @@
           ],
           "detail": [
             {
-              "text": "$$\n\\sum_{n=1}^{10} n = 55\n$$"
+              "code": {
+                "language": "markdown",
+                "text": "$$\n\\sum_{n=1}^{10} n = 55\n$$"
+              }
             },
             {
               "text": "LaTeX between dollar signs: one for maths within a line, and two, on lines of their own, for a block. A code block named math also works. If the maths has characters Markdown would act on, write $`…`$ instead."
@@ -1252,6 +1410,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "language": "markdown",
+                "text": "`#0969DA`\n`rgb(9, 105, 218)`\n`hsl(212, 92%, 45%)`"
+              }
+            },
             {
               "text": "In issues, pull requests and discussions, a colour written as inline code gets a small dot of that colour beside it. rgb(…) and hsl(…) work too."
             }
@@ -1318,6 +1482,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "language": "markdown",
+                "text": "1984\\. A good year.\n\n\\- not a list\n\n\\# not a heading"
+              }
+            },
+            {
               "text": "Without the backslash, it's a list starting at 1984. In the same way, escape a - or + that starts a line but isn't a list item, and a # that isn't a heading."
             }
           ]
@@ -1359,7 +1529,10 @@
           ],
           "detail": [
             {
-              "text": "<p align=\"center\">\n  <img src=\"logo.png\" width=\"120\" alt=\"Logo\">\n</p>"
+              "code": {
+                "language": "html",
+                "text": "<p align=\"center\">\n  <img src=\"logo.png\" width=\"120\" alt=\"Logo\">\n</p>"
+              }
             },
             {
               "text": "CommonMark lets any HTML through. A block of HTML runs until a blank line, so leave one before the Markdown carries on. GitHub takes out anything unsafe, such as <script> and style attributes. Chat apps and many forums don't allow HTML at all, and show the tags as typed."

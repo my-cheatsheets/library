@@ -5,7 +5,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { SHEET, SECTIONS } from './entries.mjs';
+import { SHEET, SECTIONS, detailParts } from './entries.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..', '..');
@@ -15,9 +15,7 @@ function entry(e) {
   if ((e.code === undefined) === (e.say === undefined)) throw new Error(`${e.id}: give code or say, not both`);
   const answer = [{ text: e.code ?? e.say }];
   if (e.tag) answer.push({ tags: [e.tag] });
-  const detail = [];
-  if (e.block) detail.push({ text: e.block });
-  if (e.note) detail.push({ text: e.note });
+  const detail = detailParts(e);
   return {
     id: e.id,
     label: e.label,

@@ -4,11 +4,13 @@
 // Each entry:
 //   code   what you type, when it fits on one line: the answer
 //   say    the answer in words, when what you type needs more than one line
-//   block  the example, line by line: the detail's first part, with nothing else in it
-//   note   what you get, and any catch: the detail's last part
+//   block  an example to copy: a code block, the detail's first part
+//   note   what you get, and any catch: the rest of the detail
+//          Both can be a list. A code block is text, or { text, title, caption, language }
+//          (language is 'markdown' if not given); in a note, only the second.
 //   tag    'GFM' (GitHub Flavored Markdown's extensions) or 'GitHub' (GitHub's site only)
-//   check  { src, cm, cmNot, gh, ghNot, mode }: src is the Markdown to render (it defaults
-//          to block, then code). cm lists text the CommonMark output must contain, and gh
+//   check  { src, cm, cmNot, gh, ghNot, mode }: src is the Markdown to render, which must
+//          include any code blocks (it defaults to them, then to code). cm lists text the CommonMark output must contain, and gh
 //          text GitHub's output must contain; cmNot and ghNot, text they mustn't. mode is
 //          GitHub's 'markdown' (as in a .md file, the default) or 'gfm' (as in a comment).
 
@@ -83,11 +85,14 @@ export const SECTIONS = [
         label: 'Line break',
         alt: ['Hard line break', 'New line', 'Two spaces', 'Trailing backslash', '<br>'],
         say: 'End the line with a backslash \\, or with two spaces',
-        block: 'Roses are red\\\nViolets are blue',
+        block: [
+          { text: 'Roses are red\\\nViolets are blue', title: 'With a backslash' },
+          { text: 'Roses are red  \nViolets are blue', title: 'With two spaces' },
+        ],
         note: "Either starts a new line without starting a new paragraph. Two or more spaces work, but you can't see them, and some editors remove them. Neither works at the end of a paragraph.\n\nWhere HTML is allowed, <br> works too, even in a table cell.",
         check: {
-          src: 'Roses are red\\\nViolets are blue\n\nA  \nB\n\nC<br>D',
-          cm: ['red<br />\nViolets', 'A<br />\nB', 'C<br>D'],
+          src: 'Roses are red\\\nViolets are blue\n\nRoses are red  \nViolets are blue\n\nC<br>D',
+          cm: ['red<br />\nViolets are blue</p>\n<p>Roses are red<br />\nViolets', 'C<br>D'],
         },
       },
       {
@@ -134,11 +139,14 @@ export const SECTIONS = [
         label: 'Underline, subscript and superscript',
         alt: ['Underline', 'Subscript', 'Superscript', 'Keyboard key', 'Highlight', '<kbd>', '<sub>', '<sup>'],
         code: '<ins>underlined</ins> H<sub>2</sub>O x<sup>2</sup>',
+        block: {
+          text: '<ins>underlined</ins>\nH<sub>2</sub>O\nx<sup>2</sup>\n<kbd>Ctrl</kbd>\n<mark>text</mark>',
+          language: 'html',
+        },
         note: "Markdown has no syntax of its own for these, so use HTML tags, where the tool allows HTML. GitHub does. <kbd>Ctrl</kbd> shows a key, and <mark>text</mark> highlights.",
         check: {
-          src: '<ins>underlined</ins> H<sub>2</sub>O x<sup>2</sup> <kbd>Ctrl</kbd> <mark>text</mark>',
-          cm: ['<ins>underlined</ins> H<sub>2</sub>O x<sup>2</sup>'],
-          gh: ['<ins>underlined</ins> H<sub>2</sub>O x<sup>2</sup> <kbd>Ctrl</kbd> <mark>text</mark>'],
+          cm: ['<ins>underlined</ins>\nH<sub>2</sub>O\nx<sup>2</sup>'],
+          gh: ['<ins>underlined</ins>\nH<sub>2</sub>O\nx<sup>2</sup>\n<kbd>Ctrl</kbd>\n<mark>text</mark>'],
         },
       },
       {
@@ -146,6 +154,7 @@ export const SECTIONS = [
         label: 'Hidden comment',
         alt: ['Comment', 'Hide text', 'Note to self', '<!-- -->'],
         code: '<!-- Only seen by people editing the file -->',
+        block: { text: '<!-- Only seen by people editing the file -->', language: 'html' },
         note: "An HTML comment is left out of the page, though anyone reading the Markdown can see it. It can run over several lines. Tools that don't allow HTML may show it as typed.",
         check: { src: '<!-- Only seen by people editing the file -->\n\nShown', ghNot: ['Only seen'], gh: ['<p>Shown</p>'] },
       },
@@ -193,8 +202,8 @@ export const SECTIONS = [
         block: '- Apples\n- Pears\n- Plums',
         note: '* and + work too, but changing the symbol starts a new list.\n\nA blank line between items makes each one a paragraph, which usually spreads the list out.',
         check: {
-          src: '- Apples\n- Pears\n* Plums\n\nGap\n\n- D\n\n- E',
-          cm: ['<ul>\n<li>Apples</li>\n<li>Pears</li>\n</ul>\n<ul>\n<li>Plums</li>\n</ul>', '<li>\n<p>D</p>\n</li>'],
+          src: '- Apples\n- Pears\n- Plums\n* Figs\n\nGap\n\n- D\n\n- E',
+          cm: ['<ul>\n<li>Apples</li>\n<li>Pears</li>\n<li>Plums</li>\n</ul>\n<ul>\n<li>Figs</li>\n</ul>', '<li>\n<p>D</p>\n</li>'],
         },
       },
       {
@@ -204,7 +213,7 @@ export const SECTIONS = [
         code: '1. Item',
         block: '1. Mix\n2. Bake\n3. Eat',
         note: '1) works too. Only the first number counts: the rest are numbered in order, whatever you type, so 1. on every line is fine, and saves renumbering.',
-        check: { src: '1. Mix\n1. Bake\n1. Eat\n\n- x\n\n1) A\n5) B', cm: ['<ol>\n<li>Mix</li>\n<li>Bake</li>', '<ol>\n<li>A</li>\n<li>B</li>\n</ol>'], cmNot: ['start='] },
+        check: { src: '1. Mix\n2. Bake\n3. Eat\n\nText\n\n1. Mix\n1. Bake\n1. Eat\n\n- x\n\n1) A\n5) B', cm: ['<ol>\n<li>Mix</li>\n<li>Bake</li>\n<li>Eat</li>\n</ol>\n<p>Text</p>\n<ol>\n<li>Mix</li>\n<li>Bake</li>', '<ol>\n<li>A</li>\n<li>B</li>\n</ol>'], cmNot: ['start='] },
       },
       {
         id: 'numbered-list-start',
@@ -257,10 +266,11 @@ export const SECTIONS = [
         label: 'Link',
         alt: ['Hyperlink', 'Inline link', 'URL', '[]()'],
         code: '[link text](https://example.com)',
+        block: '[link text](https://example.com)\n[notes](<my notes.md>)\n[notes](my%20notes.md)',
         note: 'No space between ] and (. If the address has spaces in it, put it in angle brackets, as in [notes](<my notes.md>), or write each space as %20.',
         check: {
-          src: '[link text](https://example.com) [notes](<my notes.md>) [x] (y)',
-          cm: ['<a href="https://example.com">link text</a>', '<a href="my%20notes.md">notes</a>', '[x] (y)'],
+          src: '[link text](https://example.com)\n[notes](<my notes.md>)\n[notes](my%20notes.md)\n\n[x] (y)',
+          cm: ['<a href="https://example.com">link text</a>', '<a href="my%20notes.md">notes</a>\n<a href="my%20notes.md">notes</a>', '[x] (y)'],
         },
       },
       {
@@ -268,9 +278,10 @@ export const SECTIONS = [
         label: 'Link with a title',
         alt: ['Tooltip', 'Hover text', 'Link title'],
         code: '[link text](https://example.com "Shown on hover")',
+        block: '[link text](https://example.com "Shown on hover")',
         note: "The title is usually shown when the mouse rests on the link. Single quotes or round brackets around it work too.",
         check: {
-          src: '[a](https://example.com "Shown on hover") [b](https://example.com \'Single\') [c](https://example.com (Round))',
+          src: '[link text](https://example.com "Shown on hover") [b](https://example.com \'Single\') [c](https://example.com (Round))',
           cm: ['title="Shown on hover"', 'title="Single"', 'title="Round"'],
         },
       },
@@ -300,10 +311,14 @@ export const SECTIONS = [
         label: 'Image',
         alt: ['Picture', 'Photo', 'Screenshot', 'Alt text', 'Image size', '![]()'],
         code: '![Alt text](picture.png)',
-        note: "Like a link with ! in front. The alt text is read out by screen readers and shown if the picture doesn't load, so describe the picture. A title can follow the address, as with links.\n\nTo set the size, use HTML where it's allowed: <img src=\"picture.png\" width=\"200\" alt=\"Alt text\">",
+        block: '![Alt text](picture.png)\n![Alt text](picture.png "A title")',
+        note: [
+          "Like a link with ! in front. The alt text is read out by screen readers and shown if the picture doesn't load, so describe the picture. A title can follow the address, as with links.\n\nTo set the size, use HTML where it's allowed:",
+          { text: '<img src="picture.png" width="200" alt="Alt text">', language: 'html' },
+        ],
         check: {
-          src: '![Alt text](picture.png)\n\n<img src="picture.png" width="200" alt="Alt text">',
-          cm: ['<img src="picture.png" alt="Alt text" />'],
+          src: '![Alt text](picture.png)\n![Alt text](picture.png "A title")\n\n<img src="picture.png" width="200" alt="Alt text">',
+          cm: ['<img src="picture.png" alt="Alt text" />\n<img src="picture.png" alt="Alt text" title="A title" />'],
           gh: ['<img src="picture.png" alt="Alt text"', '<img src="picture.png" width="200" alt="Alt text"'],
         },
       },
@@ -312,6 +327,7 @@ export const SECTIONS = [
         label: 'Image that is a link',
         alt: ['Clickable image', 'Badge', 'Linked image'],
         code: '[![Alt text](picture.png)](https://example.com)',
+        block: '[![Alt text](picture.png)](https://example.com)',
         note: "A picture as a link's text: clicking the picture opens the address. The badges at the top of many READMEs are made this way.",
         check: { cm: ['<a href="https://example.com"><img src="picture.png" alt="Alt text" /></a>'] },
       },
@@ -320,11 +336,12 @@ export const SECTIONS = [
         label: 'Link to a heading',
         alt: ['Anchor link', 'Section link', 'Jump to heading', 'Table of contents', '#'],
         code: '[See Setup](#setup)',
+        block: '## Set up: step 2!\n\n[See step 2](#set-up-step-2)',
         note: "GitHub gives each heading an ID: lower case, with hyphens for spaces and other punctuation left out, so ## Set up: step 2! gets #set-up-step-2. A second heading with the same text gets -1 on the end.\n\nOther tools make IDs their own way, and plain CommonMark doesn't make them.",
         tag: 'GitHub',
         check: {
-          src: '## Set up: step 2!\n\n## Set up: step 2!\n\n[See Setup](#setup)',
-          gh: ['href="#set-up-step-2"', 'href="#set-up-step-2-1"', '<a href="#setup">See Setup</a>'],
+          src: '## Set up: step 2!\n\n[See step 2](#set-up-step-2)\n\n## Set up: step 2!\n\n[See Setup](#setup)',
+          gh: ['<a href="#set-up-step-2">See step 2</a>', 'href="#set-up-step-2"', 'href="#set-up-step-2-1"', '<a href="#setup">See Setup</a>'],
           cmNot: ['id='],
         },
       },
@@ -333,8 +350,9 @@ export const SECTIONS = [
         label: 'Link to another file',
         alt: ['Relative link', 'Link to a file in the repository', 'Path'],
         code: '[Contributing](docs/CONTRIBUTING.md)',
+        block: '[Contributing](docs/CONTRIBUTING.md)\n[Readme](../README.md)\n[Licence](/LICENSE.md)',
         note: 'An address without https:// is relative to the page it\'s on, so links keep working in a copy of the repository. ../ goes up a folder. On GitHub, one starting with / starts at the top of the repository.',
-        check: { cm: ['<a href="docs/CONTRIBUTING.md">Contributing</a>'] },
+        check: { cm: ['<a href="docs/CONTRIBUTING.md">Contributing</a>\n<a href="../README.md">Readme</a>\n<a href="/LICENSE.md">Licence</a>'] },
       },
     ],
   },
@@ -355,8 +373,9 @@ export const SECTIONS = [
         label: 'Backticks inside inline code',
         alt: ['Escape a backtick', 'Literal backtick', 'Double backticks', '``'],
         code: '`` Use `npm` here ``',
+        block: '`` Use `npm` here ``\n`` `code` ``',
         note: 'Wrap the code in more backticks than it has in a row. If it starts or ends with a backtick, put a space inside each end: `` `code` `` shows `code`. One space at each end is taken off.',
-        check: { src: '`` Use `npm` here `` and `` `code` ``', cm: ['<code>Use `npm` here</code>', '<code>`code`</code>'] },
+        check: { src: '`` Use `npm` here ``\n`` `code` ``', cm: ['<code>Use `npm` here</code>', '<code>`code`</code>'] },
       },
       {
         id: 'code-block',
@@ -451,27 +470,30 @@ export const SECTIONS = [
         label: 'Align table columns',
         alt: ['Centre a column', 'Right align', 'Left align', 'Table alignment', ':---:'],
         code: '| :--- | :---: | ---: |',
+        block: '| Left | Centre | Right |\n| :--- | :---: | ---: |\n| a | b | c |',
         note: 'In the row under the header, a colon on the left aligns that column left, one on both sides centres it, and one on the right aligns it right, which suits numbers. With no colon, the tool decides, usually left.',
         tag: 'GFM',
-        check: { src: '| Left | Centre | Right |\n| :--- | :---: | ---: |\n| a | b | c |', gh: ['<th align="left">Left</th>', '<th align="center">Centre</th>', '<th align="right">Right</th>'] },
+        check: { gh: ['<th align="left">Left</th>', '<th align="center">Centre</th>', '<th align="right">Right</th>'] },
       },
       {
         id: 'table-pipe',
         label: 'Pipe | inside a table cell',
         alt: ['Escape a pipe', 'Vertical bar in a table', '\\|'],
         code: '\\|',
+        block: '| Code | Text |\n| --- | --- |\n| `a \\| b` | x \\| y |',
         note: 'Put a backslash before it, even in inline code in a cell: `a \\| b` shows a | b. Otherwise the pipe starts a new cell.',
         tag: 'GFM',
-        check: { src: '| A |\n| --- |\n| `a \\| b` and x \\| y |', gh: ['<code>a | b</code> and x | y</td>'] },
+        check: { gh: ['<code>a | b</code></td>\n<td>x | y</td>'] },
       },
       {
         id: 'table-line-break',
         label: 'New line inside a table cell',
         alt: ['Line break in a table', 'Multi-line cell', '<br>'],
         code: 'First line<br>Second line',
+        block: '| Column |\n| --- |\n| First line<br>Second line |',
         note: "Each row must be on one line, so a new line in a cell needs HTML's <br>. Markdown lists and code blocks can't go in a cell, but bold, links and inline code can.",
         tag: 'GFM',
-        check: { src: '| A |\n| --- |\n| First line<br>Second line **b** [l](x) `c` |', gh: ['<td>First line<br>Second line <strong>b</strong> <a href="x">l</a> <code>c</code>'] },
+        check: { src: '| Column |\n| --- |\n| First line<br>Second line |\n| **b** [l](x) `c` |', gh: ['<td>First line<br>Second line</td>', '<strong>b</strong> <a href="x">l</a> <code>c</code>'] },
       },
     ],
   },
@@ -488,7 +510,7 @@ export const SECTIONS = [
         note: "The note can go anywhere in the file, but is always shown at the bottom, with a link back. Labels can be words, such as [^source], but are shown as numbers, in the order they're used. Not in GitHub wikis. Many other tools, such as Obsidian, have footnotes too.",
         tag: 'GitHub',
         check: {
-          src: "Here's a claim.[^source] And another.[^1]\n\n[^1]: One.\n[^source]: Where it comes from.",
+          src: "Another claim.[^source]\n\nHere's a claim.[^1]\n\n[^1]: Where it comes from.\n[^source]: Another note.",
           gh: ['data-footnote-ref="">1</a>', 'data-footnote-ref="">2</a>', 'data-footnotes'],
         },
       },
@@ -567,9 +589,10 @@ export const SECTIONS = [
         label: 'Colour sample',
         alt: ['Color', 'Colour swatch', 'Hex colour', 'RGB', 'HSL'],
         code: '`#0969DA`',
+        block: '`#0969DA`\n`rgb(9, 105, 218)`\n`hsl(212, 92%, 45%)`',
         note: 'In issues, pull requests and discussions, a colour written as inline code gets a small dot of that colour beside it. rgb(…) and hsl(…) work too.',
         tag: 'GitHub',
-        check: { src: '`#0969DA` `rgb(9, 105, 218)`', mode: 'gfm', gh: ['background-color: #0969DA', 'background-color: rgb(9, 105, 218)'] },
+        check: { mode: 'gfm', gh: ['background-color: #0969DA', 'background-color: rgb(9, 105, 218)', 'background-color: hsl(212, 92%, 45%)'] },
       },
     ],
   },
@@ -598,8 +621,9 @@ export const SECTIONS = [
         label: 'Line starting with a number and a full stop',
         alt: ['Accidental list', 'Year at the start of a line', 'Stop a list'],
         code: '1984\\. A good year.',
+        block: '1984\\. A good year.\n\n\\- not a list\n\n\\# not a heading',
         note: "Without the backslash, it's a list starting at 1984. In the same way, escape a - or + that starts a line but isn't a list item, and a # that isn't a heading.",
-        check: { src: '1984\\. A good year.\n\n\\- not a list\n\n\\# not a heading', cm: ['<p>1984. A good year.</p>', '<p>- not a list</p>', '<p># not a heading</p>'] },
+        check: { cm: ['<p>1984. A good year.</p>', '<p>- not a list</p>', '<p># not a heading</p>'] },
       },
       {
         id: 'html-entities',
@@ -614,7 +638,7 @@ export const SECTIONS = [
         label: 'HTML in Markdown',
         alt: ['Raw HTML', 'HTML tags', 'Centre an image', 'Allowed HTML'],
         say: 'Usually allowed: the tags are passed through to the page',
-        block: '<p align="center">\n  <img src="logo.png" width="120" alt="Logo">\n</p>',
+        block: { text: '<p align="center">\n  <img src="logo.png" width="120" alt="Logo">\n</p>', language: 'html' },
         note: "CommonMark lets any HTML through. A block of HTML runs until a blank line, so leave one before the Markdown carries on. GitHub takes out anything unsafe, such as <script> and style attributes. Chat apps and many forums don't allow HTML at all, and show the tags as typed.",
         check: {
           src: '<p align="center">\n  <img src="logo.png" width="120" alt="Logo">\n</p>\n\n<span style="color:red">red</span> <script>alert(1)</script>',
@@ -626,3 +650,16 @@ export const SECTIONS = [
     ],
   },
 ];
+
+// An entry's code blocks and text, in order, as the parts of its detail.
+export function detailParts(e) {
+  const list = (x) => (x === undefined ? [] : [x].flat());
+  return [
+    ...list(e.block).map((b) => code(b)),
+    ...list(e.note).map((n) => (typeof n === 'string' ? { text: n } : code(n))),
+  ];
+}
+
+function code(b) {
+  return { code: { language: 'markdown', ...(typeof b === 'string' ? { text: b } : b) } };
+}

@@ -670,6 +670,14 @@ BRITAIN = [
 ]
 
 
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "aethelstan", "cnut", "william-i", "henry-ii", "richard-i", "henry-v", "richard-iii", "henry-viii",
+    "lady-jane-grey", "elizabeth-i", "charles-i", "oliver-cromwell", "charles-ii", "anne", "george-iii",
+    "victoria", "elizabeth-ii", "mary-queen-of-scots", "great-britain-1707", "longest-reigns",
+]
+
+
 def build():
     sections = []
     for sid, title, ms in SECTIONS:
@@ -702,7 +710,7 @@ def build():
     with open(os.path.join(SHEET_DIR, "sheet.json"), "w") as f:
         json.dump(sheet, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    about = {"group": "History", "licence": "CC-BY-4.0", "credits": credits}
+    about = {"group": "History", "licence": "CC-BY-4.0", "credits": credits, "preview": PREVIEW}
     with open(os.path.join(SHEET_DIR, "about.json"), "w") as f:
         json.dump(about, f, ensure_ascii=False, indent=2)
         f.write("\n")

@@ -1273,7 +1273,14 @@ SHEET = {
     "tags": ["programming", "coding", "beginners", "gcse", "scripting", "python 3"],
 }
 
-ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": []}
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "variables", "indentation", "float", "truthiness", "f-strings", "str-slice", "list-add", "sort",
+    "unpacking", "dict-get", "dict-loop", "for-range", "match", "list-comp", "def", "args-kwargs",
+    "try-except", "err-key", "read-file", "venv",
+]
+
+ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": [], "preview": PREVIEW}
 
 
 def sheet():

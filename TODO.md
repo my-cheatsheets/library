@@ -31,6 +31,10 @@ There are two Markdown sheets for issue #21. Choose one before reviewing #44 or 
   - Discord: a list starting at 5
   - Reddit: `\|` in a table cell
   - Jira: `*_text_*` and `[!image.png!|url]`
+- [ ] **If B: check its code blocks.** None has been tried in a real renderer.
+  - Pandoc's grid table with a line break in a cell is the one most worth trying.
+  - Examples that showed on flavours where they don't work (code blocks, code languages, tables and collapsible sections) were removed or replaced: check the replacements for Jira and Obsidian.
+  - The two-space line break's trailing spaces are invisible, so it relies on its title, "Two spaces".
 - [ ] **If B: open a PR.** Its description should follow PR #34's, and it closes #21.
 - Note: pushing to main gives "Bypassed rule violations" (it should go through a PR, and "Check the sheets" doesn't run). That's fine for TODO edits.
 
@@ -55,6 +59,8 @@ These five should use the **code block** feature before their PRs are approved. 
 - [x] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
 - [x] #48 Python basics: every entry's answer is a short Python snippet
 - [ ] Later, as a follow-up PR (not a blocker): consider the code block for the merged Regular Expressions sheets' "code to use them in each language" entries
+- [ ] View the code blocks in the app and on the website: nobody has looked at them yet, in any of the sheets
+- [ ] Update the PR descriptions of #44–#48: their "Code blocks" sections still say the conversion is to come, and some of their check counts are out of date
 
 ## PRs
 
@@ -117,6 +123,7 @@ These five should use the **code block** feature before their PRs are approved. 
 
 ### [ ] #44 Markdown (closes #21): code block sheet
 - [x] Convert to code blocks before approving
+- [ ] The two-space line break's trailing spaces are invisible in its code block, so it relies on its title, "With two spaces": OK?
 - [ ] GitLab/Obsidian/Slack/Discord support claims not checked against their docs
 - [ ] Tag `GitHub` or `GitHub only`? Should `<details>` have a tag?
 - [ ] Section title "Extras on GitHub": OK?
@@ -148,6 +155,8 @@ These five should use the **code block** feature before their PRs are approved. 
 
 ### [ ] #48 Python basics (closes #23): code block sheet
 - [x] Convert to code blocks before approving
+- [ ] Run `tools/python-basics/verify.py` on 3.14 and 3.15: since the code block change, it's only been run on 3.12. Its three failures there are differences in 3.12's error wording, and they failed before the change too
+- [ ] Two code blocks give a `NameError` if pasted on their own: Indentation and blocks (`x`) and Check for a key (`ages`). Add the missing setup?
 - [ ] Says "checked on 3.14 and 3.15": OK? (The Homebrew Pythons it used have since been uninstalled.)
 - [ ] Outputs shown as `# value` comments; a loop's output on one line with commas
 - [ ] Classes section with only one entry

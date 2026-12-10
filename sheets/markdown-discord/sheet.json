@@ -416,7 +416,16 @@
           ],
           "detail": [
             {
-              "text": "A title for a section. Level 1 is the biggest.\n\nThree levels only. The space after the #s is needed."
+              "text": "A title for a section. Level 1 is the biggest."
+            },
+            {
+              "code": {
+                "text": "# Level 1\n## Level 2\n### Level 3",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Three levels only. The space after the #s is needed."
             }
           ]
         },
@@ -483,6 +492,12 @@
           "detail": [
             {
               "text": "A list with a bullet before each item. Each item starts a new line."
+            },
+            {
+              "code": {
+                "text": "- First item\n- Second item\n- Third item",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -502,6 +517,12 @@
           "detail": [
             {
               "text": "A list numbered 1, 2, 3."
+            },
+            {
+              "code": {
+                "text": "1. First item\n2. Second item\n3. Third item",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -541,6 +562,12 @@
           "detail": [
             {
               "text": "Items under an item, one level in."
+            },
+            {
+              "code": {
+                "text": "- Outer item\n  - Inner item\n  - Inner item",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -798,7 +825,13 @@
           ],
           "detail": [
             {
-              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```"
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font."
+            },
+            {
+              "code": {
+                "text": "```\nlet x = 1;\n```",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -818,7 +851,13 @@
           ],
           "detail": [
             {
-              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+              "text": "Colours the code's keywords, strings and comments."
+            },
+            {
+              "code": {
+                "text": "```python\nprint(\"hi\")\n```",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -949,6 +988,12 @@
           "detail": [
             {
               "text": "Quotes more than one line or paragraph."
+            },
+            {
+              "code": {
+                "text": ">>> First line.\nSecond line.",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -1036,7 +1081,7 @@
           ],
           "detail": [
             {
-              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nA spoiler hides text until it's clicked: see Spoiler."
+              "text": "A section that stays folded until its title is clicked.\n\nA spoiler hides text until it's clicked: see Spoiler."
             }
           ]
         }
@@ -1063,7 +1108,7 @@
           ],
           "detail": [
             {
-              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nLine columns up with spaces in a code block."
+              "text": "Rows and columns.\n\nLine columns up with spaces in a code block."
             }
           ]
         },

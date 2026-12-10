@@ -803,7 +803,13 @@
           ],
           "detail": [
             {
-              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```"
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font."
+            },
+            {
+              "code": {
+                "text": "```\nlet x = 1;\n```",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -823,7 +829,7 @@
           ],
           "detail": [
             {
-              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nThe code isn't coloured."
+              "text": "Colours the code's keywords, strings and comments.\n\nThe code isn't coloured."
             }
           ]
         },
@@ -954,6 +960,12 @@
           "detail": [
             {
               "text": "Quotes more than one line or paragraph."
+            },
+            {
+              "code": {
+                "text": "> First line.\n> Second line.",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -1041,7 +1053,7 @@
           ],
           "detail": [
             {
-              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>"
+              "text": "A section that stays folded until its title is clicked."
             }
           ]
         }
@@ -1068,7 +1080,7 @@
           ],
           "detail": [
             {
-              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nCanvases do have tables."
+              "text": "Rows and columns.\n\nCanvases do have tables."
             }
           ]
         },

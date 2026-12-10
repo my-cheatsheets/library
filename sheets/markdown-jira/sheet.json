@@ -398,7 +398,15 @@
           ],
           "detail": [
             {
-              "text": "Text in a colour.\n\nA hex code works too: {color:#ff0000}."
+              "text": "Text in a colour."
+            },
+            {
+              "code": {
+                "text": "{color:red}text{color}"
+              }
+            },
+            {
+              "text": "A hex code works too: {color:#ff0000}."
             }
           ]
         }
@@ -426,7 +434,15 @@
           ],
           "detail": [
             {
-              "text": "A title for a section. Level 1 is the biggest.\n\nIn Jira Cloud's editor, # Heading to ###### Heading."
+              "text": "A title for a section. Level 1 is the biggest."
+            },
+            {
+              "code": {
+                "text": "h1. Level 1\nh2. Level 2\nh3. Level 3\nh4. Level 4\nh5. Level 5\nh6. Level 6"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, # Heading to ###### Heading."
             }
           ]
         },
@@ -466,7 +482,15 @@
           ],
           "detail": [
             {
-              "text": "Gives a heading an ID you choose, for links to it.\n\nLink to it with [#my-id]."
+              "text": "Gives a heading an ID you choose, for links to it."
+            },
+            {
+              "code": {
+                "text": "h1. Heading {anchor:my-id}\n\n[#my-id]"
+              }
+            },
+            {
+              "text": "Link to it with [#my-id]."
             }
           ]
         }
@@ -493,6 +517,11 @@
           "detail": [
             {
               "text": "A list with a bullet before each item. Each item starts a new line."
+            },
+            {
+              "code": {
+                "text": "* First item\n* Second item\n* Third item"
+              }
             }
           ]
         },
@@ -511,7 +540,15 @@
           ],
           "detail": [
             {
-              "text": "A list numbered 1, 2, 3.\n\nIn Jira Cloud's editor, 1. item."
+              "text": "A list numbered 1, 2, 3."
+            },
+            {
+              "code": {
+                "text": "# First item\n# Second item\n# Third item"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, 1. item."
             }
           ]
         },
@@ -550,7 +587,28 @@
           ],
           "detail": [
             {
-              "text": "Items under an item, one level in.\n\nMix them: #* is a bullet inside a numbered item. In Jira Cloud's editor, Tab indents and ** doesn't."
+              "text": "Items under an item, one level in."
+            },
+            {
+              "code": {
+                "text": "* Outer item\n** Inner item\n** Inner item",
+                "title": "Under a bullet"
+              }
+            },
+            {
+              "code": {
+                "text": "# Outer item\n## Inner item\n## Inner item",
+                "title": "Under a number"
+              }
+            },
+            {
+              "code": {
+                "text": "# Outer item\n#* Inner item\n#* Inner item",
+                "title": "Mixed"
+              }
+            },
+            {
+              "text": "Mix them: #* is a bullet inside a numbered item. In Jira Cloud's editor, Tab indents and ** doesn't."
             }
           ]
         },
@@ -699,6 +757,11 @@
           "detail": [
             {
               "text": "Jumps to a heading on the same page."
+            },
+            {
+              "code": {
+                "text": "[#anchor-name]\n\nh2. Heading {anchor:anchor-name}"
+              }
             }
           ]
         },
@@ -761,7 +824,15 @@
           ],
           "detail": [
             {
-              "text": "Shows an image smaller or larger than it is.\n\n!image.png|thumbnail! shows a small version."
+              "text": "Shows an image smaller or larger than it is."
+            },
+            {
+              "code": {
+                "text": "!image.png|width=200!"
+              }
+            },
+            {
+              "text": "!image.png|thumbnail! shows a small version."
             }
           ]
         },
@@ -781,6 +852,11 @@
           "detail": [
             {
               "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            },
+            {
+              "code": {
+                "text": "[!image.png!|https://example.com]"
+              }
             }
           ]
         }
@@ -808,7 +884,15 @@
           ],
           "detail": [
             {
-              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\n{noformat} … {noformat} shows it as plain text, not coloured. In Jira Cloud's editor, ```."
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font."
+            },
+            {
+              "code": {
+                "text": "{code}\nlet x = 1;\n{code}"
+              }
+            },
+            {
+              "text": "{noformat} … {noformat} shows it as plain text, not coloured. In Jira Cloud's editor, ```."
             }
           ]
         },
@@ -828,7 +912,15 @@
           ],
           "detail": [
             {
-              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```\n\nWithout a language, the code is coloured as Java."
+              "text": "Colours the code's keywords, strings and comments."
+            },
+            {
+              "code": {
+                "text": "{code:python}\nprint(\"hi\")\n{code}"
+              }
+            },
+            {
+              "text": "Without a language, the code is coloured as Java."
             }
           ]
         },
@@ -959,6 +1051,11 @@
           "detail": [
             {
               "text": "Quotes more than one line or paragraph."
+            },
+            {
+              "code": {
+                "text": "{quote}\nFirst line.\nSecond line.\n{quote}"
+              }
             }
           ]
         },
@@ -1001,7 +1098,15 @@
           ],
           "detail": [
             {
-              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nIn Jira Cloud's editor, add a panel from the / menu."
+              "text": "A coloured box with an icon, for a note, a tip or a warning."
+            },
+            {
+              "code": {
+                "text": "{panel:title=Note}\nThe text of the note.\n{panel}"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, add a panel from the / menu."
             }
           ]
         },
@@ -1046,7 +1151,7 @@
           ],
           "detail": [
             {
-              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>"
+              "text": "A section that stays folded until its title is clicked."
             }
           ]
         }
@@ -1073,7 +1178,15 @@
           ],
           "detail": [
             {
-              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nIn Jira Cloud's editor, insert one from the / menu."
+              "text": "Rows and columns."
+            },
+            {
+              "code": {
+                "text": "||Name||Age||\n|Ann|34|"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, insert one from the / menu."
             }
           ]
         },
@@ -1133,6 +1246,11 @@
           "detail": [
             {
               "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            },
+            {
+              "code": {
+                "text": "||Name||Notes||\n|Ann|Line one\\\\Line two|"
+              }
             }
           ]
         }

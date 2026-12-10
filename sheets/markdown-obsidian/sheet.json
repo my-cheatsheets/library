@@ -390,6 +390,12 @@
           "detail": [
             {
               "text": "Text in a colour."
+            },
+            {
+              "code": {
+                "text": "<span style=\"color: red\">text</span>",
+                "language": "html"
+              }
             }
           ]
         }
@@ -417,7 +423,16 @@
           ],
           "detail": [
             {
-              "text": "A title for a section. Level 1 is the biggest.\n\nPut a space after the #s."
+              "text": "A title for a section. Level 1 is the biggest."
+            },
+            {
+              "code": {
+                "text": "# Level 1\n\n## Level 2\n\n### Level 3\n\n#### Level 4\n\n##### Level 5\n\n###### Level 6",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Put a space after the #s."
             }
           ]
         },
@@ -437,7 +452,16 @@
           ],
           "detail": [
             {
-              "text": "Another way to write a level 1 or 2 heading.\n\nAny number of = or - works. A --- under text is read as this, not as a line: see Horizontal line."
+              "text": "Another way to write a level 1 or 2 heading."
+            },
+            {
+              "code": {
+                "text": "Level 1 heading\n===\n\nLevel 2 heading\n---",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Any number of = or - works. A --- under text is read as this, not as a line: see Horizontal line."
             }
           ]
         },
@@ -483,7 +507,16 @@
           ],
           "detail": [
             {
-              "text": "A list with a bullet before each item. Each item starts a new line.\n\nPut a space after the marker. Use one marker for the whole list: changing it starts a new list."
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            },
+            {
+              "code": {
+                "text": "- First item\n- Second item\n- Third item",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Put a space after the marker. Use one marker for the whole list: changing it starts a new list."
             }
           ]
         },
@@ -502,7 +535,16 @@
           ],
           "detail": [
             {
-              "text": "A list numbered 1, 2, 3.\n\nThe numbers after the first don't matter: 1. 1. 1. counts 1, 2, 3. 1) item works too."
+              "text": "A list numbered 1, 2, 3."
+            },
+            {
+              "code": {
+                "text": "1. First item\n2. Second item\n3. Third item",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "The numbers after the first don't matter: 1. 1. 1. counts 1, 2, 3. 1) item works too."
             }
           ]
         },
@@ -520,7 +562,16 @@
           ],
           "detail": [
             {
-              "text": "Starts the count somewhere other than 1.\n\nOnly the first number counts. The rest follow on from it."
+              "text": "Starts the count somewhere other than 1."
+            },
+            {
+              "code": {
+                "text": "5. Fifth item\n6. Sixth item\n7. Seventh item",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Only the first number counts. The rest follow on from it."
             }
           ]
         },
@@ -541,7 +592,24 @@
           ],
           "detail": [
             {
-              "text": "Items under an item, one level in.\n\nFour spaces works under either."
+              "text": "Items under an item, one level in."
+            },
+            {
+              "code": {
+                "text": "- Outer item\n  - Inner item\n  - Inner item",
+                "title": "Under a bullet",
+                "language": "markdown"
+              }
+            },
+            {
+              "code": {
+                "text": "1. Outer item\n   - Inner item\n   - Inner item",
+                "title": "Under a number",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Four spaces works under either."
             }
           ]
         },
@@ -564,7 +632,16 @@
           ],
           "detail": [
             {
-              "text": "A list with a tick box on each item.\n\nClick a box to tick it."
+              "text": "A list with a tick box on each item."
+            },
+            {
+              "code": {
+                "text": "- [ ] To do\n- [x] Done",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Click a box to tick it."
             }
           ]
         },
@@ -584,6 +661,12 @@
           "detail": [
             {
               "text": "A term, with its definition indented under it."
+            },
+            {
+              "code": {
+                "text": "<dl>\n  <dt>Term</dt>\n  <dd>Definition</dd>\n</dl>",
+                "language": "html"
+              }
             }
           ]
         }
@@ -630,6 +713,12 @@
           "detail": [
             {
               "text": "Shows the title when the pointer rests on the link."
+            },
+            {
+              "code": {
+                "text": "[text](https://example.com \"The title\")",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -648,7 +737,16 @@
           ],
           "detail": [
             {
-              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere.\n\nThe ref is any name and ignores case. [text][] or just [text] uses the text as the ref."
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere."
+            },
+            {
+              "code": {
+                "text": "Read [the guide][ref] first.\n\n[ref]: https://example.com",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "The ref is any name and ignores case. [text][] or just [text] uses the text as the ref."
             }
           ]
         },
@@ -752,7 +850,22 @@
           ],
           "detail": [
             {
-              "text": "Shows an image smaller or larger than it is.\n\n200 is the width in pixels. 200x100 sets both."
+              "text": "Shows an image smaller or larger than it is."
+            },
+            {
+              "code": {
+                "text": "![[image.png|200]]",
+                "language": "markdown"
+              }
+            },
+            {
+              "code": {
+                "text": "![alt|200](image.png)",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "200 is the width in pixels. 200x100 sets both."
             }
           ]
         },
@@ -772,6 +885,12 @@
           "detail": [
             {
               "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            },
+            {
+              "code": {
+                "text": "[![alt](image.png)](https://example.com)",
+                "language": "markdown"
+              }
             }
           ]
         }
@@ -799,7 +918,16 @@
           ],
           "detail": [
             {
-              "text": "Several lines of code, shown exactly as typed in a fixed-width font. Example:\n```\nlet x = 1;\n```\n\n~~~ works too."
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font."
+            },
+            {
+              "code": {
+                "text": "```\nlet x = 1;\n```",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "~~~ works too."
             }
           ]
         },
@@ -819,7 +947,13 @@
           ],
           "detail": [
             {
-              "text": "Colours the code's keywords, strings and comments. Example:\n```python\nprint(\"hi\")\n```"
+              "text": "Colours the code's keywords, strings and comments."
+            },
+            {
+              "code": {
+                "text": "```python\nprint(\"hi\")\n```",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -839,6 +973,12 @@
           "detail": [
             {
               "text": "The older way to write a code block."
+            },
+            {
+              "code": {
+                "text": "Some text.\n\n    let x = 1;\n    let y = 2;",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -860,6 +1000,12 @@
           "detail": [
             {
               "text": "Draws a diagram from text, such as a flowchart from A --> B."
+            },
+            {
+              "code": {
+                "text": "```mermaid\nflowchart TD\n  A --> B\n```",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -905,6 +1051,12 @@
           "detail": [
             {
               "text": "A formula shown on its own line, written in LaTeX."
+            },
+            {
+              "code": {
+                "text": "$$\nx^2\n$$",
+                "language": "markdown"
+              }
             }
           ]
         }
@@ -949,7 +1101,16 @@
           ],
           "detail": [
             {
-              "text": "Quotes more than one line or paragraph.\n\nA line on its own with just > keeps the quote going across a blank line."
+              "text": "Quotes more than one line or paragraph."
+            },
+            {
+              "code": {
+                "text": "> First line.\n> Second line.",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "A line on its own with just > keeps the quote going across a blank line."
             }
           ]
         },
@@ -969,6 +1130,12 @@
           "detail": [
             {
               "text": "A quote within a quote, as in a reply to a reply."
+            },
+            {
+              "code": {
+                "text": "> Outer quote.\n>\n>> Inner quote.",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -992,7 +1159,16 @@
           ],
           "detail": [
             {
-              "text": "A coloured box with an icon, for a note, a tip or a warning.\n\nThere are many types, such as tip, warning and question. A title can follow, as in > [!tip] Try this. [!note]- starts folded, and [!note]+ open but foldable."
+              "text": "A coloured box with an icon, for a note, a tip or a warning."
+            },
+            {
+              "code": {
+                "text": "> [!note]\n> The text of the note.",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "There are many types, such as tip, warning and question. A title can follow, as in > [!tip] Try this. [!note]- starts folded, and [!note]+ open but foldable."
             }
           ]
         },
@@ -1014,7 +1190,16 @@
           ],
           "detail": [
             {
-              "text": "A line across the page, between sections.\n\nLeave a blank line above ---, or it turns the text above into a heading."
+              "text": "A line across the page, between sections."
+            },
+            {
+              "code": {
+                "text": "Text above.\n\n---\n\nText below.",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Leave a blank line above ---, or it turns the text above into a heading."
             }
           ]
         },
@@ -1037,7 +1222,16 @@
           ],
           "detail": [
             {
-              "text": "A section that stays folded until its title is clicked. Example:\n<details>\n<summary>Show more</summary>\n\nThe hidden text.\n</details>\n\nSee Note or warning box."
+              "text": "A section that stays folded until its title is clicked."
+            },
+            {
+              "code": {
+                "text": "> [!note]- Show more\n> The hidden text.",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "See Note or warning box."
             }
           ]
         }
@@ -1064,7 +1258,16 @@
           ],
           "detail": [
             {
-              "text": "Rows and columns. Example:\n| Name | Age |\n| --- | --- |\n| Ann | 34 |\n\nThe pipes at each end can be left out, and the columns needn't line up."
+              "text": "Rows and columns."
+            },
+            {
+              "code": {
+                "text": "| Name | Age |\n| --- | --- |\n| Ann | 34 |",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "The pipes at each end can be left out, and the columns needn't line up."
             }
           ]
         },
@@ -1086,6 +1289,12 @@
           "detail": [
             {
               "text": "Sets each column to the left, the centre or the right."
+            },
+            {
+              "code": {
+                "text": "| Left | Centre | Right |\n| :--- | :---: | ---: |\n| a | b | c |",
+                "language": "markdown"
+              }
             }
           ]
         },
@@ -1124,6 +1333,12 @@
           "detail": [
             {
               "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            },
+            {
+              "code": {
+                "text": "| Name | Notes |\n| --- | --- |\n| Ann | Line one<br>Line two |",
+                "language": "markdown"
+              }
             }
           ]
         }
@@ -1214,7 +1429,23 @@
           ],
           "detail": [
             {
-              "text": "A numbered note, shown at the bottom of the page.\n\nA short one can go inline: Text^[The note.]"
+              "text": "A numbered note, shown at the bottom of the page."
+            },
+            {
+              "code": {
+                "text": "Text[^1]\n\n[^1]: The note.",
+                "language": "markdown"
+              }
+            },
+            {
+              "code": {
+                "text": "Text^[The note.]",
+                "title": "Inline",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "A short one can go inline: Text^[The note.]"
             }
           ]
         },
@@ -1340,6 +1571,12 @@
           "detail": [
             {
               "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard."
+            },
+            {
+              "code": {
+                "text": "<kbd>Ctrl</kbd>+<kbd>C</kbd>",
+                "language": "html"
+              }
             }
           ]
         }

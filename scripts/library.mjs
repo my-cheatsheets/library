@@ -103,7 +103,7 @@ export function checkLibrary(root, validator) {
       if (about) {
         const problem = groupProblem(about.group, groups);
         if (problem) problems.push(`${place}/${ABOUT_FILE}: ${problem}`);
-        if (sheet && "preview" in about) for (const problem of previewProblems(about.preview, sheet)) problems.push(`${place}/${ABOUT_FILE}: ${problem}`);
+        if (sheet) for (const problem of previewProblems(about.preview, sheet)) problems.push(`${place}/${ABOUT_FILE}: ${problem}`);
       }
     }
 
@@ -156,6 +156,7 @@ function groupProblem(group, groups) {
  * but not enough to use it. Whether they're good ones is for a person to judge.
  */
 export function previewProblems(preview, sheet) {
+  if (preview === undefined) return ["the preview is missing. List the IDs of the entries people see before they add the sheet. CONTRIBUTING.md says how to choose them."];
   if (!Array.isArray(preview) || preview.some((id) => typeof id !== "string")) return ['the preview must be a list of entry IDs, such as ["bowline", "clove-hitch"].'];
   const problems = [];
   const chosen = new Set();
@@ -181,7 +182,7 @@ export function previewProblems(preview, sheet) {
 /**
  * Checks an about.json's text: its group, licence, credits and preview, and
  * nothing else. The group isn't required here, as past versions read from the
- * history have none. checkLibrary checks it, and the preview, for today's sheets.
+ * history have none, nor is the preview. checkLibrary requires both of today's sheets.
  */
 export function checkAbout(text) {
   const problems = [];

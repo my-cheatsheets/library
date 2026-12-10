@@ -46,10 +46,12 @@ function library(files) {
   return root;
 }
 
-const goodSheet = JSON.stringify({ title: "Knots" });
+const knots = { title: "Knots", sections: ["a", "b", "c"].map((id) => ({ title: id, entries: [1, 2, 3, 4].map((n) => ({ id: `${id}${n}` })) })) };
+const preview = ["a1", "b1", "c1"];
+const goodSheet = JSON.stringify(knots);
 const goodGroups = JSON.stringify(["Hobbies", "Geography"]);
-const goodAbout = JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [] });
-const aboutIn = (group) => JSON.stringify({ group, licence: "CC-BY-4.0", credits: [] });
+const goodAbout = JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
+const aboutIn = (group) => JSON.stringify({ group, licence: "CC-BY-4.0", credits: [], preview });
 const good = (id) => ({ [`sheets/${id}/sheet.json`]: goodSheet, [`sheets/${id}/about.json`]: goodAbout });
 
 describe("checkLibrary", () => {
@@ -58,14 +60,14 @@ describe("checkLibrary", () => {
     assert.deepEqual(problems, []);
     assert.deepEqual(sheets.map((s) => s.id), ["bends", "knots"]);
     assert.equal(sheets[0].raw.toString("utf8"), goodSheet);
-    assert.deepEqual(sheets[0].sheet, { title: "Knots" });
-    assert.deepEqual(sheets[0].about, { group: "Hobbies", licence: "CC-BY-4.0", credits: [] });
+    assert.deepEqual(sheets[0].sheet, knots);
+    assert.deepEqual(sheets[0].about, { group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
   });
 
   it("refuses a sheet with no group, an empty one, or one not in groups.json", () => {
     const names = "Use one of the names in groups.json: Hobbies, Geography.";
     const check = (about) => checkLibrary(library({ ...good("knots"), "sheets/knots/about.json": about }), validator);
-    const missing = check(JSON.stringify({ licence: "CC-BY-4.0", credits: [] }));
+    const missing = check(JSON.stringify({ licence: "CC-BY-4.0", credits: [], preview }));
     assert.deepEqual(missing.problems, [`sheets/knots/about.json: the group is missing. ${names}`]);
     assert.equal(missing.sheets.length, 0);
     for (const group of ["", "  ", 3]) {
@@ -194,6 +196,9 @@ describe("previewProblems", () => {
     const bad = check(["s1-1", "s2-1", "s9-1"]);
     assert.deepEqual(bad.problems, ['sheets/knots/about.json: the preview lists "s9-1", but the sheet has no entry with that ID.']);
     assert.equal(bad.sheets.length, 0);
+    const missing = check(undefined);
+    assert.match(missing.problems[0], /^sheets\/knots\/about.json: the preview is missing\./);
+    assert.equal(missing.sheets.length, 0);
   });
 });
 

@@ -20,7 +20,7 @@ There are two Markdown sheets for issue #21. Choose one before reviewing #44 or 
   - Its sections: Text, Headings, Lists, Links and images, Code, Quotes/lines/boxes, Tables, Mentions/emoji/notes, and Escaping and HTML.
   - Jira's entries give its wiki markup, with a note wherever Jira Cloud's editor takes Markdown instead.
 - [ ] **They clash:** both use `sheets/markdown`, `tools/markdown` and the README's Markdown row. Choosing B means closing #44 or replacing its contents, and could bring in #44's `verify.mjs` checks. Choosing A means deleting `markdown-flavours`.
-- [ ] **Either way, convert to code blocks before approving:** see Code block sheets below. B's multi-line answers, such as fenced blocks and tables, are written on one line with an example in the detail, because answers can't contain line breaks.
+- [x] **Either way, convert to code blocks before approving:** see Code block sheets below. B's multi-line answers, such as fenced blocks and tables, are written on one line with an example in the detail, because answers can't contain line breaks.
 - [ ] **If B: what's verified.** Checked against official help pages:
   - **Teams:** `*bold*`, `_italic_`, `~strike~`, `#`–`###` headings and `[text](url)`. It can't be typed on a phone.
   - **Slack:** typed markup needs Preferences, Advanced, Format messages with markup. It covers `*bold*`, `_italic_`, `~strike~`, `>quote` and `[text](url)`, with lists from `* ` or `1. ` and Shift+Enter for a new line.
@@ -47,13 +47,13 @@ Sheets with images should use suitably licensed SVGs, or images traced or drawn 
 
 ## Code block sheets: convert before approving
 
-These five should use the **code block** feature (being built in another session) before their PRs are approved. Decided 2026-12-09: convert before approval, not after. When reviewing one, check whether the feature has landed. If it has, convert first. If not, it's still blocked. Each PR lists the entries to convert.
+These five should use the **code block** feature before their PRs are approved. Decided 2026-12-09: convert before approval, not after. Done 2026-12-10, on both Markdown versions too. Answers stay as text, as code blocks can only go in a detail.
 
-- [ ] #44 Markdown: the answer is what you type, including fenced blocks
-- [ ] #45 Git: commands and multi-line workflows (undo recipes, branching)
-- [ ] #46 SQL: every entry's answer is an example query
-- [ ] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
-- [ ] #48 Python basics: every entry's answer is a short Python snippet
+- [x] #44 Markdown: the answer is what you type, including fenced blocks
+- [x] #45 Git: commands and multi-line workflows (undo recipes, branching)
+- [x] #46 SQL: every entry's answer is an example query
+- [x] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
+- [x] #48 Python basics: every entry's answer is a short Python snippet
 - [ ] Later, as a follow-up PR (not a blocker): consider the code block for the merged Regular Expressions sheets' "code to use them in each language" entries
 
 ## PRs
@@ -116,7 +116,7 @@ These five should use the **code block** feature (being built in another session
 - [ ] View the bars in the app
 
 ### [ ] #44 Markdown (closes #21): code block sheet
-- [ ] Convert to code blocks before approving
+- [x] Convert to code blocks before approving
 - [ ] GitLab/Obsidian/Slack/Discord support claims not checked against their docs
 - [ ] Tag `GitHub` or `GitHub only`? Should `<details>` have a tag?
 - [ ] Section title "Extras on GitHub": OK?
@@ -124,14 +124,14 @@ These five should use the **code block** feature (being built in another session
 - [ ] First, choose between this and the flavour version: see Priority 1 at the top
 
 ### [ ] #45 Git (closes #17): code block sheet
-- [ ] Convert to code blocks before approving
+- [x] Convert to code blocks before approving
 - [ ] **Artifact:** [diagram proof sheet](https://claude.ai/artifact/FYwhmm6nJHpmwtoeHgbL2n): before → after (now) or after only
 - [ ] Keep the "four places" drawing, which has no labels?
 - [ ] Title just "Git"?
 - [ ] Keep the added "How Git keeps your work" section?
 
 ### [ ] #46 SQL (closes #20): code block sheet
-- [ ] Convert to code blocks before approving
+- [x] Convert to code blocks before approving
 - [ ] **Artifact:** [join diagram proof sheet](https://claude.ai/artifact/R2SLFwaAddE1NhwVNUc4wz): rows style (now) or Venn circles
 - [ ] Title "SQL"? Diagram size 8em?
 - [ ] Not run in PostgreSQL: 22 dialect-only examples checked against docs only
@@ -139,7 +139,7 @@ These five should use the **code block** feature (being built in another session
 - [ ] An added section on dates and text across databases: keep?
 
 ### [ ] #47 Vim (closes #19): code block sheet
-- [ ] Convert to code blocks before approving (5 entries listed)
+- [x] Convert to code blocks before approving (5 entries listed)
 - [ ] Notation: one keycap per key with "then" (`c then i then "`) vs one keycap holding `ci"`
 - [ ] Counts the bundled `comment` package as stock, though the issue says no plugins: OK?
 - [ ] 165 entries: too many?
@@ -147,7 +147,7 @@ These five should use the **code block** feature (being built in another session
 - [ ] Unrun: `:cq` cancelling a Git commit (from Git's source)
 
 ### [ ] #48 Python basics (closes #23): code block sheet
-- [ ] Convert to code blocks before approving
+- [x] Convert to code blocks before approving
 - [ ] Says "checked on 3.14 and 3.15": OK? (The Homebrew Pythons it used have since been uninstalled.)
 - [ ] Outputs shown as `# value` comments; a loop's output on one line with commas
 - [ ] Classes section with only one entry

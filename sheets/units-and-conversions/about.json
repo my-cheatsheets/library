@@ -1,5 +1,23 @@
 {
   "group": "Maths",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "ruler",
+    "inch",
+    "mile",
+    "acre",
+    "football-pitch",
+    "pound",
+    "body-weight-stone",
+    "uk-pint",
+    "us-pint",
+    "uk-gallon",
+    "thermometer",
+    "celsius-to-fahrenheit",
+    "hot-day",
+    "mph",
+    "tyre-pressures",
+    "uk-mpg"
+  ]
 }

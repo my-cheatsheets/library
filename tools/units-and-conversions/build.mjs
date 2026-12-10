@@ -542,7 +542,13 @@ const sheet = {
 sheet.sections[0].entries[0].answer.unshift({ image: 'ruler-inches-cm' });
 sheet.sections[4].entries[0].answer.unshift({ image: 'thermometer-c-f' });
 
-const about = { group: 'Maths', licence: 'CC-BY-4.0', credits: [] };
+// What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+const preview = [
+  'ruler', 'inch', 'mile', 'acre', 'football-pitch', 'pound', 'body-weight-stone', 'uk-pint', 'us-pint',
+  'uk-gallon', 'thermometer', 'celsius-to-fahrenheit', 'hot-day', 'mph', 'tyre-pressures', 'uk-mpg',
+];
+
+const about = { group: 'Maths', licence: 'CC-BY-4.0', credits: [], preview };
 
 writeFileSync(`${out}sheet.json`, `${JSON.stringify(sheet, null, 2)}\n`);
 writeFileSync(`${out}about.json`, `${JSON.stringify(about, null, 2)}\n`);

@@ -23,6 +23,17 @@ Every sheet is checked by a person before the website shows it.
 | [Regular Expressions: Rust](sheets/regular-expressions-rust/sheet.json) | The Regular Expressions sheet for Rust's regex crate, as used by ripgrep only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX ERE](sheets/regular-expressions-posix-ere/sheet.json) | The Regular Expressions sheet for POSIX extended syntax, as used by grep -E, sed -E and awk only. Features it lacks are listed as not supported. |
 | [Regular Expressions: POSIX BRE](sheets/regular-expressions-posix-bre/sheet.json) | The Regular Expressions sheet for POSIX basic syntax, as used by grep and sed only. Features it lacks are listed as not supported. |
+| [Markdown](sheets/markdown/sheet.json) | Formatting in ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira. Text, headings, lists, links, images, code, quotes, tables, mentions and escaping, each giving what you type, tagged with the flavours it works in. |
+| [Markdown: CommonMark](sheets/markdown-commonmark/sheet.json) | The Markdown sheet for CommonMark, the standard most apps start from only. Features it lacks are listed as not supported. |
+| [Markdown: GitHub](sheets/markdown-github/sheet.json) | The Markdown sheet for GitHub Flavored Markdown, for READMEs, issues and pull requests only. Features it lacks are listed as not supported. |
+| [Markdown: GitLab](sheets/markdown-gitlab/sheet.json) | The Markdown sheet for GitLab Flavored Markdown only. Features it lacks are listed as not supported. |
+| [Markdown: Pandoc](sheets/markdown-pandoc/sheet.json) | The Markdown sheet for Pandoc, R Markdown and Quarto only. Features it lacks are listed as not supported. |
+| [Markdown: Obsidian](sheets/markdown-obsidian/sheet.json) | The Markdown sheet for Obsidian notes only. Features it lacks are listed as not supported. |
+| [Markdown: Discord](sheets/markdown-discord/sheet.json) | The Markdown sheet for Discord messages only. Features it lacks are listed as not supported. |
+| [Markdown: Reddit](sheets/markdown-reddit/sheet.json) | The Markdown sheet for Reddit posts and comments only. Features it lacks are listed as not supported. |
+| [Markdown: Slack](sheets/markdown-slack/sheet.json) | The Markdown sheet for Slack messages only. Features it lacks are listed as not supported. |
+| [Markdown: Microsoft Teams](sheets/markdown-teams/sheet.json) | The Markdown sheet for Microsoft Teams messages only. Features it lacks are listed as not supported. |
+| [Markdown: Jira](sheets/markdown-jira/sheet.json) | The Markdown sheet for Jira, whose wiki markup stands in for Markdown only. Features it lacks are listed as not supported. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

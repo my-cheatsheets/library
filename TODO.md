@@ -1,6 +1,6 @@
 # Library sheet PRs to review
 
-All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
+All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Markdown is done: 14 are left. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
 
 Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40) and two add **History** (#49, #50), so expect small conflict fixes as earlier ones merge.
 
@@ -15,44 +15,13 @@ node scripts/check.mjs
 
 Edit a sheet's build script in `tools/`, not its `sheet.json`, then rebuild. The proof sheets are private artifacts, so sign in to claude.ai with the same account to see them.
 
-## Priority 1: choose the Markdown implementation
-
-There are two Markdown sheets for issue #21. Choose one before reviewing #44 or anything else Markdown.
-
-- [ ] **Choose between them:**
-  - **A. Draft PR #44** (branch `markdown`, pushed): one CommonMark sheet with GitHub-only features marked, as the issue asked. It has `tools/markdown/entries.mjs` and `verify.mjs`. The questions to decide for it are under #44 below.
-  - **B. The flavour version** (branch `markdown-flavours`, made 2026-12-09, code blocks added 2026-12-10 in `89e2ae7`). It's pushed to GitHub, but there's no PR for it yet.
-- [ ] **What B contains:** it's built the same way as Regular Expressions (PR #34).
-  - A combined `sheets/markdown` sheet with 282 entries, each tagged with the flavours it works in. You chose the ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira.
-  - Ten one-flavour sheets, from `sheets/markdown-commonmark` to `sheets/markdown-jira`, with about 64 entries each. They keep "Not supported" entries and drop the tags.
-  - All 11 sheets are written by `tools/markdown/build.mjs`, which also checks that each feature covers all ten flavours. There's a `tools/markdown/README.md` and 11 README rows. All sheets passed `node scripts/check.mjs`.
-  - Its sections: Text, Headings, Lists, Links and images, Code, Quotes/lines/boxes, Tables, Mentions/emoji/notes, and Escaping and HTML.
-  - Jira's entries give its wiki markup, with a note wherever Jira Cloud's editor takes Markdown instead.
-- [ ] **They clash:** both use `sheets/markdown`, `tools/markdown` and the README's Markdown row. Choosing B means closing #44 or replacing its contents, and could bring in #44's `verify.mjs` checks. Choosing A means deleting `markdown-flavours`.
-- [x] **Either way, convert to code blocks before approving:** see Code block sheets below. B's multi-line answers, such as fenced blocks and tables, are written on one line with an example in the detail, because answers can't contain line breaks.
-- [ ] **If B: what's verified.** Checked against official help pages:
-  - **Teams:** `*bold*`, `_italic_`, `~strike~`, `#`–`###` headings and `[text](url)`. It can't be typed on a phone.
-  - **Slack:** typed markup needs Preferences, Advanced, Format messages with markup. It covers `*bold*`, `_italic_`, `~strike~`, `>quote` and `[text](url)`, with lists from `* ` or `1. ` and Shift+Enter for a new line.
-  - **Jira Cloud's editor:** `**bold**`, `#` headings, `[] ` task items, `---` and `[text](url)`. `**` doesn't nest lists: use Tab instead.
-- [ ] **If B: still to check.** Discord, Reddit and Jira wiki markup refused automated fetches, so they're from knowledge. So are GitHub, GitLab, CommonMark, Pandoc and Obsidian. The claims I'm least sure of:
-  - Teams: nesting with Tab, and code-snippet languages
-  - GitLab: `[!note]` alerts, and `{width=200}` on images
-  - Discord: a list starting at 5
-  - Reddit: `\|` in a table cell
-  - Jira: `*_text_*` and `[!image.png!|url]`
-- [ ] **If B: check its code blocks.** None has been tried in a real renderer.
-  - Pandoc's grid table with a line break in a cell is the one most worth trying.
-  - Examples that showed on flavours where they don't work (code blocks, code languages, tables and collapsible sections) were removed or replaced: check the replacements for Jira and Obsidian.
-  - The two-space line break's trailing spaces are invisible, so it relies on its title, "Two spaces".
-- [ ] **If B: open a PR.** Its description should follow PR #34's, and it closes #21.
-- Note: pushing to main gives "Bypassed rule violations" (it should go through a PR, and "Check the sheets" doesn't run). That's fine for TODO edits.
-
 ## Decisions already made
 
+- **Markdown (#21)** is the flavour version, PR #51, merged 2026-12-10. The single CommonMark sheet, PR #44, was closed and its branch deleted.
 - **Order:** computing sheets were built last, as they're the code block candidates.
 - **Groups:** a new **Maths** group (units #11, area and volume #12, Roman numerals #15), **History** (#26, #27) and **Food and drink** (#24). SI units #13 and physics #14 stay in **Science**.
 - **Kings and queens (#26)** starts at Æthelstan, 927.
-- **All 15 PRs are drafts,** to review and finish off over time.
+- **The PRs are drafts,** to review and finish off over time.
 
 ## Rules for images
 
@@ -60,32 +29,30 @@ Sheets with images should use suitably licensed SVGs, or images traced or drawn 
 
 ## Code block sheets: convert before approving
 
-These five should use the **code block** feature before their PRs are approved. Decided 2026-12-09: convert before approval, not after. Done 2026-12-10, on both Markdown versions too. Answers stay as text, as code blocks can only go in a detail.
+These four, and Markdown before it was merged, should use the **code block** feature before their PRs are approved. Decided 2026-12-09: convert before approval, not after. Done 2026-12-10. Answers stay as text, as code blocks can only go in a detail.
 
-- [x] #44 Markdown: the answer is what you type, including fenced blocks
 - [x] #45 Git: commands and multi-line workflows (undo recipes, branching)
 - [x] #46 SQL: every entry's answer is an example query
 - [x] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
 - [x] #48 Python basics: every entry's answer is a short Python snippet
+
 **How it was done,** to undo or change if you disagree:
 
 | Sheet | Commit | Code blocks | Choices made |
 |---|---|---|---|
-| #44 Markdown | `dabc928` | 41 in 39 entries | No block where it would only repeat a short answer, such as `**bold**`. Example file names and table cells are made up. The colour sample adds `hsl(212, 92%, 45%)`, which GitHub rendered |
 | #45 Git | `3887d17` | 65 in 51 entries | Repeats an answer in a block if it's a command of 27 characters or more, or a list of commands. Where a repeated answer can lose work, its block comes after the warning. Fix a merge conflict stays as steps. Move the last commit to a new branch is two numbered blocks, so a failed first one can't lead into `reset --hard`. Connecting to a remote adds `git push -u origin HEAD` |
 | #46 SQL | `dc1f077` | 106 in 83 entries | No block for one-clause answers or one-line column definitions. Date entries have one block per database. `UPDATE` and `DELETE` with no `WHERE` stay as prose, so they get no copy button |
 | #47 Vim | `752ed7a` | 15 in 12 entries | Only substitutions, `:g` commands, `:help` and vimrc lines. Keys stay as keycaps. Only one title, `~/.vimrc` |
 | #48 Python basics | `2298a10` | 101 in 100 entries | Eight blocks gained the answer, with two or three lines of made-up setup. Seven have lines over 80 characters, which scroll |
-| `markdown-flavours` | `89e2ae7` | 100 in the combined sheet, 302 in all 11 | No block for pipe in a cell or paragraphs, as one example doesn't suit every flavour sharing the entry |
+| #51 Markdown (merged) | `89e2ae7` | 100 in the combined sheet, 302 in all 11 | No block for pipe in a cell or paragraphs, as one example doesn't suit every flavour sharing the entry |
 
 **The format:** `{ "code": { "text", "title", "caption", "language" } }`, with only `text` required, in a detail and never an answer. Text is up to 2,000 characters and 40 lines, with no blank space at its end. The full spec is `_design/specs/58-code-blocks.md` in `haggisandchips/CheatSheets`.
 
-**Checked:** every branch passes `node scripts/check.mjs`, the five PRs' checks are green, and nothing outside the entries' details changed. Not run: PostgreSQL, MySQL, SQL Server or Oracle for SQL, Neovim for Vim, and any renderer for `markdown-flavours`.
+**Checked:** every branch passes `node scripts/check.mjs`, the PRs' checks are green, and nothing outside the entries' details changed. Not run: PostgreSQL, MySQL, SQL Server or Oracle for SQL, Neovim for Vim, and any renderer for Markdown.
 
 - [ ] Later, as a follow-up PR (not a blocker): consider the code block for the merged Regular Expressions sheets' "code to use them in each language" entries
 - [ ] View the code blocks in the app and on the website: nobody has looked at them yet, in any of the sheets
-- [ ] Update the PR descriptions of #44–#48: their "Code blocks" sections still say the conversion is to come. Also out of date:
-  - #44: "Needs a reviewer's eye" on two-space line breaks and the indented code example, and the intro's description of examples
+- [ ] Update the PR descriptions of #45–#48: their "Code blocks" sections still say the conversion is to come. Also out of date:
   - #45: 25 groups of checks is now 27; the `code --wait` setting and `git log -p` are now run; the local branch isn't `sheet-git`
   - #46: the Sources counts are now 149 examples run, 82 with their rows checked and 34 skipped
   - #48: "All pass on both" was true of the commit before the code blocks
@@ -149,14 +116,16 @@ These five should use the **code block** feature before their PRs are approved. 
 - [ ] Ranges that vary between sources: extinction percentages, dinosaur dates
 - [ ] View the bars in the app
 
-### [ ] #44 Markdown (closes #21): code block sheet
-- [x] Convert to code blocks before approving
-- [ ] The two-space line break's trailing spaces are invisible in its code block, so it relies on its title, "With two spaces": OK?
-- [ ] GitLab/Obsidian/Slack/Discord support claims not checked against their docs
-- [ ] Tag `GitHub` or `GitHub only`? Should `<details>` have a tag?
-- [ ] Section title "Extras on GitHub": OK?
-- [ ] Extras beyond the issue (maths, colour samples, HTML character codes): keep?
-- [ ] First, choose between this and the flavour version: see Priority 1 at the top
+### [x] #51 Markdown: ten flavours (closed #21)
+Merged 2026-12-10, with these checks still to do. Fix anything wrong in `tools/markdown/build.mjs`, then rebuild: it writes all 11 sheets.
+- [ ] Check the claims from memory that are least certain:
+  - Teams: nesting with Tab, and code-snippet languages
+  - GitLab: `[!note]` alerts, and `{width=200}` on images
+  - Discord: a list starting at 5, which the sheet says isn't supported
+  - Reddit: `\|` in a table cell
+  - Jira: `*_text_*` and `[!image.png!|url]`
+  - HTML character codes: Reddit, Discord, Slack, Teams and Jira, and whether Obsidian's Live Preview shows them as typed
+- [ ] Try the code blocks in real renderers. Pandoc's grid table with a line break in a cell is the one most worth trying, then the replaced Jira and Obsidian examples
 
 ### [ ] #45 Git (closes #17): code block sheet
 - [x] Convert to code blocks before approving
@@ -209,4 +178,5 @@ These five should use the **code block** feature before their PRs are approved. 
 - [ ] Dates that vary between sources (e.g. James II's reign ending 23 vs 11 December 1688)
 
 ## Housekeeping
+- Pushing to main gives "Bypassed rule violations", as it should go through a PR. That's fine for TODO edits.
 - [ ] After merging, resolve the README and `groups.json` conflicts on the later PRs

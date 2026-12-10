@@ -1,5 +1,15 @@
 {
   "group": "Maths",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "triangle",
+    "trapezium",
+    "circle",
+    "cuboid",
+    "cylinder",
+    "sphere",
+    "pythagoras",
+    "pi"
+  ]
 }

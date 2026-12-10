@@ -314,7 +314,12 @@ SHEET = {
     ],
 }
 
-ABOUT = {"group": "Maths", "licence": "CC-BY-4.0", "credits": []}
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "triangle", "trapezium", "circle", "cuboid", "cylinder", "sphere", "pythagoras", "pi",
+]
+
+ABOUT = {"group": "Maths", "licence": "CC-BY-4.0", "credits": [], "preview": PREVIEW}
 
 
 def main():

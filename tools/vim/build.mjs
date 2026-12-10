@@ -2,7 +2,7 @@
 //   node tools/vim/build.mjs [path to validate.mjs]
 // Edit the text here, not the JSON. It validates the sheet if the validator is there (it
 // defaults to validate.mjs in the library's folder), and lists the entries whose detail has a
-// code example, ready for code blocks.
+// code block.
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -35,10 +35,9 @@ function typed(seq) {
   return out;
 }
 
-const codeEntries = [];
-let current;
-// A code example: a whole Ex command or a few lines of a vimrc, alone in its part.
-const code = (text) => { codeEntries.push(current); return { text }; };
+// A code block: a whole Ex command or a few lines of a vimrc, to copy and paste. In a detail only.
+// extra: a title or caption, if it needs one.
+const code = (text, extra = {}) => ({ code: { text, language: 'vim', ...extra } });
 
 const ids = new Set();
 // answer: a key sequence (string starting with '!' is text), or a list of parts.
@@ -46,7 +45,6 @@ function e(id, label, answer, detail = [], alt = []) {
   if (!/^[a-z0-9][a-z0-9-]{0,39}$/.test(id)) throw new Error(`bad id: ${id}`);
   if (ids.has(id)) throw new Error(`repeated id: ${id}`);
   ids.add(id);
-  current = id;
   const parts = typeof answer === 'string' ? [answer.startsWith('!') ? { text: answer.slice(1) } : k(answer)] : answer;
   const alts = [...alt];
   for (const p of parts) {
@@ -63,7 +61,7 @@ function e(id, label, answer, detail = [], alt = []) {
   const shown = alts.filter((a) => a !== label);
   if (shown.length) en.alt = shown;
   en.answer = parts;
-  const det = (typeof detail === 'function' ? detail() : detail).map((d) => (typeof d === 'string' ? { text: d } : d));
+  const det = detail.map((d) => (typeof d === 'string' ? { text: d } : d));
   if (det.length) en.detail = det;
   return en;
 }
@@ -95,7 +93,7 @@ const sections = [
         'Nearly everything here works the same in both, and in older versions. Where Neovim differs, the entry says so.',
         'Everything is built in: no plugins needed.',
       ], ['nvim', 'neovim']),
-      e('help', 'Built-in help', [T(':help')], () => [
+      e('help', 'Built-in help', [T(':help')], [
         'Add a topic to jump to it: a key, a command or a setting, in quotes.',
         code(':help dd'),
         code(':help :wq'),
@@ -379,26 +377,33 @@ const sections = [
       e('search-case', 'Ignore case in one search', [T('/word\\c')], [
         '\\c anywhere in the pattern ignores case for that search, and \\C makes it match case. To always ignore case, see ignorecase in Settings.',
       ], ['case insensitive', '\\c']),
-      e('replace-line', 'Replace on this line', [T(':s/old/new/')], () => [
+      e('replace-line', 'Replace on this line', [T(':s/old/new/')], [
+        code(':s/old/new/'),
         'Replaces the first old on the line. Add g to replace every one on the line:',
         code(':s/old/new/g'),
       ], ['substitute', 'find and replace']),
       e('replace-file', 'Replace in the whole file', [T(':%s/old/new/g')], [
+        code(':%s/old/new/g'),
         '% means every line. Without g, it replaces only the first on each line.',
       ], ['substitute', 'find and replace', 'replace all']),
       e('replace-confirm', 'Replace, asking each time', [T(':%s/old/new/gc')], [
+        code(':%s/old/new/gc'),
         'Answer y to replace this one, n to skip it, a to replace this and all the rest, l to replace this one and stop, or q to stop.',
       ], ['confirm', 'substitute']),
       e('replace-range', 'Replace in some lines', [T(':10,20s/old/new/g')], [
+        code(':10,20s/old/new/g'),
         'Replaces on lines 10 to 20. Or select the lines in visual mode, then type : and Vim fills in \'<,\'>, which means the selection.',
       ], ['range', 'substitute']),
       e('replace-last-search', 'Replace what you last searched for', [T(':%s//new/g')], [
+        code(':%s//new/g'),
         'An empty pattern uses the last search, so you can check the matches with / first.',
       ], ['substitute']),
       e('replace-match', 'Use the match in the replacement', [T(':%s/cat/&s/g')], [
+        code(':%s/cat/&s/g'),
         '& is the whole match, so this turns every cat into cats. \\1 is the text matched by the first \\( \\) group.',
       ], ['&', 'backreference', 'group']),
       e('replace-slashes', 'Replace text with slashes in it', [T(':%s#/usr/local#/opt#g')], [
+        code(':%s#/usr/local#/opt#g'),
         'Any punctuation mark can stand in for the /, apart from \\, " and |.',
       ], ['delimiter', 'path']),
       E('repeat-replace', 'Repeat the last replace', '&', [
@@ -408,6 +413,7 @@ const sections = [
         'It comes back with the next search. Vim highlights matches only after :set hlsearch, which Neovim turns on. In Neovim, Ctrl + l also hides it.',
       ], [':nohlsearch', 'highlight', 'hlsearch']),
       e('delete-matching-lines', 'Delete every line that matches', [T(':g/pattern/d')], [
+        code(':g/pattern/d'),
         ':v/pattern/d deletes every line that doesn\'t match. :g works with other commands too, such as :g/TODO/p to list the matching lines.',
       ], [':g', 'global', ':v']),
     ],
@@ -539,7 +545,7 @@ const sections = [
         'For pasting into Vim in a terminal that doesn\'t tell Vim it\'s a paste, so each line gets indented further. Most terminals now tell Vim, so it\'s rarely needed. :set nopaste turns it off again.',
         'Neovim always knows a paste, and doesn\'t need it.',
       ], ['nopaste', 'indent staircase']),
-      e('spaces-for-tabs', 'Spaces instead of tabs', [T(':set expandtab')], () => [
+      e('spaces-for-tabs', 'Spaces instead of tabs', [T(':set expandtab')], [
         'Tab then types spaces. To make each indent four spaces:',
         code(':set expandtab tabstop=4 shiftwidth=4'),
         ':retab changes the tabs already in the file.',
@@ -553,7 +559,7 @@ const sections = [
         'On Windows, _vimrc in your user folder. Vim 9.2 also reads ~/.config/vim/vimrc on Linux and macOS, if there\'s no ~/.vimrc or ~/.vim/vimrc.',
         'Write each setting on a line of its own, without the colon. :e $MYVIMRC opens the file in use.',
       ], ['.vimrc', '_vimrc', 'config', 'configuration', '$MYVIMRC']),
-      e('vimrc-defaults', 'Keep Vim\'s defaults in a vimrc', [T('Start the vimrc with two lines')], () => [
+      e('vimrc-defaults', 'Keep Vim\'s defaults in a vimrc', [T('Start the vimrc with two lines')], [
         'Without a vimrc, Vim loads defaults.vim, which turns on syntax colours, shows matches while searching and more. Once you have a vimrc, it doesn\'t, unless the vimrc starts with:',
         code('unlet! skip_defaults_vim\nsource $VIMRUNTIME/defaults.vim'),
         'Neovim has those defaults built in.',
@@ -561,8 +567,8 @@ const sections = [
       e('neovim-config', 'Where Neovim\'s settings live', [T('~/.config/nvim/init.vim')], [
         'Or init.lua, written in Lua. On Windows, ~/AppData/Local/nvim/init.vim. :e $MYVIMRC opens it.',
       ], ['init.vim', 'init.lua', 'nvim', 'config']),
-      e('starter-vimrc', 'A starter vimrc', [T('A few lines worth having')], () => [
-        code('set number\nset ignorecase smartcase\nset hlsearch\nset expandtab tabstop=4 shiftwidth=4'),
+      e('starter-vimrc', 'A starter vimrc', [T('A few lines worth having')], [
+        code('set number\nset ignorecase smartcase\nset hlsearch\nset expandtab tabstop=4 shiftwidth=4', { title: '~/.vimrc' }),
         'Works as an init.vim for Neovim too. :source $MYVIMRC loads it again after a change.',
       ], ['vimrc', 'init.vim', ':source']),
     ],
@@ -592,4 +598,5 @@ writeFileSync(join(SHEET_DIR, 'sheet.json'), text);
 writeFileSync(join(SHEET_DIR, 'about.json'), JSON.stringify({ group: 'Computing', licence: 'CC-BY-4.0', credits: [] }, null, 2) + '\n');
 const count = sections.reduce((n, s) => n + s.entries.length, 0);
 console.log(`Wrote ${count} entries in ${sections.length} sections.`);
-console.log(`Code examples in: ${[...new Set(codeEntries)].join(', ')}`);
+const withCode = sections.flatMap((s) => s.entries).filter((en) => en.detail?.some((p) => p.code));
+console.log(`Code blocks in: ${withCode.map((en) => en.id).join(', ')}`);

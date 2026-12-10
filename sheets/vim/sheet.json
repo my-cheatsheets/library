@@ -135,13 +135,22 @@
               "text": "Add a topic to jump to it: a key, a command or a setting, in quotes."
             },
             {
-              "text": ":help dd"
+              "code": {
+                "text": ":help dd",
+                "language": "vim"
+              }
             },
             {
-              "text": ":help :wq"
+              "code": {
+                "text": ":help :wq",
+                "language": "vim"
+              }
             },
             {
-              "text": ":help 'number'"
+              "code": {
+                "text": ":help 'number'",
+                "language": "vim"
+              }
             },
             {
               "text": ":q closes the help. For a 30-minute lesson, run vimtutor in a terminal, or :Tutor in Vim 9.2 or Neovim."
@@ -2302,10 +2311,19 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": ":s/old/new/",
+                "language": "vim"
+              }
+            },
+            {
               "text": "Replaces the first old on the line. Add g to replace every one on the line:"
             },
             {
-              "text": ":s/old/new/g"
+              "code": {
+                "text": ":s/old/new/g",
+                "language": "vim"
+              }
             }
           ]
         },
@@ -2323,6 +2341,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": ":%s/old/new/g",
+                "language": "vim"
+              }
+            },
             {
               "text": "% means every line. Without g, it replaces only the first on each line."
             }
@@ -2342,6 +2366,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": ":%s/old/new/gc",
+                "language": "vim"
+              }
+            },
+            {
               "text": "Answer y to replace this one, n to skip it, a to replace this and all the rest, l to replace this one and stop, or q to stop."
             }
           ]
@@ -2360,6 +2390,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": ":10,20s/old/new/g",
+                "language": "vim"
+              }
+            },
+            {
               "text": "Replaces on lines 10 to 20. Or select the lines in visual mode, then type : and Vim fills in '<,'>, which means the selection."
             }
           ]
@@ -2376,6 +2412,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": ":%s//new/g",
+                "language": "vim"
+              }
+            },
             {
               "text": "An empty pattern uses the last search, so you can check the matches with / first."
             }
@@ -2396,6 +2438,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": ":%s/cat/&s/g",
+                "language": "vim"
+              }
+            },
+            {
               "text": "& is the whole match, so this turns every cat into cats. \\1 is the text matched by the first \\( \\) group."
             }
           ]
@@ -2413,6 +2461,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": ":%s#/usr/local#/opt#g",
+                "language": "vim"
+              }
+            },
             {
               "text": "Any punctuation mark can stand in for the /, apart from \\, \" and |."
             }
@@ -2471,6 +2525,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": ":g/pattern/d",
+                "language": "vim"
+              }
+            },
             {
               "text": ":v/pattern/d deletes every line that doesn't match. :g works with other commands too, such as :g/TODO/p to list the matching lines."
             }
@@ -3369,7 +3429,10 @@
               "text": "Tab then types spaces. To make each indent four spaces:"
             },
             {
-              "text": ":set expandtab tabstop=4 shiftwidth=4"
+              "code": {
+                "text": ":set expandtab tabstop=4 shiftwidth=4",
+                "language": "vim"
+              }
             },
             {
               "text": ":retab changes the tabs already in the file."
@@ -3460,7 +3523,10 @@
               "text": "Without a vimrc, Vim loads defaults.vim, which turns on syntax colours, shows matches while searching and more. Once you have a vimrc, it doesn't, unless the vimrc starts with:"
             },
             {
-              "text": "unlet! skip_defaults_vim\nsource $VIMRUNTIME/defaults.vim"
+              "code": {
+                "text": "unlet! skip_defaults_vim\nsource $VIMRUNTIME/defaults.vim",
+                "language": "vim"
+              }
             },
             {
               "text": "Neovim has those defaults built in."
@@ -3502,7 +3568,11 @@
           ],
           "detail": [
             {
-              "text": "set number\nset ignorecase smartcase\nset hlsearch\nset expandtab tabstop=4 shiftwidth=4"
+              "code": {
+                "text": "set number\nset ignorecase smartcase\nset hlsearch\nset expandtab tabstop=4 shiftwidth=4",
+                "language": "vim",
+                "title": "~/.vimrc"
+              }
             },
             {
               "text": "Works as an init.vim for Neovim too. :source $MYVIMRC loads it again after a change."

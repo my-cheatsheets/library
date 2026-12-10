@@ -9,7 +9,8 @@ is what the variable at the start of the line holds afterwards. A line run more 
 once, as in a loop, gives each value in turn, separated by ", ". An error is given as
 its last line, such as "KeyError: 'Bob'".
 
-Each example runs in a new, empty folder, with the entry's setup first. Exits with 1
+The examples are the `code` of build.py's entries, which the sheet shows as code blocks.
+Each runs in a new, empty folder, with the entry's setup first. Exits with 1
 if anything doesn't match.
 """
 import json

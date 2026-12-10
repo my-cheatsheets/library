@@ -28,6 +28,8 @@ python3 tools/python-basics/verify.py --shell            # also the venv and pip
 
 In `build.py`, a line ending in `#> value` must give that value, or print it, and a line ending in `#@ value` must leave the variable at its start holding it. A line run more than once, as in a loop, gives each value in turn, separated by `, `. An error is written as Python's last line for it, such as `KeyError: 'Bob'`. The sheet shows each as a plain `# value` comment.
 
+On the sheet, each example is a code block in its entry's detail, with its language: `bash` for the Setting up entries' commands, and `python` for the rest. The traceback has a block of its own, titled Output. Code blocks aren't allowed in answers, so those stay as text.
+
 `verify.py` also:
 - compiles every answer that's code, adding an empty block to ones such as `def area(width, height):`;
 - checks the SyntaxError and IndentationError examples fail with the message the sheet gives;

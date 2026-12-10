@@ -32,7 +32,10 @@
           ],
           "detail": [
             {
-              "text": "name = \"Ada\"\nage = 36\nage = age + 1\nx, y = 1, 2\nprint(name, age)  # Ada 37"
+              "code": {
+                "text": "name = \"Ada\"\nage = 36\nage = age + 1\nx, y = 1, 2\nprint(name, age)  # Ada 37",
+                "language": "python"
+              }
             },
             {
               "text": "A variable is made the first time you give it a value. There's no keyword and no type to declare, and the same name can later hold a different type. Names can hold letters, digits and underscores, can't start with a digit, and are case-sensitive: Age and age are two variables.\n\nWatch out: = gives a value, == compares two values."
@@ -57,7 +60,10 @@
           ],
           "detail": [
             {
-              "text": "print(\"a\", \"b\", \"c\")      # a b c\nprint(\"a\", \"b\", sep=\"-\")  # a-b\nprint(\"Loading\", end=\"\")  # no new line after it\nprint()                   # just a new line"
+              "code": {
+                "text": "print(\"a\", \"b\", \"c\")      # a b c\nprint(\"a\", \"b\", sep=\"-\")  # a-b\nprint(\"Loading\", end=\"\")  # no new line after it\nprint()                   # just a new line",
+                "language": "python"
+              }
             },
             {
               "text": "print puts a space between each thing it's given and a new line at the end. sep= and end= change them. It accepts any type, so there's no need to convert numbers first.\n\nWatch out: print needs brackets. print \"hi\" is Python 2, and is a SyntaxError in Python 3."
@@ -81,7 +87,10 @@
           ],
           "detail": [
             {
-              "text": "age = int(input(\"Age? \"))\nprint(age + 1)  # 42"
+              "code": {
+                "text": "name = input(\"Your name? \")\nage = int(input(\"Age? \"))\nprint(age + 1)  # 42",
+                "language": "python"
+              }
             },
             {
               "text": "input shows the prompt, waits for the user to press Enter, and gives back what they typed as a string, without the new line.\n\nWatch out: it's always a string, even if they typed a number. Convert it with int() or float() before doing sums: \"41\" + 1 is a TypeError."
@@ -106,7 +115,10 @@
           ],
           "detail": [
             {
-              "text": "x = 5  # a comment after some code\n\n# Python has no block comment,\n# so start each line with a hash."
+              "code": {
+                "text": "x = 5  # a comment after some code\n\n# Python has no block comment,\n# so start each line with a hash.",
+                "language": "python"
+              }
             },
             {
               "text": "Python ignores everything after a # on a line, unless the # is inside a string. Use comments to say why, not what.\n\nA string in triple quotes on a line of its own does nothing, so it's sometimes used as a comment over several lines. At the top of a function, it's the function's docstring: see Functions."
@@ -132,7 +144,10 @@
           ],
           "detail": [
             {
-              "text": "if x > 0:\n    print(\"positive\")      # positive\n    print(\"still in the if\")  # still in the if\nprint(\"after the if\")      # after the if\n\ndef todo():\n    pass                   # an empty block"
+              "code": {
+                "text": "if x > 0:\n    print(\"positive\")      # positive\n    print(\"still in the if\")  # still in the if\nprint(\"after the if\")      # after the if\n\ndef todo():\n    pass                   # an empty block",
+                "language": "python"
+              }
             },
             {
               "text": "Python uses indentation where other languages use braces: the indented lines under a line ending in : are its block, and the block ends where the indentation does. Use 4 spaces for each level.\n\nWatch out: forgetting to indent gives IndentationError: expected an indented block. Mixing tabs and spaces can give TabError. A block can't be empty, so write pass as a placeholder."
@@ -157,7 +172,10 @@
           ],
           "detail": [
             {
-              "text": "type(42)              # <class 'int'>\ntype(\"42\")            # <class 'str'>\nisinstance(42, int)   # True\nisinstance(True, int) # True"
+              "code": {
+                "text": "type(42)              # <class 'int'>\ntype(\"42\")            # <class 'str'>\nisinstance(42, int)   # True\nisinstance(True, int) # True",
+                "language": "python"
+              }
             },
             {
               "text": "type() is handy for finding out why a value doesn't behave as expected, such as a number that's really a string. To test a type in code, use isinstance(), which also accepts a tuple of types: isinstance(x, (int, float)).\n\nA bool is a kind of int, which is why isinstance(True, int) is True."
@@ -184,7 +202,10 @@
           ],
           "detail": [
             {
-              "text": "7 + 2    # 9\n7 - 2    # 5\n7 * 2    # 14\n7 / 2    # 3.5\n7 // 2   # 3\n-7 // 2  # -4\n7 % 2    # 1\n2 ** 10  # 1024\nn = 5\nn += 1   # 6"
+              "code": {
+                "text": "7 + 2    # 9\n7 - 2    # 5\n7 * 2    # 14\n7 / 2    # 3.5\n7 // 2   # 3\n-7 // 2  # -4\n7 % 2    # 1\n2 ** 10  # 1024\nn = 5\nn += 1   # 6",
+                "language": "python"
+              }
             },
             {
               "text": "/ always gives a float, even for 6 / 2 (3.0). // divides and rounds down, towards minus infinity, so -7 // 2 is -4. % is the remainder, ** is to the power of. Brackets and the usual order of operations apply.\n\nThere's no ++ or --: write n += 1 or n -= 1. Dividing by zero is a ZeroDivisionError."
@@ -209,7 +230,10 @@
           ],
           "detail": [
             {
-              "text": "MAX_SIZE = 100          # a constant: capitals\n\ndef total_price(items):  # function: snake_case\n    ...\n\nclass ShoppingBasket:   # class: CapWords\n    ..."
+              "code": {
+                "text": "MAX_SIZE = 100          # a constant: capitals\n\ndef total_price(items):  # function: snake_case\n    ...\n\nclass ShoppingBasket:   # class: CapWords\n    ...",
+                "language": "python"
+              }
             },
             {
               "text": "These are the conventions of PEP 8, Python's style guide, which most Python code follows. Python doesn't enforce them, and a \"constant\" can still be changed.\n\nAvoid naming a variable after a built-in, such as list, str, sum or input: it hides the built-in for the rest of the file, so a later list(...) fails with TypeError: 'list' object is not callable."
@@ -233,7 +257,10 @@
           ],
           "detail": [
             {
-              "text": "help(len)         # how to use a function\ndir(\"text\")       # every method a string has"
+              "code": {
+                "text": "help(len)         # how to use a function\ndir(\"text\")       # every method a string has",
+                "language": "python"
+              }
             },
             {
               "text": "help() shows a function's or module's documentation. Press q to leave it. dir() lists the names an object has, such as all its methods. Both work in the interactive shell, which you start by running python3 (py on Windows) with no file name."
@@ -264,7 +291,10 @@
           ],
           "detail": [
             {
-              "text": "1_000_000         # 1000000\n2 ** 100          # 1267650600228229401496703205376\n0xff              # 255\n0b101             # 5\nabs(-3)           # 3"
+              "code": {
+                "text": "1_000_000         # 1000000\n2 ** 100          # 1267650600228229401496703205376\n0xff              # 255\n0b101             # 5\nabs(-3)           # 3",
+                "language": "python"
+              }
             },
             {
               "text": "An int can be as big as memory allows: it never overflows. Underscores in a number are only there to make it easier to read. 0x, 0o and 0b start a number written in hex, octal and binary."
@@ -290,7 +320,10 @@
           ],
           "detail": [
             {
-              "text": "0.1 + 0.2                    # 0.30000000000000004\nimport math\nmath.isclose(0.1 + 0.2, 0.3) # True\nround(2.675, 2)              # 2.67\nround(2.5)                   # 2\nround(3.5)                   # 4\n1.5e3                        # 1500.0"
+              "code": {
+                "text": "0.1 + 0.2                    # 0.30000000000000004\nimport math\nmath.isclose(0.1 + 0.2, 0.3) # True\nround(2.675, 2)              # 2.67\nround(2.5)                   # 2\nround(3.5)                   # 4\n1.5e3                        # 1500.0",
+                "language": "python"
+              }
             },
             {
               "text": "A float is stored in binary, so most decimals are only close: 0.1 + 0.2 isn't exactly 0.3. Compare floats with math.isclose(), not ==. round() takes halves to the even number, so round(2.5) is 2, and round(2.675, 2) is 2.67 because 2.675 is really stored as a shade under it.\n\nFor money, count in whole pennies as ints, or use the decimal module."
@@ -316,7 +349,10 @@
           ],
           "detail": [
             {
-              "text": "a = 'single quotes'\nb = \"double quotes can hold 'single'\"\nc = \"\"\"triple quotes\ncan span lines\"\"\"\nd = \"tab:\\there, new line:\\n\"\ne = r\"C:\\new\\folder\"   # raw: backslashes kept"
+              "code": {
+                "text": "a = 'single quotes'\nb = \"double quotes can hold 'single'\"\nc = \"\"\"triple quotes\ncan span lines\"\"\"\nd = \"tab:\\there, new line:\\n\"\ne = r\"C:\\new\\folder\"   # raw: backslashes kept",
+                "language": "python"
+              }
             },
             {
               "text": "Single and double quotes work the same: pick one and use the other inside it. A backslash starts an escape, such as \\n for a new line and \\t for a tab; a raw string (r before the quote) keeps backslashes as they are, which helps with Windows paths and regular expressions.\n\nStrings can't be changed in place. Every string method gives back a new string. See the Strings section."
@@ -339,7 +375,10 @@
           ],
           "detail": [
             {
-              "text": "3 > 2            # True\nTrue and False   # False\nTrue + True      # 2"
+              "code": {
+                "text": "3 > 2            # True\nTrue and False   # False\nTrue + True      # 2",
+                "language": "python"
+              }
             },
             {
               "text": "The two values are True and False, with capital letters. Comparisons give a bool. A bool is a kind of int, with True as 1 and False as 0, so sum() of a list of bools counts the True ones.\n\nWatch out: true and false in lower case are a NameError."
@@ -364,7 +403,10 @@
           ],
           "detail": [
             {
-              "text": "def greet():\n    print(\"hi\")        # hi\n\nresult = greet()       # no return, so None\nresult is None         # True\nnums = [3, 1, 2]\nnums = nums.sort()     # sort() gives back None\nnums                   # None"
+              "code": {
+                "text": "def greet():\n    print(\"hi\")        # hi\n\nresult = greet()       # no return, so None\nresult is None         # True\nnums = [3, 1, 2]\nnums = nums.sort()     # sort() gives back None\nnums                   # None",
+                "language": "python"
+              }
             },
             {
               "text": "None stands for \"no value\", like null or nil in other languages. A function without a return gives back None, and so do methods that change something in place, such as list.sort().\n\nTest for it with is None or is not None, not == None."
@@ -391,7 +433,10 @@
           ],
           "detail": [
             {
-              "text": "float(\"3.5\")   # 3.5\nstr(42)        # '42'\nint(3.99)      # 3\nint(\"3.5\")     # ValueError: invalid literal for int() with base 10: '3.5'\nint(float(\"3.5\"))  # 3\nint(\"ff\", 16)  # 255\nbool(\"False\")  # True\nlist(\"abc\")    # ['a', 'b', 'c']"
+              "code": {
+                "text": "int(\"42\")      # 42\nfloat(\"3.5\")   # 3.5\nstr(42)        # '42'\nint(3.99)      # 3\nint(\"3.5\")     # ValueError: invalid literal for int() with base 10: '3.5'\nint(float(\"3.5\"))  # 3\nint(\"ff\", 16)  # 255\nbool(\"False\")  # True\nlist(\"abc\")    # ['a', 'b', 'c']",
+                "language": "python"
+              }
             },
             {
               "text": "Each type's name converts to it. int() drops the fraction rather than rounding (use round() to round), and can't read a string with a decimal point in it. Converting text that isn't a number is a ValueError.\n\nWatch out: bool() of any string except \"\" is True, even \"False\"."
@@ -416,7 +461,10 @@
           ],
           "detail": [
             {
-              "text": "bool(0)      # False\nbool(0.0)    # False\nbool(\"\")     # False\nbool([])     # False\nbool({})     # False\nbool(None)   # False\nbool(\"0\")    # True\nbool([0])    # True\nbool(-1)     # True"
+              "code": {
+                "text": "items = [1]\nif items:    # true if items isn't empty\n    print(\"not empty\")  # not empty\n\nbool(0)      # False\nbool(0.0)    # False\nbool(\"\")     # False\nbool([])     # False\nbool({})     # False\nbool(None)   # False\nbool(\"0\")    # True\nbool([0])    # True\nbool(-1)     # True",
+                "language": "python"
+              }
             },
             {
               "text": "False, None, zero and anything empty (\"\", [], (), {}, set(), range(0)) count as false in an if or while. Everything else counts as true. So write if items: rather than if len(items) > 0:.\n\nWatch out: if x: is also false when x is 0. If 0 is a valid value, write if x is not None:."
@@ -447,7 +495,10 @@
           ],
           "detail": [
             {
-              "text": "name, n = \"Ada\", 3\nf\"{name} has {n} cats\"   # 'Ada has 3 cats'\nf\"{n * 2} paws each\"     # '6 paws each'\nf\"{n=}\"                  # 'n=3'\nf\"{{braces}}\"            # '{braces}'"
+              "code": {
+                "text": "name, n = \"Ada\", 3\nf\"{name} has {n} cats\"   # 'Ada has 3 cats'\nf\"{n * 2} paws each\"     # '6 paws each'\nf\"{n=}\"                  # 'n=3'\nf\"{{braces}}\"            # '{braces}'",
+                "language": "python"
+              }
             },
             {
               "text": "An f before the quote lets you put any expression in braces, and its value is put into the string. {n=} shows the name and the value, which helps when debugging (3.8+). To show a brace itself, double it.\n\nWatch out: without the f, the braces are printed as they are. Before Python 3.12, the quotes inside the braces must differ from the ones around the string."
@@ -474,7 +525,10 @@
           ],
           "detail": [
             {
-              "text": "x = 1234.5678\nf\"{x:.2f}\"       # '1234.57'\nf\"{x:,.2f}\"      # '1,234.57'\nf\"{0.256:.1%}\"   # '25.6%'\nf\"{42:5}\"        # '   42'\nf\"{42:05}\"       # '00042'\nf\"{'hi':<5}|\"    # 'hi   |'\nf\"{'hi':>5}\"     # '   hi'\nf\"{'hi':^6}\"     # '  hi  '\nf\"{255:x}\"       # 'ff'\nf\"{5:08b}\"       # '00000101'"
+              "code": {
+                "text": "x = 1234.5678\nf\"{x:.2f}\"       # '1234.57'\nf\"{x:,.2f}\"      # '1,234.57'\nf\"{0.256:.1%}\"   # '25.6%'\nf\"{42:5}\"        # '   42'\nf\"{42:05}\"       # '00042'\nf\"{'hi':<5}|\"    # 'hi   |'\nf\"{'hi':>5}\"     # '   hi'\nf\"{'hi':^6}\"     # '  hi  '\nf\"{255:x}\"       # 'ff'\nf\"{5:08b}\"       # '00000101'",
+                "language": "python"
+              }
             },
             {
               "text": "After a colon in the braces comes the format. .2f is 2 decimal places, a comma adds thousands separators, % shows a percentage, a number on its own is the width, a 0 before it pads with zeros, and < > ^ line text up left, right and centre. x and b show hex and binary.\n\nThe same formats work in format(x, \".2f\") and \"{:.2f}\".format(x)."
@@ -499,7 +553,10 @@
           ],
           "detail": [
             {
-              "text": "s = \"Python\"\ns[0]     # 'P'\ns[1]     # 'y'\ns[-1]    # 'n'\ns[6]     # IndexError: string index out of range"
+              "code": {
+                "text": "s = \"Python\"\ns[0]     # 'P'\ns[1]     # 'y'\ns[-1]    # 'n'\ns[6]     # IndexError: string index out of range",
+                "language": "python"
+              }
             },
             {
               "text": "Counting starts at 0, so the last character of a 6-letter string is s[5]. Negative indexes count back from the end: -1 is the last.\n\nWatch out: a string can't be changed, so s[0] = \"J\" is a TypeError. Make a new one instead: \"J\" + s[1:]."
@@ -524,7 +581,10 @@
           ],
           "detail": [
             {
-              "text": "s = \"Python\"\ns[0:2]    # 'Py'\ns[2:]     # 'thon'\ns[:-1]    # 'Pytho'\ns[-3:]    # 'hon'\ns[::2]    # 'Pto'\ns[::-1]   # 'nohtyP'\ns[10:]    # ''"
+              "code": {
+                "text": "s = \"Python\"\ns[0:2]    # 'Py'\ns[2:]     # 'thon'\ns[:-1]    # 'Pytho'\ns[-3:]    # 'hon'\ns[::2]    # 'Pto'\ns[::-1]   # 'nohtyP'\ns[10:]    # ''",
+                "language": "python"
+              }
             },
             {
               "text": "A slice runs from start up to, but not including, stop, so s[0:2] is two characters. Leave out start to begin at the start, or stop to go to the end. A step of -1 goes backwards, which reverses it.\n\nA slice never raises an IndexError: a range past the end is just shorter, or empty. Slicing works the same way on lists and tuples."
@@ -547,7 +607,10 @@
           ],
           "detail": [
             {
-              "text": "len(\"\")            # 0\nlen([1, 2, 3])     # 3\nlen({\"a\": 1})      # 1"
+              "code": {
+                "text": "len(\"\")            # 0\nlen([1, 2, 3])     # 3\nlen({\"a\": 1})      # 1",
+                "language": "python"
+              }
             },
             {
               "text": "len() works on strings, lists, tuples, dicts, sets and ranges. It's a function, not a method: there's no s.length or s.len().\n\nlen() of an int is a TypeError: object of type 'int' has no len()."
@@ -572,7 +635,10 @@
           ],
           "detail": [
             {
-              "text": "\"one  two\\tthree\".split()   # ['one', 'two', 'three']\n\"a,b,,c\".split(\",\")         # ['a', 'b', '', 'c']\n\"key=a=b\".split(\"=\", 1)     # ['key', 'a=b']\n\"line 1\\nline 2\".splitlines()  # ['line 1', 'line 2']"
+              "code": {
+                "text": "\"one  two\\tthree\".split()   # ['one', 'two', 'three']\n\"a,b,,c\".split(\",\")         # ['a', 'b', '', 'c']\n\"key=a=b\".split(\"=\", 1)     # ['key', 'a=b']\n\"line 1\\nline 2\".splitlines()  # ['line 1', 'line 2']",
+                "language": "python"
+              }
             },
             {
               "text": "With no argument, split() splits on any run of spaces, tabs and new lines, and ignores them at the ends. With a separator, it splits on exactly that, so two separators in a row give an empty string. A second argument limits how many splits are made."
@@ -596,7 +662,10 @@
           ],
           "detail": [
             {
-              "text": "\"-\".join([\"2025\", \"01\", \"31\"])        # '2025-01-31'\n\"\".join([\"a\", \"b\", \"c\"])              # 'abc'\n\", \".join(str(n) for n in [1, 2, 3])  # '1, 2, 3'\n\",\".join([1, 2])                      # TypeError: sequence item 0: expected str instance, int found"
+              "code": {
+                "text": "\"-\".join([\"2025\", \"01\", \"31\"])        # '2025-01-31'\n\"\".join([\"a\", \"b\", \"c\"])              # 'abc'\n\", \".join(str(n) for n in [1, 2, 3])  # '1, 2, 3'\n\",\".join([1, 2])                      # TypeError: sequence item 0: expected str instance, int found",
+                "language": "python"
+              }
             },
             {
               "text": "join is a method of the separator, not of the list, which surprises people coming from other languages.\n\nWatch out: every item must already be a string. Convert numbers first, as in the third example."
@@ -623,7 +692,10 @@
           ],
           "detail": [
             {
-              "text": "\"  hi \\n\".strip()           # 'hi'\n\"  hi \".lstrip()            # 'hi '\n\"  hi \".rstrip()            # '  hi'\n\"report.txt\".removesuffix(\".txt\")  # 'report'\n\"comet.com\".strip(\".com\")   # 'et'"
+              "code": {
+                "text": "\"  hi \\n\".strip()           # 'hi'\n\"  hi \".lstrip()            # 'hi '\n\"  hi \".rstrip()            # '  hi'\n\"report.txt\".removesuffix(\".txt\")  # 'report'\n\"comet.com\".strip(\".com\")   # 'et'",
+                "language": "python"
+              }
             },
             {
               "text": "strip() removes spaces, tabs and new lines from both ends; lstrip() and rstrip() from the left or right only. None of them touch the middle.\n\nWatch out: an argument to strip() is a set of characters, not a word, so .strip(\".com\") also eats the c, o and m of \"comet\". To remove exact text from one end, use removeprefix() or removesuffix() (3.9+)."
@@ -647,7 +719,10 @@
           ],
           "detail": [
             {
-              "text": "s = \"a-b-c\"\ns.replace(\"-\", \"+\")      # 'a+b+c'\ns.replace(\"-\", \"+\", 1)   # 'a+b-c'\ns.replace(\"-\", \"\")       # on its own, changes nothing\ns                        # 'a-b-c'\ns = s.replace(\"-\", \"\")\ns                        # 'abc'"
+              "code": {
+                "text": "s = \"a-b-c\"\ns.replace(\"-\", \"+\")      # 'a+b+c'\ns.replace(\"-\", \"+\", 1)   # 'a+b-c'\ns.replace(\"-\", \"\")       # on its own, changes nothing\ns                        # 'a-b-c'\ns = s.replace(\"-\", \"\")\ns                        # 'abc'",
+                "language": "python"
+              }
             },
             {
               "text": "replace() swaps every match, or only the first few if you give a count. It's case-sensitive and matches plain text. For patterns, see the re module.\n\nWatch out: like every string method, it gives back a new string and leaves the original alone, so keep the result."
@@ -673,7 +748,10 @@
           ],
           "detail": [
             {
-              "text": "\"Hello\".lower()        # 'hello'\n\"hello world\".title()  # 'Hello World'\n\"hello world\".capitalize()  # 'Hello world'\n\"Straße\".casefold()    # 'strasse'\n\"Yes\".lower() == \"yes\" # True"
+              "code": {
+                "text": "\"Hello\".upper()        # 'HELLO'\n\"Hello\".lower()        # 'hello'\n\"hello world\".title()  # 'Hello World'\n\"hello world\".capitalize()  # 'Hello world'\n\"Straße\".casefold()    # 'strasse'\n\"Yes\".lower() == \"yes\" # True",
+                "language": "python"
+              }
             },
             {
               "text": "To compare text without caring about case, lower both sides, or use casefold(), which also handles letters such as the German ß.\n\ntitle() capitalises after any non-letter, so \"it's\" becomes \"It'S\"."
@@ -699,7 +777,10 @@
           ],
           "detail": [
             {
-              "text": "\"Python\".startswith(\"Py\")                # True\n\"photo.JPG\".lower().endswith((\".jpg\", \".png\"))  # True\n\"42\".isdigit()                           # True\n\"abc\".isalpha()                          # True\n\"   \".isspace()                          # True"
+              "code": {
+                "text": "\"Python\".startswith(\"Py\")                # True\n\"photo.JPG\".lower().endswith((\".jpg\", \".png\"))  # True\n\"42\".isdigit()                           # True\n\"abc\".isalpha()                          # True\n\"   \".isspace()                          # True",
+                "language": "python"
+              }
             },
             {
               "text": "startswith() and endswith() take a tuple to test several options at once. The is…() methods test every character: isdigit(), isalpha(), isalnum(), isspace(), isupper() and islower(). An empty string gives False for all of them.\n\nisdigit() doesn't accept a minus sign or a decimal point, so \"-1\".isdigit() is False. To check for a number, try int() and catch the ValueError."
@@ -726,7 +807,10 @@
           ],
           "detail": [
             {
-              "text": "\"Py\" in \"happy\"        # False\n\"happy\".find(\"p\")      # 2\n\"happy\".find(\"z\")      # -1\n\"happy\".index(\"z\")     # ValueError: substring not found\n\"happy\".count(\"p\")     # 2"
+              "code": {
+                "text": "\"py\" in \"happy\"        # True\n\"Py\" in \"happy\"        # False\n\"happy\".find(\"p\")      # 2\n\"happy\".find(\"z\")      # -1\n\"happy\".index(\"z\")     # ValueError: substring not found\n\"happy\".count(\"p\")     # 2",
+                "language": "python"
+              }
             },
             {
               "text": "in tests whether one string is part of another, and is case-sensitive. find() gives the position of the first match, or -1 if there isn't one; index() is the same but raises a ValueError instead.\n\nWatch out: -1 is truthy, so if s.find(x): is wrong. Use if x in s:."
@@ -750,7 +834,10 @@
           ],
           "detail": [
             {
-              "text": "\"ab\" + \"cd\"       # 'abcd'\n\"-\" * 10          # '----------'\n\"Age: \" + 42      # TypeError: can only concatenate str (not \"int\") to str\n\"Age: \" + str(42) # 'Age: 42'"
+              "code": {
+                "text": "\"ab\" + \"cd\"       # 'abcd'\n\"-\" * 10          # '----------'\n\"Age: \" + 42      # TypeError: can only concatenate str (not \"int\") to str\n\"Age: \" + str(42) # 'Age: 42'",
+                "language": "python"
+              }
             },
             {
               "text": "+ joins two strings and * repeats one. Python never turns a number into a string for you: convert it with str(), or use an f-string, which is usually clearer.\n\nTo build a long string from many pieces, collect them in a list and \"\".join() it at the end."
@@ -780,7 +867,10 @@
           ],
           "detail": [
             {
-              "text": "empty = []\nmixed = [1, \"two\", 3.0, [4]]\nlist(range(5))    # [0, 1, 2, 3, 4]\n[0] * 3           # [0, 0, 0]\n[1, 2] + [3]      # [1, 2, 3]"
+              "code": {
+                "text": "empty = []\nmixed = [1, \"two\", 3.0, [4]]\nlist(range(5))    # [0, 1, 2, 3, 4]\n[0] * 3           # [0, 0, 0]\n[1, 2] + [3]      # [1, 2, 3]",
+                "language": "python"
+              }
             },
             {
               "text": "A list is an ordered collection you can change. It can hold any mix of types, including other lists. Python has no separate array type for everyday use."
@@ -805,7 +895,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [10, 20, 30]\nnums[0]          # 10\nnums[-1]         # 30\nnums[1] = 99     # [10, 99, 30]\nnums[3]          # IndexError: list index out of range"
+              "code": {
+                "text": "nums = [10, 20, 30]\nnums[0]          # 10\nnums[-1]         # 30\nnums[1] = 99     # [10, 99, 30]\nnums[3]          # IndexError: list index out of range",
+                "language": "python"
+              }
             },
             {
               "text": "Indexes start at 0, and negative ones count from the end. Unlike a string, a list can be changed by assigning to an index.\n\nWatch out: you can't add an item by assigning past the end: nums[3] = 40 is an IndexError. Use append()."
@@ -829,7 +922,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [0, 1, 2, 3, 4, 5]\nnums[1:3]    # [1, 2]\nnums[:2]     # [0, 1]\nnums[-2:]    # [4, 5]\nnums[::2]    # [0, 2, 4]\nnums[::-1]   # [5, 4, 3, 2, 1, 0]"
+              "code": {
+                "text": "nums = [0, 1, 2, 3, 4, 5]\nnums[1:3]    # [1, 2]\nnums[:2]     # [0, 1]\nnums[-2:]    # [4, 5]\nnums[::2]    # [0, 2, 4]\nnums[::-1]   # [5, 4, 3, 2, 1, 0]",
+                "language": "python"
+              }
             },
             {
               "text": "Slices work as for strings: from start up to, but not including, stop. A slice is a new list, so nums[:] is a quick copy."
@@ -854,7 +950,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [1, 2]\nnums.append(3)        # [1, 2, 3]\nnums.extend([4, 5])   # [1, 2, 3, 4, 5]\nnums.insert(0, 0)     # [0, 1, 2, 3, 4, 5]\nnums.append([6, 7])   # [0, 1, 2, 3, 4, 5, [6, 7]]"
+              "code": {
+                "text": "nums = [1, 2]\nnums.append(3)        # [1, 2, 3]\nnums.extend([4, 5])   # [1, 2, 3, 4, 5]\nnums.insert(0, 0)     # [0, 1, 2, 3, 4, 5]\nnums.append([6, 7])   # [0, 1, 2, 3, 4, 5, [6, 7]]",
+                "language": "python"
+              }
             },
             {
               "text": "append() adds one item to the end, extend() adds each item of another list (as does +=), and insert() puts an item before the given index.\n\nWatch out: append() of a list adds the whole list as one item, as in the last line. And these methods change the list and give back None, so nums = nums.append(3) loses the list."
@@ -879,7 +978,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [10, 20, 30, 20, 40]\nnums.pop()          # 40\nnums.pop(0)         # 10\nnums.remove(20)     # [30, 20]\ndel nums[0]         # [20]\nnums.remove(99)     # ValueError: list.remove(x): x not in list\nnums.clear()        # []"
+              "code": {
+                "text": "nums = [10, 20, 30, 20, 40]\nnums.pop()          # 40\nnums.pop(0)         # 10\nnums.remove(20)     # [30, 20]\ndel nums[0]         # [20]\nnums.remove(99)     # ValueError: list.remove(x): x not in list\nnums.clear()        # []",
+                "language": "python"
+              }
             },
             {
               "text": "pop() removes by position and gives you the item: the last one, or the one at the index given. remove() removes the first item equal to a value. del removes by position, or a whole slice. clear() empties the list.\n\nWatch out: removing items from a list while looping over it skips some. Build a new list instead, with a comprehension."
@@ -905,7 +1007,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [3, 1, 2]\nsorted(nums)                  # [1, 2, 3]\nnums                          # [3, 1, 2]\nnums.sort(reverse=True)       # [3, 2, 1]\nwords = [\"pear\", \"Fig\", \"apple\"]\nsorted(words)                 # ['Fig', 'apple', 'pear']\nsorted(words, key=str.lower)  # ['apple', 'Fig', 'pear']\nsorted(words, key=len)        # ['Fig', 'pear', 'apple']"
+              "code": {
+                "text": "nums = [3, 1, 2]\nsorted(nums)                  # [1, 2, 3]\nnums                          # [3, 1, 2]\nnums.sort(reverse=True)       # [3, 2, 1]\nwords = [\"pear\", \"Fig\", \"apple\"]\nsorted(words)                 # ['Fig', 'apple', 'pear']\nsorted(words, key=str.lower)  # ['apple', 'Fig', 'pear']\nsorted(words, key=len)        # ['Fig', 'pear', 'apple']",
+                "language": "python"
+              }
             },
             {
               "text": "sorted() works on anything you can loop over and gives back a new list. list.sort() changes the list itself and gives back None. reverse=True sorts largest first, and key= gives a function whose result to sort by.\n\nCapital letters sort before small ones, so use key=str.lower for dictionary order. Sorting a mix of numbers and strings is a TypeError. To reverse without sorting, use reversed() or nums.reverse()."
@@ -931,7 +1036,10 @@
           ],
           "detail": [
             {
-              "text": "a = [1, 2, 3]\nb = a            # the same list, two names\nb.append(4)\na                # [1, 2, 3, 4]\nc = a.copy()     # or a[:] or list(a)\nc.append(5)\na                # [1, 2, 3, 4]\ngrid = [[0] * 2] * 2\ngrid[0][0] = 1\ngrid             # [[1, 0], [1, 0]]"
+              "code": {
+                "text": "a = [1, 2, 3]\nb = a            # the same list, two names\nb.append(4)\na                # [1, 2, 3, 4]\nc = a.copy()     # or a[:] or list(a)\nc.append(5)\na                # [1, 2, 3, 4]\ngrid = [[0] * 2] * 2\ngrid[0][0] = 1\ngrid             # [[1, 0], [1, 0]]",
+                "language": "python"
+              }
             },
             {
               "text": "= never copies: it gives a second name for the same list, so a change through one name shows through the other. The same goes for passing a list to a function.\n\ncopy() is shallow: lists inside the list are still shared, which is why the grid above changes both rows. Make a grid with [[0] * 2 for _ in range(2)], and copy nested lists with copy.deepcopy()."
@@ -958,7 +1066,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [3, 1, 4, 1]\nlen(nums)       # 4\nsum(nums)       # 9\nmin(nums)       # 1\nmax(nums)       # 4\nnums.count(1)   # 2\nnums.index(4)   # 2\n4 in nums       # True"
+              "code": {
+                "text": "nums = [3, 1, 4, 1]\nlen(nums)       # 4\nsum(nums)       # 9\nmin(nums)       # 1\nmax(nums)       # 4\nnums.count(1)   # 2\nnums.index(4)   # 2\n4 in nums       # True",
+                "language": "python"
+              }
             },
             {
               "text": "sum(), min() and max() work on any collection, and min() and max() also take key=, like sorted(). An average is sum(nums) / len(nums), or statistics.mean(nums).\n\nmin() or max() of an empty list is a ValueError; give default= to avoid it. index() raises a ValueError if the item isn't there."
@@ -988,7 +1099,10 @@
           ],
           "detail": [
             {
-              "text": "point = (3, 4)\npoint[0]          # 3\none = (5,)        # one item needs a comma\ntype((5))         # <class 'int'>\npoint[0] = 9      # TypeError: 'tuple' object does not support item assignment"
+              "code": {
+                "text": "point = (3, 4)\npoint[0]          # 3\none = (5,)        # one item needs a comma\ntype((5))         # <class 'int'>\npoint[0] = 9      # TypeError: 'tuple' object does not support item assignment",
+                "language": "python"
+              }
             },
             {
               "text": "A tuple is like a list that can't be changed. Use one for a few values that belong together, such as a point, an RGB colour or a date, and for several values given back by a function. Tuples can be dictionary keys and set items; lists can't.\n\nIt's the comma that makes a tuple, not the brackets: (5) is just 5."
@@ -1013,7 +1127,10 @@
           ],
           "detail": [
             {
-              "text": "x, y = (3, 4)\na, b = 1, 2\na, b = b, a        # swap\n(a, b)             # (2, 1)\nfirst, *rest = [1, 2, 3]\nrest               # [2, 3]\nx, y = [1, 2, 3]   # ValueError: too many values to unpack (expected 2, got 3)"
+              "code": {
+                "text": "x, y = (3, 4)\na, b = 1, 2\na, b = b, a        # swap\n(a, b)             # (2, 1)\nfirst, *rest = [1, 2, 3]\nrest               # [2, 3]\nx, y = [1, 2, 3]   # ValueError: too many values to unpack (expected 2, got 3)",
+                "language": "python"
+              }
             },
             {
               "text": "Unpacking gives each item of a tuple or list its own name in one line. It's also how a, b = b, a swaps two values. A name with a * collects any items left over, as a list.\n\nThe number of names must match the number of items, unless one has a *."
@@ -1038,7 +1155,10 @@
           ],
           "detail": [
             {
-              "text": "s = {3, 1, 3, 2}\ns                    # {1, 2, 3}\ns.add(4)\n2 in s               # True\ns.discard(9)         # remove if there; no error\nempty = set()        # {} is an empty dict\nlist(dict.fromkeys([\"b\", \"a\", \"b\"]))  # ['b', 'a']"
+              "code": {
+                "text": "s = {3, 1, 3, 2}\ns                    # {1, 2, 3}\ns.add(4)\n2 in s               # True\ns.discard(9)         # remove if there; no error\nempty = set()        # {} is an empty dict\nlist(dict.fromkeys([\"b\", \"a\", \"b\"]))  # ['b', 'a']",
+                "language": "python"
+              }
             },
             {
               "text": "A set holds each value only once, in no particular order, and in is very fast, even with millions of items. Items must be things that can't change, such as numbers, strings and tuples.\n\nlist(set(items)) removes duplicates from a list but loses the order; list(dict.fromkeys(items)) keeps it. remove() is an error if the item's missing; discard() isn't."
@@ -1063,7 +1183,10 @@
           ],
           "detail": [
             {
-              "text": "a = {1, 2, 3}\nb = {3, 4}\na | b      # {1, 2, 3, 4}\na & b      # {3}\na - b      # {1, 2}\na ^ b      # {1, 2, 4}\n{1, 2} <= a  # True"
+              "code": {
+                "text": "a = {1, 2, 3}\nb = {3, 4}\na | b      # {1, 2, 3, 4}\na & b      # {3}\na - b      # {1, 2}\na ^ b      # {1, 2, 4}\n{1, 2} <= a  # True",
+                "language": "python"
+              }
             },
             {
               "text": "| is union (in either), & is intersection (in both), - is difference (in a but not b) and ^ is symmetric difference (in one but not both). <= tests for a subset. Each has a method too, such as a.union(b), which accepts any list, not just a set."
@@ -1115,7 +1238,10 @@
           ],
           "detail": [
             {
-              "text": "empty = {}\nd = dict(a=1, b=2)\nd                               # {'a': 1, 'b': 2}\ndict(zip([\"x\", \"y\"], [1, 2]))   # {'x': 1, 'y': 2}"
+              "code": {
+                "text": "ages = {\"Ada\": 36, \"Alan\": 41}\nempty = {}\nd = dict(a=1, b=2)\nd                               # {'a': 1, 'b': 2}\ndict(zip([\"x\", \"y\"], [1, 2]))   # {'x': 1, 'y': 2}",
+                "language": "python"
+              }
             },
             {
               "text": "A dict maps each key to a value. Keys are unique, and must be things that can't change, such as strings, numbers or tuples. Values can be anything. A dict keeps the order its keys were added in (3.7+)."
@@ -1138,7 +1264,10 @@
           ],
           "detail": [
             {
-              "text": "ages = {\"Ada\": 36}\nages[\"Ada\"]     # 36\nages[\"Bob\"]     # KeyError: 'Bob'"
+              "code": {
+                "text": "ages = {\"Ada\": 36}\nages[\"Ada\"]     # 36\nages[\"Bob\"]     # KeyError: 'Bob'",
+                "language": "python"
+              }
             },
             {
               "text": "Square brackets look a key up. A missing key is a KeyError, whose message is just the key. Use get() when a key might be missing."
@@ -1162,7 +1291,10 @@
           ],
           "detail": [
             {
-              "text": "ages = {\"Ada\": 36}\nages.get(\"Ada\")       # 36\nages.get(\"Bob\")       # None\ncounts = {}\nfor word in [\"a\", \"b\", \"a\"]:\n    counts[word] = counts.get(word, 0) + 1\ncounts                # {'a': 2, 'b': 1}"
+              "code": {
+                "text": "ages = {\"Ada\": 36}\nages.get(\"Ada\")       # 36\nages.get(\"Bob\")       # None\ncounts = {}\nfor word in [\"a\", \"b\", \"a\"]:\n    counts[word] = counts.get(word, 0) + 1\ncounts                # {'a': 2, 'b': 1}",
+                "language": "python"
+              }
             },
             {
               "text": "get() gives the value, or the default if the key isn't there: None if you don't give one. It never raises a KeyError. It's the usual way to count things, as above; collections.Counter does the same in one line."
@@ -1187,7 +1319,10 @@
           ],
           "detail": [
             {
-              "text": "ages = {\"Ada\": 36}\nages[\"Bob\"] = 25      # adds\nages[\"Ada\"] = 37      # changes\nages                  # {'Ada': 37, 'Bob': 25}\nages.pop(\"Bob\")       # 25\ndel ages[\"Ada\"]       # {}\nages.setdefault(\"Ann\", []).append(\"x\")\nages                  # {'Ann': ['x']}"
+              "code": {
+                "text": "ages = {\"Ada\": 36}\nages[\"Bob\"] = 25      # adds\nages[\"Ada\"] = 37      # changes\nages                  # {'Ada': 37, 'Bob': 25}\nages.pop(\"Bob\")       # 25\ndel ages[\"Ada\"]       # {}\nages.setdefault(\"Ann\", []).append(\"x\")\nages                  # {'Ann': ['x']}",
+                "language": "python"
+              }
             },
             {
               "text": "Assigning to a key adds it if it's new, or changes its value if not. pop() removes a key and gives you its value; del just removes it. Both are a KeyError if the key's missing, unless you give pop() a default.\n\nsetdefault() gives a key's value, first adding the default if it's missing: handy for building lists in a dict."
@@ -1212,7 +1347,10 @@
           ],
           "detail": [
             {
-              "text": "ages = {\"Ada\": 36, \"Alan\": 41}\nfor name, age in ages.items():\n    print(f\"{name} is {age}\")   # Ada is 36, Alan is 41\nfor name in ages:               # just the keys\n    print(name)                 # Ada, Alan\nlist(ages.values())             # [36, 41]"
+              "code": {
+                "text": "ages = {\"Ada\": 36, \"Alan\": 41}\nfor name, age in ages.items():\n    print(f\"{name} is {age}\")   # Ada is 36, Alan is 41\nfor name in ages:               # just the keys\n    print(name)                 # Ada, Alan\nlist(ages.values())             # [36, 41]",
+                "language": "python"
+              }
             },
             {
               "text": "items() gives each key and value together, keys() just the keys and values() just the values. Looping over the dict itself gives the keys. They come in the order they were added.\n\nWatch out: adding or removing keys while looping over a dict is a RuntimeError. Loop over list(ages) instead."
@@ -1236,7 +1374,10 @@
           ],
           "detail": [
             {
-              "text": "\"Bob\" in ages           # False\n\"Bob\" not in ages       # True\n36 in ages              # False\n36 in ages.values()     # True"
+              "code": {
+                "text": "\"Ada\" in ages           # True\n\"Bob\" in ages           # False\n\"Bob\" not in ages       # True\n36 in ages              # False\n36 in ages.values()     # True",
+                "language": "python"
+              }
             },
             {
               "text": "in checks the keys, and is fast however big the dict is. To check the values, use in ages.values(), which has to look at each one."
@@ -1261,7 +1402,10 @@
           ],
           "detail": [
             {
-              "text": "a = {\"x\": 1, \"y\": 2}\nb = {\"y\": 9, \"z\": 3}\na | b         # {'x': 1, 'y': 9, 'z': 3}\n{**a, **b}    # {'x': 1, 'y': 9, 'z': 3}\na.update(b)   # {'x': 1, 'y': 9, 'z': 3}"
+              "code": {
+                "text": "a = {\"x\": 1, \"y\": 2}\nb = {\"y\": 9, \"z\": 3}\na | b         # {'x': 1, 'y': 9, 'z': 3}\n{**a, **b}    # {'x': 1, 'y': 9, 'z': 3}\na.update(b)   # {'x': 1, 'y': 9, 'z': 3}",
+                "language": "python"
+              }
             },
             {
               "text": "| (3.9+) and {**a, **b} make a new dict. update() and |= change the first dict. Where both have a key, the value from the right-hand dict wins."
@@ -1293,7 +1437,10 @@
           ],
           "detail": [
             {
-              "text": "temp = 15\nif temp > 25:\n    print(\"hot\")\nelif temp > 10:\n    print(\"mild\")     # mild\nelse:\n    print(\"cold\")\n\nlabel = \"hot\" if temp > 25 else \"not hot\"\nlabel                 # 'not hot'"
+              "code": {
+                "text": "temp = 15\nif temp > 25:\n    print(\"hot\")\nelif temp > 10:\n    print(\"mild\")     # mild\nelse:\n    print(\"cold\")\n\nlabel = \"hot\" if temp > 25 else \"not hot\"\nlabel                 # 'not hot'",
+                "language": "python"
+              }
             },
             {
               "text": "It's elif, not else if or elseif. Each line ends in a colon and its block is indented. Only the first branch whose test is true runs. The last two lines show the one-line form, a conditional expression, like ? : in other languages."
@@ -1319,7 +1466,10 @@
           ],
           "detail": [
             {
-              "text": "x = 5\n1 < x < 10          # True\nx == 5.0            # True\n\"apple\" < \"banana\"  # True\na = [1, 2]\nb = [1, 2]\na == b              # True\na is b              # False"
+              "code": {
+                "text": "x = 5\n1 < x < 10          # True\nx == 5.0            # True\n\"apple\" < \"banana\"  # True\na = [1, 2]\nb = [1, 2]\na == b              # True\na is b              # False",
+                "language": "python"
+              }
             },
             {
               "text": "Comparisons can be chained: 1 < x < 10 means 1 < x and x < 10. Strings compare letter by letter, capitals first. == checks values are equal; is checks two names are the same object, so use is only with None, True and False.\n\nWatch out: if x = 5: is a SyntaxError. Comparing with == is two equals signs."
@@ -1346,7 +1496,10 @@
           ],
           "detail": [
             {
-              "text": "x = 0\nx == 1 or x == 2     # False\nx == 1 or 2          # 2\nx in (1, 2)          # False\n\"\" or \"default\"      # 'default'\nnot []               # True"
+              "code": {
+                "text": "age, banned = 20, False\nage >= 18 and not banned  # True\nx = 0\nx == 1 or x == 2     # False\nx == 1 or 2          # 2\nx in (1, 2)          # False\n\"\" or \"default\"      # 'default'\nnot []               # True",
+                "language": "python"
+              }
             },
             {
               "text": "Python spells them as words, not && || !. They stop as soon as the answer is known, and and or give back one of their two values rather than True or False, so name or \"anonymous\" gives a default for an empty name.\n\nWatch out: x == 1 or 2 doesn't test x against 2. It means (x == 1) or 2, which is always truthy. Write x in (1, 2)."
@@ -1372,7 +1525,10 @@
           ],
           "detail": [
             {
-              "text": "for i in range(3):\n    print(i)               # 0, 1, 2\nlist(range(2, 10, 3))      # [2, 5, 8]\nlist(range(5, 0, -1))      # [5, 4, 3, 2, 1]\nfor letter in \"abc\":\n    print(letter)          # a, b, c"
+              "code": {
+                "text": "for i in range(3):\n    print(i)               # 0, 1, 2\nlist(range(2, 10, 3))      # [2, 5, 8]\nlist(range(5, 0, -1))      # [5, 4, 3, 2, 1]\nfor letter in \"abc\":\n    print(letter)          # a, b, c",
+                "language": "python"
+              }
             },
             {
               "text": "range(stop) counts from 0 up to, but not including, stop. range(start, stop, step) changes the start and the step. for loops over any collection directly, one item at a time.\n\nThere's no need for for i in range(len(items)) just to read items[i]: write for item in items, or use enumerate() if you need the index too."
@@ -1395,7 +1551,10 @@
           ],
           "detail": [
             {
-              "text": "fruit = [\"apple\", \"pear\"]\nfor i, name in enumerate(fruit, start=1):\n    print(i, name)    # 1 apple, 2 pear"
+              "code": {
+                "text": "fruit = [\"apple\", \"pear\"]\nfor i, name in enumerate(fruit, start=1):\n    print(i, name)    # 1 apple, 2 pear",
+                "language": "python"
+              }
             },
             {
               "text": "enumerate() gives each item with its position, counting from 0 unless you give start=."
@@ -1418,7 +1577,10 @@
           ],
           "detail": [
             {
-              "text": "names = [\"Ada\", \"Alan\", \"Grace\"]\nages = [36, 41]\nfor name, age in zip(names, ages):\n    print(name, age)    # Ada 36, Alan 41\nlist(zip(names, ages, strict=True))  # ValueError: zip() argument 2 is shorter than argument 1"
+              "code": {
+                "text": "names = [\"Ada\", \"Alan\", \"Grace\"]\nages = [36, 41]\nfor name, age in zip(names, ages):\n    print(name, age)    # Ada 36, Alan 41\nlist(zip(names, ages, strict=True))  # ValueError: zip() argument 2 is shorter than argument 1",
+                "language": "python"
+              }
             },
             {
               "text": "zip() pairs up the first items of each list, then the second, and so on. It stops at the end of the shortest list without a word, so Grace is left out above. strict=True (3.10+) makes uneven lengths an error instead."
@@ -1442,7 +1604,10 @@
           ],
           "detail": [
             {
-              "text": "n = 3\nwhile n > 0:\n    print(n)       # 3, 2, 1\n    n -= 1"
+              "code": {
+                "text": "n = 3\nwhile n > 0:\n    print(n)       # 3, 2, 1\n    n -= 1",
+                "language": "python"
+              }
             },
             {
               "text": "A while loop runs its block for as long as the test is true. Python has no do…while: write while True: and break out when you're done.\n\nWatch out: if nothing in the loop changes the test, it loops for ever. Press Ctrl+C to stop it."
@@ -1467,7 +1632,10 @@
           ],
           "detail": [
             {
-              "text": "for n in [1, 2, 3, 4, 5]:\n    if n == 2:\n        continue\n    if n == 4:\n        break\n    print(n)       # 1, 3\n\nfor n in [1, 3, 5]:\n    if n % 2 == 0:\n        break\nelse:\n    print(\"no even numbers\")  # no even numbers"
+              "code": {
+                "text": "for n in [1, 2, 3, 4, 5]:\n    if n == 2:\n        continue\n    if n == 4:\n        break\n    print(n)       # 1, 3\n\nfor n in [1, 3, 5]:\n    if n % 2 == 0:\n        break\nelse:\n    print(\"no even numbers\")  # no even numbers",
+                "language": "python"
+              }
             },
             {
               "text": "break leaves the loop at once. continue skips the rest of this time round and goes on to the next. Both act on the innermost loop only.\n\nA loop can have an else, which runs if the loop finished without a break, as in the second example."
@@ -1492,7 +1660,10 @@
           ],
           "detail": [
             {
-              "text": "command = \"go north\"\nmatch command.split():\n    case [\"quit\"]:\n        print(\"Bye\")\n    case [\"go\", direction]:\n        print(\"Going\", direction)   # Going north\n    case [\"look\" | \"examine\"]:\n        print(\"You see a door\")\n    case _:\n        print(\"Unknown command\")"
+              "code": {
+                "text": "command = \"go north\"\nmatch command.split():\n    case [\"quit\"]:\n        print(\"Bye\")\n    case [\"go\", direction]:\n        print(\"Going\", direction)   # Going north\n    case [\"look\" | \"examine\"]:\n        print(\"You see a door\")\n    case _:\n        print(\"Unknown command\")",
+                "language": "python"
+              }
             },
             {
               "text": "match (3.10+) tries each case in turn and runs the first that fits. Like switch in other languages, but there's no fall-through and no break. | means \"or\", and case _ catches anything left. A case can also take a value apart, as [\"go\", direction] does.\n\nWatch out: a plain name in a case, such as case limit:, matches anything and puts the value in that name. To compare with a constant, use a dotted name, such as Colour.RED."
@@ -1515,7 +1686,10 @@
           ],
           "detail": [
             {
-              "text": "items = list(range(12))\nif (n := len(items)) > 10:\n    print(f\"{n} items is too many\")   # 12 items is too many"
+              "code": {
+                "text": "items = list(range(12))\nif (n := len(items)) > 10:\n    print(f\"{n} items is too many\")   # 12 items is too many",
+                "language": "python"
+              }
             },
             {
               "text": "The \"walrus\" operator := gives a name a value and uses the value in the same expression, which saves working something out twice. It needs brackets in most places. Plain = can't be used inside an expression."
@@ -1545,7 +1719,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [1, 2, 3, 4]\n[n * n for n in nums]              # [1, 4, 9, 16]\n[n for n in nums if n % 2 == 0]    # [2, 4]\n[\"even\" if n % 2 == 0 else \"odd\" for n in nums]  # ['odd', 'even', 'odd', 'even']\n[x for row in [[1, 2], [3]] for x in row]        # [1, 2, 3]"
+              "code": {
+                "text": "nums = [1, 2, 3, 4]\n[n * n for n in nums]              # [1, 4, 9, 16]\n[n for n in nums if n % 2 == 0]    # [2, 4]\n[\"even\" if n % 2 == 0 else \"odd\" for n in nums]  # ['odd', 'even', 'odd', 'even']\n[x for row in [[1, 2], [3]] for x in row]        # [1, 2, 3]",
+                "language": "python"
+              }
             },
             {
               "text": "A list comprehension builds a list in one line. Read it as \"n * n, for each n in nums\". An if at the end leaves items out; an if…else before the for chooses what each item becomes. Two fors work like nested loops, outer one first, which flattens a list of lists.\n\nIf a comprehension needs more than one line to read, a for loop is clearer."
@@ -1568,7 +1745,10 @@
           ],
           "detail": [
             {
-              "text": "names = [\"Ada\", \"Grace\"]\n{name: len(name) for name in names}   # {'Ada': 3, 'Grace': 5}\nages = {\"Ada\": 36, \"Alan\": 41}\n{v: k for k, v in ages.items()}       # {36: 'Ada', 41: 'Alan'}\n{k: v for k, v in ages.items() if v > 40}  # {'Alan': 41}"
+              "code": {
+                "text": "names = [\"Ada\", \"Grace\"]\n{name: len(name) for name in names}   # {'Ada': 3, 'Grace': 5}\nages = {\"Ada\": 36, \"Alan\": 41}\n{v: k for k, v in ages.items()}       # {36: 'Ada', 41: 'Alan'}\n{k: v for k, v in ages.items() if v > 40}  # {'Alan': 41}",
+                "language": "python"
+              }
             },
             {
               "text": "Like a list comprehension, with key: value in braces. Swapping keys and values, as in the second example, loses some if two keys share a value."
@@ -1589,7 +1769,10 @@
           ],
           "detail": [
             {
-              "text": "words = [\"Cat\", \"cat\", \"Dog\"]\n{w.lower() for w in words}   # {'cat', 'dog'}, in any order\n{len(w) for w in words}      # {3}\n{n % 3 for n in range(10)}   # {0, 1, 2}"
+              "code": {
+                "text": "words = [\"Cat\", \"cat\", \"Dog\"]\n{w.lower() for w in words}   # {'cat', 'dog'}, in any order\n{len(w) for w in words}      # {3}\n{n % 3 for n in range(10)}   # {0, 1, 2}",
+                "language": "python"
+              }
             },
             {
               "text": "Braces without a colon make a set, so duplicates are dropped. The order of a set of strings can differ from one run to the next."
@@ -1613,7 +1796,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [1, 2, 3]\nsum(n * n for n in nums)           # 14\nany(n > 2 for n in nums)           # True\nall(n > 0 for n in nums)           # True\nmax(len(w) for w in [\"a\", \"abc\"])  # 3"
+              "code": {
+                "text": "nums = [1, 2, 3]\nsum(n * n for n in nums)           # 14\nany(n > 2 for n in nums)           # True\nall(n > 0 for n in nums)           # True\nmax(len(w) for w in [\"a\", \"abc\"])  # 3",
+                "language": "python"
+              }
             },
             {
               "text": "With round brackets, it's a generator expression: it makes each value as it's needed instead of building a list, so it saves memory on big inputs. Inside a function call, the call's own brackets are enough. any() is True if any value is truthy, all() if every one is."
@@ -1644,7 +1830,10 @@
           ],
           "detail": [
             {
-              "text": "def area(width, height):\n    return width * height\n\narea(3, 4)          # 12\n\ndef min_max(nums):\n    return min(nums), max(nums)\n\nlo, hi = min_max([3, 1, 4])\n(lo, hi)            # (1, 4)"
+              "code": {
+                "text": "def area(width, height):\n    return width * height\n\narea(3, 4)          # 12\n\ndef min_max(nums):\n    return min(nums), max(nums)\n\nlo, hi = min_max([3, 1, 4])\n(lo, hi)            # (1, 4)",
+                "language": "python"
+              }
             },
             {
               "text": "def names a function and its parameters. return sends a value back and ends the function at once. A function without a return gives back None. To give back several values, return a tuple and unpack it.\n\nWatch out: print() shows a value but doesn't return it, so result = area(3, 4) is None if area prints instead of returning. A function must be defined before the line that calls it runs."
@@ -1666,7 +1855,10 @@
           ],
           "detail": [
             {
-              "text": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}!\"\n\ngreet(\"Ada\")          # 'Hello, Ada!'\ngreet(\"Ada\", \"Hi\")    # 'Hi, Ada!'"
+              "code": {
+                "text": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}!\"\n\ngreet(\"Ada\")          # 'Hello, Ada!'\ngreet(\"Ada\", \"Hi\")    # 'Hi, Ada!'",
+                "language": "python"
+              }
             },
             {
               "text": "A parameter with a default can be left out of the call. Parameters with defaults must come after those without."
@@ -1689,7 +1881,10 @@
           ],
           "detail": [
             {
-              "text": "def bad(item, items=[]):\n    items.append(item)\n    return items\n\nbad(1)    # [1]\nbad(2)    # [1, 2]\n\ndef good(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items\n\ngood(1)   # [1]\ngood(2)   # [2]"
+              "code": {
+                "text": "def bad(item, items=[]):\n    items.append(item)\n    return items\n\nbad(1)    # [1]\nbad(2)    # [1, 2]\n\ndef good(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items\n\ngood(1)   # [1]\ngood(2)   # [2]",
+                "language": "python"
+              }
             },
             {
               "text": "A default value is made once, when def runs, not on each call. So a list or dict as a default is shared by every call, and remembers what earlier calls put in it. Use None as the default and make a new list inside the function."
@@ -1713,7 +1908,10 @@
           ],
           "detail": [
             {
-              "text": "def connect(host, port=80, *, timeout=10):\n    return f\"{host}:{port}, {timeout}s\"\n\nconnect(\"example.com\", timeout=5)      # 'example.com:80, 5s'\nconnect(port=8080, host=\"localhost\")   # 'localhost:8080, 10s'\nconnect(\"a\", 1, 2)                     # TypeError: connect() takes from 1 to 2 positional arguments but 3 were given"
+              "code": {
+                "text": "def connect(host, port=80, *, timeout=10):\n    return f\"{host}:{port}, {timeout}s\"\n\nconnect(\"example.com\", timeout=5)      # 'example.com:80, 5s'\nconnect(port=8080, host=\"localhost\")   # 'localhost:8080, 10s'\nconnect(\"a\", 1, 2)                     # TypeError: connect() takes from 1 to 2 positional arguments but 3 were given",
+                "language": "python"
+              }
             },
             {
               "text": "Arguments given by name can come in any order, can skip defaults, and make a call easier to read. Parameters after a lone * can only be given by name, like timeout above.\n\nArguments by position must come before arguments by name."
@@ -1739,7 +1937,10 @@
           ],
           "detail": [
             {
-              "text": "def show(*args, **kwargs):\n    print(args, kwargs)\n\nshow(1, 2, colour=\"red\")   # (1, 2) {'colour': 'red'}\nnums = [3, 4]\nopts = {\"sep\": \"-\"}\nprint(*nums, **opts)       # 3-4"
+              "code": {
+                "text": "def show(*args, **kwargs):\n    print(args, kwargs)\n\nshow(1, 2, colour=\"red\")   # (1, 2) {'colour': 'red'}\nnums = [3, 4]\nopts = {\"sep\": \"-\"}\nprint(*nums, **opts)       # 3-4",
+                "language": "python"
+              }
             },
             {
               "text": "*args collects any extra arguments by position into a tuple, and **kwargs any extra by name into a dict. Only the stars matter: args and kwargs are just the usual names.\n\nIn a call, * and ** work the other way round, spreading a list or dict out into separate arguments."
@@ -1763,7 +1964,10 @@
           ],
           "detail": [
             {
-              "text": "pairs = [(\"a\", 3), (\"b\", 2)]\nsorted(pairs, key=lambda p: p[1])   # [('b', 2), ('a', 3)]\ndouble = lambda x: x * 2\ndouble(5)                           # 10"
+              "code": {
+                "text": "pairs = [(\"a\", 3), (\"b\", 2)]\nsorted(pairs, key=lambda p: p[1])   # [('b', 2), ('a', 3)]\ndouble = lambda x: x * 2\ndouble(5)                           # 10",
+                "language": "python"
+              }
             },
             {
               "text": "lambda makes a function of one expression, whose value it returns, without needing a name or return. It's mostly used for key= in sorted(), min() and max().\n\nFor a function you'll give a name to, def is clearer, and PEP 8 recommends it over double = lambda."
@@ -1786,7 +1990,10 @@
           ],
           "detail": [
             {
-              "text": "def area(width, height):\n    \"\"\"Return the area of a rectangle.\"\"\"\n    return width * height\n\narea.__doc__     # 'Return the area of a rectangle.'"
+              "code": {
+                "text": "def area(width, height):\n    \"\"\"Return the area of a rectangle.\"\"\"\n    return width * height\n\narea.__doc__     # 'Return the area of a rectangle.'",
+                "language": "python"
+              }
             },
             {
               "text": "A string as the first line of a function's body is its docstring. help(area) shows it, and so do editors when you use the function. Say what the function does and gives back, rather than how."
@@ -1810,7 +2017,10 @@
           ],
           "detail": [
             {
-              "text": "def area(width: float, height: float) -> float:\n    return width * height\n\nnames: list[str] = []\nage: int | None = None\narea(\"2\", 3)   # '222'"
+              "code": {
+                "text": "def area(width: float, height: float) -> float:\n    return width * height\n\nnames: list[str] = []\nage: int | None = None\narea(\"2\", 3)   # '222'",
+                "language": "python"
+              }
             },
             {
               "text": "Hints say what types a function expects and gives back. Python itself ignores them when running, as the last line shows, but editors and checkers such as mypy use them to catch mistakes. list[str] needs 3.9+, and int | None 3.10+."
@@ -1834,7 +2044,10 @@
           ],
           "detail": [
             {
-              "text": "count = 0\n\ndef bump():\n    global count\n    count += 1\n\nbump()\ncount    # 1"
+              "code": {
+                "text": "count = 0\n\ndef bump():\n    global count\n    count += 1\n\nbump()\ncount    # 1",
+                "language": "python"
+              }
             },
             {
               "text": "Names given a value inside a function are local to it. A function can read a variable from outside, but assigning to the name makes a new local one instead. global lets it change the outer one, though returning the new value is usually better.\n\nWatch out: without global, count += 1 above is an UnboundLocalError: cannot access local variable 'count' where it is not associated with a value."
@@ -1866,7 +2079,10 @@
           ],
           "detail": [
             {
-              "text": "class Dog:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        return f\"{self.name} says woof\"\n\nrex = Dog(\"Rex\")\nrex.speak()     # 'Rex says woof'\nrex.name        # 'Rex'"
+              "code": {
+                "text": "class Dog:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        return f\"{self.name} says woof\"\n\nrex = Dog(\"Rex\")\nrex.speak()     # 'Rex says woof'\nrex.name        # 'Rex'",
+                "language": "python"
+              }
             },
             {
               "text": "A class is a type you define. __init__ sets up each new object, and self is the object itself: every method takes it first, and Python passes it for you. Attributes are made by assigning to self.something.\n\nWatch out: leaving out self gives TypeError: Dog.speak() takes 0 positional arguments but 1 was given. For a class that only holds data, see @dataclass in the dataclasses module."
@@ -1897,7 +2113,10 @@
           ],
           "detail": [
             {
-              "text": "text = \"abc\"\ntry:\n    n = int(text)\nexcept ValueError as e:\n    print(\"Not a number:\", e)   # Not a number: invalid literal for int() with base 10: 'abc'\n    n = 0"
+              "code": {
+                "text": "text = \"abc\"\ntry:\n    n = int(text)\nexcept ValueError as e:\n    print(\"Not a number:\", e)   # Not a number: invalid literal for int() with base 10: 'abc'\n    n = 0",
+                "language": "python"
+              }
             },
             {
               "text": "If a line in try raises the error named, Python jumps to the except block instead of stopping. as e gives you the error, to show its message. Catch several with except (ValueError, TypeError):.\n\nWatch out: catch only the errors you expect. A bare except: or except Exception: also hides real bugs, such as a misspelt name."
@@ -1920,7 +2139,10 @@
           ],
           "detail": [
             {
-              "text": "try:\n    n = int(\"42\")\nexcept ValueError:\n    print(\"Not a number\")\nelse:\n    print(\"Got\", n)     # Got 42\nfinally:\n    print(\"Done\")       # Done"
+              "code": {
+                "text": "try:\n    n = int(\"42\")\nexcept ValueError:\n    print(\"Not a number\")\nelse:\n    print(\"Got\", n)     # Got 42\nfinally:\n    print(\"Done\")       # Done",
+                "language": "python"
+              }
             },
             {
               "text": "else runs only if try raised no error, which keeps the try block down to the line that might fail. finally always runs, error or not, even after a return, for tidying up such as closing a connection. For files, with does that for you."
@@ -1944,7 +2166,10 @@
           ],
           "detail": [
             {
-              "text": "def set_age(age):\n    if age < 0:\n        raise ValueError(f\"age can't be negative: {age}\")\n    return age\n\nset_age(-1)   # ValueError: age can't be negative: -1\n\nclass OutOfStock(Exception):\n    pass"
+              "code": {
+                "text": "def set_age(age):\n    if age < 0:\n        raise ValueError(f\"age can't be negative: {age}\")\n    return age\n\nset_age(-1)   # ValueError: age can't be negative: -1\n\nclass OutOfStock(Exception):\n    pass",
+                "language": "python"
+              }
             },
             {
               "text": "raise stops the function and passes the error up to whoever called it, until a try catches it. Pick the built-in error that fits: ValueError for a bad value, TypeError for the wrong type. Make your own by subclassing Exception, as in the last two lines.\n\nInside an except block, raise on its own raises the same error again."
@@ -1968,10 +2193,16 @@
           ],
           "detail": [
             {
-              "text": "def average(prices):\n    return sum(prices) / len(prices)\n\nprint(average([]))"
+              "code": {
+                "text": "def average(prices):\n    return sum(prices) / len(prices)\n\nprint(average([]))",
+                "language": "python"
+              }
             },
             {
-              "text": "Traceback (most recent call last):\n  File \"/home/ada/shop.py\", line 4, in <module>\n    print(average([]))\n          ~~~~~~~^^^^\n  File \"/home/ada/shop.py\", line 2, in average\n    return sum(prices) / len(prices)\n           ~~~~~~~~~~~~^~~~~~~~~~~~~\nZeroDivisionError: division by zero"
+              "code": {
+                "text": "Traceback (most recent call last):\n  File \"/home/ada/shop.py\", line 4, in <module>\n    print(average([]))\n          ~~~~~~~^^^^\n  File \"/home/ada/shop.py\", line 2, in average\n    return sum(prices) / len(prices)\n           ~~~~~~~~~~~~^~~~~~~~~~~~~\nZeroDivisionError: division by zero",
+                "title": "Output"
+              }
             },
             {
               "text": "Running the first example, saved as shop.py, prints the second. Python prints a traceback when an error isn't caught. The last line names the error and says what went wrong. Just above it is the line of code that failed, with its file and line number. Further up are the calls that led there, oldest first. Look for the lowest line from your own file: that's usually where to fix it. The ~ and ^ marks underline the part of the line that failed (3.11+)."
@@ -1995,7 +2226,10 @@
           ],
           "detail": [
             {
-              "text": "if x > 3\n    print(\"big\")"
+              "code": {
+                "text": "if x > 3\n    print(\"big\")",
+                "language": "python"
+              }
             },
             {
               "text": "The example gives SyntaxError: expected ':'. Python checks the whole file before running any of it, so nothing runs. The caret (^) shows where it got confused, but the mistake is often on the line before, such as a bracket that was never closed. Python also gives a SyntaxError for Python 2 code, such as print without brackets."
@@ -2018,7 +2252,10 @@
           ],
           "detail": [
             {
-              "text": "def greet():\nprint(\"hi\")"
+              "code": {
+                "text": "def greet():\nprint(\"hi\")",
+                "language": "python"
+              }
             },
             {
               "text": "The example gives IndentationError: expected an indented block after function definition on line 1. Also common: unexpected indent, for a line indented when it shouldn't be, and unindent does not match any outer indentation level, when a line lines up with nothing above it. Set your editor to put 4 spaces when you press Tab."
@@ -2040,7 +2277,10 @@
           ],
           "detail": [
             {
-              "text": "prnt(\"hi\")    # NameError: name 'prnt' is not defined. Did you mean: 'print'?"
+              "code": {
+                "text": "prnt(\"hi\")    # NameError: name 'prnt' is not defined. Did you mean: 'print'?",
+                "language": "python"
+              }
             },
             {
               "text": "Check the spelling and capitals, that the variable was given a value earlier on every path through the code, and that the module was imported. Python often suggests the name you meant. A name made inside a function doesn't exist outside it."
@@ -2064,7 +2304,10 @@
           ],
           "detail": [
             {
-              "text": "\"Age: \" + 42   # TypeError: can only concatenate str (not \"int\") to str\nlen(5)         # TypeError: object of type 'int' has no len()\nresult = None\nresult[0]      # TypeError: 'NoneType' object is not subscriptable\ndef area(w, h):\n    return w * h\narea(3)        # TypeError: area() missing 1 required positional argument: 'h'"
+              "code": {
+                "text": "\"Age: \" + 42   # TypeError: can only concatenate str (not \"int\") to str\nlen(5)         # TypeError: object of type 'int' has no len()\nresult = None\nresult[0]      # TypeError: 'NoneType' object is not subscriptable\ndef area(w, h):\n    return w * h\narea(3)        # TypeError: area() missing 1 required positional argument: 'h'",
+                "language": "python"
+              }
             },
             {
               "text": "The message names the types involved. Mixing text and numbers is the commonest cause: convert with str() or int(). 'NoneType' in the message means a value is None, often from a function that didn't return anything, or from a method such as sort() that changes in place. Calling a function with the wrong number of arguments is also a TypeError."
@@ -2086,7 +2329,10 @@
           ],
           "detail": [
             {
-              "text": "int(\"twelve\")   # ValueError: invalid literal for int() with base 10: 'twelve'\nimport math\nmath.sqrt(-1)   # ValueError: expected a nonnegative input, got -1.0"
+              "code": {
+                "text": "int(\"twelve\")   # ValueError: invalid literal for int() with base 10: 'twelve'\nimport math\nmath.sqrt(-1)   # ValueError: expected a nonnegative input, got -1.0",
+                "language": "python"
+              }
             },
             {
               "text": "Most often from int() or float() given text that isn't a number, such as \"\" from an empty input. Catch it with try and except ValueError to ask again. Also from unpacking the wrong number of items."
@@ -2108,7 +2354,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [10, 20, 30]\nnums[3]        # IndexError: list index out of range\n[][0]          # IndexError: list index out of range"
+              "code": {
+                "text": "nums = [10, 20, 30]\nnums[3]        # IndexError: list index out of range\n[][0]          # IndexError: list index out of range",
+                "language": "python"
+              }
             },
             {
               "text": "Indexes run from 0 to len - 1, so a 3-item list has no item 3. Often the result of counting from 1, or of reading the first item of an empty list. Check with if nums: first, or use nums[-1] for the last item."
@@ -2129,7 +2378,10 @@
           ],
           "detail": [
             {
-              "text": "ages = {\"Ada\": 36}\nages[\"ada\"]    # KeyError: 'ada'"
+              "code": {
+                "text": "ages = {\"Ada\": 36}\nages[\"ada\"]    # KeyError: 'ada'",
+                "language": "python"
+              }
             },
             {
               "text": "The message is the missing key itself. Check its spelling and case, and its type: the key 1 and the key \"1\" are different. Use get() with a default, or check with in, when a key may be missing."
@@ -2151,7 +2403,10 @@
           ],
           "detail": [
             {
-              "text": "nums = [1, 2]\nnums.push(3)   # AttributeError: 'list' object has no attribute 'push'"
+              "code": {
+                "text": "nums = [1, 2]\nnums.push(3)   # AttributeError: 'list' object has no attribute 'push'",
+                "language": "python"
+              }
             },
             {
               "text": "Usually a method from another language, such as push for append or length for len(), or a value of a different type than you thought, often None. Python 3.15 suggests the method you meant. dir(value) lists the names it does have."
@@ -2172,7 +2427,10 @@
           ],
           "detail": [
             {
-              "text": "total, count = 10, 0\ntotal / count  # ZeroDivisionError: division by zero"
+              "code": {
+                "text": "total, count = 10, 0\ntotal / count  # ZeroDivisionError: division by zero",
+                "language": "python"
+              }
             },
             {
               "text": "Also from // and %. Often an average of an empty list. Check the divisor first: total / count if count else 0."
@@ -2195,7 +2453,10 @@
           ],
           "detail": [
             {
-              "text": "open(\"data.txt\")   # FileNotFoundError: [Errno 2] No such file or directory: 'data.txt'"
+              "code": {
+                "text": "open(\"data.txt\")   # FileNotFoundError: [Errno 2] No such file or directory: 'data.txt'",
+                "language": "python"
+              }
             },
             {
               "text": "A relative path such as data.txt is looked for in the current working directory, which is where the script was started from, not the folder the script is in. Path(__file__).parent / \"data.txt\" finds a file beside the script. Also check the extension, as Windows hides it by default."
@@ -2217,7 +2478,10 @@
           ],
           "detail": [
             {
-              "text": "import reqeusts   # ModuleNotFoundError: No module named 'reqeusts'"
+              "code": {
+                "text": "import reqeusts   # ModuleNotFoundError: No module named 'reqeusts'",
+                "language": "python"
+              }
             },
             {
               "text": "For a module from PyPI, install it with python3 -m pip install, into the same Python, or the same virtual environment, that runs the script. The name you install can differ from the one you import: pip install pillow gives import PIL."
@@ -2248,7 +2512,10 @@
           ],
           "detail": [
             {
-              "text": "with open(\"notes.txt\", encoding=\"utf-8\") as f:\n    text = f.read()          # the whole file\n\nwith open(\"notes.txt\", encoding=\"utf-8\") as f:\n    for line in f:           # one line at a time\n        print(line.rstrip(\"\\n\"))  # first, second"
+              "code": {
+                "text": "with open(\"notes.txt\", encoding=\"utf-8\") as f:\n    text = f.read()          # the whole file\n\nwith open(\"notes.txt\", encoding=\"utf-8\") as f:\n    for line in f:           # one line at a time\n        print(line.rstrip(\"\\n\"))  # first, second",
+                "language": "python"
+              }
             },
             {
               "text": "with closes the file when its block ends, even after an error. Looping over the file gives one line at a time, each still ending in \\n, which rstrip() takes off. f.readlines() gives a list of the lines.\n\nGive encoding=\"utf-8\": until Python 3.15, the default depends on the computer, and on Windows it often isn't UTF-8."
@@ -2273,7 +2540,10 @@
           ],
           "detail": [
             {
-              "text": "with open(\"out.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"first line\\n\")\n    print(\"second line\", file=f)\n\nwith open(\"out.txt\", \"a\", encoding=\"utf-8\") as f:\n    f.write(\"added to the end\\n\")"
+              "code": {
+                "text": "with open(\"out.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"first line\\n\")\n    print(\"second line\", file=f)\n\nwith open(\"out.txt\", \"a\", encoding=\"utf-8\") as f:\n    f.write(\"added to the end\\n\")",
+                "language": "python"
+              }
             },
             {
               "text": "\"w\" makes the file, or empties it first if it's already there. \"a\" adds to the end, and \"x\" fails if the file exists. write() doesn't add a new line: put \\n in yourself, or use print(…, file=f)."
@@ -2299,7 +2569,10 @@
           ],
           "detail": [
             {
-              "text": "import math\nmath.sqrt(16)       # 4.0\nfrom math import pi, floor\nfloor(pi)           # 3\nimport datetime as dt\ndt.date(2025, 1, 31).year   # 2025"
+              "code": {
+                "text": "import math\nmath.sqrt(16)       # 4.0\nfrom math import pi, floor\nfloor(pi)           # 3\nimport datetime as dt\ndt.date(2025, 1, 31).year   # 2025",
+                "language": "python"
+              }
             },
             {
               "text": "import math gives you math.anything. from math import pi brings in just that name, and as gives a shorter one. Avoid from module import *, which hides where names came from. Your own file, such as helpers.py beside the script, is imported as import helpers.\n\nWatch out: don't name your own file after a module you use, such as random.py. Python imports your file instead, and random.randint() fails with an AttributeError. Since 3.13, the message suggests renaming the file."
@@ -2323,7 +2596,10 @@
           ],
           "detail": [
             {
-              "text": "def main():\n    print(\"Running\")    # Running\n\nif __name__ == \"__main__\":\n    main()"
+              "code": {
+                "text": "def main():\n    print(\"Running\")    # Running\n\nif __name__ == \"__main__\":\n    main()",
+                "language": "python"
+              }
             },
             {
               "text": "__name__ is \"__main__\" when you run the file itself, but the module's name when another file imports it. So code under this line runs when you run the file, and not when you import its functions somewhere else."
@@ -2349,7 +2625,10 @@
           ],
           "detail": [
             {
-              "text": "import random\nrandom.randint(1, 6)          # a dice roll\nrandom.random()               # 0 up to but not including 1\nrandom.choice([\"a\", \"b\"])     # one item\nrandom.sample(range(50), 6)   # 6 different items\ncards = [1, 2, 3]\nrandom.shuffle(cards)         # in place; gives None\nrandom.seed(42)               # the same numbers each run"
+              "code": {
+                "text": "import random\nrandom.randint(1, 6)          # a dice roll\nrandom.random()               # 0 up to but not including 1\nrandom.choice([\"a\", \"b\"])     # one item\nrandom.sample(range(50), 6)   # 6 different items\ncards = [1, 2, 3]\nrandom.shuffle(cards)         # in place; gives None\nrandom.seed(42)               # the same numbers each run",
+                "language": "python"
+              }
             },
             {
               "text": "randint() includes both ends, unlike range() and randrange(). seed() makes a run repeatable, which helps with testing. For passwords or tokens, use the secrets module, not random."
@@ -2376,7 +2655,10 @@
           ],
           "detail": [
             {
-              "text": "import math\nmath.pi          # 3.141592653589793\nmath.floor(2.7)  # 2\nmath.ceil(2.1)   # 3\nmath.sqrt(16)    # 4.0\nmath.gcd(12, 18) # 6\nmath.dist((0, 0), (3, 4))  # 5.0"
+              "code": {
+                "text": "import math\nmath.pi          # 3.141592653589793\nmath.floor(2.7)  # 2\nmath.ceil(2.1)   # 3\nmath.sqrt(16)    # 4.0\nmath.gcd(12, 18) # 6\nmath.dist((0, 0), (3, 4))  # 5.0",
+                "language": "python"
+              }
             },
             {
               "text": "math holds the usual functions and constants: sqrt, floor, ceil, pi, e, sin and cos (in radians, with radians() and degrees() to convert), log, gcd, factorial and isclose. abs(), round(), min(), max() and pow() are built in, so need no import."
@@ -2403,7 +2685,10 @@
           ],
           "detail": [
             {
-              "text": "from datetime import date, datetime, timedelta\ntoday = date.today()\nnow = datetime.now()\n(date(2025, 12, 25) - date(2025, 12, 1)).days  # 24\ndate(2025, 1, 31) + timedelta(days=1)          # datetime.date(2025, 2, 1)\ndatetime(2025, 3, 9, 14, 5).strftime(\"%d/%m/%Y %H:%M\")  # '09/03/2025 14:05'\ndatetime.strptime(\"09/03/2025\", \"%d/%m/%Y\").month    # 3\ndate.fromisoformat(\"2025-03-09\").isoformat()         # '2025-03-09'"
+              "code": {
+                "text": "from datetime import date, datetime, timedelta\ntoday = date.today()\nnow = datetime.now()\n(date(2025, 12, 25) - date(2025, 12, 1)).days  # 24\ndate(2025, 1, 31) + timedelta(days=1)          # datetime.date(2025, 2, 1)\ndatetime(2025, 3, 9, 14, 5).strftime(\"%d/%m/%Y %H:%M\")  # '09/03/2025 14:05'\ndatetime.strptime(\"09/03/2025\", \"%d/%m/%Y\").month    # 3\ndate.fromisoformat(\"2025-03-09\").isoformat()         # '2025-03-09'",
+                "language": "python"
+              }
             },
             {
               "text": "date is a day, datetime a day and time, and timedelta a length of time. Subtracting two dates gives a timedelta. strftime() turns one into text, strptime() reads text: %d day, %m month, %Y year, %H hour (24-hour), %M minute, %S second.\n\nWatch out: the module and its main type share a name, so after import datetime you write datetime.datetime.now()."
@@ -2430,7 +2715,10 @@
           ],
           "detail": [
             {
-              "text": "from pathlib import Path\np = Path(\"reports\") / \"2025\" / \"summary.txt\"\np.name          # 'summary.txt'\np.stem          # 'summary'\np.suffix        # '.txt'\np.parent.name   # '2025'\np.exists()      # False\np.parent.mkdir(parents=True, exist_ok=True)\np.write_text(\"hello\", encoding=\"utf-8\")\np.read_text(encoding=\"utf-8\")   # 'hello'\n[f.name for f in Path(\"reports/2025\").glob(\"*.txt\")]  # ['summary.txt']"
+              "code": {
+                "text": "from pathlib import Path\np = Path(\"reports\") / \"2025\" / \"summary.txt\"\np.name          # 'summary.txt'\np.stem          # 'summary'\np.suffix        # '.txt'\np.parent.name   # '2025'\np.exists()      # False\np.parent.mkdir(parents=True, exist_ok=True)\np.write_text(\"hello\", encoding=\"utf-8\")\np.read_text(encoding=\"utf-8\")   # 'hello'\n[f.name for f in Path(\"reports/2025\").glob(\"*.txt\")]  # ['summary.txt']",
+                "language": "python"
+              }
             },
             {
               "text": "A Path joins with /, using the right separator for Windows, macOS or Linux. It can read and write a whole file in one line, make folders, list them with glob() (rglob() for subfolders too), and check whether something exists. Path.home() is the user's home folder, and Path.cwd() the current one."
@@ -2455,7 +2743,10 @@
           ],
           "detail": [
             {
-              "text": "import json\ndata = {\"name\": \"Ada\", \"langs\": [\"en\", \"fr\"], \"admin\": True}\ntext = json.dumps(data)\ntext                        # '{\"name\": \"Ada\", \"langs\": [\"en\", \"fr\"], \"admin\": true}'\njson.loads(text)[\"langs\"]   # ['en', 'fr']\n\nwith open(\"data.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump(data, f, indent=2)\nwith open(\"data.json\", encoding=\"utf-8\") as f:\n    data = json.load(f)"
+              "code": {
+                "text": "import json\ndata = {\"name\": \"Ada\", \"langs\": [\"en\", \"fr\"], \"admin\": True}\ntext = json.dumps(data)\ntext                        # '{\"name\": \"Ada\", \"langs\": [\"en\", \"fr\"], \"admin\": true}'\njson.loads(text)[\"langs\"]   # ['en', 'fr']\n\nwith open(\"data.json\", \"w\", encoding=\"utf-8\") as f:\n    json.dump(data, f, indent=2)\nwith open(\"data.json\", encoding=\"utf-8\") as f:\n    data = json.load(f)",
+                "language": "python"
+              }
             },
             {
               "text": "dumps() and loads() (s for string) turn data into JSON text and back. dump() and load() write to and read from a file. indent= makes it readable. JSON's true, false and null become True, False and None.\n\nWatch out: JSON keys are always strings, so {1: \"a\"} comes back as {\"1\": \"a\"}, and tuples come back as lists."
@@ -2486,7 +2777,10 @@
           ],
           "detail": [
             {
-              "text": "python3 --version     # macOS and Linux\npy --version          # Windows"
+              "code": {
+                "text": "python3 --version     # macOS and Linux\npy --version          # Windows",
+                "language": "bash"
+              }
             },
             {
               "text": "This sheet is checked on Python 3.14 and 3.15. Features that need a fairly recent version say so, such as match (3.10+).\n\nOn Windows, py and python both run the newest Python installed. On macOS and Linux, use python3: python may be missing. Inside Python, import sys then sys.version shows it."
@@ -2512,7 +2806,10 @@
           ],
           "detail": [
             {
-              "text": "python3 hello.py      # run a file\npython3               # interactive shell\nexit                  # leave the shell"
+              "code": {
+                "text": "python3 hello.py      # run a file\npython3               # interactive shell\nexit                  # leave the shell",
+                "language": "bash"
+              }
             },
             {
               "text": "Run a script from the folder it's in, or give its path. With no file, python3 starts the interactive shell, where each line runs as you type it and its value is shown: handy for trying things out. Leave with exit (3.13+; exit() before that), or Ctrl+D (Ctrl+Z then Enter on Windows). On Windows, use py in place of python3."
@@ -2537,7 +2834,10 @@
           ],
           "detail": [
             {
-              "text": "python3 -m venv .venv\nsource .venv/bin/activate      # macOS and Linux\n.venv\\Scripts\\activate.bat     # Windows Command Prompt\n.venv\\Scripts\\Activate.ps1     # Windows PowerShell\ndeactivate                     # when you're done"
+              "code": {
+                "text": "python3 -m venv .venv\nsource .venv/bin/activate      # macOS and Linux\n.venv\\Scripts\\activate.bat     # Windows Command Prompt\n.venv\\Scripts\\Activate.ps1     # Windows PowerShell\ndeactivate                     # when you're done",
+                "language": "bash"
+              }
             },
             {
               "text": "A virtual environment is a folder with its own copy of Python's packages, so each project can have the ones it needs without clashing. Make one per project, activate it in each new terminal, and the prompt shows its name. python and pip then use it, on every system.\n\nDon't put the .venv folder in version control: list the packages in requirements.txt instead. Since 3.13, venv adds a .gitignore that keeps it out of Git. If PowerShell refuses to run Activate.ps1, allow scripts with Set-ExecutionPolicy RemoteSigned -Scope CurrentUser."
@@ -2563,7 +2863,10 @@
           ],
           "detail": [
             {
-              "text": "python3 -m pip install requests\npython3 -m pip install --upgrade requests\npython3 -m pip list\npython3 -m pip freeze > requirements.txt\npython3 -m pip install -r requirements.txt\npython3 -m pip uninstall requests"
+              "code": {
+                "text": "python3 -m pip install requests\npython3 -m pip install --upgrade requests\npython3 -m pip list\npython3 -m pip freeze > requirements.txt\npython3 -m pip install -r requirements.txt\npython3 -m pip uninstall requests",
+                "language": "bash"
+              }
             },
             {
               "text": "pip installs packages from PyPI, the Python Package Index. python3 -m pip makes sure it installs for the same Python that runs your code (py -m pip on Windows). In an active virtual environment, plain pip does the same. uninstall asks before it removes anything.\n\nWatch out: error: externally-managed-environment means the system's Python, as on macOS with Homebrew and many Linux systems, won't let pip install into it. Make a virtual environment and install there."

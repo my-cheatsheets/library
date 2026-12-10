@@ -7,6 +7,9 @@ Edit the text here, not the JSON. Every example is run by verify.py.
 In the examples, a comment written "#> value" is the value the line gives, or what it
 prints, and "#@ value" is what the variable at the start of the line holds afterwards.
 verify.py checks both. On the sheet, each is shown as a plain "# value" comment.
+
+Each example is a code block in its entry's detail. Answers stay as text: the format
+doesn't allow code blocks in them.
 """
 import json
 import re
@@ -21,12 +24,13 @@ MARKER = re.compile(r"#[>@] ")
 
 class Entry:
     """One idea. `answer` is a line of code (or a short line of text if `answer_is_code`
-    is False). `code` is a longer example, `note` the explanation and common mistake.
+    is False). `code` is a longer example, shown as a code block, and `note` the explanation
+    and common mistake.
 
     For verify.py: `setup` runs first, hidden. `stdin` is what input() reads.
     `syntax_error` means `code` must fail to compile with that message, instead of run.
     `shell` means the code is shell commands, which verify.py runs separately.
-    `output` is what running `code` as a script prints, shown after it.
+    `output` is what running `code` as a script prints, shown after it in its own block.
     """
 
     def __init__(self, id, label, answer, code=None, note=None, alt=(), answer_is_code=True,
@@ -48,9 +52,10 @@ class Entry:
         entry["answer"] = [{"text": shown(self.answer)}]
         detail = []
         if self.code:
-            detail.append({"text": shown(self.code.strip("\n"))})
+            language = "bash" if self.shell else "python"
+            detail.append({"code": {"text": shown(self.code.strip("\n")), "language": language}})
         if self.output:
-            detail.append({"text": self.output.strip("\n")})
+            detail.append({"code": {"text": self.output.strip("\n"), "title": "Output"}})
         if self.note:
             detail.append({"text": self.note})
         if detail:
@@ -88,10 +93,11 @@ print()                   # just a new line
           alt=["Output", "Display", "Console", "echo", "printf", "console.log"]),
         E("input", "Ask the user for input", 'name = input("Your name? ")',
           code='''
+name = input("Your name? ")
 age = int(input("Age? "))
 print(age + 1)  #> 42
 ''',
-          stdin="41\n",
+          stdin="Ada\n41\n",
           note="input shows the prompt, waits for the user to press Enter, and gives back what they typed as a string, without the new line.\n\nWatch out: it's always a string, even if they typed a number. Convert it with int() or float() before doing sums: \"41\" + 1 is a TypeError.",
           alt=["Read input", "Keyboard", "Prompt", "stdin", "raw_input"]),
         E("comments", "Comments", '# A comment runs from the hash to the end of the line',
@@ -219,6 +225,7 @@ nums                   #> None
           alt=["None", "null", "nil", "Nothing", "Empty value", "NoneType"]),
         E("converting", "Convert between types", 'int("42")  #> 42',
           code='''
+int("42")      #> 42
 float("3.5")   #> 3.5
 str(42)        #> '42'
 int(3.99)      #> 3
@@ -232,6 +239,10 @@ list("abc")    #> ['a', 'b', 'c']
           alt=["Convert", "Cast", "Type conversion", "parseInt", "String to number", "Number to string", "int()", "str()"]),
         E("truthiness", "True or false in an if", 'if items:  # true if items isn\'t empty',
           code='''
+items = [1]
+if items:    # true if items isn't empty
+    print("not empty")  #> not empty
+
 bool(0)      #> False
 bool(0.0)    #> False
 bool("")     #> False
@@ -349,6 +360,7 @@ s                        #> 'abc'
           alt=["Replace", "Substitute", "Find and replace", "Remove characters", "sub"]),
         E("case", "Upper and lower case", '"Hello".upper()  #> \'HELLO\'',
           code='''
+"Hello".upper()        #> 'HELLO'
 "Hello".lower()        #> 'hello'
 "hello world".title()  #> 'Hello World'
 "hello world".capitalize()  #> 'Hello world'
@@ -369,6 +381,7 @@ s                        #> 'abc'
           alt=["startswith", "endswith", "Prefix", "Suffix", "isdigit", "isalpha", "Is it a number"]),
         E("str-in", "Search in a string", '"py" in "happy"  #> True',
           code='''
+"py" in "happy"        #> True
 "Py" in "happy"        #> False
 "happy".find("p")      #> 2
 "happy".find("z")      #> -1
@@ -551,6 +564,7 @@ a ^ b      #> {1, 2, 4}
     ("dicts", "Dictionaries", [
         E("dict-make", "Make a dictionary", 'ages = {"Ada": 36, "Alan": 41}',
           code='''
+ages = {"Ada": 36, "Alan": 41}
 empty = {}
 d = dict(a=1, b=2)
 d                               #> {'a': 1, 'b': 2}
@@ -607,6 +621,7 @@ list(ages.values())             #> [36, 41]
           alt=["items", "keys", "values", "Iterate", "Loop", "for each"]),
         E("dict-in", "Check for a key", '"Ada" in ages  #> True',
           code='''
+"Ada" in ages           #> True
 "Bob" in ages           #> False
 "Bob" not in ages       #> True
 36 in ages              #> False
@@ -660,6 +675,8 @@ a is b              #> False
           alt=["Equals", "Not equal", "Greater than", "Less than", "is", "Comparison operators", "==="]),
         E("logic", "and, or and not", 'if age >= 18 and not banned:',
           code='''
+age, banned = 20, False
+age >= 18 and not banned  #> True
 x = 0
 x == 1 or x == 2     #> False
 x == 1 or 2          #> 2

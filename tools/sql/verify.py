@@ -3,6 +3,9 @@
     python3 tools/sql/verify.py           # check, print a summary
     python3 tools/sql/verify.py -v        # also print every example's result
 
+Every code block and every query in an answer is an example. A query that's in both, on one
+line in the answer and laid out in a block, runs both ways and counts twice.
+
 Each example runs in a fresh in-memory copy of the sample database (SCHEMA and SETUP in
 build.py), with foreign keys on. An example with expect=[...] must return exactly those
 rows, in any order. Examples marked run=False, such as SQL Server's TOP, are listed as

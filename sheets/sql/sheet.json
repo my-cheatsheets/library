@@ -86,7 +86,9 @@
               "text": "Every example on this sheet uses the same three small tables. referred_by is the id of the customer who recommended them. Bob has no email, Eve has no city, and Eve has never ordered."
             },
             {
-              "text": "id | name | city  | email            | referred_by\n 1 | Ann  | Leeds | ann@example.com  | NULL\n 2 | Bob  | York  | NULL             | 1\n 3 | Cara | Leeds | cara@example.com | 1\n 4 | Dev  | Bath  | dev@example.com  | 3\n 5 | Eve  | NULL  | eve@example.com  | NULL"
+              "code": {
+                "text": "id | name | city  | email            | referred_by\n 1 | Ann  | Leeds | ann@example.com  | NULL\n 2 | Bob  | York  | NULL             | 1\n 3 | Cara | Leeds | cara@example.com | 1\n 4 | Dev  | Bath  | dev@example.com  | 3\n 5 | Eve  | NULL  | eve@example.com  | NULL"
+              }
             }
           ]
         },
@@ -103,7 +105,9 @@
               "text": "Nobody has ordered the rug."
             },
             {
-              "text": "id | name   | category | price\n 1 | Teapot | Kitchen  | 24.00\n 2 | Mug    | Kitchen  |  6.50\n 3 | Lamp   | Home     | 35.00\n 4 | Rug    | Home     | 80.00"
+              "code": {
+                "text": "id | name   | category | price\n 1 | Teapot | Kitchen  | 24.00\n 2 | Mug    | Kitchen  |  6.50\n 3 | Lamp   | Home     | 35.00\n 4 | Rug    | Home     | 80.00"
+              }
             }
           ]
         },
@@ -120,7 +124,9 @@
               "text": "Each order is one product. Order 7 was a guest checkout, so it has no customer."
             },
             {
-              "text": "id | customer_id | product_id | quantity | ordered_on\n 1 | 1           | 1          | 1        | 2026-01-05\n 2 | 1           | 2          | 4        | 2026-01-05\n 3 | 2           | 3          | 1        | 2026-02-11\n 4 | 3           | 2          | 2        | 2026-02-20\n 5 | 3           | 1          | 1        | 2026-03-02\n 6 | 4           | 2          | 6        | 2026-03-15\n 7 | NULL        | 3          | 1        | 2026-03-20"
+              "code": {
+                "text": "id | customer_id | product_id | quantity | ordered_on\n 1 | 1           | 1          | 1        | 2026-01-05\n 2 | 1           | 2          | 4        | 2026-01-05\n 3 | 2           | 3          | 1        | 2026-02-11\n 4 | 3           | 2          | 2        | 2026-02-20\n 5 | 3           | 1          | 1        | 2026-03-02\n 6 | 4           | 2          | 6        | 2026-03-15\n 7 | NULL        | 3          | 1        | 2026-03-20"
+              }
             },
             {
               "text": "The Create a table entry, under Tables, shows how these tables are made."
@@ -228,6 +234,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name AS customer, city AS town\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "AS gives a result column a new name, called an alias. AS is optional: name customer works too."
             },
             {
@@ -282,6 +294,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name, price,\n       ROUND(price * 1.2, 2) AS with_vat\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Any expression can be a column: + - * / and functions such as ROUND."
             },
             {
@@ -307,13 +325,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name,\n       CASE\n         WHEN price < 10 THEN 'cheap'\n         WHEN price < 50 THEN 'mid'\n         ELSE 'dear'\n       END AS band\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "The first WHEN that's true wins, so order them with care. With no ELSE, a row no WHEN matches gets NULL."
             },
             {
               "text": "To compare one value with a list of others, there's a shorter form:"
             },
             {
-              "text": "SELECT name,\n       CASE category WHEN 'Kitchen' THEN 'K' WHEN 'Home' THEN 'H' END AS code\nFROM products;"
+              "code": {
+                "text": "SELECT name,\n       CASE category\n         WHEN 'Kitchen' THEN 'K'\n         WHEN 'Home' THEN 'H'\n       END AS code\nFROM products;",
+                "language": "sql"
+              }
             },
             {
               "text": "CASE works anywhere a value can go, including ORDER BY, GROUP BY and inside SUM or COUNT."
@@ -335,6 +362,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name || ' (' || city || ')' AS label\nFROM customers;",
+                "language": "sql"
+              }
+            },
             {
               "text": "|| is standard, and works in PostgreSQL, SQLite, Oracle and SQL Server 2025."
             },
@@ -364,6 +397,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name,\n       COALESCE(email, 'no email') AS email\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "COALESCE returns the first of its values that isn't NULL. It's standard and works everywhere."
             },
             {
@@ -388,6 +427,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT id,\n       CAST(quantity AS DECIMAL(10, 2)) AS qty\nFROM orders;",
+                "language": "sql"
+              }
+            },
             {
               "text": "CAST(value AS type) is standard. PostgreSQL also has the shorthand value::type."
             },
@@ -420,6 +465,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE city = 'Leeds';",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Keeps only the rows where the condition is true."
             },
             {
@@ -442,6 +493,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM products\nWHERE category <> 'Kitchen';",
+                "language": "sql"
+              }
+            },
             {
               "text": "<> is standard. != also works in all five databases."
             },
@@ -470,6 +527,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE quantity > 1\n  AND (product_id = 1 OR product_id = 2);",
+                "language": "sql"
+              }
+            },
+            {
               "text": "AND is worked out before OR, just as × comes before +. Without the brackets, this would find big orders of teapots, and every order of mugs."
             },
             {
@@ -495,6 +558,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE city IN ('Leeds', 'York');",
+                "language": "sql"
+              }
+            },
+            {
               "text": "The same as city = 'Leeds' OR city = 'York'. NOT IN finds the rest, but beware of NULLs. See NOT IN and NULL, under Subqueries."
             }
           ]
@@ -514,13 +583,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE ordered_on BETWEEN '2026-02-01'\n                     AND '2026-02-28';",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Includes both ends, so it's the same as >= '2026-02-01' AND <= '2026-02-28'."
             },
             {
               "text": "With date-and-time values, '2026-02-28' means midnight at the start of that day, so almost all of the 28th is left out. Use a half-open range instead:"
             },
             {
-              "text": "SELECT id FROM orders WHERE ordered_on >= '2026-02-01' AND ordered_on < '2026-03-01';"
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE ordered_on >= '2026-02-01'\n  AND ordered_on < '2026-03-01';",
+                "language": "sql"
+              }
             },
             {
               "text": "Standard SQL writes a date as DATE '2026-02-01'. PostgreSQL, MySQL and Oracle accept that. SQL Server and SQLite take the text '2026-02-01', which PostgreSQL and MySQL also accept. In Oracle, the text only works if it matches the session's date format, so use DATE '…' there."
@@ -547,6 +625,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE name LIKE 'A%';",
+                "language": "sql"
+              }
+            },
+            {
               "text": "% matches any run of characters, or none. _ matches exactly one. So '%a' is text ending in a, and 'B_b' matches Bob."
             },
             {
@@ -556,7 +640,10 @@
               "text": "To look for a real % or _, mark it with an escape character:"
             },
             {
-              "text": "SELECT name FROM products WHERE name LIKE '%50!%%' ESCAPE '!';"
+              "code": {
+                "text": "SELECT name\nFROM products\nWHERE name LIKE '%50!%%' ESCAPE '!';",
+                "language": "sql"
+              }
             },
             {
               "text": "For full regular expressions: ~ in PostgreSQL, REGEXP in MySQL, and REGEXP_LIKE in Oracle and SQL Server 2025."
@@ -578,6 +665,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE email IS NULL;",
+                "language": "sql"
+              }
+            },
             {
               "text": "NULL means a value is missing or unknown. It isn't zero, and it isn't empty text."
             },
@@ -608,7 +701,10 @@
               "text": "WHERE keeps only rows where the condition is true. Comparing anything with NULL, even NULL itself, gives unknown, so this finds nobody, not even Bob:"
             },
             {
-              "text": "SELECT name FROM customers WHERE email = NULL;"
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE email = NULL;",
+                "language": "sql"
+              }
             },
             {
               "text": "The same goes for <> NULL, and for any comparison with a column that's NULL in that row."
@@ -641,6 +737,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "ASC, smallest first, is the default. DESC is largest first."
             },
             {
@@ -661,6 +763,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY city, name;",
+                "language": "sql"
+              }
+            },
             {
               "text": "The second column breaks ties in the first: Ann and Cara both live in Leeds, so they're sorted by name."
             },
@@ -687,13 +795,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY city NULLS LAST;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "By default, PostgreSQL and Oracle sort NULL as if it were the largest value: last when ascending, first when descending. MySQL, SQL Server and SQLite sort it as the smallest."
             },
             {
               "text": "NULLS FIRST and NULLS LAST work in PostgreSQL, Oracle and SQLite 3.30 or later. In MySQL and SQL Server, sort by whether it's NULL first:"
             },
             {
-              "text": "SELECT name, city FROM customers ORDER BY CASE WHEN city IS NULL THEN 1 ELSE 0 END, city;"
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY\n  CASE WHEN city IS NULL THEN 1 ELSE 0 END,\n  city;",
+                "language": "sql"
+              }
             }
           ]
         },
@@ -711,6 +828,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC\nLIMIT 3;",
+                "language": "sql"
+              }
+            },
             {
               "text": "PostgreSQL, MySQL and SQLite. SQL Server uses TOP, and Oracle uses FETCH FIRST."
             },
@@ -733,6 +856,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT TOP (3) name, price\nFROM products\nORDER BY price DESC;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "SQL Server only. TOP (3) WITH TIES also includes rows that tie with the last one."
             },
             {
@@ -754,6 +883,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC\nFETCH FIRST 3 ROWS ONLY;",
+                "language": "sql"
+              }
+            },
             {
               "text": "The standard way. PostgreSQL and Oracle 12c or later accept it."
             },
@@ -780,13 +915,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers\nORDER BY name\nLIMIT 2 OFFSET 2;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Skips 2 rows, then returns 2: the second page of two. PostgreSQL, MySQL and SQLite."
             },
             {
               "text": "The standard form, for PostgreSQL, SQL Server and Oracle:"
             },
             {
-              "text": "SELECT name FROM customers ORDER BY name OFFSET 2 ROWS FETCH NEXT 2 ROWS ONLY;"
+              "code": {
+                "text": "SELECT name\nFROM customers\nORDER BY name\nOFFSET 2 ROWS FETCH NEXT 2 ROWS ONLY;",
+                "language": "sql"
+              }
             },
             {
               "text": "Sort by something unique, such as the id, or rows can repeat or go missing between pages."
@@ -848,6 +992,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nJOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Returns a row for each customer and order that belong together. Ann appears twice, with each of her orders."
             },
             {
@@ -877,6 +1027,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Every customer, with their orders. Eve has none, so she gets one row, with NULL for o.id."
             },
             {
@@ -901,6 +1057,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nRIGHT JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Every order, with its customer. Order 7 has no customer, so its name is NULL."
             },
@@ -930,13 +1092,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nFULL JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Matched pairs, plus Eve with a NULL order, plus order 7 with a NULL name."
             },
             {
               "text": "SQLite 3.39 or later. MySQL doesn't have it: put a LEFT JOIN and the unmatched rows of a RIGHT JOIN together:"
             },
             {
-              "text": "SELECT c.name, o.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id\nUNION ALL\nSELECT c.name, o.id FROM customers c RIGHT JOIN orders o ON o.customer_id = c.id\nWHERE c.id IS NULL;"
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nUNION ALL\nSELECT c.name, o.id\nFROM customers c\nRIGHT JOIN orders o ON o.customer_id = c.id\nWHERE c.id IS NULL;",
+                "language": "sql"
+              }
             }
           ]
         },
@@ -957,6 +1128,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, p.name\nFROM customers c\nCROSS JOIN products p;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Every customer with every product: 5 × 4 = 20 rows. There's no ON."
             },
@@ -983,6 +1160,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT c.name, r.name AS referred_by\nFROM customers c\nJOIN customers r ON r.id = c.referred_by;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "The same table appears twice, with a different alias each time. Here r is the customer who did the referring: Bob and Cara were referred by Ann, and Dev by Cara."
             },
             {
@@ -1003,6 +1186,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, p.name\nFROM orders o\nJOIN customers c ON c.id = o.customer_id\nJOIN products p ON p.id = o.product_id;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Each JOIN adds one more table, with its own ON."
             },
@@ -1025,6 +1214,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o\n  ON o.customer_id = c.id\n  AND o.quantity > 1;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "A condition on the second table changes its meaning depending on where it goes."
             },
             {
@@ -1034,7 +1229,10 @@
               "text": "In WHERE, it runs after the join, and throws away the rows with NULLs, so the LEFT JOIN acts like an inner join. This returns only Ann, Cara and Dev:"
             },
             {
-              "text": "SELECT c.name, o.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.quantity > 1;"
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nWHERE o.quantity > 1;",
+                "language": "sql"
+              }
             }
           ]
         },
@@ -1057,6 +1255,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nWHERE o.id IS NULL;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Finds customers who have never ordered: Eve. The LEFT JOIN keeps her, with NULLs for the order, and WHERE keeps only those."
             },
@@ -1107,6 +1311,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT COUNT(*),\n       COUNT(email),\n       COUNT(DISTINCT city)\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Returns 5, 4 and 3."
             },
             {
@@ -1132,6 +1342,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT SUM(quantity), AVG(quantity),\n       MIN(quantity), MAX(quantity)\nFROM orders;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Returns 16, about 2.29, 1 and 6. All four ignore NULLs."
             },
@@ -1161,6 +1377,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT customer_id,\n       COUNT(*) AS orders,\n       SUM(quantity) AS items\nFROM orders\nGROUP BY customer_id;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Rows with the same customer_id are squashed into one, and COUNT and SUM work on each group separately."
             },
             {
@@ -1189,7 +1411,10 @@
               "text": "Otherwise there could be several values for the group, and no way to choose. This counts each customer's orders:"
             },
             {
-              "text": "SELECT c.id, c.name, COUNT(o.id) AS orders\nFROM customers c LEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id, c.name;"
+              "code": {
+                "text": "SELECT c.id, c.name, COUNT(o.id) AS orders\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id, c.name;",
+                "language": "sql"
+              }
             },
             {
               "text": "COUNT(o.id) gives Eve 0. COUNT(*) would give her 1, counting her row with NULLs."
@@ -1211,6 +1436,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id, SUM(quantity) AS items\nFROM orders\nGROUP BY customer_id\nHAVING SUM(quantity) > 2;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Keeps only the groups where the condition is true: customers 1, 3 and 4."
             },
@@ -1235,7 +1466,10 @@
               "text": "This counts each customer's orders from February on, and keeps customers with two or more. Only Cara (3) qualifies."
             },
             {
-              "text": "SELECT customer_id, COUNT(*) AS orders\nFROM orders\nWHERE ordered_on >= '2026-02-01'\nGROUP BY customer_id\nHAVING COUNT(*) >= 2;"
+              "code": {
+                "text": "SELECT customer_id, COUNT(*) AS orders\nFROM orders\nWHERE ordered_on >= '2026-02-01'\nGROUP BY customer_id\nHAVING COUNT(*) >= 2;",
+                "language": "sql"
+              }
             },
             {
               "text": "COUNT and SUM can't go in WHERE, as the groups don't exist yet. A condition that doesn't need them belongs in WHERE, where it also makes the query faster."
@@ -1258,6 +1492,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT COUNT(CASE WHEN quantity > 1\n                  THEN 1 END) AS multi,\n       COUNT(*) AS all_orders\nFROM orders;",
+                "language": "sql"
+              }
+            },
             {
               "text": "CASE gives NULL for the rows it doesn't match, and COUNT skips NULLs. SUM(CASE … THEN quantity ELSE 0 END) adds up only some rows in the same way."
             },
@@ -1287,6 +1527,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE id IN (\n  SELECT customer_id\n  FROM orders\n  WHERE product_id = 1\n);",
+                "language": "sql"
+              }
+            },
+            {
               "text": "The inner query runs first, giving a list of ids: the customers who ordered a teapot."
             }
           ]
@@ -1304,6 +1550,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nWHERE price > (\n  SELECT AVG(price) FROM products\n);",
+                "language": "sql"
+              }
+            },
             {
               "text": "The subquery returns a single value, here the average price, 36.375."
             },
@@ -1325,6 +1577,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT AVG(items)\nFROM (\n  SELECT customer_id, SUM(quantity) AS items\n  FROM orders\n  GROUP BY customer_id\n) t;",
+                "language": "sql"
+              }
+            },
             {
               "text": "The inner query's result is used as a table. Here it gives each customer's items, and the outer query averages them: 3.2."
             },
@@ -1349,6 +1607,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name,\n       (\n         SELECT COUNT(*)\n         FROM orders o\n         WHERE o.customer_id = c.id\n       ) AS orders\nFROM customers c;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "The subquery refers to the outer row (c.id), so it's worked out again for each customer. This is called a correlated subquery."
             },
             {
@@ -1371,13 +1635,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name\nFROM customers c\nWHERE EXISTS (\n  SELECT 1\n  FROM orders o\n  WHERE o.customer_id = c.id\n);",
+                "language": "sql"
+              }
+            },
+            {
               "text": "True if the subquery finds at least one row. What it selects doesn't matter, so SELECT 1 is the habit."
             },
             {
               "text": "NOT EXISTS finds the customers with no orders, Eve, and is safe with NULLs:"
             },
             {
-              "text": "SELECT name FROM customers c WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id);"
+              "code": {
+                "text": "SELECT name\nFROM customers c\nWHERE NOT EXISTS (\n  SELECT 1\n  FROM orders o\n  WHERE o.customer_id = c.id\n);",
+                "language": "sql"
+              }
             }
           ]
         },
@@ -1398,7 +1671,10 @@
               "text": "Order 7 has a NULL customer_id, so this finds nobody, not even Eve:"
             },
             {
-              "text": "SELECT name FROM customers WHERE id NOT IN (SELECT customer_id FROM orders);"
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE id NOT IN (\n  SELECT customer_id FROM orders\n);",
+                "language": "sql"
+              }
             },
             {
               "text": "For Eve, the database can't tell whether 5 equals the unknown customer of order 7, so it can't say 5 is not in the list. Adding WHERE customer_id IS NOT NULL to the subquery fixes it too."
@@ -1423,7 +1699,10 @@
               "text": "A common table expression (CTE) names a query, so the main query can use it like a table. Several can follow one WITH, separated by commas."
             },
             {
-              "text": "WITH totals AS (\n  SELECT customer_id, SUM(quantity) AS items\n  FROM orders\n  GROUP BY customer_id\n)\nSELECT c.name, t.items\nFROM totals t JOIN customers c ON c.id = t.customer_id\nWHERE t.items > 2;"
+              "code": {
+                "text": "WITH totals AS (\n  SELECT customer_id, SUM(quantity) AS items\n  FROM orders\n  GROUP BY customer_id\n)\nSELECT c.name, t.items\nFROM totals t\nJOIN customers c ON c.id = t.customer_id\nWHERE t.items > 2;",
+                "language": "sql"
+              }
             },
             {
               "text": "MySQL 8.0 or later."
@@ -1449,7 +1728,10 @@
               "text": "Useful for trees and chains. This follows Dev's chain of referrals back: Dev, then Cara who referred him, then Ann."
             },
             {
-              "text": "WITH RECURSIVE chain (id, name, referred_by, depth) AS (\n  SELECT id, name, referred_by, 0 FROM customers WHERE id = 4\n  UNION ALL\n  SELECT c.id, c.name, c.referred_by, chain.depth + 1\n  FROM customers c JOIN chain ON c.id = chain.referred_by\n)\nSELECT name, depth FROM chain;"
+              "code": {
+                "text": "WITH RECURSIVE chain (\n  id, name, referred_by, depth\n) AS (\n  SELECT id, name, referred_by, 0\n  FROM customers\n  WHERE id = 4\n  UNION ALL\n  SELECT c.id, c.name, c.referred_by,\n         chain.depth + 1\n  FROM customers c\n  JOIN chain ON c.id = chain.referred_by\n)\nSELECT name, depth FROM chain;",
+                "language": "sql"
+              }
             },
             {
               "text": "It stops when a round finds no new rows. If the data can loop, add a limit, such as WHERE chain.depth < 10."
@@ -1480,6 +1762,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT id, quantity,\n       SUM(quantity) OVER () AS all_items\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "A window function works across rows like an aggregate, but keeps every row instead of squashing them into groups. Here each order shows 16, the total of all orders."
             },
             {
@@ -1500,6 +1788,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT id, customer_id, quantity,\n       SUM(quantity) OVER (\n         PARTITION BY customer_id\n       ) AS customer_items\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Works out the sum separately for each customer, and shows it on each of their orders: 5 on both of Ann's."
             },
             {
@@ -1519,6 +1813,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price,\n       ROW_NUMBER() OVER (\n         ORDER BY price DESC\n       ) AS n\nFROM products;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Numbers rows 1, 2, 3 in the order given in OVER. Ties get different numbers, picked in no particular order."
             },
@@ -1542,6 +1842,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT id, quantity,\n       RANK() OVER (ORDER BY quantity) AS r,\n       DENSE_RANK() OVER (ORDER BY quantity) AS d\nFROM orders;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Ties share a rank. Four orders have quantity 1, so they're all ranked 1."
             },
@@ -1569,7 +1875,10 @@
               "text": "Each customer's biggest order:"
             },
             {
-              "text": "SELECT customer_id, id, quantity\nFROM (\n  SELECT o.*,\n         ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY quantity DESC, id) AS n\n  FROM orders o\n) t\nWHERE n = 1;"
+              "code": {
+                "text": "SELECT customer_id, id, quantity\nFROM (\n  SELECT o.*,\n         ROW_NUMBER() OVER (\n           PARTITION BY customer_id\n           ORDER BY quantity DESC, id\n         ) AS n\n  FROM orders o\n) t\nWHERE n = 1;",
+                "language": "sql"
+              }
             },
             {
               "text": "Window functions can't go in WHERE, as they're worked out after it. That's why the numbering happens in a subquery. Use RANK instead to keep ties."
@@ -1592,13 +1901,22 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT id, ordered_on, quantity,\n       SUM(quantity) OVER (\n         ORDER BY ordered_on, id\n       ) AS running\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "With ORDER BY inside OVER, SUM adds up from the first row to this one: 1, 5, 6, 8, 9, 15, 16."
             },
             {
               "text": "By default, rows that tie on the ORDER BY are added together. Ordered by date alone, orders 1 and 2, both on 5 January, would both show 5. Adding id breaks the tie, or say exactly which rows to add up:"
             },
             {
-              "text": "SELECT id, quantity, SUM(quantity) OVER (ORDER BY ordered_on ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running FROM orders;"
+              "code": {
+                "text": "SELECT id, quantity,\n       SUM(quantity) OVER (\n         ORDER BY ordered_on\n         ROWS BETWEEN UNBOUNDED PRECEDING\n                  AND CURRENT ROW\n       ) AS running\nFROM orders;",
+                "language": "sql"
+              }
             },
             {
               "text": "ROWS BETWEEN 2 PRECEDING AND CURRENT ROW, with AVG, gives a moving average of three rows."
@@ -1620,6 +1938,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT id, ordered_on,\n       LAG(ordered_on) OVER (\n         ORDER BY ordered_on, id\n       ) AS previous\nFROM orders;",
+                "language": "sql"
+              }
+            },
             {
               "text": "LAG gives a value from the row before, in the order given. LEAD gives one from the row after. The first row has no previous one, so it gets NULL."
             },
@@ -1651,6 +1975,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nUNION\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Customers who bought a teapot or a mug: 1, 3 and 4. UNION removes repeated rows, so 1 and 3 appear once."
             }
           ]
@@ -1667,6 +1997,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nUNION ALL\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Returns 1, 3, 1, 3, 4: all five rows."
             },
@@ -1687,6 +2023,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nINTERSECT\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Customers who bought both a teapot and a mug: 1 and 3."
             },
@@ -1709,6 +2051,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 2\nEXCEPT\nSELECT customer_id FROM orders\nWHERE product_id = 1;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Customers who bought a mug but never a teapot: 4."
             },
@@ -1761,6 +2109,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "INSERT INTO customers (id, name, city)\nVALUES (6, 'Finn', 'Hull');",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Columns you leave out get their default, or NULL if they have none."
             },
             {
@@ -1782,6 +2136,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (5, 'Vase', 'Home', 18.00),\n       (6, 'Jug', 'Kitchen', 12.00);",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Every database here accepts several rows after VALUES, except Oracle before 23ai. There, use one INSERT per row, or INSERT ALL."
             }
           ]
@@ -1802,6 +2162,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "INSERT INTO archived_orders\nSELECT *\nFROM orders\nWHERE ordered_on < '2026-02-01';",
+                "language": "sql"
+              }
+            },
             {
               "text": "Adds the result of the SELECT. There's no VALUES. Here archived_orders has the same columns as orders. List the columns when they don't match."
             },
@@ -1825,6 +2191,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "UPDATE products\nSET price = price * 1.1\nWHERE category = 'Kitchen';",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Changes every row the WHERE matches. Separate several changes with commas: SET price = 7, name = 'Big mug'."
             },
             {
@@ -1846,6 +2218,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "DELETE FROM orders\nWHERE ordered_on < '2026-02-01';",
+                "language": "sql"
+              }
+            },
             {
               "text": "Deletes the rows the WHERE matches."
             },
@@ -1902,7 +2280,10 @@
               "text": "Either every change in the transaction is saved, or none is. Other users don't see the changes until COMMIT."
             },
             {
-              "text": "BEGIN;\nUPDATE products SET price = price - 5 WHERE id = 4;\nINSERT INTO orders (id, customer_id, product_id, quantity, ordered_on)\nVALUES (8, 5, 4, 1, '2026-04-01');\nCOMMIT;"
+              "code": {
+                "text": "BEGIN;\nUPDATE products\nSET price = price - 5\nWHERE id = 4;\nINSERT INTO orders (\n  id, customer_id, product_id,\n  quantity, ordered_on\n)\nVALUES (8, 5, 4, 1, '2026-04-01');\nCOMMIT;",
+                "language": "sql"
+              }
             },
             {
               "text": "The standard START TRANSACTION works in PostgreSQL and MySQL. SQL Server: BEGIN TRANSACTION. Oracle has no start command: a transaction begins with your first change."
@@ -1956,7 +2337,10 @@
               "text": "Inserts the row, or updates it if one with the same key is already there. EXCLUDED is the row you tried to insert:"
             },
             {
-              "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00)\nON CONFLICT (id) DO UPDATE SET price = excluded.price;"
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00)\nON CONFLICT (id)\nDO UPDATE SET price = excluded.price;",
+                "language": "sql"
+              }
             },
             {
               "text": "The key must have a primary key or UNIQUE constraint. ON CONFLICT DO NOTHING skips the row instead."
@@ -1984,7 +2368,10 @@
               "text": "Updates instead when the new row clashes with a primary key or UNIQUE column. new names the row you tried to insert:"
             },
             {
-              "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00) AS new\nON DUPLICATE KEY UPDATE price = new.price;"
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00) AS new\nON DUPLICATE KEY UPDATE price = new.price;",
+                "language": "sql"
+              }
             },
             {
               "text": "Naming the row (AS new) needs MySQL 8.0.19 or later. Before that, write price = VALUES(price)."
@@ -2012,7 +2399,10 @@
               "text": "The standard way, in SQL Server, Oracle and PostgreSQL 15 or later. Not in MySQL or SQLite."
             },
             {
-              "text": "MERGE INTO products p\nUSING (SELECT 2 AS id, 'Mug' AS name, 'Kitchen' AS category, 7.00 AS price) s\nON (p.id = s.id)\nWHEN MATCHED THEN UPDATE SET price = s.price\nWHEN NOT MATCHED THEN INSERT (id, name, category, price)\n  VALUES (s.id, s.name, s.category, s.price);"
+              "code": {
+                "text": "MERGE INTO products p\nUSING (\n  SELECT 2 AS id, 'Mug' AS name,\n         'Kitchen' AS category,\n         7.00 AS price\n) s\nON (p.id = s.id)\nWHEN MATCHED THEN\n  UPDATE SET price = s.price\nWHEN NOT MATCHED THEN\n  INSERT (id, name, category, price)\n  VALUES (s.id, s.name, s.category, s.price);",
+                "language": "sql"
+              }
             },
             {
               "text": "Oracle before 23ai needs FROM DUAL after the SELECT in USING. SQL Server needs the semicolon at the end."
@@ -2033,6 +2423,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "UPDATE products\nSET price = price * 1.1\nWHERE id = 1\nRETURNING id, price;",
+                "language": "sql"
+              }
+            },
             {
               "text": "Returns the rows as they are after the change. It works on INSERT, UPDATE and DELETE, and is handy for getting the id a new row was given."
             },
@@ -2065,7 +2461,10 @@
               "text": "The sample orders table:"
             },
             {
-              "text": "CREATE TABLE orders (\n  id          INTEGER PRIMARY KEY,\n  customer_id INTEGER,\n  product_id  INTEGER NOT NULL,\n  quantity    INTEGER NOT NULL DEFAULT 1,\n  ordered_on  DATE NOT NULL,\n  FOREIGN KEY (customer_id) REFERENCES customers (id),\n  FOREIGN KEY (product_id) REFERENCES products (id)\n);"
+              "code": {
+                "text": "CREATE TABLE orders (\n  id          INTEGER PRIMARY KEY,\n  customer_id INTEGER,\n  product_id  INTEGER NOT NULL,\n  quantity    INTEGER NOT NULL DEFAULT 1,\n  ordered_on  DATE NOT NULL,\n  FOREIGN KEY (customer_id)\n    REFERENCES customers (id),\n  FOREIGN KEY (product_id)\n    REFERENCES products (id)\n);",
+                "language": "sql"
+              }
             },
             {
               "text": "Each column has a name, a type, and any rules it must follow, called constraints. Rules about several columns, such as a foreign key, can go at the end."
@@ -2282,7 +2681,22 @@
           ],
           "detail": [
             {
-              "text": "SQL Server and Oracle leave out the word COLUMN: ALTER TABLE customers ADD phone VARCHAR(20). Existing rows get NULL, or the column's DEFAULT."
+              "code": {
+                "text": "ALTER TABLE customers\nADD COLUMN phone VARCHAR(20);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "SQL Server and Oracle leave out the word COLUMN:"
+            },
+            {
+              "code": {
+                "text": "ALTER TABLE customers\nADD phone VARCHAR(20);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Existing rows get NULL, or the column's DEFAULT."
             }
           ]
         },
@@ -2302,13 +2716,28 @@
           ],
           "detail": [
             {
-              "text": "MySQL 8.0 or later, SQLite 3.25 or later. SQL Server uses EXEC sp_rename 'customers.city', 'town', 'COLUMN';"
+              "code": {
+                "text": "ALTER TABLE customers\nRENAME COLUMN city TO town;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "MySQL 8.0 or later, SQLite 3.25 or later. SQL Server uses:"
+            },
+            {
+              "code": {
+                "text": "EXEC sp_rename\n  'customers.city', 'town', 'COLUMN';",
+                "language": "sql"
+              }
             },
             {
               "text": "To remove one:"
             },
             {
-              "text": "ALTER TABLE customers DROP COLUMN city;"
+              "code": {
+                "text": "ALTER TABLE customers\nDROP COLUMN city;",
+                "language": "sql"
+              }
             },
             {
               "text": "SQLite 3.35 or later, and not for a column that's a key, UNIQUE or indexed."
@@ -2351,6 +2780,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "CREATE INDEX idx_orders_customer\nON orders (customer_id);",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Lets the database find rows by that column without reading the whole table. Worth it on columns used often in WHERE, JOIN or ORDER BY."
             },
             {
@@ -2377,6 +2812,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "CREATE VIEW big_orders AS\nSELECT *\nFROM orders\nWHERE quantity > 2;",
+                "language": "sql"
+              }
+            },
             {
               "text": "A view is a saved query you can use like a table: SELECT * FROM big_orders. It holds no data of its own, so it's always up to date."
             }
@@ -2439,7 +2880,10 @@
               "text": "This fails in most databases:"
             },
             {
-              "text": "SELECT name, price * 1.2 AS with_vat FROM products WHERE with_vat > 30;"
+              "code": {
+                "text": "SELECT name, price * 1.2 AS with_vat\nFROM products\nWHERE with_vat > 30;",
+                "language": "sql"
+              }
             },
             {
               "text": "Write WHERE price * 1.2 > 30, or put the calculation in a subquery or WITH query and filter outside it."
@@ -2501,6 +2945,12 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT name, price * 1.2 AS with_vat\nFROM products\nORDER BY with_vat;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "ORDER BY runs after SELECT, so the alias exists by then."
             },
             {
@@ -2520,6 +2970,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT UPPER(category) AS cat, COUNT(*)\nFROM products\nGROUP BY cat;",
+                "language": "sql"
+              }
+            },
             {
               "text": "PostgreSQL, MySQL and SQLite accept it, though GROUP BY runs before SELECT. SQL Server doesn't, and Oracle does only from 23ai. Repeat the expression there: GROUP BY UPPER(category)."
             }
@@ -2577,7 +3033,32 @@
               "text": "A week after each order:"
             },
             {
-              "text": "-- PostgreSQL\nordered_on + 7\n-- MySQL\nDATE_ADD(ordered_on, INTERVAL 7 DAY)\n-- SQL Server\nDATEADD(day, 7, ordered_on)\n-- SQLite\ndate(ordered_on, '+7 days')\n-- Oracle\nordered_on + 7"
+              "code": {
+                "text": "ordered_on + 7",
+                "title": "PostgreSQL and Oracle",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATE_ADD(ordered_on, INTERVAL 7 DAY)",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEADD(day, 7, ordered_on)",
+                "title": "SQL Server",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "date(ordered_on, '+7 days')",
+                "title": "SQLite",
+                "language": "sql"
+              }
             },
             {
               "text": "PostgreSQL also takes ordered_on + INTERVAL '7 days', and Oracle ordered_on + INTERVAL '7' DAY. Use month or year instead of day for those."
@@ -2602,7 +3083,32 @@
               "text": "Days from each order to 1 April 2026:"
             },
             {
-              "text": "-- PostgreSQL and Oracle\nDATE '2026-04-01' - ordered_on\n-- MySQL\nDATEDIFF('2026-04-01', ordered_on)\n-- SQL Server\nDATEDIFF(day, ordered_on, '2026-04-01')\n-- SQLite\njulianday('2026-04-01') - julianday(ordered_on)"
+              "code": {
+                "text": "DATE '2026-04-01' - ordered_on",
+                "title": "PostgreSQL and Oracle",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEDIFF('2026-04-01', ordered_on)",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEDIFF(day, ordered_on, '2026-04-01')",
+                "title": "SQL Server",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "julianday('2026-04-01') - julianday(ordered_on)",
+                "title": "SQLite",
+                "language": "sql"
+              }
             },
             {
               "text": "Watch the order: MySQL puts the later date first, SQL Server the earlier one. In Oracle, a DATE has a time of day, so the answer can have a fraction."
@@ -2627,13 +3133,51 @@
           ],
           "detail": [
             {
+              "code": {
+                "text": "SELECT EXTRACT(YEAR FROM ordered_on)\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
               "text": "Standard, and works in PostgreSQL, MySQL and Oracle. SQL Server: YEAR(ordered_on) or DATEPART(year, ordered_on). SQLite: strftime('%Y', ordered_on), which gives text."
             },
             {
               "text": "To group by month:"
             },
             {
-              "text": "-- PostgreSQL\ndate_trunc('month', ordered_on)\n-- MySQL\nDATE_FORMAT(ordered_on, '%Y-%m')\n-- SQL Server 2022 or later\nDATETRUNC(month, ordered_on)\n-- SQLite\nstrftime('%Y-%m', ordered_on)\n-- Oracle\nTRUNC(ordered_on, 'MM')"
+              "code": {
+                "text": "date_trunc('month', ordered_on)",
+                "title": "PostgreSQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATE_FORMAT(ordered_on, '%Y-%m')",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATETRUNC(month, ordered_on)",
+                "title": "SQL Server 2022 or later",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "strftime('%Y-%m', ordered_on)",
+                "title": "SQLite",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "TRUNC(ordered_on, 'MM')",
+                "title": "Oracle",
+                "language": "sql"
+              }
             }
           ]
         },
@@ -2652,6 +3196,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT name, LENGTH(name)\nFROM customers;",
+                "language": "sql"
+              }
+            },
             {
               "text": "PostgreSQL, SQLite and Oracle. SQL Server: LEN(name), which ignores spaces at the end."
             },
@@ -2675,6 +3225,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT SUBSTR(name, 1, 3)\nFROM customers;",
+                "language": "sql"
+              }
+            },
             {
               "text": "From character 1, 3 characters long. Counting starts at 1."
             },
@@ -2701,6 +3257,12 @@
             }
           ],
           "detail": [
+            {
+              "code": {
+                "text": "SELECT UPPER(name),\n       LOWER(name),\n       TRIM('  x  '),\n       REPLACE(email, '@example.com', '')\nFROM customers;",
+                "language": "sql"
+              }
+            },
             {
               "text": "UPPER, LOWER, TRIM and REPLACE work the same in all five. TRIM needs SQL Server 2017 or later."
             },

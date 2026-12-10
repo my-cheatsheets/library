@@ -30,6 +30,11 @@ const md = block('markdown'), html = block('html'), wiki = block();
 // An example with a title, to tell it from another in the same entry.
 const titled = (title, { code: { text, ...rest } }) => ({ code: { text, title, ...rest } });
 
+// How to end a line with two spaces, as steps: in an example, nobody could see the spaces.
+const twoSpaces = (intro) => [{ text: intro },
+  { steps: ['Type the first line.', 'Press the space bar twice.', 'Press Enter.', 'Type the next line.'] }];
+const backslash = titled('With a backslash', md('First line\\', 'Second line'));
+
 const ids = new Set();
 // The feature each variant belongs to, for the one-flavour sheets' IDs.
 const featureOf = new WeakMap();
@@ -46,6 +51,12 @@ function entry(id, label, answer, tags, detail, alt) {
   if (detail) en.detail = Array.isArray(detail) ? detail : [{ text: detail }];
   return en;
 }
+
+// Joins text parts that are next to each other into one, as separate paragraphs.
+const joinText = (parts) => parts.reduce((out, p) => {
+  const last = out.at(-1);
+  return p.text && last?.text ? [...out.slice(0, -1), { text: `${last.text}\n\n${p.text}` }] : [...out, p];
+}, []);
 
 // A feature: one entry per variant, each with the feature's label, names and explanation.
 // A variant is [answer, tags, note, example]. The example is a code block, or a list of
@@ -68,7 +79,7 @@ function f(id, label, alt, explain, ...variants) {
   return variants.map(([answer, tags, note, example]) => {
     const first = ALL.find((t) => tags.includes(t));
     const en = entry(variants.length === 1 ? id : `${id}-${SLUG[first]}`, label, answer, tags,
-      example ? [{ text: explain }, ...[example].flat(), ...(note ? [{ text: note }] : [])]
+      example ? joinText([{ text: explain }, ...[example].flat(), ...(note ? [{ text: note }] : [])])
         : [explain, note].filter(Boolean).join('\n\n'), alt);
     featureOf.set(en, id);
     return en;
@@ -114,21 +125,19 @@ const sections = [
       'Starts a new block of text.',
       ['A blank line between paragraphs', [...DOCS, RD, JR]],
       ['Shift+Enter twice', CHAT, 'Enter sends the message.']),
-    ...f('line-break', 'Line break inside a paragraph', ['Line break', 'Newline', 'New line', 'Hard line break', 'Two spaces', '<br>'],
-      'Starts a new line without starting a new paragraph.',
-      ['Two spaces at the end of the line, or a \\ at the end', [CM, GL, PD],
-        'A single newline on its own does nothing: the two lines are joined with a space.',
-        [titled('Two spaces', md('First line,  ', 'second line.')),
-          titled('Backslash', md('First line,\\', 'second line.'))]],
-      ['In a comment, just press Enter. In a file, two spaces or a \\ at the end of the line', [GH],
-        'In .md files a single newline does nothing: the two lines are joined with a space.',
-        [titled('Two spaces', md('First line,  ', 'second line.')),
-          titled('Backslash', md('First line,\\', 'second line.'))]],
-      ['Just press Enter', [OB], 'Unless Strict line breaks is turned on, in Settings, Editor. Then end the line with two spaces.'],
-      ['Two spaces at the end of the line', [RD], 'A single newline on its own does nothing.',
-        titled('Two spaces', md('First line,  ', 'second line.'))],
+    ...f('line-break', 'Line break inside a paragraph', ['Line break', 'Newline', 'New line', 'Hard line break'],
+      'Starts a new line, without the gap that a new paragraph leaves.',
+      ['End the line with a \\ or two spaces, then press Enter', [CM, GL, PD], null,
+        [{ text: 'Pressing Enter alone isn\'t enough: the two lines are shown as one.' }, backslash,
+          ...twoSpaces('Or with two spaces, which you can\'t see, and which some editors remove:')]],
+      ['In a comment, press Enter. In a file, end the line with a \\ or two spaces first', [GH], null,
+        [{ text: 'In a file, such as a README, pressing Enter alone isn\'t enough: the two lines are shown as one.' }, backslash,
+          ...twoSpaces('Or with two spaces, which you can\'t see, and which some editors remove:')]],
+      ['Press Enter', [OB], 'If Strict line breaks is turned on, in Settings, Editor, press the space bar twice before Enter.'],
+      ['End the line with two spaces, then press Enter', [RD], null,
+        twoSpaces('Pressing Enter alone isn\'t enough: the two lines are shown as one. Instead:')],
       ['Shift+Enter', CHAT],
-      ['Just press Enter, or type \\\\ to force one', [JR]]),
+      ['Press Enter, or type \\\\ to force one', [JR]]),
     ...f('bold', 'Bold', ['Strong', 'Strong emphasis', 'Heavy'],
       'Makes text bold.',
       ['**text** or __text__', [CM, GH, GL, PD, OB, RD], '__ only works at the edges of a word.'],
@@ -563,6 +572,14 @@ const sections = [
         [[JR], 'In wiki markup, \\ also escapes { and |.']]],
       ['Press Ctrl+Z straight after it formats', [TM]],
       [NONE, [SL], 'Put the text in `code` to show it as typed.']),
+    ...f('html-codes', 'HTML character codes', ['HTML entities', 'Character entities', 'Special characters'],
+      'Types a character by its code: & then a name or a number, then ;. Use it for a character that isn\'t on your keyboard, or to show a symbol such as < as itself.',
+      ['&name; or &#number; such as &copy; or &#169; for ©', [CM, GH, GL, PD, OB, RD, JR], [
+        ['*', '&lt; is <, &gt; is >, &amp; is &, &mdash; is — and &nbsp; is a space that a line won\'t break at.'],
+        [[CM, GH, GL, PD, OB, RD], 'Inside `code` they\'re shown as typed.'],
+        [[OB], 'Live Preview may show them as typed: Reading view shows the characters.'],
+        [[JR], 'In Jira Cloud\'s editor, type or paste the character itself.']]],
+      [NONE, CHAT, 'The code is shown as typed. Type or paste the character itself.']),
     ...f('html', 'HTML', ['Raw HTML', 'Inline HTML', 'HTML tags'],
       'HTML tags typed into the text.',
       ['Allowed', [CM], 'Apps often filter it or turn it off.'],

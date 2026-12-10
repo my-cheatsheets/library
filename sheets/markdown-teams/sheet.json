@@ -122,9 +122,7 @@
             "Line break",
             "Newline",
             "New line",
-            "Hard line break",
-            "Two spaces",
-            "<br>"
+            "Hard line break"
           ],
           "answer": [
             {
@@ -133,7 +131,7 @@
           ],
           "detail": [
             {
-              "text": "Starts a new line without starting a new paragraph."
+              "text": "Starts a new line, without the gap that a new paragraph leaves."
             }
           ]
         },
@@ -1341,6 +1339,25 @@
           "detail": [
             {
               "text": "Stops a symbol such as * from formatting, so it shows as typed."
+            }
+          ]
+        },
+        {
+          "id": "html-codes",
+          "label": "HTML character codes",
+          "alt": [
+            "HTML entities",
+            "Character entities",
+            "Special characters"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types a character by its code: & then a name or a number, then ;. Use it for a character that isn't on your keyboard, or to show a symbol such as < as itself.\n\nThe code is shown as typed. Type or paste the character itself."
             }
           ]
         },

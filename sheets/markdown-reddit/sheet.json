@@ -122,28 +122,24 @@
             "Line break",
             "Newline",
             "New line",
-            "Hard line break",
-            "Two spaces",
-            "<br>"
+            "Hard line break"
           ],
           "answer": [
             {
-              "text": "Two spaces at the end of the line"
+              "text": "End the line with two spaces, then press Enter"
             }
           ],
           "detail": [
             {
-              "text": "Starts a new line without starting a new paragraph."
+              "text": "Starts a new line, without the gap that a new paragraph leaves.\n\nPressing Enter alone isn't enough: the two lines are shown as one. Instead:"
             },
             {
-              "code": {
-                "text": "First line,  \nsecond line.",
-                "title": "Two spaces",
-                "language": "markdown"
-              }
-            },
-            {
-              "text": "A single newline on its own does nothing."
+              "steps": [
+                "Type the first line.",
+                "Press the space bar twice.",
+                "Press Enter.",
+                "Type the next line."
+              ]
             }
           ]
         },
@@ -1446,6 +1442,25 @@
           "detail": [
             {
               "text": "Stops a symbol such as * from formatting, so it shows as typed."
+            }
+          ]
+        },
+        {
+          "id": "html-codes",
+          "label": "HTML character codes",
+          "alt": [
+            "HTML entities",
+            "Character entities",
+            "Special characters"
+          ],
+          "answer": [
+            {
+              "text": "&name; or &#number; such as &copy; or &#169; for ©"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types a character by its code: & then a name or a number, then ;. Use it for a character that isn't on your keyboard, or to show a symbol such as < as itself.\n\n&lt; is <, &gt; is >, &amp; is &, &mdash; is — and &nbsp; is a space that a line won't break at. Inside `code` they're shown as typed."
             }
           ]
         },

@@ -118,18 +118,16 @@
             "Line break",
             "Newline",
             "New line",
-            "Hard line break",
-            "Two spaces",
-            "<br>"
+            "Hard line break"
           ],
           "answer": [
             {
-              "text": "Just press Enter"
+              "text": "Press Enter"
             }
           ],
           "detail": [
             {
-              "text": "Starts a new line without starting a new paragraph.\n\nUnless Strict line breaks is turned on, in Settings, Editor. Then end the line with two spaces."
+              "text": "Starts a new line, without the gap that a new paragraph leaves.\n\nIf Strict line breaks is turned on, in Settings, Editor, press the space bar twice before Enter."
             }
           ]
         },
@@ -1532,6 +1530,25 @@
           "detail": [
             {
               "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+            }
+          ]
+        },
+        {
+          "id": "html-codes",
+          "label": "HTML character codes",
+          "alt": [
+            "HTML entities",
+            "Character entities",
+            "Special characters"
+          ],
+          "answer": [
+            {
+              "text": "&name; or &#number; such as &copy; or &#169; for ©"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types a character by its code: & then a name or a number, then ;. Use it for a character that isn't on your keyboard, or to show a symbol such as < as itself.\n\n&lt; is <, &gt; is >, &amp; is &, &mdash; is — and &nbsp; is a space that a line won't break at. Inside `code` they're shown as typed. Live Preview may show them as typed: Reading view shows the characters."
             }
           ]
         },

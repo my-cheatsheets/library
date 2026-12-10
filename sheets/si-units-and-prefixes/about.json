@@ -1,5 +1,27 @@
 {
   "group": "Science",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "second",
+    "kilogram",
+    "kelvin",
+    "newton",
+    "joule",
+    "watt",
+    "volt",
+    "ohm",
+    "lumen",
+    "sievert",
+    "giga",
+    "kilo",
+    "milli",
+    "nano",
+    "hectare",
+    "decibel",
+    "kibi",
+    "gibi",
+    "space-before-unit",
+    "bits-and-bytes"
+  ]
 }

@@ -422,10 +422,17 @@ SHEET = {
     ],
 }
 
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "second", "kilogram", "kelvin", "newton", "joule", "watt", "volt", "ohm", "lumen", "sievert", "giga",
+    "kilo", "milli", "nano", "hectare", "decibel", "kibi", "gibi", "space-before-unit", "bits-and-bytes",
+]
+
 ABOUT = {
     "group": "Science",
     "licence": "CC-BY-4.0",
     "credits": [],
+    "preview": PREVIEW,
 }
 
 

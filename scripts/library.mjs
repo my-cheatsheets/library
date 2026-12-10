@@ -18,6 +18,8 @@ const PREVIEW_MAX = 20;
 const PREVIEW_MIN = 3;
 /** How many sections a preview's entries must come from, or every section if the sheet has fewer. */
 const PREVIEW_SECTIONS = 3;
+/** The most the app downloads, which the website's build holds a preview to. */
+const PREVIEW_BYTES = 1_000_000;
 
 const SHEET_FILE = "sheet.json";
 const ABOUT_FILE = "about.json";
@@ -176,6 +178,8 @@ export function previewProblems(preview, sheet) {
   for (const section of used) {
     if (section.entries.length > 1 && section.entries.every((entry) => chosen.has(entry.id))) problems.push(`the preview has every entry in the section "${section.title}". Leave at least one out.`);
   }
+  const bytes = Buffer.byteLength(previewFile(sheet, { preview }));
+  if (bytes > PREVIEW_BYTES) problems.push(`the preview is ${bytes} bytes, but the app downloads at most ${PREVIEW_BYTES}. Leave out an entry with a big image.`);
   return problems;
 }
 

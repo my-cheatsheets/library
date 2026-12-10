@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { checkAbout, checkGroups, checkLibrary, LICENCES, previewProblems } from "./library.mjs";
+import { checkAbout, checkGroups, checkLibrary, LICENCES, previewFile, previewProblems } from "./library.mjs";
 
 /** Accepts any JSON object with a title. Refuses others, with a described error. */
 const validator = {
@@ -46,7 +46,7 @@ function library(files) {
   return root;
 }
 
-const knots = { title: "Knots", sections: ["a", "b", "c"].map((id) => ({ title: id, entries: [1, 2, 3, 4].map((n) => ({ id: `${id}${n}` })) })) };
+const knots = { title: "Knots", sections: ["a", "b", "c"].map((id) => ({ title: id, entries: [1, 2, 3, 4].map((n) => ({ id: `${id}${n}`, answer: [] })) })) };
 const preview = ["a1", "b1", "c1"];
 const goodSheet = JSON.stringify(knots);
 const goodGroups = JSON.stringify(["Hobbies", "Geography"]);
@@ -142,7 +142,7 @@ describe("checkLibrary", () => {
 describe("previewProblems", () => {
   /** A sheet with a section for each number, of that many entries: s1-1, s1-2, s2-1 and so on. */
   const sheetOf = (...sizes) => ({
-    sections: sizes.map((size, s) => ({ title: `S${s + 1}`, entries: Array.from({ length: size }, (_, e) => ({ id: `s${s + 1}-${e + 1}` })) }))
+    sections: sizes.map((size, s) => ({ title: `S${s + 1}`, entries: Array.from({ length: size }, (_, e) => ({ id: `s${s + 1}-${e + 1}`, answer: [] })) }))
   });
   /** The first `count` entries of a section. */
   const first = (section, count) => Array.from({ length: count }, (_, e) => `s${section}-${e + 1}`);
@@ -187,6 +187,15 @@ describe("previewProblems", () => {
   it("refuses every entry of a section, unless it has only one", () => {
     assert.deepEqual(previewProblems(["s1-1", "s1-2", "s2-1", "s3-1"], sheetOf(2, 8, 8)), ['the preview has every entry in the section "S1". Leave at least one out.']);
     assert.deepEqual(previewProblems(["s1-1", "s2-1", "s3-1"], sheetOf(1, 8, 8)), []);
+  });
+
+  it("refuses one too big for the app to download", () => {
+    const ids = ["s1-1", "s2-1", "s3-1"];
+    const sheet = { ...sheetOf(8, 8, 8), description: "" };
+    sheet.description = "x".repeat(1_000_000 - Buffer.byteLength(previewFile(sheet, { preview: ids })));
+    assert.deepEqual(previewProblems(ids, sheet), []);
+    sheet.description += "x";
+    assert.deepEqual(previewProblems(ids, sheet), ["the preview is 1000001 bytes, but the app downloads at most 1000000. Leave out an entry with a big image."]);
   });
 
   it("is named with its file by checkLibrary", () => {

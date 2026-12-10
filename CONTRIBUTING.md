@@ -59,7 +59,7 @@ The website and the app show only a sheet's preview until someone adds it. It sh
 - **Pick real content**, never entries that explain how the sheet works.
 - **Show the range:** the basics, something with plenty of detail, and an image if the sheet has any. If the sheet covers several versions of something, show different ones.
 - **Leave out what people would come back for.** Don't give all ten poker hands, or every letter of an alphabet.
-- **Use up to 20 entries**, but no more than a quarter of the sheet, and at least 3. Take them from at least three sections, and never use every entry in a section. The checks enforce these.
+- **Use up to 20 entries**, but no more than a quarter of the sheet, and at least 3. Take them from at least three sections, and never use every entry in a section. Keep the preview under 1,000,000 bytes, as each visit downloads it: choose entries with small images. The checks enforce these.
 
 ## For maintainers
 

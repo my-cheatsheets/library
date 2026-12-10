@@ -5,12 +5,12 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { buildIndex, LAYOUT, versionFile, versionOf, writePublished } from "./library.mjs";
+import { buildIndex, LAYOUT, previewFile, versionFile, versionOf, writePublished } from "./library.mjs";
 
 const hash = (data) => createHash("sha256").update(data).digest("hex");
 
 /** A checked sheet, as checkLibrary returns it. */
-function sheet(id, { description, tags, images, credits = [], licence = "CC-BY-4.0", group = "Hobbies" } = {}) {
+function sheet(id, { description, tags, images, credits = [], licence = "CC-BY-4.0", group = "Hobbies", preview = ["a1"] } = {}) {
   const value = {
     schemaVersion: 1,
     title: `Title ${id}`,
@@ -18,16 +18,45 @@ function sheet(id, { description, tags, images, credits = [], licence = "CC-BY-4
     ...(tags ? { tags } : {}),
     ...(images ? { images } : {}),
     sections: [
-      { id: "a", title: "A", entries: [{ id: "a1" }, { id: "a2" }] },
-      { id: "b", title: "B", entries: [{ id: "b1" }] }
+      { id: "a", title: "A", entries: [{ id: "a1", answer: [{ text: "A1" }] }, { id: "a2", answer: [{ image: "i" }] }] },
+      { id: "b", title: "B", entries: [{ id: "b1", answer: [{ text: "B1" }], detail: [{ image: "j" }] }] }
     ]
   };
   const raw = Buffer.from(JSON.stringify(value, null, 2), "utf8");
-  return { id, raw, sheet: value, about: { group, licence, credits } };
+  return { id, raw, sheet: value, about: { group, licence, credits, preview } };
 }
 
 const folders = [];
 after(() => folders.forEach((folder) => rmSync(folder, { recursive: true, force: true })));
+
+describe("previewFile", () => {
+  it("lists every section with its count, and the sheet with only the entries picked", () => {
+    const one = sheet("knots", { description: "Useful knots.", tags: ["rope"], preview: ["a2"] });
+    assert.deepEqual(JSON.parse(previewFile(one.sheet, one.about)), {
+      sections: [
+        { id: "a", title: "A", entries: 2 },
+        { id: "b", title: "B", entries: 1 }
+      ],
+      sheet: { ...one.sheet, sections: [{ id: "a", title: "A", entries: [{ id: "a2", answer: [{ image: "i" }] }] }] }
+    });
+  });
+
+  it("keeps only the images the entries show, in their answer or their detail", () => {
+    const images = ["i", "j", "k"].map((id) => ({ id, svg: "<svg/>" }));
+    const imagesFor = (preview) => {
+      const one = sheet("knots", { images, preview });
+      return JSON.parse(previewFile(one.sheet, one.about)).sheet.images?.map((image) => image.id);
+    };
+    assert.deepEqual(imagesFor(["a2", "b1"]), ["i", "j"]);
+    assert.deepEqual(imagesFor(["b1"]), ["j"]);
+    assert.equal(imagesFor(["a1"]), undefined);
+  });
+
+  it("keeps the sheet's order, whatever order they're picked in", () => {
+    const one = sheet("knots", { preview: ["b1", "a1"] });
+    assert.deepEqual(JSON.parse(previewFile(one.sheet, one.about)).sheet.sections.map((s) => s.id), ["a", "b"]);
+  });
+});
 
 describe("buildIndex", () => {
   it("lists each sheet's details, counts, size and hash", () => {
@@ -47,7 +76,8 @@ describe("buildIndex", () => {
         version: hash(JSON.stringify({ licence: "CC-BY-4.0", credits: [{ text: "Me" }], sheet: one.sheet })),
         group: "Hobbies",
         licence: "CC-BY-4.0",
-        credits: [{ text: "Me" }]
+        credits: [{ text: "Me" }],
+        preview: { bytes: Buffer.byteLength(previewFile(one.sheet, one.about)), sha256: hash(previewFile(one.sheet, one.about)) }
       }
     ]);
   });
@@ -91,15 +121,11 @@ describe("buildIndex", () => {
     assert.notEqual(moved.libraryHash, buildIndex([sheet("knots")]).libraryHash);
   });
 
-  it("lists a sheet's preview, which changes libraryHash, but not the version (website spec 60)", () => {
-    const plain = buildIndex([sheet("knots")]);
-    const one = sheet("knots");
-    one.about.preview = ["a1", "b1"];
-    const index = buildIndex([one]);
-    assert.equal("preview" in plain.sheets[0], false);
-    assert.deepEqual(index.sheets[0].preview, ["a1", "b1"]);
-    assert.equal(index.sheets[0].version, plain.sheets[0].version);
-    assert.notEqual(index.libraryHash, plain.libraryHash);
+  it("changes libraryHash, but not the version, when a sheet's preview changes (website spec 60)", () => {
+    const before = buildIndex([sheet("knots")]);
+    const after = buildIndex([sheet("knots", { preview: ["a1", "b1"] })]);
+    assert.equal(after.sheets[0].version, before.sheets[0].version);
+    assert.notEqual(after.libraryHash, before.libraryHash);
   });
 
   it("changes libraryHash when a sheet, licence or credit changes", () => {
@@ -156,7 +182,10 @@ describe("writePublished", () => {
     for (const one of sheets) {
       const written = readFileSync(join(out, "v1", "sheets", `${one.id}.json`));
       assert.ok(written.equals(one.raw));
-      assert.equal(hash(written), index.sheets.find((s) => s.id === one.id).sha256);
+      const listed = index.sheets.find((s) => s.id === one.id);
+      assert.equal(hash(written), listed.sha256);
+      const preview = readFileSync(join(out, "v1", "previews", `${one.id}.json`));
+      assert.deepEqual({ bytes: preview.length, sha256: hash(preview) }, listed.preview);
     }
   });
 

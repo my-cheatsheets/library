@@ -242,6 +242,32 @@ export function versionOf(raw, about) {
 }
 
 /**
+ * A sheet's preview file (website spec 60), which the website and the app show
+ * until the sheet is added: every section's title and count, and the sheet with
+ * only the entries its about.json picks, and the images they show. As JSON with
+ * no spaces.
+ */
+export function previewFile(sheet, about) {
+  const picked = new Set(about.preview);
+  const sections = sheet.sections
+    .map((section) => ({ ...section, entries: section.entries.filter((entry) => picked.has(entry.id)) }))
+    .filter((section) => section.entries.length > 0);
+  const shown = new Set(sections.flatMap((s) => s.entries.flatMap((entry) => [...entry.answer, ...(entry.detail ?? [])].map((part) => part.image))));
+  const { images, sections: _, ...rest } = sheet;
+  const kept = images?.filter((image) => shown.has(image.id)) ?? [];
+  return JSON.stringify({
+    sections: sheet.sections.map(({ id, title, entries }) => ({ id, title, entries: entries.length })),
+    sheet: { ...rest, ...(kept.length ? { images: kept } : {}), sections }
+  });
+}
+
+/** A preview file's size and SHA-256, for the index. */
+function previewDetails(sheet, about) {
+  const bytes = Buffer.from(previewFile(sheet, about), "utf8");
+  return { bytes: bytes.length, sha256: sha256(bytes) };
+}
+
+/**
  * The index for checked sheets, as spec 18's "The published folder" says.
  * `libraryHash` is the SHA-256 of the sheets list as JSON with no spaces, so
  * a change to any sheet, group, licence, credit or preview changes it. The
@@ -267,15 +293,14 @@ export function buildIndex(sheets) {
       group: about.group,
       licence: about.licence,
       credits: about.credits,
-      // The entries the website and the app show before the sheet is added (website spec 60).
-      ...(about.preview === undefined ? {} : { preview: about.preview })
+      preview: previewDetails(sheet, about)
     }));
   return { libraryHash: sha256(JSON.stringify(list)), sheets: list };
 }
 
 /**
  * Writes the published folder to `out`, replacing anything there: the index,
- * each sheet byte for byte, and a file for each version. `versions` holds the
+ * each sheet byte for byte, its preview, and a file for each version. `versions` holds the
  * version files of the past, by version. The sheets' own are always written.
  */
 export function writePublished(out, sheets, versions = new Map()) {
@@ -284,6 +309,8 @@ export function writePublished(out, sheets, versions = new Map()) {
   mkdirSync(join(out, LAYOUT, "sheets"), { recursive: true });
   writeFileSync(join(out, LAYOUT, "index.json"), JSON.stringify(index, null, 2) + "\n");
   for (const { id, raw } of sheets) writeFileSync(join(out, LAYOUT, "sheets", `${id}.json`), raw);
+  mkdirSync(join(out, LAYOUT, "previews"));
+  for (const { id, sheet, about } of sheets) writeFileSync(join(out, LAYOUT, "previews", `${id}.json`), previewFile(sheet, about));
   mkdirSync(join(out, LAYOUT, "versions"));
   const current = sheets.map(({ raw, about }) => versionFile(raw, about));
   const all = new Map([...versions, ...current.map((text) => [sha256(text), text])]);

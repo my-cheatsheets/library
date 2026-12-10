@@ -289,7 +289,14 @@ const sheet = {
   sections: [symbols, rules, ones, tens, hundreds, thousands, reading, famousYears, decadeSection, seen, oddities],
 };
 
-const about = { group: 'Maths', licence: 'CC-BY-4.0', credits: [] };
+// What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+const preview = [
+  'c', 'd', 'six-pairs', 'three-in-a-row', 'n-4', 'n-9', 'n-14', 'tens-40', 'tens-90', 'hundreds-400',
+  'thousands-3999', 'read-a-numeral', 'year-1066', 'year-1666', 'year-1999', 'decade-1980s', 'decade-2020s',
+  'super-bowl', 'clocks', 'clock-iiii',
+];
+
+const about = { group: 'Maths', licence: 'CC-BY-4.0', credits: [], preview };
 
 // ---------------------------------------------------------------------------------------
 // Checks the text: every run of two or more capital numeral letters that stands alone is

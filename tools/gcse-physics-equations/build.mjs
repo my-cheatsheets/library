@@ -727,10 +727,18 @@ const sheet = {
   sections,
 };
 
+// What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+const preview = [
+  "speed", "uniform-acceleration", "velocity-time-graph", "force-mass-acceleration", "moment", "hookes-law",
+  "kinetic-energy", "efficiency", "specific-heat-capacity", "charge", "ohms-law", "series-circuits",
+  "wave-speed", "density", "motor-effect", "unit-force", "unit-energy",
+];
+
 const about = {
   group: "Science",
   licence: "CC-BY-4.0",
   credits: [],
+  preview,
 };
 
 writeFileSync(`${out}sheet.json`, JSON.stringify(sheet, null, 2) + "\n");

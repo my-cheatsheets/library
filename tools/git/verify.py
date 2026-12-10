@@ -4,8 +4,10 @@ Run: python3 tools/git/verify.py
 
 Everything happens in a temporary folder, with HOME pointed there too, so --global settings
 never touch your own. A bare repository in the same folder stands in for the remote.
+The last check is that every command in the sheet's answers and code blocks was run.
 Prints one line per check, and exits with 1 if any fails.
 """
+import json
 import os
 import re
 import shutil
@@ -16,12 +18,18 @@ import tempfile
 TMP = tempfile.mkdtemp(prefix="git-sheet-")
 ENV = dict(os.environ, HOME=TMP, XDG_CONFIG_HOME=os.path.join(TMP, ".config"), GIT_CONFIG_NOSYSTEM="1",
            GIT_TERMINAL_PROMPT="0", GIT_EDITOR="true", GIT_PAGER="cat", PAGER="cat", LC_ALL="C")
+SHEET = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sheets", "git", "sheet.json")
 failures = 0
+ran = set()                                                 # every command run, for all_run
+
+# In the sheet, but not run: opens a manual page.
+NOT_RUN = {"git help <command>"}
 
 
-def run(cmd, cwd, ok=True):
+def run(cmd, cwd, ok=True, stdin=None):
     """Runs a shell command. Returns its output. With ok=False, the command is expected to fail."""
-    p = subprocess.run(cmd, cwd=cwd, env=ENV, shell=True, capture_output=True, text=True)
+    ran.update(cmd.split(" && "))
+    p = subprocess.run(cmd, cwd=cwd, env=ENV, shell=True, input=stdin, capture_output=True, text=True)
     if ok and p.returncode != 0:
         raise AssertionError(f"{cmd!r} failed: {p.stderr.strip() or p.stdout.strip()}")
     if not ok and p.returncode == 0:
@@ -85,6 +93,7 @@ def setting_up():
     assert run("git symbolic-ref --short HEAD", os.path.join(TMP, "newrepo")).strip() == "main"
     out = run("git config --list --show-origin", TMP)
     assert ".gitconfig" in out and "user.email=ada@example.com" in out
+    run('git config --global core.editor "code --wait"', TMP)
     run('git config --global core.editor "nano"', TMP)
     run("git config --global pull.rebase false", TMP)
 
@@ -158,8 +167,7 @@ def add_patch():
     lines[29] = "CHANGED 29\n"
     write(repo, "a.txt", "".join(lines))
     # y to the first hunk, n to the second
-    p = subprocess.run("git add -p", cwd=repo, env=ENV, shell=True, input="y\nn\n", capture_output=True, text=True)
-    assert p.returncode == 0, p.stderr
+    run("git add -p", repo, stdin="y\nn\n")
     staged = run("git diff --staged", repo)
     assert "CHANGED 0" in staged and "CHANGED 29" not in staged
     assert "CHANGED 29" in run("git diff", repo)
@@ -218,7 +226,11 @@ def divergent_default():
     assert "would be overwritten" in out, out
     assert head(repo) == before and read(repo, "a.txt") == "mine, uncommitted\n"
     run("git restore a.txt", repo)
-    out = run("git -c pull.ff=only pull", repo, ok=False)
+    run("git config --global pull.ff only", TMP)
+    try:
+        out = run("git pull", repo, ok=False)
+    finally:
+        run("git config --global --unset pull.ff", TMP)
     assert "Not possible to fast-forward" in out or "fast-forward" in out, out
 
 
@@ -301,7 +313,7 @@ def merging():
     run("git switch feat", repo)
     run("git commit --allow-empty -m f2", repo)
     run("git switch main", repo)
-    run("git merge --no-ff -m merged feat", repo)
+    run("git merge --no-ff feat", repo)
     assert len(run("git log -1 --format=%P", repo).split()) == 2
     # --ff-only refuses when it can't fast-forward
     run("git switch feat", repo)
@@ -389,6 +401,7 @@ def history():
     run("git commit -am 'Remove it'", repo)
     run("git mv a.txt b.txt && git commit -m 'Rename'", repo)
     assert "Add the needle" in run("git log", repo)
+    assert "+needle" in run("git log -p", repo)
     assert len(run("git log --oneline", repo).splitlines()) == 4
     assert len(run("git log --oneline -n 2", repo).splitlines()) == 2
     assert "*" in run("git log --oneline --graph --all", repo)
@@ -396,6 +409,8 @@ def history():
     assert "First" in follow and "needle" in follow
     assert "Add the needle" in run('git log --grep="needle"', repo)
     assert "Add the needle" in run('git log -i --grep="NEEDLE"', repo)
+    out = run('git log -S "needle"', repo)
+    assert "Remove it" in out and "Add the needle" in out and "Rename" not in out
     pick = run('git log -S "needle" --format=%s', repo).split("\n")
     assert pick[:2] == ["Remove it", "Add the needle"], pick
     write(repo, "b.txt", "unstaged\n")
@@ -425,7 +440,10 @@ def diff_dots():
     three = run("git diff --stat main...feat", repo)
     assert "main.txt" in two and "feat.txt" in two          # both sides' differences
     assert "feat.txt" in three and "main.txt" not in three  # only the branch's own changes
-    assert run("git log --format=%s main..feat", repo).strip() == "feat"
+    out = run("git diff main..feat", repo)
+    assert "main.txt" in out and "feat.txt" in out
+    out = run("git log main..feat", repo)
+    assert out.count("commit ") == 1 and "feat" in out      # only the branch's own commit
 
 
 def undoing():
@@ -490,14 +508,14 @@ def revert_and_restore_old():
     write(repo, "a.txt", "two\n")
     run("git commit -am two", repo)
     n = count(repo)
-    run("git revert --no-edit HEAD", repo)
+    run("git revert HEAD", repo)
     assert count(repo) == n + 1 and read(repo, "a.txt") == "one\n"
     # revert a merge with -m 1
     run("git switch -c side", repo)
     write(repo, "side.txt", "s\n")
     run("git add side.txt && git commit -m side", repo)
     run("git switch main && git commit --allow-empty -m m && git merge --no-edit side", repo)
-    run("git revert --no-edit -m 1 HEAD", repo)
+    run("git revert -m 1 HEAD", repo)
     assert not exists(repo, "side.txt")
     # restore a file from an earlier commit, and a deleted file
     run("git restore --source=HEAD~4 a.txt", repo)          # the "two" commit
@@ -621,6 +639,17 @@ def remotes_and_tags():
     assert "v1.1" not in remote_tags() and "v1.1" not in run("git tag", repo)
 
 
+def connect_to_remote():
+    # a repository made with git init, connected to an empty remote and pushed
+    remote, repo = os.path.join(TMP, "empty.git"), os.path.join(TMP, "made-here")
+    run(f"git init --bare -b main {remote}", TMP)
+    run(f"git init {repo}", TMP)
+    run("git commit --allow-empty -m First", repo)
+    run(f"git remote add origin {remote}", repo)
+    run("git push -u origin HEAD", repo)
+    assert head(repo) == head(repo, "origin/main") and "[origin/main]" in run("git branch -vv", repo)
+
+
 def force_push():
     repo, remote = fresh("force")
     other = os.path.join(TMP, "force-other")
@@ -664,6 +693,36 @@ def ignoring():
     assert "secret.cfg" in run("git show --stat HEAD~1", repo)    # still in history
 
 
+def sheet_commands():
+    """Every command in the sheet's answers and code blocks."""
+    with open(SHEET) as f:
+        sheet = json.load(f)
+    for section in sheet["sections"]:
+        for e in section["entries"]:
+            for part in e["answer"]:
+                yield from [t for t in [part.get("text", "")] + part.get("steps", []) if t.startswith("git ")]
+            for part in e.get("detail", []):
+                if part.get("code", {}).get("language") == "bash":  # ignoring() checks the .gitignore example
+                    yield from part["code"]["text"].split("\n")
+
+
+def all_run():
+    """Every command in the sheet was run, with something in place of each <placeholder>, tag name and stash."""
+    missing = set()
+    for command in set(sheet_commands()) - NOT_RUN:
+        pattern = ""
+        for piece in re.split(r'("<[^>]*>"|<[^>]*>|v1\.0\.0|stash@\{1\})', command):
+            if piece.startswith('"<'):
+                pattern += r"""(["'])[^"']+["']"""
+            elif piece.startswith("<") or piece in ("v1.0.0", "stash@{1}"):
+                pattern += r"\S+"
+            else:
+                pattern += re.escape(piece)
+        if not any(re.fullmatch(pattern, c) for c in ran):
+            missing.add(command)
+    assert not missing, "not run: " + "; ".join(sorted(missing))
+
+
 def main():
     print(run("git --version", TMP).strip())
     for name, fn in [
@@ -690,8 +749,10 @@ def main():
         ("match the remote", match_remote),
         ("stashing", stashing),
         ("remotes and tags", remotes_and_tags),
+        ("connect a new repository to a remote", connect_to_remote),
         ("force push with lease and if-includes", force_push),
         (".gitignore, check-ignore, rm --cached", ignoring),
+        ("every command in an answer or a code block was run", all_run),
     ]:
         check(name, fn)
     shutil.rmtree(TMP, ignore_errors=True)

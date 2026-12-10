@@ -3,8 +3,8 @@
 Run from anywhere:  python3 tools/git/build.py
 Then check it with: node scripts/check.mjs
 
-Each entry's answer is the command. Commands are kept in their own parts, with no prose
-mixed in, so they can become code blocks when the format has them: see CODE in the README.
+Each entry's answer is the command, as text. Code blocks are allowed only in the detail, where
+they hold the longer commands and the workflows, to copy: see Changing the text in the README.
 """
 import json
 import os
@@ -22,12 +22,21 @@ REWRITES = "rewrites history"
 
 
 def code(text):
-    """A part that holds only a command."""
+    """An answer part that holds only a command. Answers can't hold code blocks."""
     return {"text": text}
 
 
+def block(*lines, title=None, language="bash"):
+    """A code block, for a detail: one command a line, in order."""
+    b = {"text": "\n".join(lines)}
+    if title:
+        b["title"] = title
+    b["language"] = language
+    return {"code": b}
+
+
 def commands(*lines):
-    """A list of commands, one per step, to run in order."""
+    """An answer that's a list of commands, one per step, to run in order."""
     return {"steps": list(lines)}
 
 
@@ -74,7 +83,7 @@ SECTIONS = [
         ], alt=["Version", "git --version"]),
         entry("help", "Get help on a command", "git help <command>", [
             "Opens the full manual page, such as git help commit.",
-            {"text": "git <command> -h"},
+            block("git <command> -h"),
             "Prints a short summary of the options in the terminal instead.",
         ], alt=["Help", "Manual", "man page", "Options"]),
     ]},
@@ -117,44 +126,50 @@ SECTIONS = [
     ]},
     {"id": "setting-up", "title": "Setting up", "entries": [
         entry("set-name", "Set your name", 'git config --global user.name "<Your Name>"', [
+            block('git config --global user.name "<Your Name>"'),
             "Every commit records it. --global sets it for every repository on this computer. Leave out --global, "
             "inside a repository, to use a different name in just that one.",
         ], alt=["user.name", "Configure name", "Author name"]),
         entry("set-email", "Set your email", 'git config --global user.email "<you@example.com>"', [
+            block('git config --global user.email "<you@example.com>"'),
             "Every commit records it, and anyone who can see the repository can read it. GitHub and GitLab give you a "
             "private no-reply address to use instead, in your account's email settings.",
         ], alt=["user.email", "Configure email", "Author email", "noreply"]),
         entry("default-branch", "Name the first branch of new repositories main", "git config --global init.defaultBranch main", [
+            block("git config --global init.defaultBranch main"),
             "From Git 2.28. Without it, git init still calls the first branch master. Git 3.0 is planned to change "
             "that default to main.",
             "This only affects new repositories. To rename a branch, see Branches.",
         ], alt=["init.defaultBranch", "master", "main", "Default branch name"]),
         entry("set-editor", "Choose the editor for commit messages", 'git config --global core.editor "nano"', [
+            block('git config --global core.editor "nano"'),
             "Git opens it when it needs a message, such as for git commit without -m. The default is often Vim: "
             "to get out of it, press Esc, then type :wq and Enter to save, or :q! to give up.",
-            {"text": 'git config --global core.editor "code --wait"'},
+            block('git config --global core.editor "code --wait"'),
             "Uses Visual Studio Code. --wait makes Git wait until you close the file.",
         ], alt=["core.editor", "Editor", "Vim", "Exit vim", "Nano", "VS Code"]),
         entry("pull-setting", "Choose what pull does when both sides have new commits", "git config --global pull.rebase false", [
+            block("git config --global pull.rebase false"),
             "false merges the remote's commits into yours, with a merge commit. true rebases: your commits are "
             "replayed on top of the remote's, keeping the history in a straight line.",
             "With neither set, recent versions of Git stop with \"divergent branches\" and ask you to choose. "
             "Either is fine: teams often agree on one.",
-            {"text": "git config --global pull.ff only"},
+            block("git config --global pull.ff only"),
             "Only pulls when there's nothing to combine, and stops otherwise.",
         ], alt=["pull.rebase", "Divergent branches", "Reconcile", "pull.ff"]),
         entry("list-config", "See your settings, and where each comes from", "git config --list --show-origin", [
+            block("git config --list --show-origin"),
             "Global settings are kept in .gitconfig in your home folder, and a repository's own in .git/config.",
         ], alt=["Config", "Settings", ".gitconfig", "git config --list"]),
         entry("init", "Start a repository in the current folder", "git init", [
             "Makes a hidden .git folder, which holds the whole history. Nothing is tracked until you add and commit it.",
-            {"text": "git init <folder>"},
+            block("git init <folder>"),
             "Makes the folder too.",
         ], alt=["Init", "New repository", "Create repository", "git init"]),
         entry("clone", "Copy a repository from a server", "git clone <url>", [
             "Downloads the whole history into a new folder named after the repository, sets up the remote as "
             "origin, and switches to its main branch.",
-            {"text": "git clone <url> <folder>"},
+            block("git clone <url> <folder>"),
             "Names the folder yourself.",
         ], alt=["Clone", "Download repository", "Copy repository", "git clone"]),
     ]},
@@ -162,7 +177,7 @@ SECTIONS = [
         entry("status", "What's changed?", "git status", [
             "Lists files that are staged, changed but not staged, and untracked (new to Git), and says how far your "
             "branch is ahead of or behind its upstream, as of your last fetch.",
-            {"text": "git status -s"},
+            block("git status -s"),
             "A short form, one line per file.",
         ], alt=["Status", "Changed files", "git status"]),
         entry("add", "Stage a file", "git add <file>", [
@@ -189,6 +204,7 @@ SECTIONS = [
         entry("amend", "Add a forgotten change to the last commit", commands("git add <file>", "git commit --amend --no-edit"), [
             "Replaces the last commit with one that also has the newly staged changes. --no-edit keeps its message.",
             "Rewrites history: only amend a commit you haven't pushed. If you have, make a new commit instead.",
+            block("git add <file>", "git commit --amend --no-edit"),
         ], alt=["Amend", "git commit --amend", "Forgot a file", "Fix the last commit"], tags=[REWRITES]),
         entry("push", "Send your commits to the remote", "git push", [
             "Sends the current branch's new commits to its upstream. If the remote has commits you don't, it's "
@@ -199,13 +215,13 @@ SECTIONS = [
             "Fetches, then combines the remote's commits with your branch, by merging or rebasing, as you've set: see "
             "Setting up.",
             "Commit or stash your changes first. If they're in the way, Git stops without changing anything.",
-            {"text": "git pull --rebase"},
+            block("git pull --rebase"),
             "Rebases this time, whatever the setting.",
         ], alt=["Pull", "Update", "Download changes", "git pull"]),
         entry("fetch", "See what's new on the remote, without changing your files", "git fetch", [
             "Downloads new commits and branches into origin/main and the like, but leaves your branches and files "
             "alone. Then compare with git log main..origin/main, or merge when you're ready.",
-            {"text": "git fetch --prune"},
+            block("git fetch --prune"),
             "Also forgets remote branches that have been deleted on the server. Your own branches aren't touched.",
         ], alt=["Fetch", "git fetch", "Prune", "Check for changes"]),
         entry("remove-file", "Delete a file", "git rm <file>", [
@@ -219,22 +235,20 @@ SECTIONS = [
     {"id": "branches", "title": "Branches", "entries": [
         entry("list-branches", "List branches", "git branch", [
             "Your local branches, with a * by the current one.",
-            {"text": "git branch -a"},
+            block("git branch -a"),
             "Includes the remote's branches, as remotes/origin/….",
-            {"text": "git branch -vv"},
+            block("git branch -vv"),
             "Shows each branch's last commit, and its upstream, ahead and behind.",
         ], alt=["Branches", "git branch", "Current branch", "Remote branches"]),
         entry("create-switch", "Create a branch and switch to it", "git switch -c <branch>", [
             "Starts it from the commit you're on, and keeps any changes you haven't committed. Add a start point to "
             "begin somewhere else, such as git switch -c hotfix main.",
-            "Older form:",
-            {"text": "git checkout -b <branch>"},
+            block("git checkout -b <branch>", title="Older form"),
         ], alt=["New branch", "git checkout -b", "git switch -c", "Create branch"]),
         entry("switch", "Switch to a branch", "git switch <branch>", [
             "If you have changes that would be overwritten, Git refuses: commit or stash them first. Other changes come with you.",
             "If only the remote has the branch, such as origin/login-page, this makes a local branch that tracks it.",
-            "Older form:",
-            {"text": "git checkout <branch>"},
+            block("git checkout <branch>", title="Older form"),
         ], alt=["Change branch", "git checkout", "Check out a branch", "git switch"]),
         entry("switch-back", "Switch back to the branch you were on", "git switch -", [
             "Like cd - in a terminal. Run it again to go back again. git checkout - also works.",
@@ -243,7 +257,8 @@ SECTIONS = [
             "Starts it at the commit you're on. Handy for keeping a bookmark before you try something risky.",
         ], alt=["git branch", "Bookmark", "Make a branch"]),
         entry("rename-branch", "Rename the current branch", "git branch -m <new-name>", [
-            "To rename another branch, give both names: git branch -m <old-name> <new-name>.",
+            "To rename another branch, give both names:",
+            block("git branch -m <old-name> <new-name>"),
             "This only renames your copy. For a pushed branch, see the next entry.",
         ], alt=["Rename", "git branch -m", "Move branch", "master to main"]),
         entry("rename-remote-branch", "Rename a branch on the remote", commands(
@@ -251,18 +266,21 @@ SECTIONS = [
             "git push -u origin <new-name>",
             "git push origin --delete <old-name>",
         ), [
+            block("git branch -m <old-name> <new-name>", "git push -u origin <new-name>",
+                  "git push origin --delete <old-name>"),
             "Renames it here, pushes it under the new name, then deletes the old name on the remote. Anyone else using "
             "the branch needs to switch to the new name.",
             "GitHub can also rename a branch on its website, and updates pull requests that merge into it.",
         ], alt=["Rename remote branch", "Rename pushed branch"]),
         entry("delete-branch", "Delete a branch", "git branch -d <branch>", [
             "Refuses if it has commits that aren't merged, so nothing is lost. You can't delete the branch you're on.",
-            {"text": "git branch -D <branch>"},
+            block("git branch -D <branch>"),
             "Warning: deletes it even if it isn't merged. Its commits can be found for a while with the reflog: see Undoing things.",
         ], alt=["Delete", "Remove branch", "git branch -d", "git branch -D"]),
         entry("delete-remote-branch", "Delete a branch on the remote", "git push origin --delete <branch>", [
             "Deletes it on the server for everyone. Your local branch of the same name stays: delete that with git branch -d. "
             "Other people's clones forget it when they run git fetch --prune.",
+            block("git push origin --delete <branch>"),
         ], alt=["Delete remote branch", "git push --delete", "Remove remote branch"]),
         entry("merge", "Merge another branch into this one", "git merge <branch>", [
             "Switch to the branch you want to update first, such as main, then merge the other one in.",
@@ -274,9 +292,9 @@ SECTIONS = [
         entry("fast-forward", "Fast-forward merge", "git merge <branch>", [
             "If the branch you're on has no new commits of its own, Git just moves it forward to the other branch's "
             "tip (in the picture, both flags end up on the last commit), with no merge commit.",
-            {"text": "git merge --no-ff <branch>"},
+            block("git merge --no-ff <branch>"),
             "Makes a merge commit anyway, so the history shows the branch was merged.",
-            {"text": "git merge --ff-only <branch>"},
+            block("git merge --ff-only <branch>"),
             "Only merges if it can fast-forward, and stops otherwise.",
         ], alt=["Fast-forward", "--no-ff", "--ff-only", "No merge commit"], image="fast-forward"),
         entry("rebase", "Rebase: move your branch onto the latest main", "git rebase main", [
@@ -299,7 +317,7 @@ SECTIONS = [
         ], alt=["Conflict", "Merge conflict", "<<<<<<<", "Both modified", "Resolve conflict", "Conflict markers"]),
         entry("abort", "Give up on a merge or rebase", "git merge --abort", [
             "Puts everything back as it was before the merge started.",
-            {"text": "git rebase --abort"},
+            block("git rebase --abort"),
             "The same for a rebase.",
         ], alt=["Abort", "Cancel merge", "Cancel rebase", "git merge --abort", "git rebase --abort"]),
         entry("cherry-pick", "Copy one commit onto this branch", "git cherry-pick <commit>", [
@@ -307,27 +325,29 @@ SECTIONS = [
             "original stays where it was.",
         ], alt=["Cherry-pick", "Copy commit", "git cherry-pick"]),
         entry("detached", "Look at an old commit", "git switch --detach <commit>", [
+            block("git switch --detach <commit>"),
             "Puts your files back as they were at that commit, without being on a branch (a detached HEAD). Look "
             "around or run the code, then git switch - to go back.",
             "If you commit here, make a branch for it with git switch -c <branch> before you leave, or the commits "
             "are hard to find.",
-            "Older form:",
-            {"text": "git checkout <commit>"},
+            block("git checkout <commit>", title="Older form"),
         ], alt=["Detached HEAD", "Old version", "Go back in time", "git checkout <commit>"]),
     ]},
     {"id": "history", "title": "Looking at history", "entries": [
         entry("log", "Show the history", "git log", [
             "Newest first, with each commit's hash, author, date and message. Press Space for more, q to stop.",
-            {"text": "git log -p"},
+            block("git log -p"),
             "Shows each commit's changes too.",
         ], alt=["Log", "History", "git log"]),
         entry("log-oneline", "Show the history, one line a commit", "git log --oneline", [
             "Just the short hash and the message's first line. Add -n 10 for the last 10 only.",
         ], alt=["One line", "Short log", "git log --oneline"]),
         entry("log-graph", "Show every branch as a graph", "git log --oneline --graph --all", [
+            block("git log --oneline --graph --all"),
             "Draws the branches and merges as lines down the left. --all includes every branch, not just the current one.",
         ], alt=["Graph", "Tree", "git log --graph", "Branch diagram"]),
         entry("log-file", "Show a file's history", "git log --follow -p -- <file>", [
+            block("git log --follow -p -- <file>"),
             "Every commit that changed the file, with its changes. --follow carries on back past renames. Leave out "
             "-p for just the list.",
         ], alt=["File history", "git log --follow", "Who changed this file"]),
@@ -343,7 +363,7 @@ SECTIONS = [
         ], alt=["Pickaxe", "git log -S", "Search code history", "When was this added"]),
         entry("diff", "Show changes you haven't staged", "git diff", [
             "Lines starting - were removed, + were added.",
-            {"text": "git diff HEAD"},
+            block("git diff HEAD"),
             "Every change since the last commit, staged or not.",
         ], alt=["Diff", "Changes", "git diff", "Unstaged changes"]),
         entry("diff-staged", "Show changes you've staged", "git diff --staged", [
@@ -357,12 +377,12 @@ SECTIONS = [
         entry("show", "Show one commit", "git show <commit>", [
             "Its message, author, date and changes. With no commit, shows the last one. Add --stat for just the "
             "files it changed.",
-            {"text": "git show <commit>:<file>"},
+            block("git show <commit>:<file>"),
             "Prints the whole file as it was at that commit.",
         ], alt=["Show", "git show", "View commit", "Old version of a file"]),
         entry("blame", "Who last changed each line", "git blame <file>", [
             "Each line with the commit, author and date that last changed it. Then git show <commit> explains why.",
-            {"text": "git blame -L 10,20 <file>"},
+            block("git blame -L 10,20 <file>"),
             "Lines 10 to 20 only.",
         ], alt=["Blame", "Annotate", "git blame", "Who wrote this"]),
     ]},
@@ -370,8 +390,7 @@ SECTIONS = [
         entry("restore-file", "Throw away changes to a file", "git restore <file>", [
             "Puts the file back as it was last staged or committed. Your changes are gone for good: Git never saved them.",
             "Safe after pushing: yes. It only touches your files.",
-            "Older form:",
-            {"text": "git checkout -- <file>"},
+            block("git checkout -- <file>", title="Older form"),
         ], alt=["Discard changes", "Revert file", "git checkout --", "Undo changes to a file", "git restore"], tags=[DISCARDS]),
         entry("restore-all", "Throw away all changes you haven't staged", "git restore .", [
             "Every tracked file in this folder and the ones inside it goes back to how it was last staged or "
@@ -379,13 +398,14 @@ SECTIONS = [
             "Safe after pushing: yes.",
         ], alt=["Discard all", "git restore .", "git checkout ."], tags=[DISCARDS]),
         entry("unstage", "Unstage a file", "git restore --staged <file>", [
+            block("git restore --staged <file>"),
             "Takes the file out of the next commit, but keeps your changes in it. Nothing is lost.",
-            "Older form:",
-            {"text": "git reset HEAD <file>"},
+            block("git reset HEAD <file>", title="Older form"),
         ], alt=["Unstage", "Unadd", "git reset HEAD", "Remove from staging", "git restore --staged"]),
         entry("message", "Change the last commit's message", 'git commit --amend -m "<message>"', [
             "Replaces the last commit with one that has the new message. Anything staged goes into it too.",
             "Safe after pushing: no. If you've pushed it, leave the message.",
+            block('git commit --amend -m "<message>"'),
         ], alt=["Reword", "Fix commit message", "Typo in commit message", "git commit --amend"], tags=[REWRITES]),
         entry("reset-soft", "Undo the last commit, keep its changes staged", "git reset --soft HEAD~1", [
             "The commit goes, but its changes stay staged, ready to commit again, perhaps split up or with a better message.",
@@ -408,18 +428,19 @@ SECTIONS = [
         entry("match-remote", "Make your branch exactly match the remote", commands("git fetch", "git reset --hard origin/<branch>"), [
             "Warning: throws away your commits that aren't on the remote, and every uncommitted change. Useful when "
             "your copy is in a mess and you just want the server's. Make a branch first to keep a copy.",
+            block("git fetch", "git reset --hard origin/<branch>"),
         ], alt=["Reset to remote", "Match origin", "Start over", "Throw away local commits"], tags=[DISCARDS, REWRITES]),
         entry("revert", "Undo a commit that's been pushed", "git revert <commit>", [
             "Makes a new commit that does the opposite of that one, so nothing is rewritten.",
             "Safe after pushing: yes. This is the way to undo a shared commit.",
-            {"text": "git revert -m 1 <merge-commit>"},
+            block("git revert -m 1 <merge-commit>"),
             "Reverts a merge, keeping the branch it was merged into (parent 1).",
         ], alt=["Revert", "git revert", "Undo pushed commit", "Back out"]),
         entry("restore-old", "Get a file back as it was in an earlier commit", "git restore --source=<commit> <file>", [
             "Puts that version in your files, replacing any changes you have in it, as a change you can check and commit. Also brings back a deleted file: "
             "use the commit before the one that deleted it, <commit>~1.",
-            "Older form:",
-            {"text": "git checkout <commit> -- <file>"},
+            block("git restore --source=<commit> <file>"),
+            block("git checkout <commit> -- <file>", title="Older form"),
         ], alt=["Old version", "Recover deleted file", "Restore file", "--source"], tags=[DISCARDS]),
         entry("move-commit", "Move the last commit to a new branch", commands(
             "git branch <new-branch>",
@@ -428,17 +449,19 @@ SECTIONS = [
         ), [
             "For when you committed to main by mistake. The new branch keeps the commit, then main goes back one.",
             "Warning: commit or stash any other changes first, as reset --hard throws them away. Only if you haven't pushed.",
+            block("git branch <new-branch>", title="1. Keep the commit on a new branch"),
+            block("git reset --hard HEAD~1", "git switch <new-branch>", title="2. Once that's worked"),
         ], alt=["Wrong branch", "Committed to main", "Move commit"], tags=[REWRITES]),
         entry("reflog", "Find \"lost\" commits", "git reflog", [
             "Lists every commit HEAD has been on, newest first, including ones from before a reset, rebase, amend or "
             "deleted branch. Find the one you want, as HEAD@{2} or its hash, then bring it back:",
-            {"text": "git branch <new-branch> <commit>"},
+            block("git branch <new-branch> <commit>"),
             "Makes a branch there, which is safe. git reset --hard <commit> moves the current branch there instead.",
             "Git keeps reflog entries for 90 days by default, or 30 days for commits no branch leads to.",
         ], alt=["Reflog", "Recover commit", "Undo reset", "Undo rebase", "Recover deleted branch", "Lost commits"]),
         entry("clean", "Delete untracked files", "git clean -n", [
             "-n only lists what would be deleted. When you're sure:",
-            {"text": "git clean -fd"},
+            block("git clean -fd"),
             "Warning: deletes untracked files (-f) and folders (-d) for good. Ignored files stay unless you add -x.",
         ], alt=["Clean", "git clean", "Remove untracked files", "Delete new files"], tags=[DISCARDS]),
     ]},
@@ -452,11 +475,12 @@ SECTIONS = [
             "-u (--include-untracked) also stashes new files. Ignored files stay unless you use -a (--all).",
         ], alt=["Include untracked", "git stash -u", "Stash new files"]),
         entry("stash-message", "Put changes aside with a name", 'git stash push -m "<message>"', [
+            block('git stash push -m "<message>"'),
             "Makes the stash easy to find in the list. Without a name, it's called \"WIP on\" the branch.",
         ], alt=["Name a stash", "git stash push -m", "Stash message"]),
         entry("stash-list", "List what's stashed", "git stash list", [
             "Newest first, as stash@{0}, stash@{1} and so on.",
-            {"text": "git stash show -p stash@{1}"},
+            block("git stash show -p stash@{1}"),
             "Shows what one stash changes.",
         ], alt=["Stash list", "Show stash", "git stash list", "git stash show"]),
         entry("stash-pop", "Bring back the latest stash, and remove it", "git stash pop", [
@@ -470,7 +494,7 @@ SECTIONS = [
         ], alt=["Apply", "git stash apply"]),
         entry("stash-drop", "Delete a stash", "git stash drop stash@{1}", [
             "With no name, drops the latest.",
-            {"text": "git stash clear"},
+            block("git stash clear"),
             "Warning: deletes every stash, and they may be impossible to get back.",
         ], alt=["Drop", "Clear stash", "git stash drop", "git stash clear"], tags=[DISCARDS]),
         entry("stash-branch", "Turn a stash into a branch", "git stash branch <branch>", [
@@ -483,42 +507,48 @@ SECTIONS = [
             "Each remote's name and URL, for fetching and pushing.",
         ], alt=["Remotes", "git remote", "Remote URL", "Where does this push"]),
         entry("add-remote", "Connect a repository to a remote", "git remote add origin <url>", [
+            block("git remote add origin <url>", "git push -u origin HEAD"),
             "For a repository you made with git init: create an empty one on GitHub or the like, add it as origin, "
             "then push.",
         ], alt=["Add remote", "git remote add", "Connect to GitHub", "Publish repository"]),
         entry("set-url", "Change a remote's URL", "git remote set-url origin <url>", [
+            block("git remote set-url origin <url>"),
             "When a repository moves or is renamed, or to change from HTTPS to SSH, such as git@github.com:<user>/<repo>.git.",
         ], alt=["Change remote", "git remote set-url", "HTTPS to SSH", "Moved repository"]),
         entry("rename-remote", "Rename or remove a remote", "git remote rename <old> <new>", [
-            {"text": "git remote remove <name>"},
+            block("git remote rename <old> <new>"),
+            block("git remote remove <name>"),
             "Removing a remote only forgets it here. Nothing on the server changes.",
         ], alt=["git remote rename", "git remote remove", "git remote rm"]),
         entry("push-new-branch", "Push a new branch for the first time", "git push -u origin <branch>", [
+            block("git push -u origin <branch>"),
             "Creates the branch on the remote, and -u (--set-upstream) makes it the branch's upstream, so from then "
             "on plain git push and git pull work. git push -u origin HEAD does the same for the current branch.",
-            {"text": "git config --global push.autoSetupRemote true"},
+            block("git config --global push.autoSetupRemote true"),
             "Makes a plain git push do this for new branches.",
         ], alt=["Set upstream", "git push -u", "--set-upstream", "No upstream branch", "First push"]),
         entry("tag", "Tag a release", 'git tag -a v1.0.0 -m "<message>"', [
+            block('git tag -a v1.0.0 -m "<message>"'),
             "An annotated tag: a permanent name for the current commit, with your name, the date and a message. "
-            "Add a commit to tag an earlier one: git tag -a v1.0.0 <commit> -m \"<message>\".",
-            {"text": "git tag v1.0.0"},
+            "Add a commit to tag an earlier one:",
+            block('git tag -a v1.0.0 <commit> -m "<message>"'),
+            block("git tag v1.0.0"),
             "A lightweight tag: just the name. Fine for your own bookmarks. Use annotated tags for releases.",
         ], alt=["Tag", "git tag", "Release", "Version", "Annotated tag"]),
         entry("list-tags", "List tags", "git tag", [
-            {"text": 'git tag -l "v1.*"'},
+            block('git tag -l "v1.*"'),
             "Only tags that match a pattern.",
         ], alt=["Tags", "git tag -l", "Versions"]),
         entry("push-tags", "Push tags", "git push origin v1.0.0", [
             "Tags aren't pushed by git push on its own. This pushes one.",
-            {"text": "git push --follow-tags"},
+            block("git push --follow-tags"),
             "Pushes your commits, and any annotated tags on them that the remote doesn't have.",
-            {"text": "git push --tags"},
+            block("git push --tags"),
             "Pushes every tag, including lightweight ones you may not want to share.",
         ], alt=["git push --tags", "--follow-tags", "Publish release"]),
         entry("delete-tag", "Delete a tag", "git tag -d v1.0.0", [
             "Deletes it here.",
-            {"text": "git push origin --delete v1.0.0"},
+            block("git push origin --delete v1.0.0"),
             "Deletes it on the remote. Avoid moving or deleting a tag others may have used.",
         ], alt=["Delete tag", "Remove tag", "git tag -d"]),
     ]},
@@ -526,7 +556,7 @@ SECTIONS = [
         entry("gitignore", "Keep files out of Git", [{"text": "List them in a file called .gitignore"}], [
             "Put .gitignore in the repository's top folder, and commit it. Each line is a pattern for files Git "
             "should leave untracked, such as build output, logs, dependencies and secrets. For example:",
-            {"text": "node_modules/\n*.log\n!keep.log\n.env\nbuild/"},
+            block("node_modules/", "*.log", "!keep.log", ".env", "build/", title=".gitignore", language="gitignore"),
             "A / at the end matches folders only. * matches anything. ! makes an exception. A line starting # is a comment.",
             "GitHub's github/gitignore repository has ready-made files for most languages.",
         ], alt=[".gitignore", "Ignore files", "gitignore", "Exclude"]),
@@ -549,9 +579,10 @@ SECTIONS = [
         entry("force-push", "Don't force-push a shared branch", "git push --force-with-lease", [
             "Warning: git push --force replaces the remote's branch with yours, and deletes any commits other people "
             "pushed meanwhile. Only force-push your own branch, such as after a rebase or amend.",
+            block("git push --force-with-lease"),
             "--force-with-lease is the safer choice: it refuses if the remote has commits you haven't fetched. "
             "Adding --force-if-includes also catches commits fetched in the background but never looked at.",
-            {"text": "git push --force-with-lease --force-if-includes"},
+            block("git push --force-with-lease --force-if-includes"),
             "Never force-push main.",
         ], alt=["Force push", "git push --force", "git push -f", "--force-with-lease", "--force-if-includes", "Overwrite remote"],
             tags=[REWRITES]),

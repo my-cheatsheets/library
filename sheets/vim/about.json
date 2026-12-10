@@ -1,5 +1,27 @@
 {
   "group": "Computing",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "quit-without-saving",
+    "save-and-quit",
+    "word-forward",
+    "matching-bracket",
+    "find-char",
+    "jump-back",
+    "insert",
+    "open-below",
+    "delete-line",
+    "undo",
+    "repeat",
+    "change-to-end",
+    "inner-word",
+    "inner-quotes",
+    "search-forward",
+    "replace-file",
+    "visual-block",
+    "vsplit",
+    "record-macro",
+    "relative-number"
+  ]
 }

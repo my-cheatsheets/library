@@ -593,9 +593,16 @@ if (existsSync(validatorPath)) {
 } else {
   console.log(`Not validated: no validator at ${validatorPath}`);
 }
+// What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+const preview = [
+  'quit-without-saving', 'save-and-quit', 'word-forward', 'matching-bracket', 'find-char', 'jump-back',
+  'insert', 'open-below', 'delete-line', 'undo', 'repeat', 'change-to-end', 'inner-word', 'inner-quotes',
+  'search-forward', 'replace-file', 'visual-block', 'vsplit', 'record-macro', 'relative-number',
+];
+
 mkdirSync(SHEET_DIR, { recursive: true });
 writeFileSync(join(SHEET_DIR, 'sheet.json'), text);
-writeFileSync(join(SHEET_DIR, 'about.json'), JSON.stringify({ group: 'Computing', licence: 'CC-BY-4.0', credits: [] }, null, 2) + '\n');
+writeFileSync(join(SHEET_DIR, 'about.json'), JSON.stringify({ group: 'Computing', licence: 'CC-BY-4.0', credits: [], preview }, null, 2) + '\n');
 const count = sections.reduce((n, s) => n + s.entries.length, 0);
 console.log(`Wrote ${count} entries in ${sections.length} sections.`);
 const withCode = sections.flatMap((s) => s.entries).filter((en) => en.detail?.some((p) => p.code));

@@ -91,6 +91,17 @@ describe("buildIndex", () => {
     assert.notEqual(moved.libraryHash, buildIndex([sheet("knots")]).libraryHash);
   });
 
+  it("lists a sheet's preview, which changes libraryHash, but not the version (website spec 60)", () => {
+    const plain = buildIndex([sheet("knots")]);
+    const one = sheet("knots");
+    one.about.preview = ["a1", "b1"];
+    const index = buildIndex([one]);
+    assert.equal("preview" in plain.sheets[0], false);
+    assert.deepEqual(index.sheets[0].preview, ["a1", "b1"]);
+    assert.equal(index.sheets[0].version, plain.sheets[0].version);
+    assert.notEqual(index.libraryHash, plain.libraryHash);
+  });
+
   it("changes libraryHash when a sheet, licence or credit changes", () => {
     const base = buildIndex([sheet("knots")]).libraryHash;
     assert.notEqual(buildIndex([sheet("knots", { description: "New" })]).libraryHash, base);

@@ -4,7 +4,16 @@ All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Each PR's de
 
 Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40) and two add **History** (#49, #50), so expect small conflict fixes as earlier ones merge.
 
-**How to pick one up:** start here, then read the PR's "For you to decide" section, then open any proof sheet linked below. Each sheet's build script is in its PR under `tools/<sheet-id>/`, so it can be rebuilt after a decision. Local branches are named by sheet ID (the Git sheet's branch is `git`).
+**How to pick one up:** start here, then read the PR's "For you to decide" section, then open any proof sheet linked below. Each sheet's build script is in its PR under `tools/<sheet-id>/`, so it can be rebuilt after a decision. Branches are named by sheet ID (the Git sheet's branch is `git`), and all are pushed.
+
+**On a new device:** clone `my-cheatsheets/library`, then `git switch <sheet-id> --` for a sheet. The checks need Node 24 or later, and the website's validator, which isn't committed:
+
+```bash
+curl -o validate.mjs https://my-cheatsheets.com/validate.mjs
+node scripts/check.mjs
+```
+
+Edit a sheet's build script in `tools/`, not its `sheet.json`, then rebuild. The proof sheets are private artifacts, so sign in to claude.ai with the same account to see them.
 
 ## Priority 1: choose the Markdown implementation
 
@@ -12,7 +21,7 @@ There are two Markdown sheets for issue #21. Choose one before reviewing #44 or 
 
 - [ ] **Choose between them:**
   - **A. Draft PR #44** (branch `markdown`, pushed): one CommonMark sheet with GitHub-only features marked, as the issue asked. It has `tools/markdown/entries.mjs` and `verify.mjs`. The questions to decide for it are under #44 below.
-  - **B. The flavour version** (branch `markdown-flavours`, commit `ed7381e`, made 2026-12-09). It's pushed to GitHub, but there's no PR for it yet.
+  - **B. The flavour version** (branch `markdown-flavours`, made 2026-12-09, code blocks added 2026-12-10 in `89e2ae7`). It's pushed to GitHub, but there's no PR for it yet.
 - [ ] **What B contains:** it's built the same way as Regular Expressions (PR #34).
   - A combined `sheets/markdown` sheet with 282 entries, each tagged with the flavours it works in. You chose the ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira.
   - Ten one-flavour sheets, from `sheets/markdown-commonmark` to `sheets/markdown-jira`, with about 64 entries each. They keep "Not supported" entries and drop the tags.
@@ -58,9 +67,28 @@ These five should use the **code block** feature before their PRs are approved. 
 - [x] #46 SQL: every entry's answer is an example query
 - [x] #47 Vim: key sequences and ex commands, such as `:%s` substitutions
 - [x] #48 Python basics: every entry's answer is a short Python snippet
+**How it was done,** to undo or change if you disagree:
+
+| Sheet | Commit | Code blocks | Choices made |
+|---|---|---|---|
+| #44 Markdown | `dabc928` | 41 in 39 entries | No block where it would only repeat a short answer, such as `**bold**`. Example file names and table cells are made up. The colour sample adds `hsl(212, 92%, 45%)`, which GitHub rendered |
+| #45 Git | `3887d17` | 65 in 51 entries | Repeats an answer in a block if it's a command of 27 characters or more, or a list of commands. Where a repeated answer can lose work, its block comes after the warning. Fix a merge conflict stays as steps. Move the last commit to a new branch is two numbered blocks, so a failed first one can't lead into `reset --hard`. Connecting to a remote adds `git push -u origin HEAD` |
+| #46 SQL | `dc1f077` | 106 in 83 entries | No block for one-clause answers or one-line column definitions. Date entries have one block per database. `UPDATE` and `DELETE` with no `WHERE` stay as prose, so they get no copy button |
+| #47 Vim | `752ed7a` | 15 in 12 entries | Only substitutions, `:g` commands, `:help` and vimrc lines. Keys stay as keycaps. Only one title, `~/.vimrc` |
+| #48 Python basics | `2298a10` | 101 in 100 entries | Eight blocks gained the answer, with two or three lines of made-up setup. Seven have lines over 80 characters, which scroll |
+| `markdown-flavours` | `89e2ae7` | 100 in the combined sheet, 302 in all 11 | No block for pipe in a cell or paragraphs, as one example doesn't suit every flavour sharing the entry |
+
+**The format:** `{ "code": { "text", "title", "caption", "language" } }`, with only `text` required, in a detail and never an answer. Text is up to 2,000 characters and 40 lines, with no blank space at its end. The full spec is `_design/specs/58-code-blocks.md` in `haggisandchips/CheatSheets`.
+
+**Checked:** every branch passes `node scripts/check.mjs`, the five PRs' checks are green, and nothing outside the entries' details changed. Not run: PostgreSQL, MySQL, SQL Server or Oracle for SQL, Neovim for Vim, and any renderer for `markdown-flavours`.
+
 - [ ] Later, as a follow-up PR (not a blocker): consider the code block for the merged Regular Expressions sheets' "code to use them in each language" entries
 - [ ] View the code blocks in the app and on the website: nobody has looked at them yet, in any of the sheets
-- [ ] Update the PR descriptions of #44–#48: their "Code blocks" sections still say the conversion is to come, and some of their check counts are out of date
+- [ ] Update the PR descriptions of #44–#48: their "Code blocks" sections still say the conversion is to come. Also out of date:
+  - #44: "Needs a reviewer's eye" on two-space line breaks and the indented code example, and the intro's description of examples
+  - #45: 25 groups of checks is now 27; the `code --wait` setting and `git log -p` are now run; the local branch isn't `sheet-git`
+  - #46: the Sources counts are now 149 examples run, 82 with their rows checked and 34 skipped
+  - #48: "All pass on both" was true of the commit before the code blocks
 
 ## PRs
 

@@ -307,7 +307,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted."
             }
           ]
         },
@@ -1443,7 +1443,7 @@
               }
             },
             {
-              "text": "A short one can go inline: Text^[The note.]"
+              "text": "A short one can go inline, as in the second example. That only works in Reading view, not in Live Preview."
             }
           ]
         },
@@ -1463,7 +1463,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic.\n\nAlso tags: in the properties at the top."
+              "text": "Labels something, so it can be found by topic.\n\nAlso tags: in the properties at the top."
             }
           ]
         },
@@ -1529,7 +1529,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any ASCII punctuation, so not before £ or curly quotes. In `code`, nothing needs escaping."
             }
           ]
         },

@@ -316,7 +316,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
             }
           ]
         },
@@ -1359,7 +1359,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic."
+              "text": "Labels something, so it can be found by topic."
             }
           ]
         },

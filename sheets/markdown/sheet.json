@@ -1655,7 +1655,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted."
             }
           ]
         },
@@ -1682,7 +1682,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
             }
           ]
         },
@@ -3907,7 +3907,7 @@
               }
             },
             {
-              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run."
+              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run. If headings repeat, the second gets -1 on the end, the third -2, and so on."
             }
           ]
         },
@@ -6927,7 +6927,7 @@
           ],
           "detail": [
             {
-              "text": "Names someone and notifies them.\n\n@org/team mentions a team."
+              "text": "Names someone and notifies them.\n\n@org/team mentions a team. It only notifies people who can see the repository and, if an organization owns it, are members."
             }
           ]
         },
@@ -7092,7 +7092,7 @@
           ],
           "detail": [
             {
-              "text": "A short code that becomes a link by itself.\n\nA commit's SHA links too."
+              "text": "A short code that becomes a link by itself.\n\nA commit's SHA links too. Only in issues, pull requests, discussions and comments, not in files or wikis."
             }
           ]
         },
@@ -7406,7 +7406,41 @@
             },
             {
               "tags": [
-                "GitHub",
+                "GitHub"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            },
+            {
+              "code": {
+                "text": "Text[^1]\n\n[^1]: The note.",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "Not in GitHub wikis."
+            }
+          ]
+        },
+        {
+          "id": "footnote-gitlab",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Text[^1], then [^1]: The note. on a line of its own"
+            },
+            {
+              "tags": [
                 "GitLab"
               ]
             }
@@ -7439,7 +7473,48 @@
             },
             {
               "tags": [
-                "Pandoc",
+                "Pandoc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            },
+            {
+              "code": {
+                "text": "Text[^1]\n\n[^1]: The note.",
+                "language": "markdown"
+              }
+            },
+            {
+              "code": {
+                "text": "Text^[The note.]",
+                "title": "Inline",
+                "language": "markdown"
+              }
+            },
+            {
+              "text": "A short one can go inline, as in the second example."
+            }
+          ]
+        },
+        {
+          "id": "footnote-obsidian",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Text[^1], then [^1]: The note. on a line of its own"
+            },
+            {
+              "tags": [
                 "Obsidian"
               ]
             }
@@ -7462,7 +7537,7 @@
               }
             },
             {
-              "text": "A short one can go inline: Text^[The note.]"
+              "text": "A short one can go inline, as in the second example. That only works in Reading view, not in Live Preview."
             }
           ]
         },
@@ -7518,7 +7593,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic.\n\nAlso tags: in the properties at the top."
+              "text": "Labels something, so it can be found by topic.\n\nAlso tags: in the properties at the top."
             }
           ]
         },
@@ -7533,7 +7608,7 @@
           ],
           "answer": [
             {
-              "text": "~label"
+              "text": "/label ~name, on a line of its own"
             },
             {
               "tags": [
@@ -7543,7 +7618,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic.\n\nLinks to the label in issues and merge requests."
+              "text": "Labels something, so it can be found by topic.\n\nPuts a label the project already has on an issue or merge request. ~name without /label only links to the label."
             }
           ]
         },
@@ -7575,7 +7650,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic."
+              "text": "Labels something, so it can be found by topic."
             }
           ]
         },
@@ -7719,7 +7794,7 @@
           ],
           "answer": [
             {
-              "text": "pandoc --toc, when converting"
+              "text": "pandoc -s --toc, when converting"
             },
             {
               "tags": [
@@ -7729,7 +7804,7 @@
           ],
           "detail": [
             {
-              "text": "A list of the page's headings, linked to each one."
+              "text": "A list of the page's headings, linked to each one.\n\n-s makes a complete document, and --toc does nothing without it. PDF and Word files are always complete, so they don't need it."
             }
           ]
         },
@@ -7842,7 +7917,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any ASCII punctuation, so not before £ or curly quotes. In `code`, nothing needs escaping."
             }
           ]
         },
@@ -8122,7 +8197,7 @@
           ],
           "detail": [
             {
-              "text": "HTML tags typed into the text.\n\nRaw LaTeX is allowed too, and kept in PDF output."
+              "text": "HTML tags typed into the text.\n\nRaw LaTeX is allowed too, and kept in LaTeX output, and in PDFs made with LaTeX, as they are by default."
             }
           ]
         },

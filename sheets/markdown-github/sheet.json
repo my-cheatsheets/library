@@ -354,7 +354,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted."
             }
           ]
         },
@@ -835,7 +835,7 @@
               }
             },
             {
-              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run."
+              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run. If headings repeat, the second gets -1 on the end, the third -2, and so on."
             }
           ]
         },
@@ -1414,7 +1414,7 @@
           ],
           "detail": [
             {
-              "text": "Names someone and notifies them.\n\n@org/team mentions a team."
+              "text": "Names someone and notifies them.\n\n@org/team mentions a team. It only notifies people who can see the repository and, if an organization owns it, are members."
             }
           ]
         },
@@ -1435,7 +1435,7 @@
           ],
           "detail": [
             {
-              "text": "A short code that becomes a link by itself.\n\nA commit's SHA links too."
+              "text": "A short code that becomes a link by itself.\n\nA commit's SHA links too. Only in issues, pull requests, discussions and comments, not in files or wikis."
             }
           ]
         },
@@ -1484,6 +1484,9 @@
                 "text": "Text[^1]\n\n[^1]: The note.",
                 "language": "markdown"
               }
+            },
+            {
+              "text": "Not in GitHub wikis."
             }
           ]
         },
@@ -1503,7 +1506,7 @@
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic."
+              "text": "Labels something, so it can be found by topic."
             }
           ]
         },
@@ -1569,7 +1572,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any ASCII punctuation, so not before £ or curly quotes. In `code`, nothing needs escaping."
             }
           ]
         },

@@ -329,7 +329,7 @@
           ],
           "detail": [
             {
-              "text": "Shows text in a fixed-width font, exactly as typed: nothing inside is formatted."
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted."
             }
           ]
         },
@@ -810,7 +810,7 @@
               }
             },
             {
-              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run."
+              "text": "The ID is the heading in lower case, with spaces as - and most punctuation removed: \"Set up, then run\" becomes #set-up-then-run. If headings repeat, the second gets -1 on the end, the third -2, and so on."
             }
           ]
         },
@@ -1485,12 +1485,12 @@
           ],
           "answer": [
             {
-              "text": "~label"
+              "text": "/label ~name, on a line of its own"
             }
           ],
           "detail": [
             {
-              "text": "Labels a note, so notes can be found by topic.\n\nLinks to the label in issues and merge requests."
+              "text": "Labels something, so it can be found by topic.\n\nPuts a label the project already has on an issue or merge request. ~name without /label only links to the label."
             }
           ]
         },
@@ -1556,7 +1556,7 @@
           ],
           "detail": [
             {
-              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any punctuation. In `code`, nothing needs escaping."
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nWorks before any ASCII punctuation, so not before £ or curly quotes. In `code`, nothing needs escaping."
             }
           ]
         },

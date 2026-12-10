@@ -1,5 +1,27 @@
 {
   "group": "Computing",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "branch-concept",
+    "set-name",
+    "clone",
+    "add-part",
+    "commit",
+    "push",
+    "create-switch",
+    "merge",
+    "rebase",
+    "conflict",
+    "log-graph",
+    "blame",
+    "reset-soft",
+    "revert",
+    "reflog",
+    "stash",
+    "stash-pop",
+    "push-new-branch",
+    "tag",
+    "gitignore"
+  ]
 }

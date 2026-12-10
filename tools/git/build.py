@@ -622,7 +622,14 @@ sheet = {
     "sections": SECTIONS,
 }
 
-ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": []}
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "branch-concept", "set-name", "clone", "add-part", "commit", "push", "create-switch", "merge", "rebase",
+    "conflict", "log-graph", "blame", "reset-soft", "revert", "reflog", "stash", "stash-pop",
+    "push-new-branch", "tag", "gitignore",
+]
+
+ABOUT = {"group": "Computing", "licence": "CC-BY-4.0", "credits": [], "preview": PREVIEW}
 
 if __name__ == "__main__":
     os.makedirs(SHEET_DIR, exist_ok=True)

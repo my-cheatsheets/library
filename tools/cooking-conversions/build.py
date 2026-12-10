@@ -429,10 +429,19 @@ sheet = {
     "sections": [{"id": i, "title": title, "entries": entries} for i, title, entries in SECTIONS],
 }
 
+# What people see before they add the sheet. CONTRIBUTING.md says how to choose them.
+PREVIEW = [
+    "tablespoon", "us-cup", "cup-in-a-british-recipe", "pint", "weigh-liquids", "ounce", "four-ounces",
+    "plain-flour", "caster-sugar", "butter-cup", "honey", "gas-mark-4", "gas-mark-7", "fan-oven",
+    "cornflour-name", "double-cream-name", "courgette-name", "stick-of-butter", "uk-egg-sizes",
+    "round-to-square",
+]
+
 about = {
     "group": "Food and drink",
     "licence": "CC-BY-4.0",
     "credits": [],
+    "preview": PREVIEW,
 }
 
 ids = [e["id"] for s in sheet["sections"] for e in s["entries"]]

@@ -29,5 +29,25 @@
       "text": "The PARIS speed standard and Farnsworth spacing: Jon Bloom, KE3Z, ARRL Laboratory, A Standard for Morse Timing Using the Farnsworth Technique, QEX, April 1990",
       "url": "https://www.arrl.org/files/file/Technology/x9004008.pdf"
     }
+  ],
+  "preview": [
+    "letter-a",
+    "letter-j",
+    "letter-q",
+    "letter-x",
+    "digit-0",
+    "digit-9",
+    "saying-times",
+    "question-mark",
+    "at-sign",
+    "sos",
+    "ar",
+    "cq",
+    "dot",
+    "gap-between-words",
+    "example-hi",
+    "roger",
+    "wilco",
+    "pan-pan"
   ]
 }

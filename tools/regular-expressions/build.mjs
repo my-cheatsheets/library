@@ -3,7 +3,7 @@
 // Edit the text here, not the JSON. Checks that every feature covers all ten flavours
 // once, then validates the sheet if the validator is there (it defaults to validate.mjs
 // in the library's folder).
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -1041,7 +1041,10 @@ function write(dir, data) {
   const text = JSON.stringify(data, null, 2) + '\n';
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'sheet.json'), text);
-  writeFileSync(join(dir, 'about.json'), JSON.stringify(about, null, 2) + '\n');
+  // The preview is picked by hand, in about.json, so a build keeps it.
+  const aboutPath = join(dir, 'about.json');
+  const { preview } = existsSync(aboutPath) ? JSON.parse(readFileSync(aboutPath, 'utf8')) : {};
+  writeFileSync(aboutPath, JSON.stringify({ ...about, preview }, null, 2) + '\n');
   const ids = data.sections.flatMap((s) => s.entries.map((en) => en.id));
   const dup = ids.filter((id, i) => ids.indexOf(id) !== i);
   if (dup.length) { console.error(`${dir}: repeated IDs ${dup}`); process.exitCode = 1; }

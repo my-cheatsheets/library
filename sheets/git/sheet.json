@@ -1,0 +1,2763 @@
+{
+  "schemaVersion": 1,
+  "title": "Git",
+  "description": "Git commands for every day: setting up, staging and committing, branches, merging and rebasing, history, undoing mistakes, stashing, remotes and tags, with the ones that can lose work marked, and good habits.",
+  "tags": [
+    "version control",
+    "github",
+    "programming",
+    "developer",
+    "command line",
+    "source control",
+    "coding"
+  ],
+  "images": [
+    {
+      "id": "places",
+      "svg": "<svg viewBox='0 0 342 80' xmlns='http://www.w3.org/2000/svg' width='342' height='80'><path d='M6,20 h14 l5,6 h25 v30 h-44 Z' fill='#e8833a' fill-opacity='0.3' stroke='#e8833a' stroke-width='3' stroke-linejoin='round'/><path d='M98,36 l8,-14 h28 l8,14 v20 h-44 Z' fill='#8e6bd1' fill-opacity='0.3' stroke='#8e6bd1' stroke-width='3' stroke-linejoin='round'/><path d='M98,36 h12 l4,7 h12 l4,-7 h12' fill='none' stroke='#8e6bd1' stroke-width='3' stroke-linejoin='round'/><line x1='212' y1='24' x2='212' y2='54' stroke='#3d8bd9' stroke-width='3'/><circle cx='212' cy='24' r='6' fill='#3d8bd9'/><circle cx='212' cy='39' r='6' fill='#3d8bd9'/><circle cx='212' cy='54' r='6' fill='#3d8bd9'/><path d='M292,56 a10,10 0 0,1 0,-20 a12,12 0 0,1 20,-10 a11,11 0 0,1 18,8 a9,9 0 0,1 0,22 Z' fill='#8a8a8a' fill-opacity='0.3' stroke='#8a8a8a' stroke-width='3' stroke-linejoin='round'/><line x1='58' y1='22' x2='82' y2='22' stroke='#8a8a8a' stroke-width='2.5' stroke-linecap='round'/><path d='M90,22 L82,17 L82,27 Z' fill='#8a8a8a'/><line x1='150' y1='22' x2='174' y2='22' stroke='#8a8a8a' stroke-width='2.5' stroke-linecap='round'/><path d='M182,22 L174,17 L174,27 Z' fill='#8a8a8a'/><line x1='242' y1='22' x2='266' y2='22' stroke='#8a8a8a' stroke-width='2.5' stroke-linecap='round'/><path d='M274,22 L266,17 L266,27 Z' fill='#8a8a8a'/><line x1='274' y1='70' x2='66' y2='70' stroke='#8a8a8a' stroke-width='2.5' stroke-linecap='round'/><path d='M58,70 L66,65 L66,75 Z' fill='#8a8a8a'/></svg>",
+      "description": "Your files, the staging area, your repository and the remote, with arrows between them",
+      "size": "fill",
+      "position": "centre"
+    },
+    {
+      "id": "merge",
+      "svg": "<svg viewBox='0 0 350 70' xmlns='http://www.w3.org/2000/svg' width='350' height='70'><line x1='14' y1='26' x2='48' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='26' x2='82' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='26' x2='82' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='82' y1='56' x2='116' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='14' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='48' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='82' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='82' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='116' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><path d='M82,14 L77,6 L87,6 Z' fill='#3d8bd9'/><path d='M116,44 L111,36 L121,36 Z' fill='#e8833a'/><line x1='138' y1='41' x2='164' y2='41' stroke='#8a8a8a' stroke-width='3' stroke-linecap='round'/><path d='M172,41 L162,34 L162,48 Z' fill='#8a8a8a'/><line x1='200' y1='26' x2='234' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='234' y1='26' x2='268' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='234' y1='26' x2='268' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='268' y1='56' x2='302' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='268' y1='26' x2='336' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='302' y1='56' x2='336' y2='26' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='200' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='234' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='268' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='268' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='302' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='336' cy='26' r='8' fill='#8e6bd1' stroke='#8e6bd1' stroke-width='2'/><path d='M336,14 L331,6 L341,6 Z' fill='#3d8bd9'/><path d='M302,44 L297,36 L307,36 Z' fill='#e8833a'/></svg>",
+      "description": "Two branches with new commits joined by a merge commit",
+      "size": "fill",
+      "position": "centre"
+    },
+    {
+      "id": "fast-forward",
+      "svg": "<svg viewBox='0 0 316 70' xmlns='http://www.w3.org/2000/svg' width='316' height='70'><line x1='14' y1='26' x2='48' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='26' x2='82' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='82' y1='56' x2='116' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='14' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='48' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='82' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='116' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><path d='M48,14 L43,6 L53,6 Z' fill='#3d8bd9'/><path d='M116,44 L111,36 L121,36 Z' fill='#e8833a'/><line x1='138' y1='41' x2='164' y2='41' stroke='#8a8a8a' stroke-width='3' stroke-linecap='round'/><path d='M172,41 L162,34 L162,48 Z' fill='#8a8a8a'/><line x1='200' y1='26' x2='234' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='234' y1='26' x2='268' y2='26' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='268' y1='26' x2='302' y2='26' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='200' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='234' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='268' cy='26' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='302' cy='26' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><path d='M296.56,14 L291.56,6 L301.56,6 Z' fill='#3d8bd9'/><path d='M307.44,14 L302.44,6 L312.44,6 Z' fill='#e8833a'/></svg>",
+      "description": "main moves forward to the tip of a branch, with no merge commit",
+      "size": "fill",
+      "position": "centre"
+    },
+    {
+      "id": "rebase",
+      "svg": "<svg viewBox='0 0 350 70' xmlns='http://www.w3.org/2000/svg' width='350' height='70'><line x1='14' y1='26' x2='48' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='26' x2='82' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='26' x2='82' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='82' y1='56' x2='116' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='14' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='48' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='82' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='82' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><circle cx='116' cy='56' r='8' fill='#e8833a' stroke='#e8833a' stroke-width='2'/><path d='M82,14 L77,6 L87,6 Z' fill='#3d8bd9'/><path d='M116,44 L111,36 L121,36 Z' fill='#e8833a'/><line x1='138' y1='41' x2='164' y2='41' stroke='#8a8a8a' stroke-width='3' stroke-linecap='round'/><path d='M172,41 L162,34 L162,48 Z' fill='#8a8a8a'/><line x1='200' y1='26' x2='234' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='234' y1='26' x2='268' y2='26' stroke='#3d8bd9' stroke-width='3' stroke-linecap='round'/><line x1='234' y1='26' x2='268' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round' stroke-dasharray='4 3' opacity='0.45'/><line x1='268' y1='56' x2='302' y2='56' stroke='#e8833a' stroke-width='3' stroke-linecap='round' stroke-dasharray='4 3' opacity='0.45'/><line x1='268' y1='26' x2='302' y2='26' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><line x1='302' y1='26' x2='336' y2='26' stroke='#e8833a' stroke-width='3' stroke-linecap='round'/><circle cx='200' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='234' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='268' cy='26' r='8' fill='#3d8bd9' stroke='#3d8bd9' stroke-width='2'/><circle cx='268' cy='56' r='8' fill='none' stroke='#e8833a' stroke-width='2' stroke-dasharray='3 2' opacity='0.55'/><circle cx='302' cy='56' r='8' fill='none' stroke='#e8833a' stroke-width='2' stroke-dasharray='3 2' opacity='0.55'/><circle cx='302' cy='26' r='8' fill='#e8833a' fill-opacity='0.35' stroke='#e8833a' stroke-width='3'/><circle cx='336' cy='26' r='8' fill='#e8833a' fill-opacity='0.35' stroke='#e8833a' stroke-width='3'/><path d='M268,14 L263,6 L273,6 Z' fill='#3d8bd9'/><path d='M336,14 L331,6 L341,6 Z' fill='#e8833a'/></svg>",
+      "description": "A branch's commits copied onto the end of main, leaving the originals behind",
+      "size": "fill",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "placeholders",
+          "label": "Words in <angle brackets>",
+          "alt": [
+            "Placeholders",
+            "Angle brackets"
+          ],
+          "answer": [
+            {
+              "text": "Replace them, brackets and all, with your own"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In git switch <branch>, type the branch's name, such as git switch login-page. A <commit> can be a commit's hash, or a name for one: see Name a commit."
+            }
+          ]
+        },
+        {
+          "id": "warnings",
+          "label": "Commands that can lose work",
+          "alt": [
+            "Danger",
+            "Destructive commands",
+            "Safe after pushing"
+          ],
+          "answer": [
+            {
+              "text": "Tagged \"discards work\" or \"rewrites history\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Discards work: changes that were never committed are deleted, and Git can't get them back."
+            },
+            {
+              "text": "Rewrites history: commits are replaced or removed. Your own copy can usually be recovered with the reflog (see Undoing things), but if the commits were pushed, other people's copies no longer match. Only do it to commits nobody else has."
+            }
+          ]
+        },
+        {
+          "id": "switch-restore",
+          "label": "git switch and git restore, or git checkout?",
+          "alt": [
+            "git checkout",
+            "Checkout",
+            "Old commands"
+          ],
+          "answer": [
+            {
+              "text": "This sheet uses git switch and git restore"
+            }
+          ],
+          "detail": [
+            {
+              "text": "They arrived in Git 2.23, in 2019, and split git checkout's two jobs in two: git switch changes branch, git restore puts files back. git checkout still does both, and older guides use it, so each entry gives the checkout form too."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Which Git this is for",
+          "alt": [
+            "Version",
+            "git --version"
+          ],
+          "answer": [
+            {
+              "text": "Git 2.23 or later. Written for Git 2.56"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Check yours with git --version. Every command here works the same on Windows, macOS and Linux. On Windows, use Git Bash or PowerShell."
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "label": "Get help on a command",
+          "alt": [
+            "Help",
+            "Manual",
+            "man page",
+            "Options"
+          ],
+          "answer": [
+            {
+              "text": "git help <command>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Opens the full manual page, such as git help commit."
+            },
+            {
+              "code": {
+                "text": "git <command> -h",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Prints a short summary of the options in the terminal instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-git-works",
+      "title": "How Git keeps your work",
+      "entries": [
+        {
+          "id": "four-places",
+          "label": "The four places your work lives",
+          "alt": [
+            "Working tree",
+            "Working directory",
+            "Index",
+            "Staging area",
+            "Repository",
+            "Remote"
+          ],
+          "answer": [
+            {
+              "image": "places"
+            },
+            {
+              "text": "Your files, the staging area, your repository and the remote"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Left to right in the picture: your files (the working tree), the staging area (the index), your local repository, and the remote, such as GitHub."
+            },
+            {
+              "text": "git add copies a change into the staging area, git commit saves everything staged as a commit, and git push sends your commits to the remote. git pull brings other people's commits back down into your files."
+            },
+            {
+              "text": "Until you commit, a change exists only in your files, and only Git commands that say they discard work can lose it."
+            }
+          ]
+        },
+        {
+          "id": "commit-concept",
+          "label": "A commit",
+          "alt": [
+            "Commit",
+            "Snapshot",
+            "Hash",
+            "SHA"
+          ],
+          "answer": [
+            {
+              "text": "A saved snapshot of every file, with a message, author and date"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each commit points back to the one before it (its parent), so the commits form a history. Each has a unique hash, such as 3f2a9c1, made from its contents."
+            },
+            {
+              "text": "Commits are only on your computer until you push them."
+            }
+          ]
+        },
+        {
+          "id": "branch-concept",
+          "label": "A branch",
+          "alt": [
+            "Branch",
+            "main",
+            "master"
+          ],
+          "answer": [
+            {
+              "text": "A name that points at a commit, and moves on as you commit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Making a branch is quick and cheap: it's just a name. Work on one branch doesn't change another until you merge."
+            },
+            {
+              "text": "Most repositories have a main branch called main, or in older ones master."
+            }
+          ]
+        },
+        {
+          "id": "head-concept",
+          "label": "HEAD",
+          "alt": [
+            "Detached HEAD",
+            "Current commit"
+          ],
+          "answer": [
+            {
+              "text": "The commit you're on now, usually the tip of your current branch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Detached HEAD means you're on a commit, not a branch: see Look at an old commit."
+            }
+          ]
+        },
+        {
+          "id": "remote-concept",
+          "label": "origin and upstream",
+          "alt": [
+            "origin",
+            "Remote",
+            "Upstream",
+            "Tracking branch",
+            "origin/main"
+          ],
+          "answer": [
+            {
+              "text": "origin: the remote you cloned from"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A remote is another copy of the repository, usually on a server such as GitHub, GitLab or Bitbucket. git clone names it origin."
+            },
+            {
+              "text": "A branch's upstream is the remote branch it pushes to and pulls from, such as origin/main. origin/main is your copy of what origin's main was when you last fetched."
+            }
+          ]
+        },
+        {
+          "id": "name-a-commit",
+          "label": "Name a commit",
+          "alt": [
+            "HEAD~1",
+            "HEAD^",
+            "Commit hash",
+            "Refer to a commit",
+            "Relative commit"
+          ],
+          "answer": [
+            {
+              "text": "HEAD~1"
+            },
+            {
+              "text": "HEAD~3"
+            },
+            {
+              "text": "3f2a9c1"
+            }
+          ],
+          "detail": [
+            {
+              "text": "HEAD~1 is the commit before the one you're on, HEAD~3 is three before. HEAD^ means the same as HEAD~1."
+            },
+            {
+              "text": "A hash only needs its first 7 or so characters, as long as no other commit starts the same. git log --oneline shows them."
+            },
+            {
+              "text": "A branch or tag name, such as main or v1.0.0, means the commit it points at."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setting-up",
+      "title": "Setting up",
+      "entries": [
+        {
+          "id": "set-name",
+          "label": "Set your name",
+          "alt": [
+            "user.name",
+            "Configure name",
+            "Author name"
+          ],
+          "answer": [
+            {
+              "text": "git config --global user.name \"<Your Name>\""
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --global user.name \"<Your Name>\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Every commit records it. --global sets it for every repository on this computer. Leave out --global, inside a repository, to use a different name in just that one."
+            }
+          ]
+        },
+        {
+          "id": "set-email",
+          "label": "Set your email",
+          "alt": [
+            "user.email",
+            "Configure email",
+            "Author email",
+            "noreply"
+          ],
+          "answer": [
+            {
+              "text": "git config --global user.email \"<you@example.com>\""
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --global user.email \"<you@example.com>\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Every commit records it, and anyone who can see the repository can read it. GitHub and GitLab give you a private no-reply address to use instead, in your account's email settings."
+            }
+          ]
+        },
+        {
+          "id": "default-branch",
+          "label": "Name the first branch of new repositories main",
+          "alt": [
+            "init.defaultBranch",
+            "master",
+            "main",
+            "Default branch name"
+          ],
+          "answer": [
+            {
+              "text": "git config --global init.defaultBranch main"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --global init.defaultBranch main",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "From Git 2.28. Without it, git init still calls the first branch master. Git 3.0 is planned to change that default to main."
+            },
+            {
+              "text": "This only affects new repositories. To rename a branch, see Branches."
+            }
+          ]
+        },
+        {
+          "id": "set-editor",
+          "label": "Choose the editor for commit messages",
+          "alt": [
+            "core.editor",
+            "Editor",
+            "Vim",
+            "Exit vim",
+            "Nano",
+            "VS Code"
+          ],
+          "answer": [
+            {
+              "text": "git config --global core.editor \"nano\""
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --global core.editor \"nano\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Git opens it when it needs a message, such as for git commit without -m. The default is often Vim: to get out of it, press Esc, then type :wq and Enter to save, or :q! to give up."
+            },
+            {
+              "code": {
+                "text": "git config --global core.editor \"code --wait\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Uses Visual Studio Code. --wait makes Git wait until you close the file."
+            }
+          ]
+        },
+        {
+          "id": "pull-setting",
+          "label": "Choose what pull does when both sides have new commits",
+          "alt": [
+            "pull.rebase",
+            "Divergent branches",
+            "Reconcile",
+            "pull.ff"
+          ],
+          "answer": [
+            {
+              "text": "git config --global pull.rebase false"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --global pull.rebase false",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "false merges the remote's commits into yours, with a merge commit. true rebases: your commits are replayed on top of the remote's, keeping the history in a straight line."
+            },
+            {
+              "text": "With neither set, recent versions of Git stop with \"divergent branches\" and ask you to choose. Either is fine: teams often agree on one."
+            },
+            {
+              "code": {
+                "text": "git config --global pull.ff only",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Only pulls when there's nothing to combine, and stops otherwise."
+            }
+          ]
+        },
+        {
+          "id": "list-config",
+          "label": "See your settings, and where each comes from",
+          "alt": [
+            "Config",
+            "Settings",
+            ".gitconfig",
+            "git config --list"
+          ],
+          "answer": [
+            {
+              "text": "git config --list --show-origin"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git config --list --show-origin",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Global settings are kept in .gitconfig in your home folder, and a repository's own in .git/config."
+            }
+          ]
+        },
+        {
+          "id": "init",
+          "label": "Start a repository in the current folder",
+          "alt": [
+            "Init",
+            "New repository",
+            "Create repository",
+            "git init"
+          ],
+          "answer": [
+            {
+              "text": "git init"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes a hidden .git folder, which holds the whole history. Nothing is tracked until you add and commit it."
+            },
+            {
+              "code": {
+                "text": "git init <folder>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Makes the folder too."
+            }
+          ]
+        },
+        {
+          "id": "clone",
+          "label": "Copy a repository from a server",
+          "alt": [
+            "Clone",
+            "Download repository",
+            "Copy repository",
+            "git clone"
+          ],
+          "answer": [
+            {
+              "text": "git clone <url>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Downloads the whole history into a new folder named after the repository, sets up the remote as origin, and switches to its main branch."
+            },
+            {
+              "code": {
+                "text": "git clone <url> <folder>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Names the folder yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "everyday",
+      "title": "Everyday work",
+      "entries": [
+        {
+          "id": "status",
+          "label": "What's changed?",
+          "alt": [
+            "Status",
+            "Changed files",
+            "git status"
+          ],
+          "answer": [
+            {
+              "text": "git status"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lists files that are staged, changed but not staged, and untracked (new to Git), and says how far your branch is ahead of or behind its upstream, as of your last fetch."
+            },
+            {
+              "code": {
+                "text": "git status -s",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "A short form, one line per file."
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "label": "Stage a file",
+          "alt": [
+            "Add",
+            "Stage",
+            "Track a new file",
+            "git add"
+          ],
+          "answer": [
+            {
+              "text": "git add <file>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stages the file's changes as they are now, ready for the next commit. A new file starts being tracked. If you change it again, add it again."
+            }
+          ]
+        },
+        {
+          "id": "add-all",
+          "label": "Stage every change",
+          "alt": [
+            "Add all",
+            "git add .",
+            "git add --all",
+            "Stage everything"
+          ],
+          "answer": [
+            {
+              "text": "git add -A"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stages every new, changed and deleted file in the whole repository. git add . does the same for the current folder and the folders inside it."
+            },
+            {
+              "text": "Check git status first, so nothing you didn't mean to commit goes in."
+            }
+          ]
+        },
+        {
+          "id": "add-part",
+          "label": "Stage only part of a file",
+          "alt": [
+            "Patch",
+            "git add -p",
+            "git add --patch",
+            "Hunk",
+            "Partial stage",
+            "Interactive add"
+          ],
+          "answer": [
+            {
+              "text": "git add -p"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows each change (hunk) in turn. Press y to stage it, n to skip it, s to split it smaller, q to stop, or ? for the rest. Add a file name to go through just that file."
+            }
+          ]
+        },
+        {
+          "id": "commit",
+          "label": "Commit what's staged",
+          "alt": [
+            "Commit",
+            "Save",
+            "git commit"
+          ],
+          "answer": [
+            {
+              "text": "git commit -m \"<message>\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Saves everything staged as one commit. Without -m, Git opens your editor for the message."
+            },
+            {
+              "text": "See Good habits for writing a message."
+            }
+          ]
+        },
+        {
+          "id": "commit-all",
+          "label": "Stage and commit every change to tracked files",
+          "alt": [
+            "git commit -a",
+            "Commit all"
+          ],
+          "answer": [
+            {
+              "text": "git commit -am \"<message>\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stages changed and deleted files that Git already tracks, then commits. New files aren't included: git add those first."
+            }
+          ]
+        },
+        {
+          "id": "amend",
+          "label": "Add a forgotten change to the last commit",
+          "alt": [
+            "Amend",
+            "git commit --amend",
+            "Forgot a file",
+            "Fix the last commit"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "git add <file>",
+                "git commit --amend --no-edit"
+              ]
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Replaces the last commit with one that also has the newly staged changes. --no-edit keeps its message."
+            },
+            {
+              "text": "Rewrites history: only amend a commit you haven't pushed. If you have, make a new commit instead."
+            },
+            {
+              "code": {
+                "text": "git add <file>\ngit commit --amend --no-edit",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "push",
+          "label": "Send your commits to the remote",
+          "alt": [
+            "Push",
+            "Upload",
+            "git push",
+            "Rejected",
+            "non-fast-forward"
+          ],
+          "answer": [
+            {
+              "text": "git push"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sends the current branch's new commits to its upstream. If the remote has commits you don't, it's refused: pull first, then push again."
+            },
+            {
+              "text": "For a branch that's never been pushed, see Remotes and tags."
+            }
+          ]
+        },
+        {
+          "id": "pull",
+          "label": "Get the remote's new commits",
+          "alt": [
+            "Pull",
+            "Update",
+            "Download changes",
+            "git pull"
+          ],
+          "answer": [
+            {
+              "text": "git pull"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Fetches, then combines the remote's commits with your branch, by merging or rebasing, as you've set: see Setting up."
+            },
+            {
+              "text": "Commit or stash your changes first. If they're in the way, Git stops without changing anything."
+            },
+            {
+              "code": {
+                "text": "git pull --rebase",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Rebases this time, whatever the setting."
+            }
+          ]
+        },
+        {
+          "id": "fetch",
+          "label": "See what's new on the remote, without changing your files",
+          "alt": [
+            "Fetch",
+            "git fetch",
+            "Prune",
+            "Check for changes"
+          ],
+          "answer": [
+            {
+              "text": "git fetch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Downloads new commits and branches into origin/main and the like, but leaves your branches and files alone. Then compare with git log main..origin/main, or merge when you're ready."
+            },
+            {
+              "code": {
+                "text": "git fetch --prune",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Also forgets remote branches that have been deleted on the server. Your own branches aren't touched."
+            }
+          ]
+        },
+        {
+          "id": "remove-file",
+          "label": "Delete a file",
+          "alt": [
+            "Remove",
+            "Delete",
+            "git rm"
+          ],
+          "answer": [
+            {
+              "text": "git rm <file>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes it and stages the deletion. Deleting it any other way and then running git add -A does the same."
+            }
+          ]
+        },
+        {
+          "id": "move-file",
+          "label": "Rename or move a file",
+          "alt": [
+            "Rename file",
+            "Move",
+            "git mv"
+          ],
+          "answer": [
+            {
+              "text": "git mv <old> <new>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Renames it and stages the rename. Git spots renames by comparing contents, so renaming it any other way and staging both changes works too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "branches",
+      "title": "Branches",
+      "entries": [
+        {
+          "id": "list-branches",
+          "label": "List branches",
+          "alt": [
+            "Branches",
+            "git branch",
+            "Current branch",
+            "Remote branches"
+          ],
+          "answer": [
+            {
+              "text": "git branch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Your local branches, with a * by the current one."
+            },
+            {
+              "code": {
+                "text": "git branch -a",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Includes the remote's branches, as remotes/origin/…."
+            },
+            {
+              "code": {
+                "text": "git branch -vv",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Shows each branch's last commit, and its upstream, ahead and behind."
+            }
+          ]
+        },
+        {
+          "id": "create-switch",
+          "label": "Create a branch and switch to it",
+          "alt": [
+            "New branch",
+            "git checkout -b",
+            "git switch -c",
+            "Create branch"
+          ],
+          "answer": [
+            {
+              "text": "git switch -c <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts it from the commit you're on, and keeps any changes you haven't committed. Add a start point to begin somewhere else, such as git switch -c hotfix main."
+            },
+            {
+              "code": {
+                "text": "git checkout -b <branch>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "label": "Switch to a branch",
+          "alt": [
+            "Change branch",
+            "git checkout",
+            "Check out a branch",
+            "git switch"
+          ],
+          "answer": [
+            {
+              "text": "git switch <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "If you have changes that would be overwritten, Git refuses: commit or stash them first. Other changes come with you."
+            },
+            {
+              "text": "If only the remote has the branch, such as origin/login-page, this makes a local branch that tracks it."
+            },
+            {
+              "code": {
+                "text": "git checkout <branch>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "switch-back",
+          "label": "Switch back to the branch you were on",
+          "alt": [
+            "Previous branch",
+            "git checkout -",
+            "Toggle branch"
+          ],
+          "answer": [
+            {
+              "text": "git switch -"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like cd - in a terminal. Run it again to go back again. git checkout - also works."
+            }
+          ]
+        },
+        {
+          "id": "create-only",
+          "label": "Create a branch without switching",
+          "alt": [
+            "git branch",
+            "Bookmark",
+            "Make a branch"
+          ],
+          "answer": [
+            {
+              "text": "git branch <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts it at the commit you're on. Handy for keeping a bookmark before you try something risky."
+            }
+          ]
+        },
+        {
+          "id": "rename-branch",
+          "label": "Rename the current branch",
+          "alt": [
+            "Rename",
+            "git branch -m",
+            "Move branch",
+            "master to main"
+          ],
+          "answer": [
+            {
+              "text": "git branch -m <new-name>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "To rename another branch, give both names:"
+            },
+            {
+              "code": {
+                "text": "git branch -m <old-name> <new-name>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "This only renames your copy. For a pushed branch, see the next entry."
+            }
+          ]
+        },
+        {
+          "id": "rename-remote-branch",
+          "label": "Rename a branch on the remote",
+          "alt": [
+            "Rename remote branch",
+            "Rename pushed branch"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "git branch -m <old-name> <new-name>",
+                "git push -u origin <new-name>",
+                "git push origin --delete <old-name>"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git branch -m <old-name> <new-name>\ngit push -u origin <new-name>\ngit push origin --delete <old-name>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Renames it here, pushes it under the new name, then deletes the old name on the remote. Anyone else using the branch needs to switch to the new name."
+            },
+            {
+              "text": "GitHub can also rename a branch on its website, and updates pull requests that merge into it."
+            }
+          ]
+        },
+        {
+          "id": "delete-branch",
+          "label": "Delete a branch",
+          "alt": [
+            "Delete",
+            "Remove branch",
+            "git branch -d",
+            "git branch -D"
+          ],
+          "answer": [
+            {
+              "text": "git branch -d <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Refuses if it has commits that aren't merged, so nothing is lost. You can't delete the branch you're on."
+            },
+            {
+              "code": {
+                "text": "git branch -D <branch>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Warning: deletes it even if it isn't merged. Its commits can be found for a while with the reflog: see Undoing things."
+            }
+          ]
+        },
+        {
+          "id": "delete-remote-branch",
+          "label": "Delete a branch on the remote",
+          "alt": [
+            "Delete remote branch",
+            "git push --delete",
+            "Remove remote branch"
+          ],
+          "answer": [
+            {
+              "text": "git push origin --delete <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes it on the server for everyone. Your local branch of the same name stays: delete that with git branch -d. Other people's clones forget it when they run git fetch --prune."
+            },
+            {
+              "code": {
+                "text": "git push origin --delete <branch>",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "Merge another branch into this one",
+          "alt": [
+            "Merge",
+            "git merge",
+            "Merge commit",
+            "Combine branches"
+          ],
+          "answer": [
+            {
+              "image": "merge"
+            },
+            {
+              "text": "git merge <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Switch to the branch you want to update first, such as main, then merge the other one in."
+            },
+            {
+              "text": "In the picture, blue is main and orange is your branch, and a flag marks where each branch points. If both have new commits, Git makes a merge commit (purple) that joins them. Nothing is rewritten, so it's safe on a shared branch."
+            },
+            {
+              "text": "If there's a conflict, see Fix a merge conflict."
+            }
+          ]
+        },
+        {
+          "id": "fast-forward",
+          "label": "Fast-forward merge",
+          "alt": [
+            "Fast-forward",
+            "--no-ff",
+            "--ff-only",
+            "No merge commit"
+          ],
+          "answer": [
+            {
+              "image": "fast-forward"
+            },
+            {
+              "text": "git merge <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "If the branch you're on has no new commits of its own, Git just moves it forward to the other branch's tip (in the picture, both flags end up on the last commit), with no merge commit."
+            },
+            {
+              "code": {
+                "text": "git merge --no-ff <branch>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Makes a merge commit anyway, so the history shows the branch was merged."
+            },
+            {
+              "code": {
+                "text": "git merge --ff-only <branch>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Only merges if it can fast-forward, and stops otherwise."
+            }
+          ]
+        },
+        {
+          "id": "rebase",
+          "label": "Rebase: move your branch onto the latest main",
+          "alt": [
+            "Rebase",
+            "git rebase",
+            "Update branch",
+            "Linear history"
+          ],
+          "answer": [
+            {
+              "image": "rebase"
+            },
+            {
+              "text": "git rebase main"
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "On your branch, this replays each of your commits on top of main's latest commit, so it's as if you started from there. The history stays in a straight line, with no merge commit."
+            },
+            {
+              "text": "In the picture, your commits (orange) are copied as new commits (rings) after main's. The originals (dashed) are left behind."
+            },
+            {
+              "text": "Rewrites history: don't rebase commits other people have. After rebasing a branch you've pushed, you need git push --force-with-lease."
+            }
+          ]
+        },
+        {
+          "id": "conflict",
+          "label": "Fix a merge conflict",
+          "alt": [
+            "Conflict",
+            "Merge conflict",
+            "<<<<<<<",
+            "Both modified",
+            "Resolve conflict",
+            "Conflict markers"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "git status",
+                "git add <file>",
+                "git commit"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "git status lists the conflicted files, as \"both modified\".",
+                "In each, find the lines between <<<<<<< and >>>>>>>. The part above ======= is yours (HEAD), the part below is theirs. Edit it to what it should be, and delete the three marker lines.",
+                "git add each file to mark it fixed.",
+                "git commit finishes the merge. In a rebase, run git rebase --continue instead."
+              ]
+            },
+            {
+              "text": "Many editors, such as VS Code, show the two sides with buttons to choose one."
+            }
+          ]
+        },
+        {
+          "id": "abort",
+          "label": "Give up on a merge or rebase",
+          "alt": [
+            "Abort",
+            "Cancel merge",
+            "Cancel rebase",
+            "git merge --abort",
+            "git rebase --abort"
+          ],
+          "answer": [
+            {
+              "text": "git merge --abort"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts everything back as it was before the merge started."
+            },
+            {
+              "code": {
+                "text": "git rebase --abort",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "The same for a rebase."
+            }
+          ]
+        },
+        {
+          "id": "cherry-pick",
+          "label": "Copy one commit onto this branch",
+          "alt": [
+            "Cherry-pick",
+            "Copy commit",
+            "git cherry-pick"
+          ],
+          "answer": [
+            {
+              "text": "git cherry-pick <commit>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes a new commit here with the same changes as that one, such as a fix from another branch. The original stays where it was."
+            }
+          ]
+        },
+        {
+          "id": "detached",
+          "label": "Look at an old commit",
+          "alt": [
+            "Detached HEAD",
+            "Old version",
+            "Go back in time",
+            "git checkout <commit>"
+          ],
+          "answer": [
+            {
+              "text": "git switch --detach <commit>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git switch --detach <commit>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Puts your files back as they were at that commit, without being on a branch (a detached HEAD). Look around or run the code, then git switch - to go back."
+            },
+            {
+              "text": "If you commit here, make a branch for it with git switch -c <branch> before you leave, or the commits are hard to find."
+            },
+            {
+              "code": {
+                "text": "git checkout <commit>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Looking at history",
+      "entries": [
+        {
+          "id": "log",
+          "label": "Show the history",
+          "alt": [
+            "Log",
+            "History",
+            "git log"
+          ],
+          "answer": [
+            {
+              "text": "git log"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Newest first, with each commit's hash, author, date and message. Press Space for more, q to stop."
+            },
+            {
+              "code": {
+                "text": "git log -p",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Shows each commit's changes too."
+            }
+          ]
+        },
+        {
+          "id": "log-oneline",
+          "label": "Show the history, one line a commit",
+          "alt": [
+            "One line",
+            "Short log",
+            "git log --oneline"
+          ],
+          "answer": [
+            {
+              "text": "git log --oneline"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Just the short hash and the message's first line. Add -n 10 for the last 10 only."
+            }
+          ]
+        },
+        {
+          "id": "log-graph",
+          "label": "Show every branch as a graph",
+          "alt": [
+            "Graph",
+            "Tree",
+            "git log --graph",
+            "Branch diagram"
+          ],
+          "answer": [
+            {
+              "text": "git log --oneline --graph --all"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git log --oneline --graph --all",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Draws the branches and merges as lines down the left. --all includes every branch, not just the current one."
+            }
+          ]
+        },
+        {
+          "id": "log-file",
+          "label": "Show a file's history",
+          "alt": [
+            "File history",
+            "git log --follow",
+            "Who changed this file"
+          ],
+          "answer": [
+            {
+              "text": "git log --follow -p -- <file>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git log --follow -p -- <file>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Every commit that changed the file, with its changes. --follow carries on back past renames. Leave out -p for just the list."
+            }
+          ]
+        },
+        {
+          "id": "log-not-merged",
+          "label": "Commits on a branch but not on main",
+          "alt": [
+            "Unmerged commits",
+            "Unpushed commits",
+            "Compare branches",
+            "Double dot"
+          ],
+          "answer": [
+            {
+              "text": "git log main..<branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Handy before a merge, or to see what you haven't pushed: git log origin/main..main."
+            }
+          ]
+        },
+        {
+          "id": "log-search",
+          "label": "Find commits by their message",
+          "alt": [
+            "Search history",
+            "git log --grep",
+            "Find commit"
+          ],
+          "answer": [
+            {
+              "text": "git log --grep=\"<text>\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Commits whose message includes the text. Add -i to ignore case."
+            }
+          ]
+        },
+        {
+          "id": "log-pickaxe",
+          "label": "Find when some code was added or removed",
+          "alt": [
+            "Pickaxe",
+            "git log -S",
+            "Search code history",
+            "When was this added"
+          ],
+          "answer": [
+            {
+              "text": "git log -S \"<text>\""
+            }
+          ],
+          "detail": [
+            {
+              "text": "Commits that changed how many times the text appears: usually the one that added it and the one that removed it. Add -p to see the changes."
+            }
+          ]
+        },
+        {
+          "id": "diff",
+          "label": "Show changes you haven't staged",
+          "alt": [
+            "Diff",
+            "Changes",
+            "git diff",
+            "Unstaged changes"
+          ],
+          "answer": [
+            {
+              "text": "git diff"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lines starting - were removed, + were added."
+            },
+            {
+              "code": {
+                "text": "git diff HEAD",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Every change since the last commit, staged or not."
+            }
+          ]
+        },
+        {
+          "id": "diff-staged",
+          "label": "Show changes you've staged",
+          "alt": [
+            "Staged diff",
+            "git diff --cached",
+            "git diff --staged"
+          ],
+          "answer": [
+            {
+              "text": "git diff --staged"
+            }
+          ],
+          "detail": [
+            {
+              "text": "What the next commit will contain. --cached means the same."
+            }
+          ]
+        },
+        {
+          "id": "diff-branches",
+          "label": "Compare two branches",
+          "alt": [
+            "Compare branches",
+            "git diff main...",
+            "Diff branches",
+            "Triple dot"
+          ],
+          "answer": [
+            {
+              "text": "git diff main..<branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The difference between the two branches as they are now. With three dots, git diff main...<branch> shows only what changed on the branch since it split from main, which is what a pull request shows."
+            },
+            {
+              "text": "Add -- <file> to compare one file, or --stat for a list of files."
+            }
+          ]
+        },
+        {
+          "id": "show",
+          "label": "Show one commit",
+          "alt": [
+            "Show",
+            "git show",
+            "View commit",
+            "Old version of a file"
+          ],
+          "answer": [
+            {
+              "text": "git show <commit>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its message, author, date and changes. With no commit, shows the last one. Add --stat for just the files it changed."
+            },
+            {
+              "code": {
+                "text": "git show <commit>:<file>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Prints the whole file as it was at that commit."
+            }
+          ]
+        },
+        {
+          "id": "blame",
+          "label": "Who last changed each line",
+          "alt": [
+            "Blame",
+            "Annotate",
+            "git blame",
+            "Who wrote this"
+          ],
+          "answer": [
+            {
+              "text": "git blame <file>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each line with the commit, author and date that last changed it. Then git show <commit> explains why."
+            },
+            {
+              "code": {
+                "text": "git blame -L 10,20 <file>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Lines 10 to 20 only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "undoing",
+      "title": "Undoing things",
+      "entries": [
+        {
+          "id": "restore-file",
+          "label": "Throw away changes to a file",
+          "alt": [
+            "Discard changes",
+            "Revert file",
+            "git checkout --",
+            "Undo changes to a file",
+            "git restore"
+          ],
+          "answer": [
+            {
+              "text": "git restore <file>"
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts the file back as it was last staged or committed. Your changes are gone for good: Git never saved them."
+            },
+            {
+              "text": "Safe after pushing: yes. It only touches your files."
+            },
+            {
+              "code": {
+                "text": "git checkout -- <file>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "restore-all",
+          "label": "Throw away all changes you haven't staged",
+          "alt": [
+            "Discard all",
+            "git restore .",
+            "git checkout ."
+          ],
+          "answer": [
+            {
+              "text": "git restore ."
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every tracked file in this folder and the ones inside it goes back to how it was last staged or committed. Staged changes and new files stay."
+            },
+            {
+              "text": "Safe after pushing: yes."
+            }
+          ]
+        },
+        {
+          "id": "unstage",
+          "label": "Unstage a file",
+          "alt": [
+            "Unstage",
+            "Unadd",
+            "git reset HEAD",
+            "Remove from staging",
+            "git restore --staged"
+          ],
+          "answer": [
+            {
+              "text": "git restore --staged <file>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git restore --staged <file>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Takes the file out of the next commit, but keeps your changes in it. Nothing is lost."
+            },
+            {
+              "code": {
+                "text": "git reset HEAD <file>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "message",
+          "label": "Change the last commit's message",
+          "alt": [
+            "Reword",
+            "Fix commit message",
+            "Typo in commit message",
+            "git commit --amend"
+          ],
+          "answer": [
+            {
+              "text": "git commit --amend -m \"<message>\""
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Replaces the last commit with one that has the new message. Anything staged goes into it too."
+            },
+            {
+              "text": "Safe after pushing: no. If you've pushed it, leave the message."
+            },
+            {
+              "code": {
+                "text": "git commit --amend -m \"<message>\"",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reset-soft",
+          "label": "Undo the last commit, keep its changes staged",
+          "alt": [
+            "Undo commit",
+            "Uncommit",
+            "git reset --soft",
+            "Undo last commit"
+          ],
+          "answer": [
+            {
+              "text": "git reset --soft HEAD~1"
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The commit goes, but its changes stay staged, ready to commit again, perhaps split up or with a better message."
+            },
+            {
+              "text": "Safe after pushing: no. To undo a pushed commit, revert it."
+            }
+          ]
+        },
+        {
+          "id": "reset-mixed",
+          "label": "Undo the last commit, keep its changes unstaged",
+          "alt": [
+            "Undo commit",
+            "git reset --mixed",
+            "git reset HEAD~1"
+          ],
+          "answer": [
+            {
+              "text": "git reset HEAD~1"
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The commit goes, and its changes stay in your files, not staged. This is git reset's default, --mixed."
+            },
+            {
+              "text": "Safe after pushing: no."
+            }
+          ]
+        },
+        {
+          "id": "reset-hard",
+          "label": "Throw away the last commit completely",
+          "alt": [
+            "git reset --hard",
+            "Delete commit",
+            "Remove last commit"
+          ],
+          "answer": [
+            {
+              "text": "git reset --hard HEAD~1"
+            },
+            {
+              "tags": [
+                "discards work",
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Warning: deletes the last commit, and every uncommitted change in every tracked file. The commit can be recovered for a while with the reflog. The uncommitted changes can't."
+            },
+            {
+              "text": "Safe after pushing: no."
+            }
+          ]
+        },
+        {
+          "id": "reset-hard-head",
+          "label": "Throw away every uncommitted change",
+          "alt": [
+            "Start again",
+            "Discard everything",
+            "git reset --hard HEAD"
+          ],
+          "answer": [
+            {
+              "text": "git reset --hard"
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Warning: every tracked file goes back to the last commit, staged or not. New untracked files stay: see Delete untracked files."
+            },
+            {
+              "text": "Safe after pushing: yes. Commits aren't touched."
+            }
+          ]
+        },
+        {
+          "id": "match-remote",
+          "label": "Make your branch exactly match the remote",
+          "alt": [
+            "Reset to remote",
+            "Match origin",
+            "Start over",
+            "Throw away local commits"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "git fetch",
+                "git reset --hard origin/<branch>"
+              ]
+            },
+            {
+              "tags": [
+                "discards work",
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Warning: throws away your commits that aren't on the remote, and every uncommitted change. Useful when your copy is in a mess and you just want the server's. Make a branch first to keep a copy."
+            },
+            {
+              "code": {
+                "text": "git fetch\ngit reset --hard origin/<branch>",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "revert",
+          "label": "Undo a commit that's been pushed",
+          "alt": [
+            "Revert",
+            "git revert",
+            "Undo pushed commit",
+            "Back out"
+          ],
+          "answer": [
+            {
+              "text": "git revert <commit>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes a new commit that does the opposite of that one, so nothing is rewritten."
+            },
+            {
+              "text": "Safe after pushing: yes. This is the way to undo a shared commit."
+            },
+            {
+              "code": {
+                "text": "git revert -m 1 <merge-commit>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Reverts a merge, keeping the branch it was merged into (parent 1)."
+            }
+          ]
+        },
+        {
+          "id": "restore-old",
+          "label": "Get a file back as it was in an earlier commit",
+          "alt": [
+            "Old version",
+            "Recover deleted file",
+            "Restore file",
+            "--source"
+          ],
+          "answer": [
+            {
+              "text": "git restore --source=<commit> <file>"
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts that version in your files, replacing any changes you have in it, as a change you can check and commit. Also brings back a deleted file: use the commit before the one that deleted it, <commit>~1."
+            },
+            {
+              "code": {
+                "text": "git restore --source=<commit> <file>",
+                "language": "bash"
+              }
+            },
+            {
+              "code": {
+                "text": "git checkout <commit> -- <file>",
+                "title": "Older form",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "move-commit",
+          "label": "Move the last commit to a new branch",
+          "alt": [
+            "Wrong branch",
+            "Committed to main",
+            "Move commit"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "git branch <new-branch>",
+                "git reset --hard HEAD~1",
+                "git switch <new-branch>"
+              ]
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "For when you committed to main by mistake. The new branch keeps the commit, then main goes back one."
+            },
+            {
+              "text": "Warning: commit or stash any other changes first, as reset --hard throws them away. Only if you haven't pushed."
+            },
+            {
+              "code": {
+                "text": "git branch <new-branch>",
+                "title": "1. Keep the commit on a new branch",
+                "language": "bash"
+              }
+            },
+            {
+              "code": {
+                "text": "git reset --hard HEAD~1\ngit switch <new-branch>",
+                "title": "2. Once that's worked",
+                "language": "bash"
+              }
+            }
+          ]
+        },
+        {
+          "id": "reflog",
+          "label": "Find \"lost\" commits",
+          "alt": [
+            "Reflog",
+            "Recover commit",
+            "Undo reset",
+            "Undo rebase",
+            "Recover deleted branch",
+            "Lost commits"
+          ],
+          "answer": [
+            {
+              "text": "git reflog"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lists every commit HEAD has been on, newest first, including ones from before a reset, rebase, amend or deleted branch. Find the one you want, as HEAD@{2} or its hash, then bring it back:"
+            },
+            {
+              "code": {
+                "text": "git branch <new-branch> <commit>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Makes a branch there, which is safe. git reset --hard <commit> moves the current branch there instead."
+            },
+            {
+              "text": "Git keeps reflog entries for 90 days by default, or 30 days for commits no branch leads to."
+            }
+          ]
+        },
+        {
+          "id": "clean",
+          "label": "Delete untracked files",
+          "alt": [
+            "Clean",
+            "git clean",
+            "Remove untracked files",
+            "Delete new files"
+          ],
+          "answer": [
+            {
+              "text": "git clean -n"
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "-n only lists what would be deleted. When you're sure:"
+            },
+            {
+              "code": {
+                "text": "git clean -fd",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Warning: deletes untracked files (-f) and folders (-d) for good. Ignored files stay unless you add -x."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stashing",
+      "title": "Stashing",
+      "entries": [
+        {
+          "id": "stash",
+          "label": "Put changes aside for later",
+          "alt": [
+            "Stash",
+            "Shelve",
+            "Save for later",
+            "git stash"
+          ],
+          "answer": [
+            {
+              "text": "git stash"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Saves your uncommitted changes, staged and not, and puts your files back as they were at the last commit. Then you can switch branch or pull, and bring the changes back later."
+            },
+            {
+              "text": "Untracked (new) files aren't included: see the next entry."
+            }
+          ]
+        },
+        {
+          "id": "stash-untracked",
+          "label": "Put changes aside, new files too",
+          "alt": [
+            "Include untracked",
+            "git stash -u",
+            "Stash new files"
+          ],
+          "answer": [
+            {
+              "text": "git stash -u"
+            }
+          ],
+          "detail": [
+            {
+              "text": "-u (--include-untracked) also stashes new files. Ignored files stay unless you use -a (--all)."
+            }
+          ]
+        },
+        {
+          "id": "stash-message",
+          "label": "Put changes aside with a name",
+          "alt": [
+            "Name a stash",
+            "git stash push -m",
+            "Stash message"
+          ],
+          "answer": [
+            {
+              "text": "git stash push -m \"<message>\""
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git stash push -m \"<message>\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Makes the stash easy to find in the list. Without a name, it's called \"WIP on\" the branch."
+            }
+          ]
+        },
+        {
+          "id": "stash-list",
+          "label": "List what's stashed",
+          "alt": [
+            "Stash list",
+            "Show stash",
+            "git stash list",
+            "git stash show"
+          ],
+          "answer": [
+            {
+              "text": "git stash list"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Newest first, as stash@{0}, stash@{1} and so on."
+            },
+            {
+              "code": {
+                "text": "git stash show -p stash@{1}",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Shows what one stash changes."
+            }
+          ]
+        },
+        {
+          "id": "stash-pop",
+          "label": "Bring back the latest stash, and remove it",
+          "alt": [
+            "Pop",
+            "Unstash",
+            "git stash pop",
+            "Restore stash"
+          ],
+          "answer": [
+            {
+              "text": "git stash pop"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Applies the stash to your files, then drops it from the list. If there's a conflict, it stays in the list: fix the conflict, then git stash drop."
+            },
+            {
+              "text": "Name another with git stash pop stash@{2}."
+            }
+          ]
+        },
+        {
+          "id": "stash-apply",
+          "label": "Bring back a stash, and keep it",
+          "alt": [
+            "Apply",
+            "git stash apply"
+          ],
+          "answer": [
+            {
+              "text": "git stash apply"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Like pop, but the stash stays in the list, so you can apply it elsewhere too. Name one with git stash apply stash@{2}."
+            }
+          ]
+        },
+        {
+          "id": "stash-drop",
+          "label": "Delete a stash",
+          "alt": [
+            "Drop",
+            "Clear stash",
+            "git stash drop",
+            "git stash clear"
+          ],
+          "answer": [
+            {
+              "text": "git stash drop stash@{1}"
+            },
+            {
+              "tags": [
+                "discards work"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "With no name, drops the latest."
+            },
+            {
+              "code": {
+                "text": "git stash clear",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Warning: deletes every stash, and they may be impossible to get back."
+            }
+          ]
+        },
+        {
+          "id": "stash-branch",
+          "label": "Turn a stash into a branch",
+          "alt": [
+            "git stash branch",
+            "Stash to branch"
+          ],
+          "answer": [
+            {
+              "text": "git stash branch <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes a new branch from the commit you stashed on, applies the latest stash there, and drops it if that works. Useful when the stash no longer applies cleanly where you are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remotes-tags",
+      "title": "Remotes and tags",
+      "entries": [
+        {
+          "id": "list-remotes",
+          "label": "List remotes",
+          "alt": [
+            "Remotes",
+            "git remote",
+            "Remote URL",
+            "Where does this push"
+          ],
+          "answer": [
+            {
+              "text": "git remote -v"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each remote's name and URL, for fetching and pushing."
+            }
+          ]
+        },
+        {
+          "id": "add-remote",
+          "label": "Connect a repository to a remote",
+          "alt": [
+            "Add remote",
+            "git remote add",
+            "Connect to GitHub",
+            "Publish repository"
+          ],
+          "answer": [
+            {
+              "text": "git remote add origin <url>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git remote add origin <url>\ngit push -u origin HEAD",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "For a repository you made with git init: create an empty one on GitHub or the like, add it as origin, then push."
+            }
+          ]
+        },
+        {
+          "id": "set-url",
+          "label": "Change a remote's URL",
+          "alt": [
+            "Change remote",
+            "git remote set-url",
+            "HTTPS to SSH",
+            "Moved repository"
+          ],
+          "answer": [
+            {
+              "text": "git remote set-url origin <url>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git remote set-url origin <url>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "When a repository moves or is renamed, or to change from HTTPS to SSH, such as git@github.com:<user>/<repo>.git."
+            }
+          ]
+        },
+        {
+          "id": "rename-remote",
+          "label": "Rename or remove a remote",
+          "alt": [
+            "git remote rename",
+            "git remote remove",
+            "git remote rm"
+          ],
+          "answer": [
+            {
+              "text": "git remote rename <old> <new>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git remote rename <old> <new>",
+                "language": "bash"
+              }
+            },
+            {
+              "code": {
+                "text": "git remote remove <name>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Removing a remote only forgets it here. Nothing on the server changes."
+            }
+          ]
+        },
+        {
+          "id": "push-new-branch",
+          "label": "Push a new branch for the first time",
+          "alt": [
+            "Set upstream",
+            "git push -u",
+            "--set-upstream",
+            "No upstream branch",
+            "First push"
+          ],
+          "answer": [
+            {
+              "text": "git push -u origin <branch>"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git push -u origin <branch>",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Creates the branch on the remote, and -u (--set-upstream) makes it the branch's upstream, so from then on plain git push and git pull work. git push -u origin HEAD does the same for the current branch."
+            },
+            {
+              "code": {
+                "text": "git config --global push.autoSetupRemote true",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Makes a plain git push do this for new branches."
+            }
+          ]
+        },
+        {
+          "id": "tag",
+          "label": "Tag a release",
+          "alt": [
+            "Tag",
+            "git tag",
+            "Release",
+            "Version",
+            "Annotated tag"
+          ],
+          "answer": [
+            {
+              "text": "git tag -a v1.0.0 -m \"<message>\""
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git tag -a v1.0.0 -m \"<message>\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "An annotated tag: a permanent name for the current commit, with your name, the date and a message. Add a commit to tag an earlier one:"
+            },
+            {
+              "code": {
+                "text": "git tag -a v1.0.0 <commit> -m \"<message>\"",
+                "language": "bash"
+              }
+            },
+            {
+              "code": {
+                "text": "git tag v1.0.0",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "A lightweight tag: just the name. Fine for your own bookmarks. Use annotated tags for releases."
+            }
+          ]
+        },
+        {
+          "id": "list-tags",
+          "label": "List tags",
+          "alt": [
+            "Tags",
+            "git tag -l",
+            "Versions"
+          ],
+          "answer": [
+            {
+              "text": "git tag"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "git tag -l \"v1.*\"",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Only tags that match a pattern."
+            }
+          ]
+        },
+        {
+          "id": "push-tags",
+          "label": "Push tags",
+          "alt": [
+            "git push --tags",
+            "--follow-tags",
+            "Publish release"
+          ],
+          "answer": [
+            {
+              "text": "git push origin v1.0.0"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Tags aren't pushed by git push on its own. This pushes one."
+            },
+            {
+              "code": {
+                "text": "git push --follow-tags",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Pushes your commits, and any annotated tags on them that the remote doesn't have."
+            },
+            {
+              "code": {
+                "text": "git push --tags",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Pushes every tag, including lightweight ones you may not want to share."
+            }
+          ]
+        },
+        {
+          "id": "delete-tag",
+          "label": "Delete a tag",
+          "alt": [
+            "Delete tag",
+            "Remove tag",
+            "git tag -d"
+          ],
+          "answer": [
+            {
+              "text": "git tag -d v1.0.0"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes it here."
+            },
+            {
+              "code": {
+                "text": "git push origin --delete v1.0.0",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Deletes it on the remote. Avoid moving or deleting a tag others may have used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good-habits",
+      "title": "Good habits",
+      "entries": [
+        {
+          "id": "gitignore",
+          "label": "Keep files out of Git",
+          "alt": [
+            ".gitignore",
+            "Ignore files",
+            "gitignore",
+            "Exclude"
+          ],
+          "answer": [
+            {
+              "text": "List them in a file called .gitignore"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Put .gitignore in the repository's top folder, and commit it. Each line is a pattern for files Git should leave untracked, such as build output, logs, dependencies and secrets. For example:"
+            },
+            {
+              "code": {
+                "text": "node_modules/\n*.log\n!keep.log\n.env\nbuild/",
+                "title": ".gitignore",
+                "language": "gitignore"
+              }
+            },
+            {
+              "text": "A / at the end matches folders only. * matches anything. ! makes an exception. A line starting # is a comment."
+            },
+            {
+              "text": "GitHub's github/gitignore repository has ready-made files for most languages."
+            }
+          ]
+        },
+        {
+          "id": "untrack",
+          "label": "Stop tracking a file, but keep it",
+          "alt": [
+            "Untrack",
+            "git rm --cached",
+            "Already committed",
+            "gitignore not working"
+          ],
+          "answer": [
+            {
+              "text": "git rm --cached <file>"
+            }
+          ],
+          "detail": [
+            {
+              "text": ".gitignore only affects untracked files. For one that's already committed, add it to .gitignore, run this, then commit. The file stays on your computer, but leaves the repository from then on."
+            },
+            {
+              "text": "It's still in the earlier commits. If it's a secret, see the next entry."
+            }
+          ]
+        },
+        {
+          "id": "check-ignore",
+          "label": "Why is a file ignored?",
+          "alt": [
+            "git check-ignore",
+            "Ignored file",
+            "Debug gitignore"
+          ],
+          "answer": [
+            {
+              "text": "git check-ignore -v <file>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows which .gitignore file and line matches it. No output means it isn't ignored."
+            }
+          ]
+        },
+        {
+          "id": "secrets",
+          "label": "Never commit secrets",
+          "alt": [
+            "Secrets",
+            "Passwords",
+            "API keys",
+            "Tokens",
+            ".env",
+            "Leaked secret",
+            "Credentials"
+          ],
+          "answer": [
+            {
+              "text": "Keep passwords, keys and tokens out of the repository"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Put them in a file such as .env, listed in .gitignore, or in your system's secret store."
+            },
+            {
+              "text": "If one is committed, deleting it in a new commit isn't enough: it's still in the history, and if it was pushed, treat it as public. Change or revoke it first, straight away. Once it no longer works, it usually needn't be removed from the history. Removing it takes a tool such as git filter-repo, and rewrites history for everyone."
+            },
+            {
+              "text": "GitHub's secret scanning, and tools such as gitleaks, can catch secrets before they're pushed."
+            }
+          ]
+        },
+        {
+          "id": "force-push",
+          "label": "Don't force-push a shared branch",
+          "alt": [
+            "Force push",
+            "git push --force",
+            "git push -f",
+            "--force-with-lease",
+            "--force-if-includes",
+            "Overwrite remote"
+          ],
+          "answer": [
+            {
+              "text": "git push --force-with-lease"
+            },
+            {
+              "tags": [
+                "rewrites history"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Warning: git push --force replaces the remote's branch with yours, and deletes any commits other people pushed meanwhile. Only force-push your own branch, such as after a rebase or amend."
+            },
+            {
+              "code": {
+                "text": "git push --force-with-lease",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "--force-with-lease is the safer choice: it refuses if the remote has commits you haven't fetched. Adding --force-if-includes also catches commits fetched in the background but never looked at."
+            },
+            {
+              "code": {
+                "text": "git push --force-with-lease --force-if-includes",
+                "language": "bash"
+              }
+            },
+            {
+              "text": "Never force-push main."
+            }
+          ]
+        },
+        {
+          "id": "commit-message",
+          "label": "Write a good commit message",
+          "alt": [
+            "Commit message",
+            "Message style",
+            "Good commits"
+          ],
+          "answer": [
+            {
+              "text": "A short summary line, a blank line, then why"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keep the first line to about 50 characters, saying what the commit does, such as \"Fix crash when the list is empty\". It's what git log --oneline and most websites show."
+            },
+            {
+              "text": "Below a blank line, explain why the change was needed, if it isn't obvious."
+            }
+          ]
+        },
+        {
+          "id": "small-commits",
+          "label": "Commit little and often",
+          "alt": [
+            "Best practice",
+            "Atomic commits",
+            "Workflow"
+          ],
+          "answer": [
+            {
+              "text": "One change per commit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small commits are easier to review, to understand later, and to revert. Use git add -p to split mixed changes."
+            },
+            {
+              "text": "Work on a branch, not main, and pull often, so you have fewer conflicts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

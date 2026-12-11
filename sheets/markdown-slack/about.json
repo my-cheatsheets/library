@@ -1,0 +1,21 @@
+{
+  "group": "Computing",
+  "licence": "CC-BY-4.0",
+  "credits": [],
+  "preview": [
+    "line-break",
+    "bold",
+    "highlight",
+    "inline-code",
+    "bulleted-list",
+    "numbered-list",
+    "nested-list",
+    "link",
+    "bare-url",
+    "code-block",
+    "quote-lines",
+    "mention",
+    "issue-link",
+    "emoji"
+  ]
+}

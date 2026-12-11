@@ -1,5 +1,27 @@
 {
   "group": "Computing",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "word-left",
+    "select-to-line-start",
+    "paste-match-style",
+    "emoji",
+    "app-settings",
+    "spotlight",
+    "switch-windows",
+    "force-quit",
+    "app-windows",
+    "tile-left",
+    "tile-two-side-by-side",
+    "trackpad-look-up",
+    "trackpad-mission-control",
+    "mouse-smart-zoom",
+    "screenshot-area",
+    "stop-recording",
+    "quick-look",
+    "go-to-folder",
+    "safari-reopen-tab",
+    "startup-options"
+  ]
 }

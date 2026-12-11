@@ -383,6 +383,14 @@ ABOUT = {
     ],
 }
 
+# The preview is picked by hand, in about.json, so a build keeps it.
+ABOUT_PATH = os.path.join(SHEET_DIR, "about.json")
+if os.path.exists(ABOUT_PATH):
+    with open(ABOUT_PATH) as f:
+        previous = json.load(f)
+    if "preview" in previous:
+        ABOUT["preview"] = previous["preview"]
+
 for name, data in [("sheet.json", sheet), ("about.json", ABOUT)]:
     with open(os.path.join(SHEET_DIR, name), "w") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

@@ -1,5 +1,20 @@
 {
   "group": "Games",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "full-house",
+    "straight",
+    "high-card",
+    "kicker",
+    "suits-never-break-ties",
+    "flush-or-straight",
+    "ace-high-or-low",
+    "counterfeited",
+    "short-deck",
+    "flop",
+    "side-pot",
+    "the-nuts",
+    "outs"
+  ]
 }

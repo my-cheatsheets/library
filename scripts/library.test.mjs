@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { checkAbout, checkGroups, checkLibrary, LICENCES } from "./library.mjs";
+import { checkAbout, checkGroups, checkLibrary, LICENCES, previewFile, previewProblems } from "./library.mjs";
 
 /** Accepts any JSON object with a title. Refuses others, with a described error. */
 const validator = {
@@ -46,10 +46,12 @@ function library(files) {
   return root;
 }
 
-const goodSheet = JSON.stringify({ title: "Knots" });
+const knots = { title: "Knots", sections: ["a", "b", "c"].map((id) => ({ title: id, entries: [1, 2, 3, 4].map((n) => ({ id: `${id}${n}`, answer: [] })) })) };
+const preview = ["a1", "b1", "c1"];
+const goodSheet = JSON.stringify(knots);
 const goodGroups = JSON.stringify(["Hobbies", "Geography"]);
-const goodAbout = JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [] });
-const aboutIn = (group) => JSON.stringify({ group, licence: "CC-BY-4.0", credits: [] });
+const goodAbout = JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
+const aboutIn = (group) => JSON.stringify({ group, licence: "CC-BY-4.0", credits: [], preview });
 const good = (id) => ({ [`sheets/${id}/sheet.json`]: goodSheet, [`sheets/${id}/about.json`]: goodAbout });
 
 describe("checkLibrary", () => {
@@ -58,14 +60,14 @@ describe("checkLibrary", () => {
     assert.deepEqual(problems, []);
     assert.deepEqual(sheets.map((s) => s.id), ["bends", "knots"]);
     assert.equal(sheets[0].raw.toString("utf8"), goodSheet);
-    assert.deepEqual(sheets[0].sheet, { title: "Knots" });
-    assert.deepEqual(sheets[0].about, { group: "Hobbies", licence: "CC-BY-4.0", credits: [] });
+    assert.deepEqual(sheets[0].sheet, knots);
+    assert.deepEqual(sheets[0].about, { group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
   });
 
   it("refuses a sheet with no group, an empty one, or one not in groups.json", () => {
     const names = "Use one of the names in groups.json: Hobbies, Geography.";
     const check = (about) => checkLibrary(library({ ...good("knots"), "sheets/knots/about.json": about }), validator);
-    const missing = check(JSON.stringify({ licence: "CC-BY-4.0", credits: [] }));
+    const missing = check(JSON.stringify({ licence: "CC-BY-4.0", credits: [], preview }));
     assert.deepEqual(missing.problems, [`sheets/knots/about.json: the group is missing. ${names}`]);
     assert.equal(missing.sheets.length, 0);
     for (const group of ["", "  ", 3]) {
@@ -137,6 +139,78 @@ describe("checkLibrary", () => {
   });
 });
 
+describe("previewProblems", () => {
+  /** A sheet with a section for each number, of that many entries: s1-1, s1-2, s2-1 and so on. */
+  const sheetOf = (...sizes) => ({
+    sections: sizes.map((size, s) => ({ title: `S${s + 1}`, entries: Array.from({ length: size }, (_, e) => ({ id: `s${s + 1}-${e + 1}`, answer: [] })) }))
+  });
+  /** The first `count` entries of a section. */
+  const first = (section, count) => Array.from({ length: count }, (_, e) => `s${section}-${e + 1}`);
+
+  it("accepts up to 20 entries, and no more", () => {
+    const sheet = sheetOf(40, 40, 40);
+    assert.deepEqual(previewProblems([...first(1, 10), ...first(2, 5), ...first(3, 5)], sheet), []);
+    assert.match(previewProblems([...first(1, 10), ...first(2, 5), ...first(3, 6)], sheet)[0], /^the preview has 21 of the sheet's 120 entries, but may have at most 20/);
+  });
+
+  it("accepts up to a quarter of the sheet, rounded down, and no more", () => {
+    const sheet = sheetOf(8, 8, 7);
+    assert.deepEqual(previewProblems([...first(1, 2), ...first(2, 2), ...first(3, 1)], sheet), []);
+    assert.match(previewProblems([...first(1, 2), ...first(2, 2), ...first(3, 2)], sheet)[0], /^the preview has 6 of the sheet's 23 entries, but may have at most 5/);
+  });
+
+  it("needs at least 3, which even a small sheet may have", () => {
+    const sheet = sheetOf(2, 2, 2);
+    assert.deepEqual(previewProblems(["s1-1", "s2-1", "s3-1"], sheet), []);
+    assert.deepEqual(previewProblems(["s1-1", "s2-1"], sheetOf(5, 5)), ["the preview has 2 of the sheet's entries, but must have at least 3."]);
+    assert.match(previewProblems([], sheet)[0], /^the preview has 0 /);
+  });
+
+  it("refuses an ID the sheet doesn't have, or one listed twice", () => {
+    const sheet = sheetOf(8, 8, 8);
+    assert.deepEqual(previewProblems(["s1-1", "nope", "s2-1", "s2-1", "s3-1"], sheet), [
+      'the preview lists "nope", but the sheet has no entry with that ID.',
+      'the preview lists "s2-1" twice.'
+    ]);
+  });
+
+  it("refuses anything but a list of IDs", () => {
+    for (const bad of ["s1-1", null, {}, [1, 2, 3]]) assert.match(previewProblems(bad, sheetOf(8, 8, 8))[0], /^the preview must be a list of entry IDs/);
+  });
+
+  it("needs three sections, or every section if there are fewer", () => {
+    assert.deepEqual(previewProblems([...first(1, 2), "s2-1"], sheetOf(8, 8, 8)), ["the preview's entries come from too few sections: 2, but at least 3 are needed."]);
+    assert.deepEqual(previewProblems([...first(1, 2), "s2-1"], sheetOf(8, 8)), []);
+    assert.deepEqual(previewProblems(first(1, 3), sheetOf(16)), []);
+  });
+
+  it("refuses every entry of a section, unless it has only one", () => {
+    assert.deepEqual(previewProblems(["s1-1", "s1-2", "s2-1", "s3-1"], sheetOf(2, 8, 8)), ['the preview has every entry in the section "S1". Leave at least one out.']);
+    assert.deepEqual(previewProblems(["s1-1", "s2-1", "s3-1"], sheetOf(1, 8, 8)), []);
+  });
+
+  it("refuses one too big for the app to download", () => {
+    const ids = ["s1-1", "s2-1", "s3-1"];
+    const sheet = { ...sheetOf(8, 8, 8), description: "" };
+    sheet.description = "x".repeat(1_000_000 - Buffer.byteLength(previewFile(sheet, { preview: ids })));
+    assert.deepEqual(previewProblems(ids, sheet), []);
+    sheet.description += "x";
+    assert.deepEqual(previewProblems(ids, sheet), ["the preview is 1000001 bytes, but the app downloads at most 1000000. Leave out an entry with a big image."]);
+  });
+
+  it("is named with its file by checkLibrary", () => {
+    const sheet = JSON.stringify({ title: "Knots", ...sheetOf(8, 8, 8) });
+    const check = (preview) => checkLibrary(library({ "sheets/knots/sheet.json": sheet, "sheets/knots/about.json": JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview }) }), validator);
+    assert.deepEqual(check(["s1-1", "s2-1", "s3-1"]).problems, []);
+    const bad = check(["s1-1", "s2-1", "s9-1"]);
+    assert.deepEqual(bad.problems, ['sheets/knots/about.json: the preview lists "s9-1", but the sheet has no entry with that ID.']);
+    assert.equal(bad.sheets.length, 0);
+    const missing = check(undefined);
+    assert.match(missing.problems[0], /^sheets\/knots\/about.json: the preview is missing\./);
+    assert.equal(missing.sheets.length, 0);
+  });
+});
+
 describe("checkGroups", () => {
   it("accepts a list of names", () => {
     assert.deepEqual(checkGroups('["Computing", "Geography"]'), { problems: [], groups: ["Computing", "Geography"] });
@@ -200,7 +274,7 @@ describe("checkAbout", () => {
   });
 
   it("refuses other fields, so a typing mistake is caught", () => {
-    assert.deepEqual(about({ licence: "CC-BY-4.0", credits: [], licnece: "x" }).problems, ['"licnece" isn\'t allowed. Only "group", "licence" and "credits" are.']);
+    assert.deepEqual(about({ licence: "CC-BY-4.0", credits: [], licnece: "x" }).problems, ['"licnece" isn\'t allowed. Only "group", "licence", "credits" and "preview" are.']);
   });
 
   it("accepts a group, and doesn't require one, as past versions have none", () => {

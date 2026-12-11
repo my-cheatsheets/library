@@ -34,6 +34,7 @@ Every sheet is checked by a person before the website shows it.
 | [Markdown: Slack](sheets/markdown-slack/sheet.json) | The Markdown sheet for Slack messages only. Features it lacks are listed as not supported. |
 | [Markdown: Microsoft Teams](sheets/markdown-teams/sheet.json) | The Markdown sheet for Microsoft Teams messages only. Features it lacks are listed as not supported. |
 | [Markdown: Jira](sheets/markdown-jira/sheet.json) | The Markdown sheet for Jira, whose wiki markup stands in for Markdown only. Features it lacks are listed as not supported. |
+| [Roman Numerals](sheets/roman-numerals/sheet.json) | The seven symbols and the rules for combining them, every number from 1 to 20, the tens, hundreds and thousands, how to read a long numeral, every year from 1800 to 2039, where you'll see them, and oddities such as IIII on clocks and the bar that multiplies by 1,000. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

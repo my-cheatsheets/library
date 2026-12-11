@@ -1,0 +1,27 @@
+{
+  "group": "Computing",
+  "licence": "CC-BY-4.0",
+  "credits": [],
+  "preview": [
+    "line-break-github",
+    "line-break-discord",
+    "bold-slack",
+    "highlight-obsidian",
+    "spoiler-discord",
+    "spoiler-reddit",
+    "heading-jira",
+    "task-list-github",
+    "definition-list-pandoc",
+    "link-jira",
+    "image-size-obsidian",
+    "code-language-github",
+    "math-inline-gitlab",
+    "callout-obsidian",
+    "collapsible-github",
+    "table-align-github",
+    "mention-reddit",
+    "footnote-pandoc",
+    "escape-teams",
+    "kbd-github"
+  ]
+}

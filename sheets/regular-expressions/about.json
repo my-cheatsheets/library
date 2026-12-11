@@ -1,5 +1,27 @@
 {
   "group": "Computing",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "code-point-js",
+    "code-point-python",
+    "class-intersection-java",
+    "class-subtraction-dotnet",
+    "horizontal-space-pcre",
+    "unicode-property-js",
+    "end-of-string-go",
+    "word-start-end-ere",
+    "between-n-and-m-bre",
+    "possessive-python",
+    "named-group-go",
+    "atomic-group-java",
+    "named-backreference-dotnet",
+    "negative-lookbehind-ruby",
+    "conditional-pcre",
+    "flag-dot-all-ruby",
+    "replace-named-js",
+    "pattern-hex-colour-ere",
+    "code-replace-rust",
+    "catastrophic-backtracking-pcre"
+  ]
 }

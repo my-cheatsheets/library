@@ -1,0 +1,1493 @@
+{
+  "schemaVersion": 1,
+  "title": "Markdown: Jira",
+  "description": "Formatting in Jira, which uses its own wiki markup, with notes on the Markdown Jira Cloud's editor accepts. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Jira lacks are listed as not supported.",
+  "tags": [
+    "markdown",
+    "wiki markup",
+    "formatting",
+    "atlassian",
+    "confluence",
+    "issues",
+    "work"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "flavour",
+          "label": "Flavour",
+          "answer": [
+            {
+              "text": "Jira only"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every entry gives what to type in Jira. Other flavours have their own sheets: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack and Microsoft Teams. Markdown compares all ten side by side."
+            }
+          ]
+        },
+        {
+          "id": "not-supported",
+          "label": "Not supported",
+          "answer": [
+            {
+              "text": "An answer of \"Not supported\" means Jira lacks the feature"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Those entries are kept so you can tell a missing feature from one the sheet leaves out. The note says the nearest thing that works."
+            }
+          ]
+        },
+        {
+          "id": "what-you-type",
+          "label": "Answers",
+          "answer": [
+            {
+              "text": "The answer is what you type"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Where it takes more than one line, such as a code block or a table, the answer says what goes on each line and the detail shows an example."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "answer": [
+            {
+              "text": "Jira wiki markup, and Jira Cloud's editor, in December 2026"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Apps change their formatting from time to time. Where a feature is recent, its entry says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flavours",
+      "title": "Where Jira is used",
+      "entries": [
+        {
+          "id": "jira",
+          "label": "Jira, and Confluence's wiki markup",
+          "alt": [
+            "Confluence",
+            "Wiki markup"
+          ],
+          "answer": [
+            {
+              "text": "Jira wiki markup, which isn't Markdown"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jira Cloud's editor turns typed Markdown, such as **bold**, into formatting instead. Where that differs, the Jira entry says so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "entries": [
+        {
+          "id": "paragraph",
+          "label": "Paragraph",
+          "alt": [
+            "New paragraph",
+            "Blank line"
+          ],
+          "answer": [
+            {
+              "text": "A blank line between paragraphs"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new block of text."
+            }
+          ]
+        },
+        {
+          "id": "line-break",
+          "label": "Line break inside a paragraph",
+          "alt": [
+            "Line break",
+            "Newline",
+            "New line",
+            "Hard line break"
+          ],
+          "answer": [
+            {
+              "text": "Press Enter, or type \\\\ to force one"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts a new line, without the gap that a new paragraph leaves."
+            }
+          ]
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "alt": [
+            "Strong",
+            "Strong emphasis",
+            "Heavy"
+          ],
+          "answer": [
+            {
+              "text": "*text*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text bold.\n\nIn Jira Cloud's editor, type **text**."
+            }
+          ]
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "alt": [
+            "Emphasis",
+            "Italics",
+            "Slanted"
+          ],
+          "answer": [
+            {
+              "text": "_text_"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes text italic.\n\nJira Cloud's editor also takes *text*, which is bold in wiki markup."
+            }
+          ]
+        },
+        {
+          "id": "bold-italic",
+          "label": "Bold and italic",
+          "alt": [
+            "Bold italic",
+            "Strong emphasis"
+          ],
+          "answer": [
+            {
+              "text": "*_text_*"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Both at once."
+            }
+          ]
+        },
+        {
+          "id": "strikethrough",
+          "label": "Strikethrough",
+          "alt": [
+            "Strike",
+            "Strikeout",
+            "Crossed out",
+            "Deleted text",
+            "~~"
+          ],
+          "answer": [
+            {
+              "text": "-text-"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a line through text.\n\nIn Jira Cloud's editor, ~~text~~."
+            }
+          ]
+        },
+        {
+          "id": "underline",
+          "label": "Underline",
+          "alt": [
+            "Underlined",
+            "Inserted text",
+            "<ins>",
+            "<u>"
+          ],
+          "answer": [
+            {
+              "text": "+text+"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Underlines text. Most Markdown has no syntax for it, since underlined text looks like a link.\n\nIn Jira Cloud's editor, Ctrl+U."
+            }
+          ]
+        },
+        {
+          "id": "highlight",
+          "label": "Highlight",
+          "alt": [
+            "Highlighted",
+            "Mark",
+            "Marker pen",
+            "=="
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text with a coloured background, like a highlighter pen.\n\nColour the text instead: see Colour."
+            }
+          ]
+        },
+        {
+          "id": "superscript",
+          "label": "Superscript",
+          "alt": [
+            "Raised text",
+            "Power",
+            "Exponent",
+            "^",
+            "<sup>"
+          ],
+          "answer": [
+            {
+              "text": "^text^"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small raised text, as in x²."
+            }
+          ]
+        },
+        {
+          "id": "subscript",
+          "label": "Subscript",
+          "alt": [
+            "Lowered text",
+            "Chemical formula",
+            "~",
+            "<sub>"
+          ],
+          "answer": [
+            {
+              "text": "~text~"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small lowered text, as in H₂O."
+            }
+          ]
+        },
+        {
+          "id": "inline-code",
+          "label": "Inline code",
+          "alt": [
+            "Code",
+            "Monospace",
+            "Monospaced",
+            "Backtick",
+            "Backticks",
+            "Code span"
+          ],
+          "answer": [
+            {
+              "text": "{{code}}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows text in a fixed-width font. Nothing inside is formatted.\n\nIn Jira Cloud's editor, `code`."
+            }
+          ]
+        },
+        {
+          "id": "code-backtick",
+          "label": "Inline code with a backtick in it",
+          "alt": [
+            "Backtick",
+            "Escape backtick",
+            "Double backticks"
+          ],
+          "answer": [
+            {
+              "text": "{{a ` b}}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Wrap it in more backticks than it contains. If the code starts or ends with a backtick, put a space inside each end.\n\nA backtick needs nothing special in wiki markup."
+            }
+          ]
+        },
+        {
+          "id": "spoiler",
+          "label": "Spoiler",
+          "alt": [
+            "Hidden text",
+            "Spoiler tag",
+            "Reveal",
+            "||",
+            ">!"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hides text until it's clicked."
+            }
+          ]
+        },
+        {
+          "id": "subtext",
+          "label": "Small text",
+          "alt": [
+            "Subtext",
+            "Small print",
+            "Fine print",
+            "-#"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Small grey text, for an aside."
+            }
+          ]
+        },
+        {
+          "id": "colour",
+          "label": "Colour",
+          "alt": [
+            "Color",
+            "Coloured text",
+            "Text colour",
+            "Red text"
+          ],
+          "answer": [
+            {
+              "text": "{color:red}text{color}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text in a colour."
+            },
+            {
+              "code": {
+                "text": "{color:red}text{color}"
+              }
+            },
+            {
+              "text": "A hex code works too: {color:#ff0000}."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "entries": [
+        {
+          "id": "heading",
+          "label": "Heading",
+          "alt": [
+            "Headings",
+            "Header",
+            "Title",
+            "Hash",
+            "#",
+            "h1"
+          ],
+          "answer": [
+            {
+              "text": "h1. Heading, h2. Heading, and so on to h6. Heading"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A title for a section. Level 1 is the biggest."
+            },
+            {
+              "code": {
+                "text": "h1. Level 1\nh2. Level 2\nh3. Level 3\nh4. Level 4\nh5. Level 5\nh6. Level 6"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, # Heading to ###### Heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-underline",
+          "label": "Heading: the underline style",
+          "alt": [
+            "Setext heading",
+            "Underlined heading",
+            "===",
+            "---"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Another way to write a level 1 or 2 heading."
+            }
+          ]
+        },
+        {
+          "id": "heading-id",
+          "label": "Heading with an ID of your own",
+          "alt": [
+            "Anchor",
+            "Custom ID",
+            "Heading ID",
+            "Bookmark"
+          ],
+          "answer": [
+            {
+              "text": "{anchor:my-id} in the heading's line"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gives a heading an ID you choose, for links to it."
+            },
+            {
+              "code": {
+                "text": "h1. Heading {anchor:my-id}\n\n[#my-id]"
+              }
+            },
+            {
+              "text": "Link to it with [#my-id]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "entries": [
+        {
+          "id": "bulleted-list",
+          "label": "Bulleted list",
+          "alt": [
+            "Bullet points",
+            "Bullets",
+            "Unordered list",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "* item or - item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a bullet before each item. Each item starts a new line."
+            },
+            {
+              "code": {
+                "text": "* First item\n* Second item\n* Third item"
+              }
+            }
+          ]
+        },
+        {
+          "id": "numbered-list",
+          "label": "Numbered list",
+          "alt": [
+            "Ordered list",
+            "Numbers",
+            "List"
+          ],
+          "answer": [
+            {
+              "text": "# item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list numbered 1, 2, 3."
+            },
+            {
+              "code": {
+                "text": "# First item\n# Second item\n# Third item"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, 1. item."
+            }
+          ]
+        },
+        {
+          "id": "list-start",
+          "label": "Numbered list starting at another number",
+          "alt": [
+            "Start number",
+            "Continue numbering"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts the count somewhere other than 1.\n\nA # list always starts at 1."
+            }
+          ]
+        },
+        {
+          "id": "nested-list",
+          "label": "List inside a list",
+          "alt": [
+            "Nested list",
+            "Sub-list",
+            "Sublist",
+            "Indent",
+            "Indented list"
+          ],
+          "answer": [
+            {
+              "text": "** item, or ## item"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Items under an item, one level in."
+            },
+            {
+              "code": {
+                "text": "* Outer item\n** Inner item\n** Inner item",
+                "title": "Under a bullet"
+              }
+            },
+            {
+              "code": {
+                "text": "# Outer item\n## Inner item\n## Inner item",
+                "title": "Under a number"
+              }
+            },
+            {
+              "code": {
+                "text": "# Outer item\n#* Inner item\n#* Inner item",
+                "title": "Mixed"
+              }
+            },
+            {
+              "text": "Mix them: #* is a bullet inside a numbered item. In Jira Cloud's editor, Tab indents and ** doesn't."
+            }
+          ]
+        },
+        {
+          "id": "task-list",
+          "label": "Task list",
+          "alt": [
+            "Checklist",
+            "Checkbox",
+            "Check box",
+            "Tick box",
+            "To do",
+            "Todo",
+            "- [ ]"
+          ],
+          "answer": [
+            {
+              "text": "Not in wiki markup. In Jira Cloud's editor, [] then a space"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list with a tick box on each item."
+            }
+          ]
+        },
+        {
+          "id": "definition-list",
+          "label": "Definition list",
+          "alt": [
+            "Glossary",
+            "Term and definition",
+            "<dl>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A term, with its definition indented under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Links and images",
+      "entries": [
+        {
+          "id": "link",
+          "label": "Link",
+          "alt": [
+            "Hyperlink",
+            "URL",
+            "Masked link",
+            "Link text",
+            "Anchor"
+          ],
+          "answer": [
+            {
+              "text": "[text|https://example.com]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that opens a web address when clicked.\n\nIn Jira Cloud's editor, [text](https://example.com)."
+            }
+          ]
+        },
+        {
+          "id": "link-title",
+          "label": "Link with a hover title",
+          "alt": [
+            "Tooltip",
+            "Title attribute",
+            "Link title"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows the title when the pointer rests on the link."
+            }
+          ]
+        },
+        {
+          "id": "reference-link",
+          "label": "Link with the address further down",
+          "alt": [
+            "Reference link",
+            "Reference-style link",
+            "Link reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keeps long addresses out of the text. The [ref] line isn't shown and can go anywhere."
+            }
+          ]
+        },
+        {
+          "id": "bare-url",
+          "label": "Web address on its own",
+          "alt": [
+            "Autolink",
+            "Automatic link",
+            "Bare URL",
+            "Plain URL"
+          ],
+          "answer": [
+            {
+              "text": "https://example.com becomes a link by itself"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A web address typed as plain text."
+            }
+          ]
+        },
+        {
+          "id": "link-heading",
+          "label": "Link to a heading",
+          "alt": [
+            "Anchor link",
+            "Jump link",
+            "Table of contents link",
+            "Section link",
+            "Fragment"
+          ],
+          "answer": [
+            {
+              "text": "[#anchor-name], with {anchor:anchor-name} at the heading"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to a heading on the same page."
+            },
+            {
+              "code": {
+                "text": "[#anchor-name]\n\nh2. Heading {anchor:anchor-name}"
+              }
+            }
+          ]
+        },
+        {
+          "id": "link-page",
+          "label": "Link to another page or note",
+          "alt": [
+            "Internal link",
+            "Wikilink",
+            "Wiki link",
+            "Relative link",
+            "[[ ]]",
+            "Backlink"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Links to another file or page of the same site or notes.\n\nType an issue's key to link it: see Link to an issue, channel or community."
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "label": "Image",
+          "alt": [
+            "Picture",
+            "Photo",
+            "Screenshot",
+            "Embed image",
+            "![]"
+          ],
+          "answer": [
+            {
+              "text": "!image.png!, or !https://example.com/image.png!"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a picture. The text in brackets is read out by screen readers and shown if the image can't load.\n\nimage.png is a file attached to the issue. In Jira Cloud's editor, ![alt](https://example.com/image.png)."
+            }
+          ]
+        },
+        {
+          "id": "image-size",
+          "label": "Image at a set size",
+          "alt": [
+            "Resize image",
+            "Image width",
+            "Image size",
+            "Width"
+          ],
+          "answer": [
+            {
+              "text": "!image.png|width=200!"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows an image smaller or larger than it is."
+            },
+            {
+              "code": {
+                "text": "!image.png|width=200!"
+              }
+            },
+            {
+              "text": "!image.png|thumbnail! shows a small version."
+            }
+          ]
+        },
+        {
+          "id": "image-link",
+          "label": "Image that is a link",
+          "alt": [
+            "Clickable image",
+            "Linked image",
+            "Badge"
+          ],
+          "answer": [
+            {
+              "text": "[!image.png!|https://example.com]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An image that opens a web address when clicked. Badges in READMEs work this way."
+            },
+            {
+              "code": {
+                "text": "[!image.png!|https://example.com]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "entries": [
+        {
+          "id": "code-block",
+          "label": "Code block",
+          "alt": [
+            "Fenced code block",
+            "Code fence",
+            "Triple backticks",
+            "```",
+            "Preformatted",
+            "Snippet"
+          ],
+          "answer": [
+            {
+              "text": "{code} on its own line, then the code, then {code}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Several lines of code, shown exactly as typed in a fixed-width font."
+            },
+            {
+              "code": {
+                "text": "{code}\nlet x = 1;\n{code}"
+              }
+            },
+            {
+              "text": "{noformat} … {noformat} shows it as plain text, not coloured. In Jira Cloud's editor, ```."
+            }
+          ]
+        },
+        {
+          "id": "code-language",
+          "label": "Code block coloured for a language",
+          "alt": [
+            "Syntax highlighting",
+            "Highlighting",
+            "Language",
+            "Code colours"
+          ],
+          "answer": [
+            {
+              "text": "{code:python}, then the code, then {code}"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Colours the code's keywords, strings and comments."
+            },
+            {
+              "code": {
+                "text": "{code:python}\nprint(\"hi\")\n{code}"
+              }
+            },
+            {
+              "text": "Without a language, the code is coloured as Java."
+            }
+          ]
+        },
+        {
+          "id": "indented-code",
+          "label": "Code block by indenting",
+          "alt": [
+            "Indented code block",
+            "Four spaces",
+            "Indent"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The older way to write a code block."
+            }
+          ]
+        },
+        {
+          "id": "diagram",
+          "label": "Diagram",
+          "alt": [
+            "Mermaid",
+            "Flowchart",
+            "Sequence diagram",
+            "PlantUML",
+            "Chart"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Draws a diagram from text, such as a flowchart from A --> B.\n\nMarketplace apps add it."
+            }
+          ]
+        },
+        {
+          "id": "math-inline",
+          "label": "Maths in a line",
+          "alt": [
+            "Math",
+            "Maths",
+            "LaTeX",
+            "Equation",
+            "Formula",
+            "KaTeX",
+            "MathJax",
+            "$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula in the text, written in LaTeX."
+            }
+          ]
+        },
+        {
+          "id": "math-block",
+          "label": "Maths on its own line",
+          "alt": [
+            "Math block",
+            "Display math",
+            "LaTeX",
+            "Equation",
+            "$$"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A formula shown on its own line, written in LaTeX."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes, lines and boxes",
+      "entries": [
+        {
+          "id": "quote",
+          "label": "Quote",
+          "alt": [
+            "Blockquote",
+            "Block quote",
+            "Quotation",
+            ">"
+          ],
+          "answer": [
+            {
+              "text": "bq. text"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets text apart as a quotation, usually with a bar down its left side.\n\nIn Jira Cloud's editor, > text."
+            }
+          ]
+        },
+        {
+          "id": "quote-lines",
+          "label": "Quote over several lines",
+          "alt": [
+            "Multi-line quote",
+            "Blockquote",
+            ">>>"
+          ],
+          "answer": [
+            {
+              "text": "{quote} on lines before and after"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quotes more than one line or paragraph."
+            },
+            {
+              "code": {
+                "text": "{quote}\nFirst line.\nSecond line.\n{quote}"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nested-quote",
+          "label": "Quote inside a quote",
+          "alt": [
+            "Nested quote",
+            "Reply quote",
+            ">>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quote within a quote, as in a reply to a reply."
+            }
+          ]
+        },
+        {
+          "id": "callout",
+          "label": "Note or warning box",
+          "alt": [
+            "Alert",
+            "Callout",
+            "Admonition",
+            "Admonitions",
+            "Panel",
+            "[!NOTE]",
+            "Warning box",
+            "Tip"
+          ],
+          "answer": [
+            {
+              "text": "{panel:title=Note} on the line before, and {panel} on the line after"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A coloured box with an icon, for a note, a tip or a warning."
+            },
+            {
+              "code": {
+                "text": "{panel:title=Note}\nThe text of the note.\n{panel}"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, add a panel from the / menu."
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "label": "Horizontal line",
+          "alt": [
+            "Horizontal rule",
+            "Divider",
+            "Separator",
+            "Line",
+            "---",
+            "<hr>"
+          ],
+          "answer": [
+            {
+              "text": "----"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A line across the page, between sections.\n\nIn Jira Cloud's editor, ---."
+            }
+          ]
+        },
+        {
+          "id": "collapsible",
+          "label": "Collapsible section",
+          "alt": [
+            "Details",
+            "Summary",
+            "Expand",
+            "Fold",
+            "Accordion",
+            "Spoiler",
+            "<details>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A section that stays folded until its title is clicked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "table",
+          "label": "Table",
+          "alt": [
+            "Tables",
+            "Grid",
+            "Columns",
+            "Pipe table",
+            "Rows"
+          ],
+          "answer": [
+            {
+              "text": "||A||B|| for the header, then |1|2| per row"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Rows and columns."
+            },
+            {
+              "code": {
+                "text": "||Name||Age||\n|Ann|34|"
+              }
+            },
+            {
+              "text": "In Jira Cloud's editor, insert one from the / menu."
+            }
+          ]
+        },
+        {
+          "id": "table-align",
+          "label": "Table: align a column",
+          "alt": [
+            "Alignment",
+            "Right align",
+            "Centre",
+            "Center",
+            "Left align"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sets each column to the left, the centre or the right."
+            }
+          ]
+        },
+        {
+          "id": "table-pipe",
+          "label": "Table: a | in a cell",
+          "alt": [
+            "Pipe",
+            "Vertical bar",
+            "Escape pipe"
+          ],
+          "answer": [
+            {
+              "text": "\\|"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a | inside a cell, instead of starting a new column."
+            }
+          ]
+        },
+        {
+          "id": "table-newline",
+          "label": "Table: a line break in a cell",
+          "alt": [
+            "Multi-line cell",
+            "Newline in table",
+            "<br>"
+          ],
+          "answer": [
+            {
+              "text": "\\\\"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts more than one line in a cell. Each row of a pipe table has to be on one line."
+            },
+            {
+              "code": {
+                "text": "||Name||Notes||\n|Ann|Line one\\\\Line two|"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "title": "Mentions, emoji and notes",
+      "entries": [
+        {
+          "id": "mention",
+          "label": "Mention someone",
+          "alt": [
+            "@mention",
+            "Mention",
+            "Tag someone",
+            "Notify",
+            "Ping",
+            "@"
+          ],
+          "answer": [
+            {
+              "text": "[~username]"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Names someone and notifies them.\n\nIn Jira Cloud's editor, @name."
+            }
+          ]
+        },
+        {
+          "id": "issue-link",
+          "label": "Link to an issue, channel or community",
+          "alt": [
+            "Issue link",
+            "Reference",
+            "Cross-reference",
+            "Channel link",
+            "Subreddit"
+          ],
+          "answer": [
+            {
+              "text": "ABC-123: the issue's key on its own"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A short code that becomes a link by itself."
+            }
+          ]
+        },
+        {
+          "id": "emoji",
+          "label": "Emoji by name",
+          "alt": [
+            "Emoji",
+            "Emoji shortcode",
+            "Smiley",
+            "Emoticon",
+            ":smile:"
+          ],
+          "answer": [
+            {
+              "text": ":) or (y)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types an emoji by its name between colons.\n\nEmoticons. In Jira Cloud's editor, : then a name."
+            }
+          ]
+        },
+        {
+          "id": "footnote",
+          "label": "Footnote",
+          "alt": [
+            "Footnotes",
+            "Endnote",
+            "Note",
+            "[^1]",
+            "Reference"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A numbered note, shown at the bottom of the page."
+            }
+          ]
+        },
+        {
+          "id": "tag",
+          "label": "Tag",
+          "alt": [
+            "Tags",
+            "Hashtag",
+            "Label",
+            "#tag"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Labels something, so it can be found by topic."
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "label": "Hidden comment",
+          "alt": [
+            "Comment",
+            "Hidden text",
+            "Note to self",
+            "<!-- -->"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Text that is kept in the source but not shown."
+            }
+          ]
+        },
+        {
+          "id": "toc",
+          "label": "Table of contents",
+          "alt": [
+            "TOC",
+            "Contents",
+            "Outline"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A list of the page's headings, linked to each one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escaping",
+      "title": "Escaping and HTML",
+      "entries": [
+        {
+          "id": "escape",
+          "label": "Show a symbol as itself",
+          "alt": [
+            "Escape",
+            "Escaping",
+            "Backslash",
+            "Literal",
+            "Asterisk"
+          ],
+          "answer": [
+            {
+              "text": "\\ before it: \\* \\_ \\# \\[ \\`"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops a symbol such as * from formatting, so it shows as typed.\n\nIn wiki markup, \\ also escapes { and |."
+            }
+          ]
+        },
+        {
+          "id": "html-codes",
+          "label": "HTML character codes",
+          "alt": [
+            "HTML entities",
+            "Character entities",
+            "Special characters"
+          ],
+          "answer": [
+            {
+              "text": "&name; or &#number; such as &copy; or &#169; for ©"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Types a character by its code: & then a name or a number, then ;. Use it for a character that isn't on your keyboard, or to show a symbol such as < as itself.\n\n&lt; is <, &gt; is >, &amp; is &, &mdash; is — and &nbsp; is a space that a line won't break at. In Jira Cloud's editor, type or paste the character itself."
+            }
+          ]
+        },
+        {
+          "id": "html",
+          "label": "HTML",
+          "alt": [
+            "Raw HTML",
+            "Inline HTML",
+            "HTML tags"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "HTML tags typed into the text."
+            }
+          ]
+        },
+        {
+          "id": "kbd",
+          "label": "Keyboard key",
+          "alt": [
+            "Key",
+            "Keyboard shortcut",
+            "Keycap",
+            "<kbd>"
+          ],
+          "answer": [
+            {
+              "text": "Not supported"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows a key, as in Ctrl+C, drawn like a key on a keyboard.\n\nUse `Ctrl+C` instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

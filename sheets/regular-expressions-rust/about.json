@@ -1,5 +1,27 @@
 {
   "group": "Computing",
   "licence": "CC-BY-4.0",
-  "credits": []
+  "credits": [],
+  "preview": [
+    "escape",
+    "code-point",
+    "negated-class",
+    "class-subtraction",
+    "not-digit",
+    "horizontal-space",
+    "posix-punct",
+    "unicode-property",
+    "word-boundary",
+    "word-start-end",
+    "between-n-and-m",
+    "lazy",
+    "named-group",
+    "negative-lookbehind",
+    "flag-multiline",
+    "replace-case",
+    "pattern-hex-colour",
+    "code-replace",
+    "code-split",
+    "catastrophic-backtracking"
+  ]
 }

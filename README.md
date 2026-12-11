@@ -34,6 +34,7 @@ Every sheet is checked by a person before the website shows it.
 | [Markdown: Slack](sheets/markdown-slack/sheet.json) | The Markdown sheet for Slack messages only. Features it lacks are listed as not supported. |
 | [Markdown: Microsoft Teams](sheets/markdown-teams/sheet.json) | The Markdown sheet for Microsoft Teams messages only. Features it lacks are listed as not supported. |
 | [Markdown: Jira](sheets/markdown-jira/sheet.json) | The Markdown sheet for Jira, whose wiki markup stands in for Markdown only. Features it lacks are listed as not supported. |
+| [GCSE Physics Equations](sheets/gcse-physics-equations/sheet.json) | Every equation for GCSE Physics and Combined Science with AQA, Edexcel and OCR Gateway: what each letter stands for, its unit and a worked example, tagged learn or given, Higher only and Physics only. Then distance–time and velocity–time graphs, series and parallel circuits, and a table of units. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

@@ -1,0 +1,27 @@
+{
+  "group": "Computing",
+  "licence": "CC-BY-4.0",
+  "credits": [],
+  "preview": [
+    "select-columns",
+    "case",
+    "where",
+    "like",
+    "order-by",
+    "limit",
+    "inner-join",
+    "left-join",
+    "anti-join",
+    "group-by",
+    "having",
+    "exists",
+    "cte",
+    "row-number",
+    "running-total",
+    "union",
+    "insert",
+    "update",
+    "primary-key",
+    "date-parts"
+  ]
+}

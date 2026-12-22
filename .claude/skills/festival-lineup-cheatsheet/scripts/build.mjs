@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { loadValidator, sheetProblems } from "./validator.mjs";
+import { loadValidator, sheetProblems, withKeptId } from "./validator.mjs";
 import { bandInfo, makeSheet, slug } from "./sheet.mjs";
 import { diff, report } from "./diff.mjs";
 
@@ -55,7 +55,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const notes = read("notes.json", {});
     const problems = checkData(lineup, research, notes);
     if (problems.length) throw new Error(`The data has problems:\n  ${problems.join("\n  ")}`);
-    const sheet = makeSheet(lineup, research, notes);
+    const sheet = withKeptId(makeSheet(lineup, research, notes), values.out);
     const limits = sheetProblems(await loadValidator(values.validator), sheet);
     if (limits.length) {
       console.error(`Not written, as the website's validator refuses the sheet:\n  ${limits.join("\n  ")}`);

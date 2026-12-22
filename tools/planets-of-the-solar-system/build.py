@@ -5,7 +5,7 @@
 Edit the text here, then run it. The pictures come from traced/ and traced-small/
 (see trace.py) and drawings.py.
 """
-import json, os, re, sys
+import json, os, re, sys, uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHEET_DIR = os.path.join(HERE, "..", "..", "sheets", "planets-of-the-solar-system")
@@ -316,8 +316,16 @@ SCALE_DWARFS = {
     ]),
 }
 
+# The sheet's ID is made once, then kept, so a build never changes it (spec 75).
+SHEET_PATH = os.path.join(SHEET_DIR, "sheet.json")
+SHEET_ID = str(uuid.uuid4())
+if os.path.exists(SHEET_PATH):
+    with open(SHEET_PATH, encoding="utf-8") as f:
+        SHEET_ID = json.load(f).get("id", SHEET_ID)
+
 sheet = {
     "schemaVersion": 1,
+    "id": SHEET_ID,
     "title": "Planets of the Solar System",
     "description": "The eight planets from Mercury to Neptune and the five dwarf planets, each with a picture and its size, distance from the Sun, year, day, moons and gravity and a few facts, their sizes compared, why Pluto was reclassified, a way to remember the order, and how far away it all is.",
     "tags": ["space", "astronomy", "solar system", "kids", "moons"],

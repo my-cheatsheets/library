@@ -1,5 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { addMeaning, closeTerms, lookupState, makeSheet, newId, removeMeanings, sheetChanges, slug } from "./store.mjs";
 import { loadValidator, sheetProblems } from "./validator.mjs";
 
@@ -85,4 +90,59 @@ test("the website's validator accepts the sheet", async () => {
   for (let i = 0; i < 12; i++) addMeaning(g, { term: "Many", source: "wiki", meaning: m(`Meaning ${i}`, "x".repeat(900)) });
   const v = await loadValidator(process.env.VALIDATOR);
   assert.deepEqual(sheetProblems(v, makeSheet(g, { sheet: { title: "Test", tags: ["glossary"] }, sources: {} })), []);
+});
+
+/** Runs a glossary command, as the skill does. */
+const GLOSSARY = fileURLToPath(new URL("./glossary.mjs", import.meta.url));
+const cli = (...args) => spawnSync(process.execPath, [GLOSSARY, ...args], { encoding: "utf8" });
+
+test("keeps the glossary, and exits 3, when the sheet it writes over can't be read, so its ID can't be kept", (t) => {
+  const data = mkdtempSync(join(tmpdir(), "glossary-data-"));
+  const sheets = mkdtempSync(join(tmpdir(), "glossary-sheets-"));
+  t.after(() => [data, sheets].forEach((dir) => rmSync(dir, { recursive: true, force: true })));
+  const file = join(sheets, "Glossary.json");
+  writeFileSync(file, "{ broken");
+  assert.equal(cli("init", "--data", data).status, 0);
+  // While the glossary is empty there's no sheet to write, so the one there isn't read.
+  const config = cli("config", "--cheatsheet", file, "--data", data);
+  assert.equal(config.status, 0, config.stdout);
+  const added = cli("add", "SaaS", "--source", "wikipedia", "--stands-for", "Software as a service", "--synopsis", "Software rented over the internet.", "--data", data);
+  assert.equal(added.status, 3, added.stdout);
+  assert.match(added.stdout, /^The glossary is saved\. .*Glossary\.json isn't a sheet that can be read/m);
+  assert.equal(cli("lookup", "SaaS", "--data", data).status, 0);
+  assert.equal(readFileSync(file, "utf8"), "{ broken");
+});
+
+/**
+ * Runs a glossary command with a stand-in for fetch, which serves `website` as the website's
+ * validator, or with none, fails as if offline.
+ */
+const cliFetching = (website, ...args) => {
+  const fetch = website === undefined ? 'async () => { throw new Error("offline"); }' : `async () => new Response(${JSON.stringify(website)})`;
+  const standIn = `data:text/javascript,${encodeURIComponent(`globalThis.fetch = ${fetch};`)}`;
+  return spawnSync(process.execPath, ["--import", standIn, GLOSSARY, ...args], { encoding: "utf8" });
+};
+
+test("checks a refusal by the validator it kept again, with one fetched now, as the kept one may be older than the website's", (t) => {
+  const data = mkdtempSync(join(tmpdir(), "glossary-data-"));
+  const sheets = mkdtempSync(join(tmpdir(), "glossary-sheets-"));
+  t.after(() => [data, sheets].forEach((dir) => rmSync(dir, { recursive: true, force: true })));
+  const file = join(sheets, "Glossary.json");
+  assert.equal(cli("init", "--data", data).status, 0);
+  assert.equal(cli("config", "--cheatsheet", file, "--data", data).status, 0);
+  // The copy kept today refuses an ID, as the website's did before step 75. The website's accepts it.
+  const kept = join(data, "validate.mjs");
+  writeFileSync(kept, 'export const report = (text) => (JSON.parse(text).id ? { lines: ["Not valid", "/id: not allowed"], code: 1 } : { lines: ["Valid"], code: 0 });\n');
+  const website = 'export const report = () => ({ lines: ["Valid"], code: 0 });\n';
+
+  const offline = cliFetching(undefined, "add", "SaaS", "--source", "wikipedia", "--stands-for", "Software as a service", "--synopsis", "Software rented over the internet.", "--data", data);
+  assert.equal(offline.status, 3, offline.stdout);
+  assert.match(offline.stdout, /Couldn't fetch the validator \(offline\), so the copy from \d{4}-\d{2}-\d{2} is used/);
+  assert.match(offline.stdout, /the validator refuses the cheat sheet[^]*\/id: not allowed/);
+  assert.equal(existsSync(file), false);
+
+  const online = cliFetching(website, "cheatsheet", "--data", data);
+  assert.equal(online.status, 0, online.stdout);
+  assert.match(JSON.parse(readFileSync(file, "utf8")).id, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
+  assert.equal(readFileSync(kept, "utf8"), website);
 });

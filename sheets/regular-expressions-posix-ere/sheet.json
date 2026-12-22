@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "37a14424-8024-4289-9a65-e686a5115414",
   "title": "Regular Expressions: POSIX ERE",
   "description": "Regex syntax in POSIX extended regular expressions (ERE), as used by grep -E, sed -E and awk. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features POSIX ERE lacks are listed as not supported.",
   "tags": [

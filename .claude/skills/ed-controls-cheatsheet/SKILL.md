@@ -7,7 +7,7 @@ description: Build an Elite Dangerous controls cheat sheet from the game's curre
 
 Builds `Elite Dangerous- My controls.json` from the bindings the game is using now. It runs only on Windows, where the game keeps its bindings.
 
-**Where the sheet goes:** the build needs an output folder. Look for it in your memory. If there's none, ask where to put the sheet, and save the folder to memory for next time.
+**Where the sheet goes:** the build needs an output folder. Look for it in your memory. If there's none, ask where to put the sheet, and save the folder to memory for next time. A build keeps the ID of the sheet it writes over, so importing the new sheet on the website or in the app offers to replace the old one. Write over the last sheet, not to somewhere new, or it's a sheet of its own.
 
 ## What it reads
 

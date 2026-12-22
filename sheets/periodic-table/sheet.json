@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "c10a0f92-cd5c-4a43-8b8d-6bc8efd7894b",
   "title": "Periodic Table",
   "description": "All 118 elements, by period, in order of atomic number: each one's name, symbol, atomic number and atomic weight, with a plain-English description of what it is and what it's used for.",
   "tags": ["chemistry", "chemicals", "science"],

@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "b6320dee-da62-45c4-9434-8be79d7d12e5",
   "title": "Regular Expressions",
   "description": "Regex syntax across ten flavours: PCRE and Perl, JavaScript, Python, Java, .NET, Ruby, Go, Rust, and POSIX ERE and BRE. Each entry is tagged with the flavours it works in.",
   "tags": [

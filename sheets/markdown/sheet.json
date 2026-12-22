@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "969c0046-ee2b-4c43-a1e6-5e82ae2a0bc2",
   "title": "Markdown",
   "description": "Markdown in ten flavours: CommonMark, GitHub, GitLab, Pandoc, Obsidian, Discord, Reddit, Slack, Microsoft Teams and Jira. Each entry gives what you type, tagged with the flavours it works in.",
   "tags": [

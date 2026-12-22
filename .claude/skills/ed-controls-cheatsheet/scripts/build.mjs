@@ -11,7 +11,7 @@ import { parseArgs } from 'node:util';
 import { parseBinds } from './parse.mjs';
 import { gladiator, sides, implied, pad, kb, mouse } from './names.mjs';
 import { groups } from './labels.mjs';
-import { loadValidator, sheetProblems } from './validator.mjs';
+import { loadValidator, sheetProblems, withKeptId } from './validator.mjs';
 
 const { values: args } = parseArgs({
   options: {
@@ -130,7 +130,8 @@ console.log(`${sections.length} sections, ${sections.reduce((n, s) => n + s.entr
 
 // The website's validator checks the sheet. If it refuses it, such as for a key
 // over the format's limit, nothing is written, and the last good sheet stays.
-const sheet = { schemaVersion: 1, title: 'Elite Dangerous: My controls', description, sections };
+// The sheet keeps the ID of the one it writes over.
+const sheet = withKeptId({ schemaVersion: 1, title: 'Elite Dangerous: My controls', description, sections }, args.out);
 const problems = sheetProblems(await loadValidator(args.validator), sheet);
 if (problems.length) {
   console.error(`Not written, as the validator refuses the sheet. For a key that's too long, shorten its name in names.mjs:\n  ${problems.join('\n  ')}`);

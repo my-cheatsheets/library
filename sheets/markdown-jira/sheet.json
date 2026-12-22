@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "1fe0b207-89d0-49ba-9f4d-71344fa68420",
   "title": "Markdown: Jira",
   "description": "Formatting in Jira, which uses its own wiki markup, with notes on the Markdown Jira Cloud's editor accepts. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Jira lacks are listed as not supported.",
   "tags": [

@@ -26,7 +26,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { describeCredential, home, readSecret } from "./credential.mjs";
-import { fetchValidator, loadValidator, sheetProblems } from "./validator.mjs";
+import { fetchValidator, sheetProblems, withKeptId } from "./validator.mjs";
 import {
   addMeaning, closeTerms, lookupState, makeSheet, matchingTerms, removeMeanings, sheetChanges, sheetSections, sorted, SOURCE_NAME
 } from "./store.mjs";
@@ -96,11 +96,14 @@ const context = (s) => ({ userAgent: USER_AGENT, secret: () => readSecret(s.cred
 
 // --- The cheat sheet ---------------------------------------------------------------------------------
 
-/** The website's validator, kept in data/ for a day so each change doesn't fetch it again. */
-async function validator() {
+/**
+ * The website's validator, kept in data/ for a day so each change doesn't fetch it again, and
+ * whether it's that kept copy, not one fetched now. With `again`, it's fetched now.
+ */
+async function validator(again = false) {
   const file = join(DATA, "validate.mjs");
-  const fresh = existsSync(file) && Date.now() - statSync(file).mtimeMs < 24 * 3600 * 1000;
-  if (!fresh) {
+  const kept = !again && existsSync(file) && Date.now() - statSync(file).mtimeMs < 24 * 3600 * 1000;
+  if (!kept) {
     try {
       mkdirSync(DATA, { recursive: true });
       await fetchValidator(DATA);
@@ -109,7 +112,8 @@ async function validator() {
       console.log(`Couldn't fetch the validator (${e.message}), so the copy from ${statSync(file).mtime.toISOString().slice(0, 10)} is used.`);
     }
   }
-  return loadValidator(file);
+  // Node keeps each module it loads, so a copy fetched again is loaded by another name.
+  return { check: await import(pathToFileURL(file).href + (again ? "?again" : "")), kept };
 }
 
 /** Rebuilds the cheat sheet where the config says, after checking it with the validator, and reports what changed. */
@@ -118,13 +122,25 @@ async function writeSheet(g, config) {
     throw new Stop("The glossary is saved, but there's no cheat sheet location yet. ASK THE USER where to put the sheet, then run: config --cheatsheet <file>", 3);
   }
   const file = resolve(home(config.cheatsheet));
-  const sheet = makeSheet(g, config);
-  const count = sheet.sections.reduce((n, s) => n + s.entries.length, 0);
+  const made = makeSheet(g, config);
+  const count = made.sections.reduce((n, s) => n + s.entries.length, 0);
   if (!count) {
     console.log("The glossary is empty, so there's no cheat sheet to write yet.");
     return;
   }
-  const problems = sheetProblems(await validator(), sheet);
+  // The sheet keeps the ID of the one it writes over. If that one is there but can't be read,
+  // the glossary is still saved, so the exit code is 3, not 1.
+  let sheet;
+  try {
+    sheet = withKeptId(made, file);
+  } catch (e) {
+    throw new Stop(`The glossary is saved. ${e.message}`, 3);
+  }
+  const first = await validator();
+  let problems = sheetProblems(first.check, sheet);
+  // A copy kept from before the website's format changed may refuse what the website now
+  // accepts, such as the sheet's ID, so a refusal by it is checked again with one fetched now.
+  if (problems.length && first.kept) problems = sheetProblems((await validator(true)).check, sheet);
   if (problems.length) throw new Stop(`The glossary is saved, but the validator refuses the cheat sheet, so the last good one stays:\n${problems.join("\n")}`, 3);
   let before = null;
   try {

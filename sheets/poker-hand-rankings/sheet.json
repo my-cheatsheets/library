@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "93cbe5c2-145a-41bf-8f17-d0e4fe83a939",
   "title": "Poker Hand Rankings",
   "description": "The ten poker hands from royal flush to high card, with an example of each and how rare it is, then how ties are broken, the ace and the board, short-deck and lowball, and how a hand of Texas Hold'em is played.",
   "tags": ["cards", "card games", "texas holdem", "hold'em", "casino", "odds", "games"],

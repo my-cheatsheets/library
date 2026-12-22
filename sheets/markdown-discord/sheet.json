@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "928434d3-b15d-44e1-a37b-585ea7c7090b",
   "title": "Markdown: Discord",
   "description": "Formatting in Discord messages, with spoilers, subtext and masked links. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Discord lacks are listed as not supported.",
   "tags": [

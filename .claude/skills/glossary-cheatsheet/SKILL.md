@@ -13,7 +13,7 @@ Everything personal is in a data folder, `data/` below:
 |---|---|
 | `data/config.json` | Where the cheat sheet goes, its title, its sections, and the sources. `config.example.json` shows every field. |
 | `data/glossary.json` | The glossary. Change it only through the script. |
-| `data/validate.mjs` | The website's validator, fetched again after a day |
+| `data/validate.mjs` | The website's validator, fetched again after a day, or when it refuses the sheet |
 
 **Where the data folder is:** `${CLAUDE_PLUGIN_DATA}`
 
@@ -25,7 +25,7 @@ All commands are `node <skill>/scripts/glossary.mjs <command>`, where `<skill>` 
 ## First use
 
 1. If there's no `data/config.json`, run `init`. It configures Wikipedia as the only source.
-2. **Where the sheet goes:** if `config` says the cheat sheet isn't set, ask the user where to put it, then run `config --cheatsheet "<file or folder>"`. The config remembers it. A folder gets `Glossary.json`. A path the user gives later replaces it the same way.
+2. **Where the sheet goes:** if `config` says the cheat sheet isn't set, ask the user where to put it, then run `config --cheatsheet "<file or folder>"`. The config remembers it. A folder gets `Glossary.json`. A path the user gives later replaces it the same way. A build keeps the ID of the sheet it writes over, so importing the new sheet on the website or in the app offers to replace the old one. So keep the path, unless the user wants a sheet of its own.
 3. Ask which other sources they want, and set them up as in [Sources](#sources).
 
 ## Look up a term
@@ -110,7 +110,7 @@ It's rebuilt whenever the glossary changes, or by hand with `cheatsheet`. Don't 
 - **Sections:** one per first letter, unless the config lists `sections` (`{ "id", "title" }`), when each entry goes in the section saved with it, and entries with none go in `Other terms`. Move a term with `section "<term>" <id> [--source <name>]`.
 - **Title, description and tags:** the config's `sheet`, or `config --title` and `--description`.
 
-Before writing, it checks the sheet with the website's validator, from <https://my-cheatsheets.com/validate.mjs>, so it follows the format's current rules. If the validator refuses it, or can't be fetched the first time, the glossary is still saved, the last good sheet stays, and the exit code is 3: fix what it lists, then run `cheatsheet`. It reports which entries were added, changed or removed.
+Before writing, it checks the sheet with the website's validator, from <https://my-cheatsheets.com/validate.mjs>, so it follows the format's current rules. If the validator refuses it, or can't be fetched the first time, the glossary is still saved, the last good sheet stays, and the exit code is 3: fix what it lists, then run `cheatsheet`. A refusal by the copy kept in `data/` is checked again with one fetched now, as the website's rules may have changed since. If it says it couldn't fetch the validator, the refusal may come from an old copy: run `cheatsheet` when online. It's the same if the sheet it writes over is there but can't be read, so its ID can't be kept: fix the file, or delete it to make a new sheet with a new ID, then run `cheatsheet`. It reports which entries were added, changed or removed.
 
 ## Files
 

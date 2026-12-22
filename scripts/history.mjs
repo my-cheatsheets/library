@@ -1,6 +1,7 @@
 // Finds every version each sheet has had, from the repository's own history
 // (spec 29). The website compares a copy someone made with the version it was
-// copied from, so every version ever published must stay published.
+// copied from, so every version ever published must stay published. It also
+// reads each sheet's ID at a commit, so the check can refuse a changed one (spec 75).
 import { execFileSync } from "node:child_process";
 import { checkAbout, isObject, sha256, versionFile } from "./library.mjs";
 
@@ -67,4 +68,24 @@ export function historyVersions(root) {
     }
   }
   return { versions, skipped };
+}
+
+/**
+ * Each sheet's ID at a commit, such as origin/main, by its folder (spec 75). A sheet with
+ * no ID then, or whose sheet.json wasn't JSON, isn't in it. Throws if Git can't find the commit.
+ */
+export function idsAt(root, ref) {
+  const ids = new Map();
+  for (const [folder, { sheet }] of sheetsAt(root, ref)) {
+    if (!sheet) continue;
+    const text = git(root, "cat-file", "blob", sheet).toString("utf8");
+    let id;
+    try {
+      id = JSON.parse(text)?.id;
+    } catch {
+      continue; // It wasn't JSON, so it had no ID.
+    }
+    if (typeof id === "string") ids.set(folder, id);
+  }
+  return ids;
 }

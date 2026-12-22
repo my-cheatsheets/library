@@ -13,8 +13,8 @@ Open an issue saying what it should cover, and who it's for. A sheet that covers
 ## Add or change a sheet
 
 1. **Write the sheet** on [my-cheatsheets.com](https://my-cheatsheets.com), then export it. You can start from the website's AI prompt, but check everything it writes.
-2. **Make a folder** in `sheets/`, named by the sheet's ID: lowercase letters, numbers and hyphens, such as `knots-for-sailing`. The ID becomes its address, `my-cheatsheets.com/library/knots-for-sailing`, and never changes.
-3. **Save the sheet** in the folder as `sheet.json`.
+2. **Make a folder** in `sheets/`, named by the sheet's library ID: lowercase letters, numbers and hyphens, such as `knots-for-sailing`. The library ID becomes its address, `my-cheatsheets.com/library/knots-for-sailing`, and never changes.
+3. **Save the sheet** in the folder as `sheet.json`. Its `id`, straight after its `schemaVersion`, is how the website and the app know the sheet, so it never changes. A sheet exported from the website has one. For a sheet written another way, make one with `node -p "crypto.randomUUID()"`, which works on Windows, macOS and Linux.
 4. **Add `about.json`** beside it:
 
    ```json
@@ -37,8 +37,8 @@ Open an issue saying what it should cover, and who it's for. A sheet that covers
    node scripts/check.mjs
    ```
 
-   It needs Node.js 24 or later. Or paste the sheet into the website's import page, which uses the same validator. The checks run again on your pull request.
-6. **If you're changing a sheet, keep its IDs.** People's copies are updated by matching sections and entries by ID, so change an entry's wording, not its `id`. A new `id` looks like one entry deleted and another added.
+   It needs Node.js 24 or later. Or paste the sheet into the website's import page, which uses the same validator. The checks run again on your pull request, and make sure no sheet's `id` has changed.
+6. **If you're changing a sheet, keep its IDs.** People's copies are updated by matching sections and entries by ID, so change an entry's wording, not its `id`. A new `id` looks like one entry deleted and another added. Keep the sheet's own `id` too. A draft made with **Copy to my drafts** has an `id` of its own, as it's a copy, so put the library sheet's back in its file.
 7. **Open a pull request**, and fill in its checklist.
 
 ## What makes a good library sheet

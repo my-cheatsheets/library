@@ -1,7 +1,8 @@
 name: Check
 
 # Checks every sheet on every push and pull request, with the website's own
-# validator, downloaded from the live site. Checks too that each skill has an
+# validator, downloaded from the live site, and that no sheet's ID differs from
+# the same sheet's on main, as it never changes. Checks too that each skill has an
 # entry in the Claude Code marketplace, and, in a pull request, that each skill
 # it changes has a higher version there, so installed copies are updated.
 on:
@@ -27,7 +28,7 @@ jobs:
       - name: Get the website's validator
         run: curl --fail --silent --show-error --location --output validate.mjs https://my-cheatsheets.com/validate.mjs
       - run: node --test "scripts/*.test.mjs"
-      - run: node scripts/check.mjs
+      - run: node scripts/check.mjs --since origin/main
       - name: Check the skills' marketplace
         if: github.event_name != 'pull_request'
         run: node scripts/skills.mjs

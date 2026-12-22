@@ -54,6 +54,13 @@ Some [example skills](.claude/skills/README.md) show how Claude Code can make a 
 /plugin install glossary-cheatsheet@my-cheatsheets
 ```
 
+Claude Code doesn't update them by itself, unless you turn that on in `/plugin`, under Marketplaces. To update one yourself, run these, then restart Claude Code:
+
+```
+claude plugin marketplace update my-cheatsheets
+claude plugin update glossary-cheatsheet@my-cheatsheets
+```
+
 ## Licence
 
 Each sheet is under the licence its `about.json` names: [CC BY 4.0](LICENSES/CC-BY-4.0.txt) unless it says otherwise. The scripts are under the [MIT licence](LICENSES/MIT.txt). See [LICENSE.md](LICENSE.md).

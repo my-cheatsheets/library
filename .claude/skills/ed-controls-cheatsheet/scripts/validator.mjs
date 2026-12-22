@@ -32,14 +32,27 @@ export async function loadValidator(file) {
 /**
  * The sheet with an ID straight after its schemaVersion: the ID of the sheet in `file`, which
  * this build writes over, so importing the new sheet offers to replace that one (website spec
- * 75). A new sheet, or one whose file has no ID, gets a new one.
+ * 75). A new sheet, with no file given or none there yet, or one whose file has no ID, gets a
+ * new one. A file that's there but can't be read as a sheet stops the build, as a new ID would
+ * make the new sheet a second copy.
  */
 export function withKeptId(sheet, file) {
+  let text;
+  if (file !== undefined) {
+    try {
+      text = readFileSync(file, "utf8");
+    } catch (error) {
+      if (error.code !== "ENOENT") throw new Error(`Couldn't read ${file}, to keep its sheet's ID, so the sheet isn't written: ${error.message}`);
+    }
+  }
   let id;
-  try {
-    id = JSON.parse(readFileSync(file, "utf8")).id;
-  } catch {
-    // There's no sheet there yet, or it can't be read.
+  if (text !== undefined) {
+    try {
+      // A Windows editor may start the file with a byte order mark, which JSON doesn't allow.
+      id = JSON.parse(text.replace(/^\uFEFF/, "")).id;
+    } catch {
+      throw new Error(`${file} isn't a sheet that can be read, so its ID can't be kept, and the sheet isn't written. Fix the file, or delete it to make a new sheet with a new ID.`);
+    }
   }
   const { schemaVersion, ...rest } = sheet;
   return { schemaVersion, id: typeof id === "string" ? id : randomUUID(), ...rest };

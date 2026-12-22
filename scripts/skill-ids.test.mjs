@@ -36,11 +36,20 @@ describe("each skill's withKeptId", () => {
       assert.deepEqual(kept, { ...sheet, id });
     });
 
-    it(`${name}: gives a new sheet a new UUID, as it does a file with no ID, or one that isn't JSON`, () => {
-      const files = [join(folder, `${name}-none.json`), file(`${name}-no-id.json`, JSON.stringify(sheet)), file(`${name}-broken.json`, "{ nope")];
+    it(`${name}: gives a new sheet a new UUID, with no file given or none there yet, as it does a file with no ID`, () => {
+      const files = [undefined, join(folder, `${name}-none.json`), file(`${name}-no-id.json`, JSON.stringify(sheet))];
       const ids = files.map((f) => withKeptId(sheet, f).id);
       for (const made of ids) assert.match(made, UUID);
       assert.equal(new Set(ids).size, 3);
+    });
+
+    it(`${name}: keeps the ID of a file that starts with a byte order mark, as a Windows editor may save it`, () => {
+      assert.equal(withKeptId(sheet, file(`${name}-bom.json`, `\uFEFF${JSON.stringify({ schemaVersion: 1, id, title: "Old" })}`)).id, id);
+    });
+
+    it(`${name}: stops when the file is there but can't be read as a sheet, rather than give it a new ID`, () => {
+      assert.throws(() => withKeptId(sheet, file(`${name}-broken.json`, "{ nope")), /isn't a sheet that can be read, so its ID can't be kept, and the sheet isn't written/);
+      assert.throws(() => withKeptId(sheet, folder), /^Error: Couldn't read .*, to keep its sheet's ID, so the sheet isn't written/);
     });
   });
 });

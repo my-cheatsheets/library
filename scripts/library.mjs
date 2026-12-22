@@ -89,7 +89,7 @@ export function checkLibrary(root, validator) {
         if (sheet.id === undefined) {
           problems.push(`${place}/${SHEET_FILE}: the ID is missing. Add an "id" straight after the "schemaVersion", with a UUID made with: node -p "crypto.randomUUID()"`);
         } else if (owners.has(sheet.id)) {
-          problems.push(`${place}/${SHEET_FILE}: the ID is the same as in sheets/${owners.get(sheet.id)}/${SHEET_FILE}. Each sheet needs an ID of its own, so give the new one another, made with: node -p "crypto.randomUUID()"`);
+          problems.push(`${place}/${SHEET_FILE}: the ID is the same as in sheets/${owners.get(sheet.id)}/${SHEET_FILE}. Each sheet needs an ID of its own, so give whichever of the two isn't in the library yet a new one, made with: node -p "crypto.randomUUID()"`);
         } else {
           owners.set(sheet.id, id);
         }

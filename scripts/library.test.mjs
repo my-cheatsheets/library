@@ -136,7 +136,7 @@ describe("checkLibrary", () => {
 
   it("refuses a sheet with the same ID as one before it, naming that one, which passes (spec 75)", () => {
     const { problems, sheets } = checkLibrary(library({ ...good("bends"), ...good("flags"), ...good("knots"), "sheets/knots/sheet.json": sheetFor("bends") }), validator);
-    assert.deepEqual(problems, ['sheets/knots/sheet.json: the ID is the same as in sheets/bends/sheet.json. Each sheet needs an ID of its own, so give the new one another, made with: node -p "crypto.randomUUID()"']);
+    assert.deepEqual(problems, ['sheets/knots/sheet.json: the ID is the same as in sheets/bends/sheet.json. Each sheet needs an ID of its own, so give whichever of the two isn\'t in the library yet a new one, made with: node -p "crypto.randomUUID()"']);
     assert.deepEqual(sheets.map((s) => s.id), ["bends", "flags"]);
   });
 

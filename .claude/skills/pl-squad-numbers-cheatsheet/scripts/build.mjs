@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { loadValidator, sheetProblems } from "./validator.mjs";
+import { loadValidator, sheetProblems, withKeptId } from "./validator.mjs";
 import { matchClub } from "./match.mjs";
 import { bornText, makeSheet, readSheet, POSITIONS } from "./sheet.mjs";
 import { diff, report, sameNames } from "./diff.mjs";
@@ -63,9 +63,10 @@ export function checkData(players, lists) {
 /**
  * Builds the sheet and everything the report needs, without writing anything.
  * With `validator`, the website's validator from validator.mjs, `limits` has its
- * problems with the sheet, such as a club name too long for a tag.
+ * problems with the sheet, such as a club name too long for a tag. The sheet keeps
+ * the ID of the sheet in `out`, the file it's written to.
  */
-export function build({ players, lists, overrides = {}, previous, validator }) {
+export function build({ players, lists, overrides = {}, previous, validator, out }) {
   const problems = checkData(players, lists);
   if (problems.length) return { problems };
   const before = previous ? readSheet(previous) : null;
@@ -97,7 +98,7 @@ export function build({ players, lists, overrides = {}, previous, validator }) {
   const unused = lists
     ? [...Object.keys(overrides.match ?? {}), ...(overrides.noMatch ?? [])].filter((k) => !used.has(k))
     : [];
-  const sheet = makeSheet(clubs);
+  const sheet = withKeptId(makeSheet(clubs), out);
   const after = readSheet(sheet);
   return {
     problems: [],
@@ -180,7 +181,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       lists: existsSync(listsFile) ? readJson(listsFile) : null,
       overrides: existsSync(overridesFile) ? readJson(overridesFile) : {},
       previous: values.previous ? readJson(values.previous) : null,
-      validator: await loadValidator(values.validator)
+      validator: await loadValidator(values.validator),
+      out
     });
     if (r.problems.length) throw new Error(`The season's data has problems:\n  ${r.problems.join("\n  ")}`);
     if (r.limits.length) {

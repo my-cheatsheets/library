@@ -7,7 +7,7 @@ description: Build or update a Premier League squad numbers cheat sheet, as a My
 
 Builds `Premier League Squad Numbers.json`. It's for watching Premier League games, so it has only the players who can play in one: those registered in their club's named squad or under-21 list, with a squad number. It has no academy players who aren't registered. It's rebuilt before each season and updated after each transfer window.
 
-**Where the sheet goes:** the build needs an output folder. Look for it in your memory. If there's none, ask where to put the sheet, and save the folder to memory for next time.
+**Where the sheet goes:** the build needs an output folder. Look for it in your memory. If there's none, ask where to put the sheet, and save the folder to memory for next time. A build keeps the ID of the sheet it writes over, so importing the new sheet on the website or in the app offers to replace the old one. Write over the last sheet, not to somewhere new, or it's a sheet of its own.
 
 ## The sheet
 
@@ -169,7 +169,7 @@ To compare any two versions of the sheet: `node <skill>/scripts/diff.mjs <old.js
 | `scripts/born.mjs` | Adds dates of birth to `players.json` from Fantasy Premier League |
 | `scripts/diff.mjs` | Lists who joined, left, moved club, or changed number, position, country, date of birth or registration |
 | `scripts/validator.mjs` | Fetches the website's validator and checks a sheet with it |
-| `scripts/*.test.mjs` | Tests: `node --test "<skill>/scripts/*.test.mjs"`. They fetch the validator, so they need the internet. |
+| `scripts/*.test.mjs` | Tests: `node --test "<skill>/scripts/*.test.mjs"`. They fetch the validator, so they need the internet, or set `VALIDATOR` to a copy. |
 
 ## History
 

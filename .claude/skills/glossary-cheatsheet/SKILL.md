@@ -25,7 +25,7 @@ All commands are `node <skill>/scripts/glossary.mjs <command>`, where `<skill>` 
 ## First use
 
 1. If there's no `data/config.json`, run `init`. It configures Wikipedia as the only source.
-2. **Where the sheet goes:** if `config` says the cheat sheet isn't set, ask the user where to put it, then run `config --cheatsheet "<file or folder>"`. The config remembers it. A folder gets `Glossary.json`. A path the user gives later replaces it the same way.
+2. **Where the sheet goes:** if `config` says the cheat sheet isn't set, ask the user where to put it, then run `config --cheatsheet "<file or folder>"`. The config remembers it. A folder gets `Glossary.json`. A path the user gives later replaces it the same way. A build keeps the ID of the sheet it writes over, so importing the new sheet on the website or in the app offers to replace the old one. So keep the path, unless the user wants a sheet of its own.
 3. Ask which other sources they want, and set them up as in [Sources](#sources).
 
 ## Look up a term

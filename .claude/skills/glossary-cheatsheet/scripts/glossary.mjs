@@ -26,7 +26,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { describeCredential, home, readSecret } from "./credential.mjs";
-import { fetchValidator, loadValidator, sheetProblems } from "./validator.mjs";
+import { fetchValidator, loadValidator, sheetProblems, withKeptId } from "./validator.mjs";
 import {
   addMeaning, closeTerms, lookupState, makeSheet, matchingTerms, removeMeanings, sheetChanges, sheetSections, sorted, SOURCE_NAME
 } from "./store.mjs";
@@ -118,7 +118,7 @@ async function writeSheet(g, config) {
     throw new Stop("The glossary is saved, but there's no cheat sheet location yet. ASK THE USER where to put the sheet, then run: config --cheatsheet <file>", 3);
   }
   const file = resolve(home(config.cheatsheet));
-  const sheet = makeSheet(g, config);
+  const sheet = withKeptId(makeSheet(g, config), file);
   const count = sheet.sections.reduce((n, s) => n + s.entries.length, 0);
   if (!count) {
     console.log("The glossary is empty, so there's no cheat sheet to write yet.");

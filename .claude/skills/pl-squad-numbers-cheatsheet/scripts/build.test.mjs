@@ -12,11 +12,12 @@ import { fetchValidator, loadValidator, sheetProblems } from "./validator.mjs";
 const script = fileURLToPath(new URL("./build.mjs", import.meta.url));
 const dataDir = fileURLToPath(new URL("../data", import.meta.url));
 
-// The website's validator, fetched once for all the tests. They need the website.
+// The website's validator, fetched once for all the tests, so they need the website, or the
+// copy VALIDATOR names, as for the other skills.
 let validatorFile;
 let validator;
 before(async () => {
-  validatorFile = await fetchValidator(mkdtempSync(join(tmpdir(), "pl-validator-")));
+  validatorFile = process.env.VALIDATOR ?? (await fetchValidator(mkdtempSync(join(tmpdir(), "pl-validator-"))));
   validator = await loadValidator(validatorFile);
 });
 
@@ -164,14 +165,14 @@ test("rebuilds the 2026-27 sheet with 455 PL Squad and 151 PL U21, leaving out 2
   assert.ok(!r.rows.some((x) => x.status === "weak" || x.status === "ambiguous"));
 });
 
-/** Writes a season into a new folder, and runs the build on it. */
-function run(players, lists, overrides) {
+/** Writes a season into a new folder, and runs the build on it, writing the sheet to `out` or a new file. */
+function run(players, lists, overrides, out) {
   const dir = mkdtempSync(join(tmpdir(), "pl-build-"));
   mkdirSync(join(dir, "test"));
   writeFileSync(join(dir, "test", "players.json"), JSON.stringify(players));
   if (lists) writeFileSync(join(dir, "test", "lists.json"), JSON.stringify(lists));
   if (overrides) writeFileSync(join(dir, "overrides.json"), JSON.stringify(overrides));
-  const out = join(dir, "out", "sheet.json");
+  out ??= join(dir, "out", "sheet.json");
   const r = spawnSync(process.execPath, [script, "--season", "test", "--data", dir, "--out", out, "--validator", validatorFile], { encoding: "utf8" });
   return { code: r.status, out, stdout: r.stdout, stderr: r.stderr };
 }
@@ -181,6 +182,18 @@ test("exits 0 and writes the sheet when all is well", () => {
   const r = run(players, lists);
   assert.equal(r.code, 0, r.stderr);
   assert.equal(JSON.parse(readFileSync(r.out, "utf8")).sections.length, 20);
+});
+
+test("keeps the ID of the sheet it writes over, after the schema version, so Import offers to replace it (website spec 75)", () => {
+  const { players, lists } = season();
+  const first = run(players, lists);
+  assert.equal(first.code, 0, first.stderr);
+  const { id, ...rest } = JSON.parse(readFileSync(first.out, "utf8"));
+  assert.deepEqual(Object.keys(JSON.parse(readFileSync(first.out, "utf8"))).slice(0, 2), ["schemaVersion", "id"]);
+  const again = run(players, lists, undefined, first.out);
+  assert.equal(again.code, 0, again.stderr);
+  assert.deepEqual(JSON.parse(readFileSync(first.out, "utf8")), { id, ...rest });
+  assert.notEqual(JSON.parse(readFileSync(run(players, lists).out, "utf8")).id, id);
 });
 
 test("exits 2 and writes the sheet when there's a match to check", () => {

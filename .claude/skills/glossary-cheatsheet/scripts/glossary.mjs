@@ -118,11 +118,19 @@ async function writeSheet(g, config) {
     throw new Stop("The glossary is saved, but there's no cheat sheet location yet. ASK THE USER where to put the sheet, then run: config --cheatsheet <file>", 3);
   }
   const file = resolve(home(config.cheatsheet));
-  const sheet = withKeptId(makeSheet(g, config), file);
-  const count = sheet.sections.reduce((n, s) => n + s.entries.length, 0);
+  const made = makeSheet(g, config);
+  const count = made.sections.reduce((n, s) => n + s.entries.length, 0);
   if (!count) {
     console.log("The glossary is empty, so there's no cheat sheet to write yet.");
     return;
+  }
+  // The sheet keeps the ID of the one it writes over. If that one is there but can't be read,
+  // the glossary is still saved, so the exit code is 3, not 1.
+  let sheet;
+  try {
+    sheet = withKeptId(made, file);
+  } catch (e) {
+    throw new Stop(`The glossary is saved. ${e.message}`, 3);
   }
   const problems = sheetProblems(await validator(), sheet);
   if (problems.length) throw new Stop(`The glossary is saved, but the validator refuses the cheat sheet, so the last good one stays:\n${problems.join("\n")}`, 3);

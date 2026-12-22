@@ -110,7 +110,7 @@ It's rebuilt whenever the glossary changes, or by hand with `cheatsheet`. Don't 
 - **Sections:** one per first letter, unless the config lists `sections` (`{ "id", "title" }`), when each entry goes in the section saved with it, and entries with none go in `Other terms`. Move a term with `section "<term>" <id> [--source <name>]`.
 - **Title, description and tags:** the config's `sheet`, or `config --title` and `--description`.
 
-Before writing, it checks the sheet with the website's validator, from <https://my-cheatsheets.com/validate.mjs>, so it follows the format's current rules. If the validator refuses it, or can't be fetched the first time, the glossary is still saved, the last good sheet stays, and the exit code is 3: fix what it lists, then run `cheatsheet`. It reports which entries were added, changed or removed.
+Before writing, it checks the sheet with the website's validator, from <https://my-cheatsheets.com/validate.mjs>, so it follows the format's current rules. If the validator refuses it, or can't be fetched the first time, the glossary is still saved, the last good sheet stays, and the exit code is 3: fix what it lists, then run `cheatsheet`. It's the same if the sheet it writes over is there but can't be read, so its ID can't be kept: fix the file, or delete it to make a new sheet with a new ID, then run `cheatsheet`. It reports which entries were added, changed or removed.
 
 ## Files
 

@@ -8,6 +8,7 @@ they hold the longer commands and the workflows, to copy: see Changing the text 
 """
 import json
 import os
+import uuid
 
 import drawings
 
@@ -563,7 +564,7 @@ SECTIONS = [
         entry("untrack", "Stop tracking a file, but keep it", "git rm --cached <file>", [
             ".gitignore only affects untracked files. For one that's already committed, add it to .gitignore, run "
             "this, then commit. The file stays on your computer, but leaves the repository from then on.",
-            "It's still in the earlier commits. If it's a secret, see the next entry.",
+            "It's still in the earlier commits. If it's a secret, see Never commit secrets.",
         ], alt=["Untrack", "git rm --cached", "Already committed", "gitignore not working"]),
         entry("check-ignore", "Why is a file ignored?", "git check-ignore -v <file>", [
             "Shows which .gitignore file and line matches it. No output means it isn't ignored.",
@@ -598,8 +599,21 @@ SECTIONS = [
     ]},
 ]
 
+
+def sheet_id():
+    """The sheet's own ID, which never changes: kept from the file, or a new one if there's no file yet."""
+    path = os.path.join(SHEET_DIR, "sheet.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            kept = json.load(f).get("id")
+        if kept:
+            return kept
+    return str(uuid.uuid4())
+
+
 sheet = {
     "schemaVersion": 1,
+    "id": sheet_id(),
     "title": "Git",
     "description": "Git commands for every day: setting up, staging and committing, branches, merging and rebasing, "
                    "history, undoing mistakes, stashing, remotes and tags, with the ones that can lose work marked, "
@@ -635,7 +649,7 @@ if __name__ == "__main__":
     os.makedirs(SHEET_DIR, exist_ok=True)
     for name, data in [("sheet.json", sheet), ("about.json", ABOUT)]:
         path = os.path.join(SHEET_DIR, name)
-        with open(path, "w") as f:
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
             f.write("\n")
         print("wrote", os.path.normpath(path))

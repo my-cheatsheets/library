@@ -1,6 +1,6 @@
 # Library sheet PRs to review
 
-All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Markdown is done: 14 are left. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
+All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Markdown and Git are done: 13 are left. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
 
 Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40) and two add **History** (#49, #50), so expect small conflict fixes as earlier ones merge.
 
@@ -127,12 +127,9 @@ Merged 2026-12-10, with these checks still to do. Fix anything wrong in `tools/m
   - HTML character codes: Reddit, Discord, Slack, Teams and Jira, and whether Obsidian's Live Preview shows them as typed
 - [ ] Try the code blocks in real renderers. Pandoc's grid table with a line break in a cell is the one most worth trying, then the replaced Jira and Obsidian examples
 
-### [ ] #45 Git (closes #17): code block sheet
-- [x] Convert to code blocks before approving
-- [ ] **Artifact:** [diagram proof sheet](https://claude.ai/artifact/FYwhmm6nJHpmwtoeHgbL2n): before → after (now) or after only
-- [ ] Keep the "four places" drawing, which has no labels?
-- [ ] Title just "Git"?
-- [ ] Keep the added "How Git keeps your work" section?
+### [x] #45 Git (closed #17): code block sheet
+Merged 2026-12-29, keeping what the PR had: the before → after drawings, the "four places" drawing, the title "Git" and the "How Git keeps your work" section. To change one, edit `tools/git/build.py` or `drawings.py`, then rebuild.
+- [ ] View the drawings and code blocks in the app
 
 ### [ ] #46 SQL (closes #20): code block sheet
 - [x] Convert to code blocks before approving

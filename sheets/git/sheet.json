@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "91fb0029-1ffb-46ed-a87e-91bccdb01a7f",
   "title": "Git",
   "description": "Git commands for every day: setting up, staging and committing, branches, merging and rebasing, history, undoing mistakes, stashing, remotes and tags, with the ones that can lose work marked, and good habits.",
   "tags": [
@@ -2616,7 +2617,7 @@
               "text": ".gitignore only affects untracked files. For one that's already committed, add it to .gitignore, run this, then commit. The file stays on your computer, but leaves the repository from then on."
             },
             {
-              "text": "It's still in the earlier commits. If it's a secret, see the next entry."
+              "text": "It's still in the earlier commits. If it's a secret, see Never commit secrets."
             }
           ]
         },

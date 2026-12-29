@@ -698,14 +698,17 @@ def build():
     sections.append({"id": "records-and-numbers", "title": "Records, numbers and a rhyme", "entries": extras()})
 
     images = []
-    credits = list(DATA_CREDITS)
+    # One credit for the public domain pictures, as one each would fill the sheet's page. Each picture's
+    # description names its source too. Any other licence needs a credit of its own.
+    credits = DATA_CREDITS + [PICTURES_CREDIT]
     for m in ALL:
         if has_picture(m["id"]):
             p = PICS[m["id"]]
             images.append({"id": f"portrait-{m['id']}", "svg": picture(m["id"]),
                            "description": describe(m, p),
                            "size": IMAGE_SIZE, "position": IMAGE_POSITION})
-            credits.append({"text": p["credit_text"], "url": p["page_url"]})
+            if p["licence"] != "Public domain":
+                credits.append({"text": p["credit_text"], "url": p["page_url"]})
 
     sheet = {
         "schemaVersion": 1,
@@ -740,9 +743,28 @@ DATA_CREDITS = [
      "url": "https://www.royal.uk/english-monarchs-ad-400-1603"},
 ]
 
+PICTURES_CREDIT = {
+    "text": "Portraits: traced from public domain pictures on Wikimedia Commons, each listed with its source",
+    "url": "https://github.com/my-cheatsheets/library/blob/main/tools/kings-and-queens-of-england/PICTURES.md"}
+
+
+def write_picture_list():
+    """PICTURES.md, which the sheet's credit links to: every portrait, its source and its licence."""
+    rows = [PICS[m["id"]] for m in ALL if has_picture(m["id"])]
+    lines = ["# Kings and Queens of England and Britain: the portraits' sources", "",
+             "Each portrait in the sheet is traced from a picture on Wikimedia Commons. `build.py` writes this list from `pictures.json`.", "",
+             "| Portrait | Traced from | Licence |", "|---|---|---|"]
+    for p in rows:
+        source = p["credit_text"].split(", traced from ", 1)[1]
+        lines.append(f"| {p['name']} | [{source[0].upper() + source[1:]}]({p['page_url']}) | {p['licence']} |")
+    with open(os.path.join(HERE, "PICTURES.md"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+
+
 if __name__ == "__main__":
     if "--figures" in sys.argv:
         for m in sorted(ALL, key=reign_days, reverse=True):
             print(f"{m['label']:24} {reign_days(m):6}  {when_text(m)}  |  {length_of(m)}")
         sys.exit()
     build()
+    write_picture_list()

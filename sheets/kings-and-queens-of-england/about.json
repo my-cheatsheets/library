@@ -1,0 +1,40 @@
+{
+  "group": "History",
+  "licence": "CC-BY-4.0",
+  "credits": [
+    {
+      "text": "Reign dates: Wikipedia, List of English monarchs (following the Handbook of British Chronology)",
+      "url": "https://en.wikipedia.org/wiki/List_of_English_monarchs"
+    },
+    {
+      "text": "Reign dates after 1707: Wikipedia, List of British monarchs",
+      "url": "https://en.wikipedia.org/wiki/List_of_British_monarchs"
+    },
+    {
+      "text": "Reign years checked against: The Royal Family, English Monarchs and United Kingdom Monarchs",
+      "url": "https://www.royal.uk/english-monarchs-ad-400-1603"
+    }
+  ],
+  "preview": [
+    "aethelstan",
+    "cnut",
+    "william-i",
+    "henry-ii",
+    "richard-i",
+    "henry-v",
+    "richard-iii",
+    "henry-viii",
+    "lady-jane-grey",
+    "elizabeth-i",
+    "charles-i",
+    "oliver-cromwell",
+    "charles-ii",
+    "anne",
+    "george-iii",
+    "victoria",
+    "elizabeth-ii",
+    "mary-queen-of-scots",
+    "great-britain-1707",
+    "longest-reigns"
+  ]
+}

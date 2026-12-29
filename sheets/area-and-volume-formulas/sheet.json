@@ -1,0 +1,1276 @@
+{
+  "schemaVersion": 1,
+  "title": "Area and Volume Formulas",
+  "description": "The area and perimeter of every flat shape, and the volume and surface area of every solid, that GCSE maths covers, each with a labelled drawing and a worked example, then Pythagoras, unit conversions and other handy extras.",
+  "tags": [
+    "maths",
+    "geometry",
+    "shapes",
+    "gcse",
+    "ks3",
+    "homework",
+    "diy"
+  ],
+  "images": [
+    {
+      "id": "square",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><polygon points='60,25 180,25 180,145 60,145' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><polyline points='69,145 69,136 60,136' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 116.92 165.25)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 41.92 90.25)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A square with its side labelled s",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "rectangle",
+      "svg": "<svg viewBox='0 0 240 160' xmlns='http://www.w3.org/2000/svg' width='240' height='160'><polygon points='35,30 195,30 195,125 35,125' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><polyline points='44,125 44,116 35,116' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 114.23 149.75)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 206.64 83.25)' d='M0,-6 L1.7,0 L3.7,-4.6 L5.7,0 L7.4,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A rectangle with its length labelled l and its width w",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "triangle",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><polygon points='25,140 200,140 145,25' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='145' y1='25' x2='145' y2='140' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='136,140 136,131 145,131' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 152.43 103.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 109.13 164.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 179.92 82.14)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 72.75 78.36)' d='M5,-5.1 C4.4,-5.7 3.6,-6 2.7,-6 C1.1,-6 0,-4.6 0,-3 C0,-1.3 1.1,0 2.7,0 C3.6,0 4.4,-0.3 5,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A triangle with base b, sides a and c, and a dashed perpendicular height h",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "heron",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='25,135 205,135 80,30' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 112.13 156.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 146.55 77.80)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 37.73 81.72)' d='M5,-5.1 C4.4,-5.7 3.6,-6 2.7,-6 C1.1,-6 0,-4.6 0,-3 C0,-1.3 1.1,0 2.7,0 C3.6,0 4.4,-0.3 5,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A triangle with its three sides labelled a, b and c",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "sine-area",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='30,135 210,135 95,30' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><path d='M56.00,135.00 A26,26 0 0 0 43.69,112.89' fill='none' stroke='#e8590c' stroke-width='1.8'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 61.73 128.75)' d='M7,-8.6 C6.2,-9.5 5.1,-10 3.9,-10 C1.6,-10 0,-7.8 0,-5 C0,-2.2 1.6,0 3.9,0 C5.1,0 6.2,-0.5 7,-1.4' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 117.13 156.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 47.14 80.91)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A triangle with sides a and b meeting at the angle C, and the third side opposite",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "parallelogram",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='25,135 165,135 215,35 75,35' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='75' y1='35' x2='75' y2='135' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='84,135 84,126 75,126' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 83.43 96.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 92.13 159.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 197.32 96.06)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A parallelogram with base b, sloping side a and a dashed perpendicular height h",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "trapezium",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='20,135 220,135 165,40 70,40' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='70' y1='40' x2='70' y2='135' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='79,135 79,126 70,126' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 78.43 98.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 117.13 159.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 112.69 30.25)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A trapezium with parallel sides a and b, and a dashed perpendicular height h",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "rhombus",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><polygon points='120,12 195,85 120,158 45,85' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='45' y1='85' x2='195' y2='85' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='12' x2='120' y2='158' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='128,85 128,77 120,77' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 73.81 105.75)' d='M5,-10 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/><path transform='matrix(1.050 0 -0.223 1.050 86.41 109.60)' d='M0.6,-8.2 L2.6,-10 V0' stroke-width='1.810'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 125.76 130.75)' d='M5,-10 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/><path transform='matrix(1.050 0 -0.223 1.050 138.36 134.60)' d='M0.4,-8 C0.7,-9.3 1.7,-10 3,-10 C4.5,-10 5.5,-9 5.5,-7.6 C5.5,-5.5 2.6,-3.4 0,0 H5.8' stroke-width='1.810'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 163.48 44.43)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A rhombus with side s and its two diagonals d₁ and d₂ crossing at right angles",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "kite",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><polygon points='120,15 198,62 120,160 42,62' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='42' y1='62' x2='198' y2='62' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='15' x2='120' y2='160' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='128,62 128,70 120,70' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 71.81 84.75)' d='M5,-10 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/><path transform='matrix(1.050 0 -0.223 1.050 84.41 88.60)' d='M0.6,-8.2 L2.6,-10 V0' stroke-width='1.810'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 96.76 128.75)' d='M5,-10 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/><path transform='matrix(1.050 0 -0.223 1.050 109.36 132.60)' d='M0.4,-8 C0.7,-9.3 1.7,-10 3,-10 C4.5,-10 5.5,-9 5.5,-7.6 C5.5,-5.5 2.6,-3.4 0,0 H5.8' stroke-width='1.810'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 161.40 32.62)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 166.31 127.85)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A kite with short sides a, long sides b, and its diagonals d₁ and d₂ crossing at right angles",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "circle",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><ellipse cx='120' cy='85' rx='70' ry='70' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4'/><line x1='50' y1='85' x2='190' y2='85' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='85' x2='164.995' y2='31.3769' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='85' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 128.27 55.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 81.43 108.75)' d='M5,-10 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A circle with radius r and diameter d",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "semicircle",
+      "svg": "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg' width='240' height='140'><path d='M25,120 A95,95 0 0 1 215,120 Z' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><line x1='120' y1='120' x2='187.175' y2='52.8249' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='120' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 137.27 75.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A semicircle with radius r drawn from the middle of its straight edge",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "sector",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><path d='M55,145 L205,145 A150,150 0 0 0 125.42,12.56 Z' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M83.00,145.00 A28,28 0 0 0 68.15,120.28' fill='none' stroke='#e8590c' stroke-width='1.8'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 93.78 131.75)' d='M2.9,-10 C1.1,-10 0,-7.8 0,-5 C0,-2.2 1.1,0 2.9,0 C4.7,0 5.8,-2.2 5.8,-5 C5.8,-7.8 4.7,-10 2.9,-10 Z M0,-5 H5.8' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 127.27 164.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 76.00 77.93)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A sector of a circle with its two radii r and the angle θ between them",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "ellipse",
+      "svg": "<svg viewBox='0 0 240 150' xmlns='http://www.w3.org/2000/svg' width='240' height='150'><ellipse cx='120' cy='75' rx='100' ry='60' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4'/><line x1='120' y1='75' x2='220' y2='75' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><line x1='120' y1='75' x2='120' y2='15' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='75' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 165.69 92.25)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 106.13 53.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g></svg>",
+      "description": "An ellipse with semi-axes a, from the centre to the side, and b, from the centre to the top",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "annulus",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><path d='M45,85 A75,75 0 1 0 195,85 A75,75 0 1 0 45,85 Z M82,85 A38,38 0 1 0 158,85 A38,38 0 1 0 82,85 Z' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round' fill-rule='evenodd'/><line x1='120' y1='85' x2='177.453' y2='36.7909' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><line x1='120' y1='85' x2='84.2917' y2='97.9968' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='85' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 151.08 48.75)' d='M0,0 V-10 H3.4 C5.2,-10 6.2,-9 6.2,-7.5 C6.2,-6 5.2,-5 3.4,-5 H0 M3.4,-5 L6.4,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 97.27 83.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A ring with outer radius R and inner radius r",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "polygon",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><polygon points='192,82 156,144.35 84,144.35 48,82 84,19.65 156,19.65' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><line x1='120' y1='82' x2='120' y2='144.354' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='128,144.354 128,136.354 120,136.354' fill='none' stroke='#e8590c' stroke-width='1.6'/><circle cx='120' cy='82' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 101.69 119.25)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 116.92 164.60)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A regular hexagon with side s and the apothem a from the centre to the middle of a side",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "cube",
+      "svg": "<svg viewBox='0 0 240 185' xmlns='http://www.w3.org/2000/svg' width='240' height='185'><polygon points='40,60 145,60 195.4,25 90.4,25' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='145,165 195.4,130 195.4,25 145,60' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='40,165 145,165 145,60 40,60' fill='#3b7dd8' fill-opacity='0.16'/><line x1='90.4' y1='130' x2='195.4' y2='130' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='90.4' y1='130' x2='90.4' y2='25' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='90.4' y1='130' x2='40' y2='165' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='40' y1='165' x2='145' y2='165' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='145' y1='165' x2='145' y2='60' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='145' y1='60' x2='40' y2='60' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='40' y1='60' x2='40' y2='165' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='145' y1='165' x2='195.4' y2='130' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='145' y1='60' x2='195.4' y2='25' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='40' y1='60' x2='90.4' y2='25' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='195.4' y1='130' x2='195.4' y2='25' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='195.4' y1='25' x2='90.4' y2='25' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 88.92 184.25)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 24.92 117.25)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 174.53 163.43)' d='M4.4,-5.3 C3.9,-5.8 3.2,-6 2.4,-6 C1.2,-6 0.4,-5.3 0.4,-4.4 C0.4,-2.5 4.6,-3.4 4.6,-1.5 C4.6,-0.5 3.7,0 2.4,0 C1.4,0 0.6,-0.3 0,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A cube with its edges labelled s, hidden edges dashed",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "cuboid",
+      "svg": "<svg viewBox='0 0 240 168' xmlns='http://www.w3.org/2000/svg' width='240' height='168'><polygon points='25,70 165,70 208.2,40 68.2,40' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='165,140 208.2,110 208.2,40 165,70' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='25,140 165,140 165,70 25,70' fill='#3b7dd8' fill-opacity='0.16'/><line x1='68.2' y1='110' x2='208.2' y2='110' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='68.2' y1='110' x2='68.2' y2='40' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='68.2' y1='110' x2='25' y2='140' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='25' y1='140' x2='165' y2='140' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='165' y1='140' x2='165' y2='70' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='165' y1='70' x2='25' y2='70' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='25' y1='70' x2='25' y2='140' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='165' y1='140' x2='208.2' y2='110' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='165' y1='70' x2='208.2' y2='40' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='25' y1='70' x2='68.2' y2='40' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='208.2' y1='110' x2='208.2' y2='40' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='208.2' y1='40' x2='68.2' y2='40' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 94.23 163.75)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 8.43 113.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 188.66 140.93)' d='M0,-6 L1.7,0 L3.7,-4.6 L5.7,0 L7.4,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A cuboid with length l, width w and height h, hidden edges dashed",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "prism",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='50,80 132.8,22.5 182.8,92.5 100,150' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='20,150 100,150 50,80' fill='#3b7dd8' fill-opacity='0.32'/><line x1='20' y1='150' x2='102.8' y2='92.5' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='102.8' y1='92.5' x2='182.8' y2='92.5' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='102.8' y1='92.5' x2='132.8' y2='22.5' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='20' y1='150' x2='100' y2='150' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='100' y1='150' x2='50' y2='80' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='50' y1='80' x2='20' y2='150' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='50' y1='80' x2='132.8' y2='22.5' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='100' y1='150' x2='182.8' y2='92.5' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='182.8' y1='92.5' x2='132.8' y2='22.5' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 52.73 138.75)' d='M0,0 L3.5,-10 L7,0 M1.3,-3.6 H5.7' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 148.05 140.68)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g></svg>",
+      "description": "A triangular prism with its end shaded and labelled A, and its length l",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "cylinder",
+      "svg": "<svg viewBox='0 0 240 175' xmlns='http://www.w3.org/2000/svg' width='240' height='175'><path d='M50,35 V140 A70,18 0 0 0 190,140 V35 Z' fill='#3b7dd8' fill-opacity='0.16'/><line x1='50' y1='35' x2='50' y2='140' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='190' y1='35' x2='190' y2='140' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><path d='M50,140 A70,18 0 0 0 190,140' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M50,140 A70,18 0 0 1 190,140' fill='none' stroke='#3b7dd8' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 4'/><ellipse cx='120' cy='35' rx='70' ry='18' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4'/><line x1='120' y1='35' x2='190' y2='35' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='35' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 145.27 28.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 199.43 96.25)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g></svg>",
+      "description": "A cylinder with radius r across its top and height h",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "cone",
+      "svg": "<svg viewBox='0 0 240 175' xmlns='http://www.w3.org/2000/svg' width='240' height='175'><path d='M120,18 L45,145 A75,18 0 0 0 195,145 Z' fill='#3b7dd8' fill-opacity='0.16'/><line x1='120' y1='18' x2='45' y2='145' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='120' y1='18' x2='195' y2='145' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><path d='M45,145 A75,18 0 0 0 195,145' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M45,145 A75,18 0 0 1 195,145' fill='none' stroke='#3b7dd8' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='18' x2='120' y2='145' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='112,145 112,137 120,137' fill='none' stroke='#e8590c' stroke-width='1.6'/><line x1='120' y1='145' x2='195' y2='145' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='145' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 103.43 98.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 149.27 141.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 167.93 83.64)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g></svg>",
+      "description": "A cone with base radius r, a dashed perpendicular height h and slant height l",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "sphere",
+      "svg": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' width='240' height='170'><ellipse cx='120' cy='85' rx='72' ry='72' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4'/><path d='M48,85 A72,18 0 0 0 192,85' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M48,85 A72,18 0 0 1 192,85' fill='none' stroke='#3b7dd8' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='85' x2='175.155' y2='38.7193' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='85' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 135.27 51.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A sphere with radius r from its centre",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "hemisphere",
+      "svg": "<svg viewBox='0 0 240 150' xmlns='http://www.w3.org/2000/svg' width='240' height='150'><path d='M28,118 A92,92 0 0 1 212,118 A92,22 0 0 1 28,118 Z' fill='#3b7dd8' fill-opacity='0.16'/><path d='M28,118 A92,92 0 0 1 212,118' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M28,118 A92,22 0 0 0 212,118' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M28,118 A92,22 0 0 1 212,118' fill='none' stroke='#3b7dd8' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 4'/><line x1='120' y1='118' x2='212' y2='118' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='118' r='2.8' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 162.27 112.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g></svg>",
+      "description": "A hemisphere on its flat face, with radius r",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "pyramid",
+      "svg": "<svg viewBox='0 0 240 185' xmlns='http://www.w3.org/2000/svg' width='240' height='185'><polygon points='30,155 155,155 123.1,18' fill='#3b7dd8' fill-opacity='0.16'/><polygon points='155,155 216.2,112.5 123.1,18' fill='#3b7dd8' fill-opacity='0.16'/><line x1='91.2' y1='112.5' x2='30' y2='155' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='91.2' y1='112.5' x2='216.2' y2='112.5' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='91.2' y1='112.5' x2='123.1' y2='18' stroke='#3b7dd8' stroke-width='1.6' stroke-dasharray='5 4'/><line x1='30' y1='155' x2='155' y2='155' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='155' y1='155' x2='216.2' y2='112.5' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='123.1' y1='18' x2='30' y2='155' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='123.1' y1='18' x2='155' y2='155' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='123.1' y1='18' x2='216.2' y2='112.5' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='123.1' y1='18' x2='123.1' y2='133.75' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><circle cx='123.1' cy='133.75' r='2.4' fill='#e8590c'/><line x1='123.1' y1='18' x2='92.5' y2='155' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 130.53 93.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 73.73 108.75)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 113.63 178.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g></svg>",
+      "description": "A square-based pyramid with base side b, a dashed perpendicular height h and slant height l",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "frustum",
+      "svg": "<svg viewBox='0 0 240 175' xmlns='http://www.w3.org/2000/svg' width='240' height='175'><path d='M75,40 L32,148 A88,20 0 0 0 208,148 L165,40 Z' fill='#3b7dd8' fill-opacity='0.16'/><line x1='75' y1='40' x2='32' y2='148' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><line x1='165' y1='40' x2='208' y2='148' stroke='#3b7dd8' stroke-width='2.4' stroke-linecap='round'/><path d='M32,148 A88,20 0 0 0 208,148' fill='none' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/><path d='M32,148 A88,20 0 0 1 208,148' fill='none' stroke='#3b7dd8' stroke-width='1.6' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 4'/><ellipse cx='120' cy='40' rx='45' ry='10' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4'/><line x1='120' y1='40' x2='120' y2='148' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round' stroke-dasharray='5 4'/><polyline points='112,148 112,140 120,140' fill='none' stroke='#e8590c' stroke-width='1.6'/><line x1='120' y1='40' x2='165' y2='40' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><line x1='120' y1='148' x2='208' y2='148' stroke='#e8590c' stroke-width='1.8' stroke-linecap='round'/><circle cx='120' cy='40' r='2.4' fill='#e8590c'/><circle cx='120' cy='148' r='2.4' fill='#e8590c'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 139.27 27.25)' d='M0,-6 V0 M0,-3.2 C0.6,-5 1.9,-6 3.9,-6' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 166.08 147.75)' d='M0,0 V-10 H3.4 C5.2,-10 6.2,-9 6.2,-7.5 C6.2,-6 5.2,-5 3.4,-5 H0 M3.4,-5 L6.4,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 105.43 103.75)' d='M0,-10 V0 M0,-3.6 C0.5,-5.2 1.6,-6 2.9,-6 C4.3,-6 5,-5.1 5,-3.8 V-1.2 Q5,0 6.2,0' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 197.81 97.94)' d='M1,-10 V-1.3 Q1,0 2.4,0' stroke-width='1.086'/></g></svg>",
+      "description": "A frustum of a cone with end radii R and r, a dashed perpendicular height h and slant height l",
+      "size": "15em",
+      "position": "centre"
+    },
+    {
+      "id": "pythagoras",
+      "svg": "<svg viewBox='0 0 240 165' xmlns='http://www.w3.org/2000/svg' width='240' height='165'><polygon points='45,135 205,135 45,25' fill='#3b7dd8' fill-opacity='0.16' stroke='#3b7dd8' stroke-width='2.4' stroke-linejoin='round'/><polyline points='57,135 57,123 45,123' fill='none' stroke='#e8590c' stroke-width='1.6'/><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 25.69 85.25)' d='M5,-6 V-1.2 Q5,0 6.2,0 M5,-3 C5,-4.8 4,-6 2.6,-6 C1,-6 0,-4.4 0,-2.7 C0,-1 1,0 2.3,0 C3.8,0 5,-1.4 5,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 122.13 159.75)' d='M0.2,-10 V-1.6 M0.2,-3 C0.2,-4.8 1.3,-6 2.8,-6 C4.3,-6 5.2,-4.6 5.2,-3 C5.2,-1.3 4.2,0 2.6,0 C1.2,0 0.2,-1.2 0.2,-3' stroke-width='1.086'/></g><g fill='none' stroke='#e8590c' stroke-linecap='round' stroke-linejoin='round'><path transform='matrix(1.750 0 -0.372 1.750 129.11 74.54)' d='M5,-5.1 C4.4,-5.7 3.6,-6 2.7,-6 C1.1,-6 0,-4.6 0,-3 C0,-1.3 1.1,0 2.7,0 C3.6,0 4.4,-0.3 5,-0.9' stroke-width='1.086'/></g></svg>",
+      "description": "A right-angled triangle with short sides a and b and hypotenuse c",
+      "size": "15em",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flat-shapes",
+      "title": "Flat shapes: area and perimeter",
+      "entries": [
+        {
+          "id": "square",
+          "label": "Square",
+          "answer": [
+            {
+              "image": "square"
+            },
+            {
+              "text": "Area = s²"
+            },
+            {
+              "text": "Perimeter = 4 × s"
+            }
+          ],
+          "detail": [
+            {
+              "text": "s is the length of a side. All four sides are the same length, and every corner is a right angle."
+            },
+            {
+              "text": "Example: a paving slab 60 cm square has an area of 60 × 60 = 3,600 cm², or 0.36 m², and a perimeter of 4 × 60 = 240 cm."
+            },
+            {
+              "text": "The diagonal, corner to corner, is s × √2, about 1.414 × s."
+            }
+          ]
+        },
+        {
+          "id": "rectangle",
+          "label": "Rectangle",
+          "alt": [
+            "Oblong"
+          ],
+          "answer": [
+            {
+              "image": "rectangle"
+            },
+            {
+              "text": "Area = l × w"
+            },
+            {
+              "text": "Perimeter = 2 × (l + w)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "l is the length and w the width. Some books call them b (base) and h (height): it's the same formula."
+            },
+            {
+              "text": "Example: a wall 4.2 m wide and 2.4 m high has an area of 4.2 × 2.4 = 10.08 m². For paint, take off the windows and doors, multiply by the number of coats, and check the tin for how many m² a litre covers."
+            },
+            {
+              "text": "Example: a lawn 8 m by 5 m needs 8 × 5 = 40 m² of turf. Buy a little extra for trimming the edges."
+            },
+            {
+              "text": "The diagonal is √(l² + w²), by Pythagoras."
+            }
+          ]
+        },
+        {
+          "id": "triangle",
+          "label": "Triangle",
+          "alt": [
+            "Area of a triangle"
+          ],
+          "answer": [
+            {
+              "image": "triangle"
+            },
+            {
+              "text": "Area = ½ × b × h"
+            },
+            {
+              "text": "Perimeter = a + b + c"
+            }
+          ],
+          "detail": [
+            {
+              "text": "b is the base and h the perpendicular height: the distance from the base to the opposite corner, measured at right angles to the base. It isn't the length of a sloping side."
+            },
+            {
+              "text": "Any side can be the base, as long as h is measured at right angles to that side."
+            },
+            {
+              "text": "If the triangle leans over, its height falls outside it. Extend the base in a straight line to meet it."
+            },
+            {
+              "text": "A triangle is half of a rectangle b by h, which is why there's a ½."
+            },
+            {
+              "text": "Example: base 6 cm, height 4 cm. Area = ½ × 6 × 4 = 12 cm²."
+            },
+            {
+              "text": "The angles inside any triangle add up to 180°."
+            }
+          ]
+        },
+        {
+          "id": "triangle-three-sides",
+          "label": "Triangle from its three sides (Heron's formula)",
+          "alt": [
+            "Heron's formula",
+            "Hero's formula"
+          ],
+          "answer": [
+            {
+              "image": "heron"
+            },
+            {
+              "text": "s = (a + b + c) ÷ 2"
+            },
+            {
+              "text": "Area = √(s × (s − a) × (s − b) × (s − c))"
+            }
+          ],
+          "detail": [
+            {
+              "text": "a, b and c are the lengths of the three sides, and s is half the perimeter."
+            },
+            {
+              "text": "Use it when you can measure the sides but not the height, such as a triangular flower bed measured with a tape."
+            },
+            {
+              "text": "Example: sides of 5 m, 6 m and 7 m. s = 18 ÷ 2 = 9, so area = √(9 × 4 × 3 × 2) = √216 ≈ 14.7 m²."
+            },
+            {
+              "text": "It isn't on the GCSE syllabus, but it gives the same answer as ½ × b × h."
+            }
+          ]
+        },
+        {
+          "id": "triangle-two-sides-angle",
+          "label": "Triangle from two sides and the angle between them",
+          "alt": [
+            "½ab sin C",
+            "Area using sine"
+          ],
+          "answer": [
+            {
+              "image": "sine-area"
+            },
+            {
+              "text": "Area = ½ × a × b × sin C"
+            }
+          ],
+          "detail": [
+            {
+              "text": "a and b are two sides, and C is the angle where they meet. It has to be the angle between them, not one of the others."
+            },
+            {
+              "text": "Example: sides of 8 cm and 5 cm with 30° between them. Area = ½ × 8 × 5 × sin 30° = ½ × 8 × 5 × 0.5 = 10 cm²."
+            },
+            {
+              "text": "Make sure the calculator is set to degrees."
+            },
+            {
+              "text": "This is on the GCSE higher tier."
+            }
+          ]
+        },
+        {
+          "id": "parallelogram",
+          "label": "Parallelogram",
+          "answer": [
+            {
+              "image": "parallelogram"
+            },
+            {
+              "text": "Area = b × h"
+            },
+            {
+              "text": "Perimeter = 2 × (a + b)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "b is the base and h the perpendicular height between the base and the side opposite. The sloping side, a, isn't the height."
+            },
+            {
+              "text": "Cut the triangle off one end and move it to the other, and the parallelogram becomes a rectangle b by h. That's why the area is b × h."
+            },
+            {
+              "text": "Example: base 9 cm, height 4 cm. Area = 9 × 4 = 36 cm²."
+            }
+          ]
+        },
+        {
+          "id": "trapezium",
+          "label": "Trapezium",
+          "alt": [
+            "Trapezoid"
+          ],
+          "answer": [
+            {
+              "image": "trapezium"
+            },
+            {
+              "text": "Area = ½ × (a + b) × h"
+            }
+          ],
+          "detail": [
+            {
+              "text": "a and b are the two parallel sides, and h is the perpendicular distance between them."
+            },
+            {
+              "text": "In words: the average of the parallel sides, times the height."
+            },
+            {
+              "text": "Example: parallel sides of 3 m and 5 m, 2 m apart. Area = ½ × (3 + 5) × 2 = 8 m²."
+            },
+            {
+              "text": "The perimeter is the four sides added together."
+            },
+            {
+              "text": "In American English this shape is a trapezoid."
+            }
+          ]
+        },
+        {
+          "id": "rhombus",
+          "label": "Rhombus",
+          "alt": [
+            "Diamond"
+          ],
+          "answer": [
+            {
+              "image": "rhombus"
+            },
+            {
+              "text": "Area = ½ × d₁ × d₂"
+            },
+            {
+              "text": "Area = b × h, as for a parallelogram"
+            },
+            {
+              "text": "Perimeter = 4 × s"
+            }
+          ],
+          "detail": [
+            {
+              "text": "d₁ and d₂ are the diagonals, corner to opposite corner. In a rhombus they cross at right angles, halfway along each."
+            },
+            {
+              "text": "s is a side. All four sides are the same length."
+            },
+            {
+              "text": "Example: diagonals of 6 cm and 8 cm. Area = ½ × 6 × 8 = 24 cm². Each side is 5 cm, by Pythagoras on the half-diagonals 3 and 4, so the perimeter is 20 cm."
+            },
+            {
+              "text": "A rhombus is a parallelogram, so b × h works too: any side as the base, and the perpendicular height to the side opposite."
+            }
+          ]
+        },
+        {
+          "id": "kite",
+          "label": "Kite",
+          "answer": [
+            {
+              "image": "kite"
+            },
+            {
+              "text": "Area = ½ × d₁ × d₂"
+            },
+            {
+              "text": "Perimeter = 2 × (a + b)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "d₁ and d₂ are the diagonals, which cross at right angles."
+            },
+            {
+              "text": "a and b are the two different side lengths. A kite has two pairs of equal sides next to each other."
+            },
+            {
+              "text": "Example: diagonals of 50 cm and 80 cm. Area = ½ × 50 × 80 = 2,000 cm², or 0.2 m²."
+            }
+          ]
+        },
+        {
+          "id": "circle",
+          "label": "Circle",
+          "alt": [
+            "Circumference",
+            "Area of a circle"
+          ],
+          "answer": [
+            {
+              "image": "circle"
+            },
+            {
+              "text": "Area = π × r²"
+            },
+            {
+              "text": "Circumference = 2 × π × r = π × d"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius, from the centre to the edge. d is the diameter, all the way across through the centre: d = 2 × r."
+            },
+            {
+              "text": "π (pi) is about 3.14159. Use the calculator's π button. 3.14 is fine for a rough answer."
+            },
+            {
+              "text": "Square the radius before multiplying by π. With the diameter, area = π × d² ÷ 4."
+            },
+            {
+              "text": "Example: a round pond 3 m across has r = 1.5 m. Area = π × 1.5² ≈ 7.07 m². The edging round it is π × 3 ≈ 9.42 m."
+            },
+            {
+              "text": "From the circumference back to the radius: r = C ÷ (2 × π)."
+            }
+          ]
+        },
+        {
+          "id": "semicircle",
+          "label": "Semicircle",
+          "alt": [
+            "Half circle"
+          ],
+          "answer": [
+            {
+              "image": "semicircle"
+            },
+            {
+              "text": "Area = ½ × π × r²"
+            },
+            {
+              "text": "Perimeter = π × r + 2 × r"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius. The perimeter is half the circumference, π × r, plus the straight edge, which is a diameter, 2 × r."
+            },
+            {
+              "text": "Example: r = 2 m. Area = ½ × π × 2² ≈ 6.28 m². Perimeter = π × 2 + 4 ≈ 10.28 m."
+            },
+            {
+              "text": "A quarter circle is ¼ × π × r², and its perimeter is ½ × π × r + 2 × r."
+            }
+          ]
+        },
+        {
+          "id": "sector",
+          "label": "Sector and arc length",
+          "alt": [
+            "Arc",
+            "Pie slice",
+            "Segment"
+          ],
+          "answer": [
+            {
+              "image": "sector"
+            },
+            {
+              "text": "Area = θ ÷ 360 × π × r²"
+            },
+            {
+              "text": "Arc length = θ ÷ 360 × 2 × π × r"
+            },
+            {
+              "text": "Perimeter = arc length + 2 × r"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius and θ (theta) is the angle at the centre, in degrees. θ ÷ 360 is the fraction of the whole circle that the sector is."
+            },
+            {
+              "text": "Example: r = 10 cm and θ = 72°, a fifth of a circle. Area = 72 ÷ 360 × π × 10² ≈ 62.8 cm². Arc length = 72 ÷ 360 × 2 × π × 10 ≈ 12.6 cm. Perimeter ≈ 12.6 + 20 = 32.6 cm."
+            },
+            {
+              "text": "A segment, the part cut off by a straight line across the circle, is the sector minus the triangle: θ ÷ 360 × π × r² − ½ × r² × sin θ."
+            },
+            {
+              "text": "With θ in radians: area = ½ × r² × θ and arc length = r × θ."
+            }
+          ]
+        },
+        {
+          "id": "ellipse",
+          "label": "Ellipse",
+          "alt": [
+            "Oval"
+          ],
+          "answer": [
+            {
+              "image": "ellipse"
+            },
+            {
+              "text": "Area = π × a × b"
+            }
+          ],
+          "detail": [
+            {
+              "text": "a and b are the semi-axes: half the longest width and half the shortest, both from the centre."
+            },
+            {
+              "text": "A circle is an ellipse with a = b = r, which gives π × r²."
+            },
+            {
+              "text": "Example: an oval table top 1.8 m long and 1 m wide has a = 0.9 and b = 0.5. Area = π × 0.9 × 0.5 ≈ 1.41 m²."
+            },
+            {
+              "text": "There's no simple exact formula for the perimeter. Ramanujan's approximation is within 0.5% for any ellipse: π × (3 × (a + b) − √((3a + b) × (a + 3b))). For the table, about 4.49 m."
+            },
+            {
+              "text": "It isn't on the GCSE syllabus."
+            }
+          ]
+        },
+        {
+          "id": "annulus",
+          "label": "Ring (annulus)",
+          "alt": [
+            "Annulus",
+            "Washer",
+            "Path round a circle"
+          ],
+          "answer": [
+            {
+              "image": "annulus"
+            },
+            {
+              "text": "Area = π × (R² − r²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "R is the outer radius and r the inner one. The ring is the big circle with the small one taken out."
+            },
+            {
+              "text": "Example: a path 1 m wide round a round pond of radius 1.5 m. R = 2.5 and r = 1.5, so area = π × (6.25 − 2.25) = 4π ≈ 12.6 m²."
+            },
+            {
+              "text": "Square each radius first. π × (R − r)² is a common mistake, and gives the wrong answer."
+            }
+          ]
+        },
+        {
+          "id": "regular-polygon",
+          "label": "Regular polygon",
+          "alt": [
+            "Hexagon",
+            "Pentagon",
+            "Octagon",
+            "Interior angles"
+          ],
+          "answer": [
+            {
+              "image": "polygon"
+            },
+            {
+              "text": "Area = ½ × n × s × a"
+            },
+            {
+              "text": "Area = n × s² ÷ (4 × tan(180° ÷ n))"
+            },
+            {
+              "text": "Interior angle = (n − 2) × 180° ÷ n"
+            },
+            {
+              "text": "Perimeter = n × s"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A regular polygon has n equal sides of length s, and equal angles. a is the apothem: from the centre to the middle of a side, at right angles to it."
+            },
+            {
+              "text": "The first formula splits it into n triangles from the centre, each ½ × s × a."
+            },
+            {
+              "text": "Example: a regular hexagon with 2 cm sides. Area = 6 × 2² ÷ (4 × tan 30°) ≈ 10.4 cm²."
+            },
+            {
+              "text": "Area for a side of s: equilateral triangle 0.433 × s², pentagon 1.720 × s², hexagon 2.598 × s², octagon 4.828 × s²."
+            },
+            {
+              "text": "The interior angles add up to (n − 2) × 180°. The exterior angles always add up to 360°, so each is 360° ÷ n."
+            },
+            {
+              "text": "Names: pentagon 5 sides, hexagon 6, heptagon 7, octagon 8, nonagon 9, decagon 10, dodecagon 12."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solids",
+      "title": "Solids: volume and surface area",
+      "entries": [
+        {
+          "id": "cube",
+          "label": "Cube",
+          "answer": [
+            {
+              "image": "cube"
+            },
+            {
+              "text": "Volume = s³"
+            },
+            {
+              "text": "Surface area = 6 × s²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "s is the length of an edge. A cube has 6 square faces, each s²."
+            },
+            {
+              "text": "Example: a storage box 40 cm each way holds 40³ = 64,000 cm³, which is 64 litres. Its surface area is 6 × 40² = 9,600 cm²."
+            },
+            {
+              "text": "The longest diagonal, corner to opposite corner through the middle, is s × √3."
+            }
+          ]
+        },
+        {
+          "id": "cuboid",
+          "label": "Cuboid",
+          "alt": [
+            "Rectangular box",
+            "Rectangular prism"
+          ],
+          "answer": [
+            {
+              "image": "cuboid"
+            },
+            {
+              "text": "Volume = l × w × h"
+            },
+            {
+              "text": "Surface area = 2 × (l × w + l × h + w × h)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "l is the length, w the width and h the height. The surface area is the six rectangular faces, in three matching pairs."
+            },
+            {
+              "text": "Example: a raised bed 2 m long, 1 m wide and 0.3 m deep holds 2 × 1 × 0.3 = 0.6 m³ of soil, which is 600 litres."
+            },
+            {
+              "text": "The longest diagonal is √(l² + w² + h²)."
+            }
+          ]
+        },
+        {
+          "id": "prism",
+          "label": "Prism",
+          "alt": [
+            "Triangular prism",
+            "Cross-section"
+          ],
+          "answer": [
+            {
+              "image": "prism"
+            },
+            {
+              "text": "Volume = A × l"
+            },
+            {
+              "text": "Surface area = 2 × A + perimeter of the end × l"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A prism is the same shape all the way along. A is the area of its end, the cross-section, and l is its length."
+            },
+            {
+              "text": "Cuboids and cylinders are prisms too, so the same formula works for them."
+            },
+            {
+              "text": "Work out A with the formula for the end's shape first. A triangular end is ½ × b × h."
+            },
+            {
+              "text": "Example: a tent-shaped prism with a triangular end 3 m wide and 2 m high, 4 m long. A = ½ × 3 × 2 = 3 m², so volume = 3 × 4 = 12 m³."
+            }
+          ]
+        },
+        {
+          "id": "cylinder",
+          "label": "Cylinder",
+          "alt": [
+            "Volume of a cylinder"
+          ],
+          "answer": [
+            {
+              "image": "cylinder"
+            },
+            {
+              "text": "Volume = π × r² × h"
+            },
+            {
+              "text": "Curved surface = 2 × π × r × h"
+            },
+            {
+              "text": "Total surface area = 2 × π × r² + 2 × π × r × h"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius of the circular end and h is the height, or length."
+            },
+            {
+              "text": "It's a prism with a circular end, so its volume is the circle's area, π × r², times h."
+            },
+            {
+              "text": "The curved surface unrolls into a rectangle h tall and as long as the circumference, 2 × π × r. Add the two circular ends for the total."
+            },
+            {
+              "text": "Example: a post hole 30 cm across and 60 cm deep. r = 0.15 m, so volume = π × 0.15² × 0.6 ≈ 0.042 m³, about 42 litres of concrete, less the post."
+            },
+            {
+              "text": "Example: a round pond 3 m across and 0.5 m deep holds π × 1.5² × 0.5 ≈ 3.53 m³, about 3,530 litres of water."
+            }
+          ]
+        },
+        {
+          "id": "cone",
+          "label": "Cone",
+          "alt": [
+            "Volume of a cone"
+          ],
+          "answer": [
+            {
+              "image": "cone"
+            },
+            {
+              "text": "Volume = ⅓ × π × r² × h"
+            },
+            {
+              "text": "Curved surface = π × r × l"
+            },
+            {
+              "text": "Total surface area = π × r × l + π × r²"
+            },
+            {
+              "text": "l = √(r² + h²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius of the base, h the perpendicular height from the base to the tip, and l the slant height, from the tip down the side to the edge of the base."
+            },
+            {
+              "text": "A cone holds a third as much as a cylinder with the same base and height."
+            },
+            {
+              "text": "Find l from r and h by Pythagoras, or h from l and r."
+            },
+            {
+              "text": "Example: r = 3 cm and h = 4 cm, so l = 5 cm. Volume = ⅓ × π × 3² × 4 = 12π ≈ 37.7 cm³. Curved surface = π × 3 × 5 = 15π ≈ 47.1 cm². Total = 24π ≈ 75.4 cm²."
+            }
+          ]
+        },
+        {
+          "id": "sphere",
+          "label": "Sphere",
+          "alt": [
+            "Ball",
+            "Volume of a sphere"
+          ],
+          "answer": [
+            {
+              "image": "sphere"
+            },
+            {
+              "text": "Volume = ⁴⁄₃ × π × r³"
+            },
+            {
+              "text": "Surface area = 4 × π × r²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius, from the centre to the surface."
+            },
+            {
+              "text": "Cube the radius for the volume, square it for the surface area."
+            },
+            {
+              "text": "Example: a football of radius 11 cm. Volume = ⁴⁄₃ × π × 11³ ≈ 5,575 cm³, about 5.6 litres. Surface area = 4 × π × 11² ≈ 1,521 cm²."
+            }
+          ]
+        },
+        {
+          "id": "hemisphere",
+          "label": "Hemisphere",
+          "alt": [
+            "Half sphere",
+            "Dome",
+            "Bowl"
+          ],
+          "answer": [
+            {
+              "image": "hemisphere"
+            },
+            {
+              "text": "Volume = ⅔ × π × r³"
+            },
+            {
+              "text": "Curved surface = 2 × π × r²"
+            },
+            {
+              "text": "Total surface area = 3 × π × r²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "r is the radius. A hemisphere is half a sphere, so it has half the volume."
+            },
+            {
+              "text": "The total surface area adds the flat circle, π × r², to the curved half, 2 × π × r². For an open bowl, use the curved surface only."
+            },
+            {
+              "text": "Example: a bowl of radius 10 cm holds ⅔ × π × 10³ ≈ 2,094 cm³, about 2.1 litres."
+            }
+          ]
+        },
+        {
+          "id": "pyramid",
+          "label": "Square-based pyramid",
+          "alt": [
+            "Pyramid",
+            "Volume of a pyramid"
+          ],
+          "answer": [
+            {
+              "image": "pyramid"
+            },
+            {
+              "text": "Volume = ⅓ × b² × h"
+            },
+            {
+              "text": "Any pyramid: volume = ⅓ × base area × h"
+            },
+            {
+              "text": "Surface area = b² + 2 × b × l"
+            },
+            {
+              "text": "l = √(h² + (b ÷ 2)²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "b is the side of the square base, h the perpendicular height from the base to the tip, and l the slant height of each triangular face, from the middle of a base edge up to the tip."
+            },
+            {
+              "text": "A pyramid holds a third as much as a prism with the same base and height. That's true whatever shape the base is, including a triangle."
+            },
+            {
+              "text": "The surface area is the square base and four triangles, each ½ × b × l."
+            },
+            {
+              "text": "Example: b = 6 m and h = 4 m. Volume = ⅓ × 6² × 4 = 48 m³. l = √(4² + 3²) = 5 m, so surface area = 36 + 2 × 6 × 5 = 96 m²."
+            }
+          ]
+        },
+        {
+          "id": "frustum",
+          "label": "Frustum",
+          "alt": [
+            "Truncated cone",
+            "Cone with the top cut off",
+            "Bucket"
+          ],
+          "answer": [
+            {
+              "image": "frustum"
+            },
+            {
+              "text": "Volume = ⅓ × π × h × (R² + R × r + r²)"
+            },
+            {
+              "text": "Curved surface = π × (R + r) × l"
+            },
+            {
+              "text": "l = √(h² + (R − r)²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A frustum is a cone with its top cut off, parallel to the base. R and r are the radii of the two ends, h is the perpendicular height between them, and l is the slant height."
+            },
+            {
+              "text": "The GCSE way: work out the volume of the whole cone and take away the small cone cut off the top. It gives the same answer."
+            },
+            {
+              "text": "Example: a bucket 20 cm deep, with radii of 15 cm and 10 cm at its ends. Volume = ⅓ × π × 20 × (15² + 15 × 10 + 10²) ≈ 9,948 cm³, about 9.9 litres."
+            },
+            {
+              "text": "For a pyramid with its top cut off, with ends of area A₁ and A₂: volume = ⅓ × h × (A₁ + A₂ + √(A₁ × A₂))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Helpful extras",
+      "entries": [
+        {
+          "id": "pythagoras",
+          "label": "Pythagoras' theorem",
+          "alt": [
+            "Pythagoras",
+            "Hypotenuse",
+            "Finding a missing side"
+          ],
+          "answer": [
+            {
+              "image": "pythagoras"
+            },
+            {
+              "text": "a² + b² = c²"
+            },
+            {
+              "text": "c = √(a² + b²)"
+            },
+            {
+              "text": "a = √(c² − b²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Only for a right-angled triangle. c is the hypotenuse, the longest side, opposite the right angle. a and b are the two shorter sides."
+            },
+            {
+              "text": "Finding the long side: square the other two, add, then take the square root. Finding a short side: subtract instead of adding."
+            },
+            {
+              "text": "Example: a = 3 and b = 4, so c = √(9 + 16) = √25 = 5."
+            },
+            {
+              "text": "Use it to find a height that can't be measured, such as the height of a cone from its slant and radius, or of a triangle from its sides."
+            },
+            {
+              "text": "Builders check a corner is square with it: mark 3 units along one side and 4 along the other, and the gap between the marks is 5 if the corner is a right angle."
+            }
+          ]
+        },
+        {
+          "id": "area-units",
+          "label": "Converting area units",
+          "alt": [
+            "Square metres",
+            "Hectares",
+            "m² to cm²"
+          ],
+          "answer": [
+            {
+              "text": "1 cm² = 100 mm²"
+            },
+            {
+              "text": "1 m² = 10,000 cm²"
+            },
+            {
+              "text": "1 km² = 1,000,000 m²"
+            },
+            {
+              "text": "1 hectare = 10,000 m²"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Square the length conversion. 1 m = 100 cm, so 1 m² = 100 × 100 = 10,000 cm², not 100 cm²."
+            },
+            {
+              "text": "Example: 3,600 cm² ÷ 10,000 = 0.36 m²."
+            },
+            {
+              "text": "A hectare is a square 100 m by 100 m. 1 km² = 100 hectares."
+            },
+            {
+              "text": "Imperial: 1 square foot ≈ 0.0929 m², so 1 m² ≈ 10.76 square feet. 1 acre ≈ 4,047 m², or 0.405 hectares."
+            }
+          ]
+        },
+        {
+          "id": "volume-units",
+          "label": "Converting volume and capacity units",
+          "alt": [
+            "Litres",
+            "Cubic metres",
+            "m³ to litres"
+          ],
+          "answer": [
+            {
+              "text": "1 cm³ = 1,000 mm³"
+            },
+            {
+              "text": "1 m³ = 1,000,000 cm³"
+            },
+            {
+              "text": "1 litre = 1,000 cm³"
+            },
+            {
+              "text": "1 m³ = 1,000 litres"
+            },
+            {
+              "text": "1 ml = 1 cm³"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Cube the length conversion. 1 m = 100 cm, so 1 m³ = 100 × 100 × 100 = 1,000,000 cm³."
+            },
+            {
+              "text": "A litre is the volume of a cube 10 cm each way."
+            },
+            {
+              "text": "Example: 0.6 m³ × 1,000 = 600 litres. 64,000 cm³ ÷ 1,000 = 64 litres."
+            },
+            {
+              "text": "A litre of water weighs about 1 kg, so 1 m³ of water weighs about a tonne."
+            },
+            {
+              "text": "Imperial: 1 UK gallon ≈ 4.546 litres, and 1 UK pint ≈ 0.568 litres. A US gallon is smaller, about 3.785 litres."
+            }
+          ]
+        },
+        {
+          "id": "angles",
+          "label": "Degrees in a full turn",
+          "alt": [
+            "Angles",
+            "Radians",
+            "360 degrees"
+          ],
+          "answer": [
+            {
+              "text": "A full turn is 360°"
+            },
+            {
+              "text": "A half turn is 180°, a right angle 90°"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A sector's angle out of 360° is the fraction of the circle it is: 90° is a quarter, 120° a third."
+            },
+            {
+              "text": "The angles in a triangle add up to 180°, and in a quadrilateral to 360°."
+            },
+            {
+              "text": "Angles on a straight line add up to 180°, and angles round a point to 360°."
+            },
+            {
+              "text": "In radians, a full turn is 2π, so 180° = π radians and 1 radian ≈ 57.3°. Calculators need to be in the right mode."
+            }
+          ]
+        },
+        {
+          "id": "pi",
+          "label": "π (pi)",
+          "alt": [
+            "Pi",
+            "3.14"
+          ],
+          "answer": [
+            {
+              "text": "π ≈ 3.14159 26536"
+            }
+          ],
+          "detail": [
+            {
+              "text": "π is the circumference of any circle divided by its diameter. Its digits go on for ever without repeating."
+            },
+            {
+              "text": "Use the calculator's π button. 3.14 or 22⁄7 are fine for a rough answer."
+            },
+            {
+              "text": "\"Give the answer in terms of π\" means leave π in it: a circle of radius 3 cm has an area of 9π cm², not 28.3 cm²."
+            }
+          ]
+        },
+        {
+          "id": "similar-shapes",
+          "label": "Scaling up: similar shapes",
+          "alt": [
+            "Scale factor",
+            "Enlargement",
+            "Similar solids"
+          ],
+          "answer": [
+            {
+              "text": "Lengths × k"
+            },
+            {
+              "text": "Areas × k²"
+            },
+            {
+              "text": "Volumes × k³"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Two shapes are similar if one is an enlargement of the other, with every length multiplied by the same scale factor, k."
+            },
+            {
+              "text": "Example: double every length (k = 2) and the area is 4 times as big, and the volume 8 times."
+            },
+            {
+              "text": "Example: a model at 1:10 has a tenth of the length, a hundredth of the area, and a thousandth of the volume."
+            },
+            {
+              "text": "Going the other way: if the areas are 9 times as big, k = √9 = 3. If the volumes are 8 times as big, k = ∛8 = 2."
+            }
+          ]
+        },
+        {
+          "id": "compound-shapes",
+          "label": "Compound shapes",
+          "alt": [
+            "Composite shapes",
+            "L-shaped room",
+            "Irregular shapes"
+          ],
+          "answer": [
+            {
+              "text": "Split it into simple shapes and add their areas"
+            },
+            {
+              "text": "Or take a missing piece away from a bigger shape"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Example: an L-shaped room is a rectangle 5 m by 4 m with one 3 m by 2 m beside it. Area = 5 × 4 + 3 × 2 = 26 m²."
+            },
+            {
+              "text": "Example: a rectangular lawn with a round pond in it: the rectangle's area minus the circle's."
+            },
+            {
+              "text": "Solids work the same way: a house shape is a cuboid with a triangular prism on top, and a tablet is a cylinder with a hemisphere on each end."
+            },
+            {
+              "text": "For the perimeter, go round the outside edge only. Lines inside the shape, where you split it, don't count."
+            }
+          ]
+        },
+        {
+          "id": "which-is-which",
+          "label": "Perimeter, area, surface area and volume",
+          "alt": [
+            "Units",
+            "What's the difference"
+          ],
+          "answer": [
+            {
+              "text": "Perimeter: the distance round the edge, in m or cm"
+            },
+            {
+              "text": "Area: the space a flat shape covers, in m² or cm²"
+            },
+            {
+              "text": "Surface area: the total area of a solid's outside, in m² or cm²"
+            },
+            {
+              "text": "Volume: the space inside a solid, in m³, cm³ or litres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Paint, turf and carpet cover an area. Fencing and edging go round a perimeter. Concrete, soil and water fill a volume."
+            },
+            {
+              "text": "Measure everything in the same unit before using a formula: mixing metres and centimetres gives a wrong answer."
+            },
+            {
+              "text": "Capacity is volume measured in litres or millilitres, usually of a liquid."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

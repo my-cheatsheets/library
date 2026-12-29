@@ -1,0 +1,2265 @@
+{
+  "schemaVersion": 1,
+  "title": "Cooking Conversions",
+  "description": "Spoons, cups, pints and ounces in UK, US and metric measures, cups to grams for common ingredients, oven temperatures with gas marks, UK and US ingredient names, egg sizes, and swapping cake tins.",
+  "tags": [
+    "baking",
+    "recipes",
+    "kitchen",
+    "food",
+    "measuring",
+    "american recipes"
+  ],
+  "sections": [
+    {
+      "id": "spoons-and-cups",
+      "title": "Spoons and cups",
+      "entries": [
+        {
+          "id": "teaspoon",
+          "label": "Teaspoon",
+          "alt": [
+            "tsp"
+          ],
+          "answer": [
+            {
+              "text": "5 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shortened to tsp, or a small t in American recipes."
+            },
+            {
+              "text": "A US teaspoon is 4.9 ml, which is the same in practice."
+            },
+            {
+              "text": "Recipes mean a level spoonful: fill it, then scrape the top flat with a knife."
+            }
+          ]
+        },
+        {
+          "id": "dessertspoon",
+          "label": "Dessertspoon",
+          "alt": [
+            "dsp"
+          ],
+          "answer": [
+            {
+              "text": "10 ml, or 2 teaspoons"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used in older British recipes, and shortened to dsp. American recipes don't use it."
+            }
+          ]
+        },
+        {
+          "id": "tablespoon",
+          "label": "Tablespoon",
+          "alt": [
+            "tbsp",
+            "tbs"
+          ],
+          "answer": [
+            {
+              "text": "15 ml, or 3 teaspoons"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shortened to tbsp, or a capital T in American recipes."
+            },
+            {
+              "text": "In Australia a tablespoon is 20 ml, or 4 teaspoons. For an Australian recipe, use a 15 ml spoon and add another teaspoon each time."
+            },
+            {
+              "text": "A US tablespoon is 14.8 ml, which is the same in practice."
+            }
+          ]
+        },
+        {
+          "id": "us-cup",
+          "label": "Cup (US)",
+          "alt": [
+            "American cup",
+            "c"
+          ],
+          "answer": [
+            {
+              "text": "About 240 ml"
+            },
+            {
+              "text": "16 tablespoons"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 236.6 ml: 8 US fluid ounces, or half a US pint. US food labels round it to 240 ml."
+            },
+            {
+              "text": "American recipes measure dry ingredients by the cup too, but a cup of flour and a cup of sugar weigh very different amounts. See the cups to grams section, and weigh where you can."
+            }
+          ]
+        },
+        {
+          "id": "metric-cup",
+          "label": "Cup (metric)",
+          "alt": [
+            "Australian cup",
+            "Canadian cup"
+          ],
+          "answer": [
+            {
+              "text": "250 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used in Australian, New Zealand and most Canadian recipes. It's about 6% bigger than a US cup, which matters little except in baking."
+            },
+            {
+              "text": "Japanese recipes use a 200 ml cup, and a rice cooker's cup holds about 180 ml."
+            }
+          ]
+        },
+        {
+          "id": "quarter-cup",
+          "label": "¼ cup",
+          "answer": [
+            {
+              "text": "4 tablespoons"
+            },
+            {
+              "text": "About 60 ml"
+            }
+          ]
+        },
+        {
+          "id": "third-cup",
+          "label": "⅓ cup",
+          "answer": [
+            {
+              "text": "5 tablespoons and 1 teaspoon"
+            },
+            {
+              "text": "About 80 ml"
+            }
+          ]
+        },
+        {
+          "id": "half-cup",
+          "label": "½ cup",
+          "answer": [
+            {
+              "text": "8 tablespoons"
+            },
+            {
+              "text": "About 120 ml"
+            }
+          ]
+        },
+        {
+          "id": "two-thirds-cup",
+          "label": "⅔ cup",
+          "answer": [
+            {
+              "text": "10 tablespoons and 2 teaspoons"
+            },
+            {
+              "text": "About 160 ml"
+            }
+          ]
+        },
+        {
+          "id": "three-quarters-cup",
+          "label": "¾ cup",
+          "answer": [
+            {
+              "text": "12 tablespoons"
+            },
+            {
+              "text": "About 180 ml"
+            }
+          ]
+        },
+        {
+          "id": "cup-in-a-british-recipe",
+          "label": "Cup in an old British recipe",
+          "alt": [
+            "Teacup",
+            "Breakfast cup"
+          ],
+          "answer": [
+            {
+              "text": "Not a fixed measure"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes sometimes mean an ordinary teacup or breakfast cup, which vary in size."
+            },
+            {
+              "text": "If every ingredient is in cups, use the same cup for all of them, and the proportions stay right."
+            }
+          ]
+        },
+        {
+          "id": "pinch-dash",
+          "label": "Pinch, dash and smidgen",
+          "alt": [
+            "Pinch",
+            "Dash",
+            "Smidgen"
+          ],
+          "answer": [
+            {
+              "text": "No fixed amount: a small taste"
+            },
+            {
+              "text": "Dash about ⅛ teaspoon, pinch about 1⁄16"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A pinch is what you can hold between a finger and thumb."
+            },
+            {
+              "text": "A dash of a liquid, such as Tabasco, means a few drops or a quick shake."
+            },
+            {
+              "text": "Some sets of mini measuring spoons are marked with them: a dash is ⅛ teaspoon, a pinch 1⁄16 and a smidgen 1⁄32. That's a maker's custom, not a standard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquids",
+      "title": "Liquids",
+      "entries": [
+        {
+          "id": "fluid-ounce",
+          "label": "Fluid ounce",
+          "alt": [
+            "fl oz"
+          ],
+          "answer": [
+            {
+              "text": "UK: 28.4 ml"
+            },
+            {
+              "text": "US: 29.6 ml"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shortened to fl oz. The two differ by only 4%, so a few fluid ounces are the same either way. The difference is in the pint, which has 20 UK fluid ounces but only 16 US ones."
+            },
+            {
+              "text": "A UK fluid ounce of water weighs almost exactly 1 ounce (28 g). A fluid ounce isn't a weight, though: an ounce of flour fills far more than a fluid ounce."
+            }
+          ]
+        },
+        {
+          "id": "pint",
+          "label": "Pint",
+          "alt": [
+            "pt"
+          ],
+          "answer": [
+            {
+              "text": "UK: 568 ml, or 20 fl oz"
+            },
+            {
+              "text": "US: 473 ml, or 16 fl oz"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A US pint is about five-sixths of a UK pint: 83%."
+            },
+            {
+              "text": "Half a UK pint is 284 ml. Half a US pint is a cup, about 240 ml."
+            }
+          ]
+        },
+        {
+          "id": "quart",
+          "label": "Quart",
+          "alt": [
+            "qt"
+          ],
+          "answer": [
+            {
+              "text": "US: 946 ml, or 4 cups"
+            },
+            {
+              "text": "UK: 1.14 litres"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A quart is 2 pints, so it's 946 ml in an American recipe, a little under a litre."
+            },
+            {
+              "text": "A US gallon is 4 US quarts, 3.79 litres. A UK gallon is 4.55 litres."
+            }
+          ]
+        },
+        {
+          "id": "litre",
+          "label": "1 litre",
+          "alt": [
+            "l",
+            "1000 ml"
+          ],
+          "answer": [
+            {
+              "text": "1¾ UK pints"
+            },
+            {
+              "text": "About 4¼ US cups"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 1.76 UK pints, 2.11 US pints, or 4.23 US cups."
+            },
+            {
+              "text": "100 ml is about 3½ UK fluid ounces (3.52), or 3⅜ US ones (3.38)."
+            }
+          ]
+        },
+        {
+          "id": "weigh-liquids",
+          "label": "Weighing water and milk",
+          "alt": [
+            "Millilitres to grams"
+          ],
+          "answer": [
+            {
+              "text": "1 ml of water weighs 1 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "So you can weigh water on kitchen scales instead of using a jug, and it's more accurate. Milk is very slightly heavier: 100 ml weighs about 103 g, close enough to count as 100 g."
+            },
+            {
+              "text": "Oil is lighter: 100 ml weighs about 91 g. Honey and syrup are much heavier: about 140 g for 100 ml."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "title": "Weight",
+      "entries": [
+        {
+          "id": "ounce",
+          "label": "Ounce",
+          "alt": [
+            "oz"
+          ],
+          "answer": [
+            {
+              "text": "28 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 28.35 g, and shortened to oz. The UK and US ounce are the same."
+            },
+            {
+              "text": "Many British recipes from the switch to metric round 1 oz to 25 g, to keep the sums easy. That's fine, as long as every ingredient in the recipe is rounded the same way: the cake comes out about 12% smaller."
+            },
+            {
+              "text": "A fluid ounce is a volume, not a weight. See Liquids."
+            }
+          ]
+        },
+        {
+          "id": "pound",
+          "label": "Pound",
+          "alt": [
+            "lb"
+          ],
+          "answer": [
+            {
+              "text": "454 g, or 16 oz"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 453.6 g, and shortened to lb. The UK and US pound are the same."
+            }
+          ]
+        },
+        {
+          "id": "one-ounce",
+          "label": "1 oz",
+          "answer": [
+            {
+              "text": "28 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 25 g."
+            }
+          ]
+        },
+        {
+          "id": "two-ounces",
+          "label": "2 oz",
+          "answer": [
+            {
+              "text": "57 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 50 g."
+            }
+          ]
+        },
+        {
+          "id": "four-ounces",
+          "label": "4 oz (¼ lb)",
+          "answer": [
+            {
+              "text": "113 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 100 g or 110 g."
+            }
+          ]
+        },
+        {
+          "id": "six-ounces",
+          "label": "6 oz",
+          "answer": [
+            {
+              "text": "170 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 175 g."
+            }
+          ]
+        },
+        {
+          "id": "eight-ounces",
+          "label": "8 oz (½ lb)",
+          "answer": [
+            {
+              "text": "227 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 225 g."
+            }
+          ]
+        },
+        {
+          "id": "twelve-ounces",
+          "label": "12 oz (¾ lb)",
+          "answer": [
+            {
+              "text": "340 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 350 g."
+            }
+          ]
+        },
+        {
+          "id": "one-pound",
+          "label": "1 lb (16 oz)",
+          "answer": [
+            {
+              "text": "454 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 450 g."
+            }
+          ]
+        },
+        {
+          "id": "two-pounds",
+          "label": "2 lb",
+          "answer": [
+            {
+              "text": "907 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older British recipes often round it to 900 g."
+            }
+          ]
+        },
+        {
+          "id": "hundred-grams",
+          "label": "100 g",
+          "answer": [
+            {
+              "text": "3½ oz"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 3.53 oz."
+            }
+          ]
+        },
+        {
+          "id": "kilogram",
+          "label": "1 kg",
+          "alt": [
+            "Kilo"
+          ],
+          "answer": [
+            {
+              "text": "2 lb 3 oz"
+            },
+            {
+              "text": "2.2 lb"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Exactly 2.205 lb. A 1 kg bag of flour or sugar is a little over 2 lb."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cups-to-grams",
+      "title": "Cups to grams",
+      "entries": [
+        {
+          "id": "why-weigh",
+          "label": "Why weigh instead of using cups?",
+          "answer": [
+            {
+              "text": "A cup of flour can vary by 20 g or more"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It depends how the cup is filled: scooped, spooned or shaken down. Scales give the same amount every time, which matters most in baking."
+            },
+            {
+              "text": "The figures here are for 1 US cup, rounded, and are approximate: two good sources rarely agree to the gram. For a metric cup (250 ml), add about 6%."
+            },
+            {
+              "text": "To measure a cup of flour, spoon it into the cup without pressing, then level the top with a knife."
+            }
+          ]
+        },
+        {
+          "id": "plain-flour",
+          "label": "Plain flour",
+          "alt": [
+            "All-purpose flour"
+          ],
+          "answer": [
+            {
+              "text": "About 125 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Spooned into the cup and levelled. Scooped straight from the bag, a cup can weigh 140 g or more."
+            },
+            {
+              "text": "Sources: 120 g (King Arthur Baking), 125 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "self-raising-flour",
+          "label": "Self-raising flour",
+          "alt": [
+            "Self-rising flour"
+          ],
+          "answer": [
+            {
+              "text": "About 120 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 125 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "bread-flour",
+          "label": "Strong bread flour",
+          "alt": [
+            "Bread flour"
+          ],
+          "answer": [
+            {
+              "text": "About 130 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 120 g (King Arthur Baking), 137 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "wholemeal-flour",
+          "label": "Wholemeal flour",
+          "alt": [
+            "Whole wheat flour"
+          ],
+          "answer": [
+            {
+              "text": "About 120 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 120 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "granulated-sugar",
+          "label": "Granulated sugar",
+          "alt": [
+            "White sugar",
+            "Sugar"
+          ],
+          "answer": [
+            {
+              "text": "About 200 g per cup"
+            },
+            {
+              "text": "About 12 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 198 g (King Arthur Baking), 200 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "caster-sugar",
+          "label": "Caster sugar",
+          "alt": [
+            "Superfine sugar"
+          ],
+          "answer": [
+            {
+              "text": "About 200 g per cup"
+            },
+            {
+              "text": "About 12 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Close enough to granulated sugar to use the same figure."
+            },
+            {
+              "text": "Source: 190 g (King Arthur Baking)."
+            }
+          ]
+        },
+        {
+          "id": "brown-sugar",
+          "label": "Brown sugar, packed",
+          "alt": [
+            "Light brown sugar",
+            "Dark brown sugar",
+            "Soft brown sugar"
+          ],
+          "answer": [
+            {
+              "text": "About 220 g per cup"
+            },
+            {
+              "text": "About 14 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American recipes mean pressed firmly into the cup. Loosely spooned, a cup weighs about 145 g."
+            },
+            {
+              "text": "Sources: 213 g (King Arthur Baking), 220 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "icing-sugar",
+          "label": "Icing sugar",
+          "alt": [
+            "Powdered sugar",
+            "Confectioners' sugar"
+          ],
+          "answer": [
+            {
+              "text": "About 120 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Not sifted. Sifted first, a cup weighs about 100 g."
+            },
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 120 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "butter-cup",
+          "label": "Butter",
+          "answer": [
+            {
+              "text": "About 225 g per cup"
+            },
+            {
+              "text": "About 14 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A cup is 2 US sticks. See Butter and eggs."
+            },
+            {
+              "text": "Sources: 226 g (King Arthur Baking), 227 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "rice",
+          "label": "Rice, uncooked",
+          "alt": [
+            "Long-grain rice"
+          ],
+          "answer": [
+            {
+              "text": "About 190 g per cup"
+            },
+            {
+              "text": "About 12 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Long-grain white rice. Short-grain rice is a little heavier, about 200 g."
+            },
+            {
+              "text": "Sources: 198 g (King Arthur Baking), 185 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "oats",
+          "label": "Rolled oats",
+          "alt": [
+            "Porridge oats"
+          ],
+          "answer": [
+            {
+              "text": "About 90 g per cup"
+            },
+            {
+              "text": "About 6 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources differ most here, because oat flakes vary in size: from about 80 g to about 115 g. Weigh them if it matters."
+            },
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 81 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "grated-cheese",
+          "label": "Grated cheese",
+          "alt": [
+            "Shredded cheese",
+            "Cheddar"
+          ],
+          "answer": [
+            {
+              "text": "About 115 g per cup"
+            },
+            {
+              "text": "About 7 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hard cheese such as Cheddar, coarsely grated and not pressed down. Finely grated Parmesan is lighter, about 100 g."
+            },
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 113 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "honey",
+          "label": "Honey",
+          "answer": [
+            {
+              "text": "About 340 g per cup"
+            },
+            {
+              "text": "About 21 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Oil the cup first and it slides out cleanly."
+            },
+            {
+              "text": "Sources: 336 g (King Arthur Baking), 339 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "golden-syrup",
+          "label": "Golden syrup, treacle or corn syrup",
+          "alt": [
+            "Corn syrup",
+            "Molasses",
+            "Black treacle"
+          ],
+          "answer": [
+            {
+              "text": "About 340 g per cup"
+            },
+            {
+              "text": "About 21 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "About the same as honey. Golden syrup isn't on either chart, so its figure is from honey and the other syrups. Sources for corn syrup: 312 g (King Arthur Baking), 341 g (USDA). For molasses (black treacle): 340 g (King Arthur Baking), 337 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "maple-syrup",
+          "label": "Maple syrup",
+          "answer": [
+            {
+              "text": "About 315 g per cup"
+            },
+            {
+              "text": "About 20 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 312 g (King Arthur Baking), 315 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "cocoa",
+          "label": "Cocoa powder",
+          "alt": [
+            "Cocoa"
+          ],
+          "answer": [
+            {
+              "text": "About 85 g per cup"
+            },
+            {
+              "text": "About 5 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Unsweetened cocoa, not drinking chocolate."
+            },
+            {
+              "text": "Sources: 84 g (King Arthur Baking), 86 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "chopped-nuts",
+          "label": "Chopped nuts",
+          "alt": [
+            "Walnuts",
+            "Pecans",
+            "Hazelnuts"
+          ],
+          "answer": [
+            {
+              "text": "About 115 g per cup"
+            },
+            {
+              "text": "About 7 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Walnuts, pecans or hazelnuts. Whole almonds are heavier, about 145 g."
+            },
+            {
+              "text": "Sources: 113 g (King Arthur Baking), 117 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "ground-almonds",
+          "label": "Ground almonds",
+          "alt": [
+            "Almond flour",
+            "Almond meal"
+          ],
+          "answer": [
+            {
+              "text": "About 95 g per cup"
+            },
+            {
+              "text": "About 6 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 96 g (King Arthur Baking), 95 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "cornflour",
+          "label": "Cornflour",
+          "alt": [
+            "Cornstarch"
+          ],
+          "answer": [
+            {
+              "text": "About 120 g per cup"
+            },
+            {
+              "text": "About 8 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 112 g (King Arthur Baking), 128 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "raisins",
+          "label": "Raisins or sultanas",
+          "alt": [
+            "Dried fruit",
+            "Sultanas"
+          ],
+          "answer": [
+            {
+              "text": "About 150 g per cup"
+            },
+            {
+              "text": "About 9 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 149 g (King Arthur Baking), 145 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "chocolate-chips",
+          "label": "Chocolate chips",
+          "answer": [
+            {
+              "text": "About 170 g per cup"
+            },
+            {
+              "text": "About 11 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 170 g (King Arthur Baking), 168 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "desiccated-coconut",
+          "label": "Desiccated coconut",
+          "alt": [
+            "Shredded coconut"
+          ],
+          "answer": [
+            {
+              "text": "About 90 g per cup"
+            },
+            {
+              "text": "About 6 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sources: 85 g (King Arthur Baking), 93 g (USDA)."
+            }
+          ]
+        },
+        {
+          "id": "water-milk",
+          "label": "Water or milk",
+          "alt": [
+            "Milk",
+            "Water",
+            "Cream"
+          ],
+          "answer": [
+            {
+              "text": "About 240 g per cup"
+            },
+            {
+              "text": "About 15 g per tablespoon"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A US cup is 237 ml, and 1 ml of water weighs 1 g. Milk is very slightly heavier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oven-temperatures",
+      "title": "Oven temperatures",
+      "entries": [
+        {
+          "id": "gas-mark-quarter",
+          "label": "Gas mark ¼",
+          "alt": [
+            "110 °C",
+            "225 °F",
+            "90 °C fan",
+            "Very cool oven"
+          ],
+          "answer": [
+            {
+              "text": "110 °C, or 90 °C fan"
+            },
+            {
+              "text": "225 °F"
+            },
+            {
+              "text": "Very cool"
+            }
+          ],
+          "detail": [
+            {
+              "text": "225 °F is 107 °C, which recipes round to 110 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-half",
+          "label": "Gas mark ½",
+          "alt": [
+            "120 °C",
+            "250 °F",
+            "100 °C fan",
+            "Very cool oven"
+          ],
+          "answer": [
+            {
+              "text": "120 °C, or 100 °C fan"
+            },
+            {
+              "text": "250 °F"
+            },
+            {
+              "text": "Very cool"
+            }
+          ],
+          "detail": [
+            {
+              "text": "250 °F is 121 °C, which recipes round to 120 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-1",
+          "label": "Gas mark 1",
+          "alt": [
+            "140 °C",
+            "275 °F",
+            "120 °C fan",
+            "Cool oven"
+          ],
+          "answer": [
+            {
+              "text": "140 °C, or 120 °C fan"
+            },
+            {
+              "text": "275 °F"
+            },
+            {
+              "text": "Cool"
+            }
+          ],
+          "detail": [
+            {
+              "text": "275 °F is 135 °C, which recipes round to 140 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-2",
+          "label": "Gas mark 2",
+          "alt": [
+            "150 °C",
+            "300 °F",
+            "130 °C fan",
+            "Cool oven"
+          ],
+          "answer": [
+            {
+              "text": "150 °C, or 130 °C fan"
+            },
+            {
+              "text": "300 °F"
+            },
+            {
+              "text": "Cool"
+            }
+          ],
+          "detail": [
+            {
+              "text": "300 °F is 149 °C, which recipes round to 150 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-3",
+          "label": "Gas mark 3",
+          "alt": [
+            "160 °C",
+            "325 °F",
+            "140 °C fan",
+            "Moderate oven"
+          ],
+          "answer": [
+            {
+              "text": "160 °C, or 140 °C fan"
+            },
+            {
+              "text": "325 °F"
+            },
+            {
+              "text": "Moderate"
+            }
+          ],
+          "detail": [
+            {
+              "text": "325 °F is 163 °C, which recipes round to 160 °C."
+            },
+            {
+              "text": "Some British recipes give gas mark 3 as 170 °C (fan 150 °C)."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-4",
+          "label": "Gas mark 4",
+          "alt": [
+            "180 °C",
+            "350 °F",
+            "160 °C fan",
+            "Moderate oven"
+          ],
+          "answer": [
+            {
+              "text": "180 °C, or 160 °C fan"
+            },
+            {
+              "text": "350 °F"
+            },
+            {
+              "text": "Moderate"
+            }
+          ],
+          "detail": [
+            {
+              "text": "350 °F is 177 °C, which recipes round to 180 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-5",
+          "label": "Gas mark 5",
+          "alt": [
+            "190 °C",
+            "375 °F",
+            "170 °C fan",
+            "Moderately hot oven"
+          ],
+          "answer": [
+            {
+              "text": "190 °C, or 170 °C fan"
+            },
+            {
+              "text": "375 °F"
+            },
+            {
+              "text": "Moderately hot"
+            }
+          ],
+          "detail": [
+            {
+              "text": "375 °F is 191 °C, which recipes round to 190 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-6",
+          "label": "Gas mark 6",
+          "alt": [
+            "200 °C",
+            "400 °F",
+            "180 °C fan",
+            "Moderately hot oven"
+          ],
+          "answer": [
+            {
+              "text": "200 °C, or 180 °C fan"
+            },
+            {
+              "text": "400 °F"
+            },
+            {
+              "text": "Moderately hot"
+            }
+          ],
+          "detail": [
+            {
+              "text": "400 °F is 204 °C, which recipes round to 200 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-7",
+          "label": "Gas mark 7",
+          "alt": [
+            "220 °C",
+            "425 °F",
+            "200 °C fan",
+            "Hot oven"
+          ],
+          "answer": [
+            {
+              "text": "220 °C, or 200 °C fan"
+            },
+            {
+              "text": "425 °F"
+            },
+            {
+              "text": "Hot"
+            }
+          ],
+          "detail": [
+            {
+              "text": "425 °F is 218 °C, which recipes round to 220 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-8",
+          "label": "Gas mark 8",
+          "alt": [
+            "230 °C",
+            "450 °F",
+            "210 °C fan",
+            "Hot oven"
+          ],
+          "answer": [
+            {
+              "text": "230 °C, or 210 °C fan"
+            },
+            {
+              "text": "450 °F"
+            },
+            {
+              "text": "Hot"
+            }
+          ],
+          "detail": [
+            {
+              "text": "450 °F is 232 °C, which recipes round to 230 °C."
+            }
+          ]
+        },
+        {
+          "id": "gas-mark-9",
+          "label": "Gas mark 9",
+          "alt": [
+            "240 °C",
+            "475 °F",
+            "220 °C fan",
+            "Very hot oven"
+          ],
+          "answer": [
+            {
+              "text": "240 °C, or 220 °C fan"
+            },
+            {
+              "text": "475 °F"
+            },
+            {
+              "text": "Very hot"
+            }
+          ],
+          "detail": [
+            {
+              "text": "475 °F is 246 °C, which recipes round to 240 °C."
+            },
+            {
+              "text": "Some recipes give gas mark 9 as 250 °C."
+            }
+          ]
+        },
+        {
+          "id": "fan-oven",
+          "label": "Fan oven",
+          "alt": [
+            "Fan-assisted",
+            "Convection oven"
+          ],
+          "answer": [
+            {
+              "text": "Set it about 20 °C lower"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A fan moves the hot air around, so food cooks faster and more evenly. Many recipes give both temperatures. If a recipe gives only one, check whether it's written for a fan oven."
+            },
+            {
+              "text": "American recipes usually assume an oven without a fan. For a fan (convection) oven, take off about 25 °F."
+            },
+            {
+              "text": "Every oven runs a little hot or cool. An oven thermometer tells you how yours compares."
+            }
+          ]
+        },
+        {
+          "id": "fahrenheit-to-celsius",
+          "label": "°F to °C",
+          "alt": [
+            "Fahrenheit to Celsius"
+          ],
+          "answer": [
+            {
+              "text": "Take away 32, then multiply by 5 and divide by 9"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Example: 350 °F − 32 = 318, × 5 ÷ 9 = 177 °C, which recipes round to 180 °C."
+            }
+          ]
+        },
+        {
+          "id": "celsius-to-fahrenheit",
+          "label": "°C to °F",
+          "alt": [
+            "Celsius to Fahrenheit"
+          ],
+          "answer": [
+            {
+              "text": "Multiply by 9, divide by 5, then add 32"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Example: 200 °C × 9 ÷ 5 = 360, + 32 = 392 °F, which recipes round to 400 °F."
+            }
+          ]
+        },
+        {
+          "id": "oven-words",
+          "label": "Slow, moderate and hot ovens",
+          "alt": [
+            "Slow oven",
+            "Moderate oven",
+            "Hot oven",
+            "Quick oven"
+          ],
+          "answer": [
+            {
+              "text": "Very cool: gas ¼–½"
+            },
+            {
+              "text": "Cool: gas 1–2"
+            },
+            {
+              "text": "Moderate: gas 3–4"
+            },
+            {
+              "text": "Moderately hot: gas 5–6"
+            },
+            {
+              "text": "Hot: gas 7–8, very hot: gas 9"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Older recipes describe the heat instead of giving a number. A slow oven is a cool one."
+            },
+            {
+              "text": "The words aren't exact, and books draw the lines in slightly different places."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-and-us-names",
+      "title": "UK and US names",
+      "entries": [
+        {
+          "id": "caster-sugar-name",
+          "label": "Caster sugar",
+          "alt": [
+            "Superfine sugar"
+          ],
+          "answer": [
+            {
+              "text": "US: Superfine sugar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Fine white sugar that dissolves quickly. Blitz granulated sugar in a blender for a few seconds to make it."
+            }
+          ]
+        },
+        {
+          "id": "icing-sugar-name",
+          "label": "Icing sugar",
+          "alt": [
+            "Powdered sugar",
+            "Confectioners' sugar"
+          ],
+          "answer": [
+            {
+              "text": "US: Powdered sugar, or confectioners' sugar"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American powdered sugar usually has a little cornstarch in it, to stop it caking."
+            }
+          ]
+        },
+        {
+          "id": "plain-flour-name",
+          "label": "Plain flour",
+          "alt": [
+            "All-purpose flour"
+          ],
+          "answer": [
+            {
+              "text": "US: All-purpose flour"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American all-purpose flour is often a little stronger than British plain flour, but they swap well in most recipes."
+            }
+          ]
+        },
+        {
+          "id": "self-raising-flour-name",
+          "label": "Self-raising flour",
+          "alt": [
+            "Self-rising flour"
+          ],
+          "answer": [
+            {
+              "text": "US: Self-rising flour"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Plain flour with baking powder mixed in. American self-rising flour has salt in it as well. To make it, mix 1½ to 2 teaspoons of baking powder into 150 g of plain flour."
+            }
+          ]
+        },
+        {
+          "id": "strong-flour-name",
+          "label": "Strong flour",
+          "alt": [
+            "Bread flour"
+          ],
+          "answer": [
+            {
+              "text": "US: Bread flour"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Flour with more protein, for bread."
+            }
+          ]
+        },
+        {
+          "id": "wholemeal-flour-name",
+          "label": "Wholemeal flour",
+          "alt": [
+            "Whole wheat flour"
+          ],
+          "answer": [
+            {
+              "text": "US: Whole wheat flour"
+            }
+          ]
+        },
+        {
+          "id": "cornflour-name",
+          "label": "Cornflour",
+          "alt": [
+            "Cornstarch"
+          ],
+          "answer": [
+            {
+              "text": "US: Cornstarch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American corn flour is something else: finely ground cornmeal."
+            }
+          ]
+        },
+        {
+          "id": "bicarbonate-of-soda-name",
+          "label": "Bicarbonate of soda",
+          "alt": [
+            "Baking soda",
+            "Bicarb"
+          ],
+          "answer": [
+            {
+              "text": "US: Baking soda"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Not the same as baking powder, which is much weaker. Don't swap one for the other."
+            }
+          ]
+        },
+        {
+          "id": "double-cream-name",
+          "label": "Double cream",
+          "alt": [
+            "Heavy cream",
+            "Heavy whipping cream",
+            "Whipping cream"
+          ],
+          "answer": [
+            {
+              "text": "US: Heavy cream"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Double cream has at least 48% fat, and heavy cream at least 36%. Heavy cream whips well but is thinner, and is closer to British whipping cream (at least 35%)."
+            }
+          ]
+        },
+        {
+          "id": "single-cream-name",
+          "label": "Single cream",
+          "alt": [
+            "Light cream",
+            "Half-and-half"
+          ],
+          "answer": [
+            {
+              "text": "US: Light cream"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Single cream has at least 18% fat. American light cream has 18–30%, and half-and-half 10.5–18%."
+            }
+          ]
+        },
+        {
+          "id": "golden-syrup-name",
+          "label": "Golden syrup",
+          "alt": [
+            "Light corn syrup",
+            "Corn syrup"
+          ],
+          "answer": [
+            {
+              "text": "US: No real equivalent: use light corn syrup"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Corn syrup works the same way in a recipe but lacks golden syrup's buttery taste. Some shops in the US sell golden syrup."
+            }
+          ]
+        },
+        {
+          "id": "black-treacle-name",
+          "label": "Black treacle",
+          "alt": [
+            "Molasses"
+          ],
+          "answer": [
+            {
+              "text": "US: Molasses"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Close, though not identical. They swap well in most recipes."
+            }
+          ]
+        },
+        {
+          "id": "dark-chocolate-name",
+          "label": "Dark chocolate",
+          "alt": [
+            "Semisweet chocolate",
+            "Bittersweet chocolate"
+          ],
+          "answer": [
+            {
+              "text": "US: Semisweet or bittersweet chocolate"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Check the cocoa percentage on the packet: recipes often ask for around 70%."
+            }
+          ]
+        },
+        {
+          "id": "courgette-name",
+          "label": "Courgette",
+          "alt": [
+            "Zucchini"
+          ],
+          "answer": [
+            {
+              "text": "US: Zucchini"
+            }
+          ]
+        },
+        {
+          "id": "aubergine-name",
+          "label": "Aubergine",
+          "alt": [
+            "Eggplant"
+          ],
+          "answer": [
+            {
+              "text": "US: Eggplant"
+            }
+          ]
+        },
+        {
+          "id": "coriander-name",
+          "label": "Coriander (the leaves)",
+          "alt": [
+            "Cilantro"
+          ],
+          "answer": [
+            {
+              "text": "US: Cilantro"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In the US, coriander means the seeds."
+            }
+          ]
+        },
+        {
+          "id": "rocket-name",
+          "label": "Rocket",
+          "alt": [
+            "Arugula"
+          ],
+          "answer": [
+            {
+              "text": "US: Arugula"
+            }
+          ]
+        },
+        {
+          "id": "spring-onion-name",
+          "label": "Spring onion",
+          "alt": [
+            "Scallion",
+            "Green onion"
+          ],
+          "answer": [
+            {
+              "text": "US: Scallion, or green onion"
+            }
+          ]
+        },
+        {
+          "id": "beetroot-name",
+          "label": "Beetroot",
+          "alt": [
+            "Beet"
+          ],
+          "answer": [
+            {
+              "text": "US: Beet"
+            }
+          ]
+        },
+        {
+          "id": "mangetout-name",
+          "label": "Mangetout",
+          "alt": [
+            "Snow peas"
+          ],
+          "answer": [
+            {
+              "text": "US: Snow peas"
+            }
+          ]
+        },
+        {
+          "id": "pepper-name",
+          "label": "Pepper (the vegetable)",
+          "alt": [
+            "Bell pepper",
+            "Capsicum"
+          ],
+          "answer": [
+            {
+              "text": "US: Bell pepper"
+            }
+          ]
+        },
+        {
+          "id": "mince-name",
+          "label": "Mince",
+          "alt": [
+            "Ground beef",
+            "Minced beef"
+          ],
+          "answer": [
+            {
+              "text": "US: Ground beef, or ground meat"
+            }
+          ]
+        },
+        {
+          "id": "prawns-name",
+          "label": "Prawns",
+          "alt": [
+            "Shrimp"
+          ],
+          "answer": [
+            {
+              "text": "US: Shrimp"
+            }
+          ]
+        },
+        {
+          "id": "biscuits-name",
+          "label": "Digestive biscuits",
+          "alt": [
+            "Graham crackers"
+          ],
+          "answer": [
+            {
+              "text": "US: Graham crackers are the nearest swap"
+            }
+          ],
+          "detail": [
+            {
+              "text": "For a cheesecake base, either works."
+            }
+          ]
+        },
+        {
+          "id": "baking-paper-name",
+          "label": "Baking paper",
+          "alt": [
+            "Parchment paper",
+            "Greaseproof paper"
+          ],
+          "answer": [
+            {
+              "text": "US: Parchment paper"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Greaseproof paper is similar, but things can stick to it."
+            }
+          ]
+        },
+        {
+          "id": "cling-film-name",
+          "label": "Cling film",
+          "alt": [
+            "Plastic wrap"
+          ],
+          "answer": [
+            {
+              "text": "US: Plastic wrap"
+            }
+          ]
+        },
+        {
+          "id": "grill-name",
+          "label": "Grill",
+          "alt": [
+            "Broiler"
+          ],
+          "answer": [
+            {
+              "text": "US: Broiler"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Heat from above. In the US, a grill usually means a barbecue."
+            }
+          ]
+        },
+        {
+          "id": "hob-name",
+          "label": "Hob",
+          "alt": [
+            "Stovetop",
+            "Burner"
+          ],
+          "answer": [
+            {
+              "text": "US: Stovetop, or burner"
+            }
+          ]
+        },
+        {
+          "id": "tin-name",
+          "label": "Cake tin or baking tray",
+          "alt": [
+            "Cake pan",
+            "Baking sheet"
+          ],
+          "answer": [
+            {
+              "text": "US: Cake pan or baking sheet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "butter-and-eggs",
+      "title": "Butter and eggs",
+      "entries": [
+        {
+          "id": "stick-of-butter",
+          "label": "Stick of butter (US)",
+          "alt": [
+            "Butter stick"
+          ],
+          "answer": [
+            {
+              "text": "113 g"
+            },
+            {
+              "text": "½ cup, 8 tablespoons or 4 oz"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American butter comes in 1 lb packs of 4 sticks. The wrapper is marked in tablespoons, so you can cut off what you need."
+            },
+            {
+              "text": "A 250 g British block is about 2¼ sticks."
+            }
+          ]
+        },
+        {
+          "id": "salted-unsalted-butter",
+          "label": "Salted or unsalted butter?",
+          "alt": [
+            "Unsalted butter",
+            "Salted butter"
+          ],
+          "answer": [
+            {
+              "text": "Use unsalted for baking, unless the recipe says otherwise"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Unsalted lets you control the salt. Salted butter has about 1.5–2% salt, which varies by brand."
+            },
+            {
+              "text": "To use salted butter in place of unsalted, leave out about ¼ teaspoon of salt for every 100 g of butter."
+            }
+          ]
+        },
+        {
+          "id": "uk-egg-sizes",
+          "label": "Egg sizes (UK and EU)",
+          "alt": [
+            "Medium egg",
+            "Large egg UK"
+          ],
+          "answer": [
+            {
+              "text": "Small: under 53 g"
+            },
+            {
+              "text": "Medium: 53–63 g"
+            },
+            {
+              "text": "Large: 63–73 g"
+            },
+            {
+              "text": "Very large: 73 g or more"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each egg is weighed in its shell."
+            }
+          ]
+        },
+        {
+          "id": "us-egg-sizes",
+          "label": "Egg sizes (US)",
+          "alt": [
+            "Large egg US"
+          ],
+          "answer": [
+            {
+              "text": "Medium: about 50 g"
+            },
+            {
+              "text": "Large: about 57 g"
+            },
+            {
+              "text": "Extra large: about 64 g"
+            },
+            {
+              "text": "Jumbo: about 71 g"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American eggs are graded by the weight of a dozen: at least 21 oz for medium, 24 oz for large, 27 oz for extra large and 30 oz for jumbo. The grams here are a twelfth of that, for one egg in its shell."
+            },
+            {
+              "text": "American recipes usually mean large eggs."
+            }
+          ]
+        },
+        {
+          "id": "large-egg",
+          "label": "Is a UK large egg a US large egg?",
+          "alt": [
+            "Egg size"
+          ],
+          "answer": [
+            {
+              "text": "No: a US large is about a UK medium"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A US large egg averages about 57 g, in the middle of the UK medium range. A US extra large is about a UK large."
+            },
+            {
+              "text": "For an American recipe, use British medium eggs. For a British recipe that asks for large eggs, use American extra large."
+            }
+          ]
+        },
+        {
+          "id": "egg-without-shell",
+          "label": "Egg without its shell",
+          "alt": [
+            "Half an egg"
+          ],
+          "answer": [
+            {
+              "text": "About 50 g for a US large or UK medium"
+            }
+          ],
+          "detail": [
+            {
+              "text": "To halve a recipe with an odd number of eggs, beat the eggs together and weigh out half."
+            },
+            {
+              "text": "About 33 g of it is white and 17 g yolk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tins-and-scaling",
+      "title": "Cake tins and scaling",
+      "entries": [
+        {
+          "id": "round-to-square",
+          "label": "Round tin to square tin",
+          "alt": [
+            "Square tin to round tin"
+          ],
+          "answer": [
+            {
+              "text": "Use a square tin about 2–3 cm (1 in) smaller"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A square holds more than a round tin of the same width: about 27% more. So a square tin a size smaller holds about the same."
+            },
+            {
+              "text": "Keep the depth of the mixture about the same and the baking time stays close. Check it a little early."
+            }
+          ]
+        },
+        {
+          "id": "round-18cm",
+          "label": "18 cm (7 in) round tin",
+          "alt": [
+            "7 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as a 15 cm (6 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 254 cm². A 15 cm square is 225 cm², 12% less. The exact match would be a square 16.0 cm across."
+            }
+          ]
+        },
+        {
+          "id": "round-20cm",
+          "label": "20 cm (8 in) round tin",
+          "alt": [
+            "8 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as an 18 cm (7 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 314 cm². An 18 cm square is 324 cm², 3% more. The exact match would be a square 17.7 cm across."
+            }
+          ]
+        },
+        {
+          "id": "round-23cm",
+          "label": "23 cm (9 in) round tin",
+          "alt": [
+            "9 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as a 20 cm (8 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 415 cm². A 20 cm square is 400 cm², 4% less. The exact match would be a square 20.4 cm across."
+            }
+          ]
+        },
+        {
+          "id": "round-25cm",
+          "label": "25 cm (10 in) round tin",
+          "alt": [
+            "10 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as a 23 cm (9 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 491 cm². A 23 cm square is 529 cm², 8% more. The exact match would be a square 22.2 cm across."
+            }
+          ]
+        },
+        {
+          "id": "round-28cm",
+          "label": "28 cm (11 in) round tin",
+          "alt": [
+            "11 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as a 25 cm (10 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 616 cm². A 25 cm square is 625 cm², 2% more. The exact match would be a square 24.8 cm across."
+            }
+          ]
+        },
+        {
+          "id": "round-30cm",
+          "label": "30 cm (12 in) round tin",
+          "alt": [
+            "12 inch round tin"
+          ],
+          "answer": [
+            {
+              "text": "About the same as a 28 cm (11 in) square tin"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Its area is 707 cm². A 28 cm square is 784 cm², 11% more. The exact match would be a square 26.6 cm across."
+            }
+          ]
+        },
+        {
+          "id": "us-pan-sizes",
+          "label": "American tin sizes in cm",
+          "alt": [
+            "Pan sizes",
+            "9x13 pan"
+          ],
+          "answer": [
+            {
+              "text": "8 in: 20 cm"
+            },
+            {
+              "text": "9 in: 23 cm"
+            },
+            {
+              "text": "9 × 13 in: 23 × 33 cm"
+            },
+            {
+              "text": "9 × 5 in loaf: 23 × 13 cm"
+            }
+          ],
+          "detail": [
+            {
+              "text": "American recipes give the tin size in inches, across the top. 1 inch is 2.54 cm."
+            },
+            {
+              "text": "A 9 × 13 in pan is the usual American traybake and lasagne size."
+            }
+          ]
+        },
+        {
+          "id": "scale-to-tin",
+          "label": "Scaling a recipe to a different tin",
+          "alt": [
+            "Bigger tin",
+            "Smaller tin"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "Work out the area of each tin: a round tin is diameter × diameter × 0.785, and a square or oblong is length × width.",
+                "Divide the new tin's area by the old one's.",
+                "Multiply every ingredient by that number."
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "From a 20 cm round tin to a 23 cm one: × 1.32. To a 25 cm one: × 1.56. To an 18 cm one: × 0.81."
+            },
+            {
+              "text": "This keeps the cake the same depth, so the baking time changes little. Start checking a few minutes early in a smaller tin, and allow longer in a bigger one."
+            }
+          ]
+        },
+        {
+          "id": "halve-or-double",
+          "label": "Halving or doubling a recipe",
+          "alt": [
+            "Scaling a recipe",
+            "Double a recipe",
+            "Half a recipe"
+          ],
+          "answer": [
+            {
+              "text": "Multiply every ingredient by the same number, and weigh them"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Weights scale exactly, where cups and spoons don't divide neatly."
+            },
+            {
+              "text": "For half an egg, beat it and weigh out half: about 25 g."
+            },
+            {
+              "text": "The baking time doesn't halve or double. A deeper cake takes longer and may need a slightly cooler oven so the outside doesn't burn before the middle cooks. Test it with a skewer."
+            },
+            {
+              "text": "Be careful scaling salt, spices and raising agents up a lot: start with a little less and taste."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

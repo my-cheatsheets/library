@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "title": "Windows 11 Keyboard Shortcuts",
+  "description": "Keyboard shortcuts and touchpad gestures on a Windows 11 PC, version 24H2 or 25H2: the Windows key, snapping and desktops, screenshots, typing, text, File Explorer, browsers, troubleshooting and accessibility. Checked against Microsoft's support pages in December 2026.",
+  "tags": ["pc", "microsoft", "keyboard", "hotkeys", "productivity", "computing"],
+  "sections": [
+    {
+      "id": "windows-key",
+      "title": "The Windows key",
+      "entries": [
+        {
+          "id": "start",
+          "label": "Open or close Start",
+          "alt": ["Start menu"],
+          "answer": [{ "keys": ["Win"] }],
+          "detail": [
+            { "text": "Ctrl+Esc does the same, for keyboards without a Windows key. Start typing straight away to search." },
+            { "keys": ["Ctrl", "Esc"] }
+          ]
+        },
+        {
+          "id": "search",
+          "label": "Search for an app, file or setting",
+          "alt": ["Spotlight"],
+          "answer": [{ "keys": ["Win", "S"] }],
+          "detail": [
+            { "text": "Type the name, then press Enter. Win+Q opens search too." },
+            { "keys": ["Win", "Q"] },
+            { "tags": ["launch", "find"] }
+          ]
+        },
+        {
+          "id": "file-explorer",
+          "label": "File Explorer",
+          "alt": ["Finder"],
+          "answer": [{ "keys": ["Win", "E"] }]
+        },
+        {
+          "id": "settings",
+          "label": "Settings",
+          "alt": ["Control Panel", "System Settings"],
+          "answer": [{ "keys": ["Win", "I"] }]
+        },
+        {
+          "id": "show-desktop",
+          "label": "Show the desktop, and back again",
+          "answer": [{ "keys": ["Win", "D"] }],
+          "detail": [
+            { "text": "Win+M minimises every window instead, and Win+Shift+M brings them back." },
+            { "keys": ["Win", "M"] },
+            { "keys": ["Win", "Shift", "M"] }
+          ]
+        },
+        {
+          "id": "lock",
+          "label": "Lock the PC",
+          "answer": [{ "keys": ["Win", "L"] }]
+        },
+        {
+          "id": "power-user-menu",
+          "label": "Power-user menu",
+          "alt": ["Quick Link menu", "Win+X menu"],
+          "answer": [{ "keys": ["Win", "X"] }],
+          "detail": [
+            { "text": "The same menu as right-clicking Start: Device Manager, Disk Management, Terminal, Task Manager, and signing out or shutting down." }
+          ]
+        },
+        {
+          "id": "quick-settings",
+          "label": "Quick Settings: Wi-Fi, Bluetooth, volume and brightness",
+          "alt": ["Action Centre", "Control Centre"],
+          "answer": [{ "keys": ["Win", "A"] }]
+        },
+        {
+          "id": "notifications",
+          "label": "Notifications and the calendar",
+          "alt": ["Notification Centre"],
+          "answer": [{ "keys": ["Win", "N"] }],
+          "detail": [
+            { "text": "Win+Shift+V moves through the notifications one at a time." },
+            { "keys": ["Win", "Shift", "V"] }
+          ]
+        },
+        {
+          "id": "run",
+          "label": "Run a command or open a path",
+          "answer": [{ "keys": ["Win", "R"] }],
+          "detail": [{ "text": "Type a program, folder or web address, such as cmd, %temp% or control, then press Enter." }]
+        },
+        {
+          "id": "taskbar-apps",
+          "label": "Open or switch to an app on the taskbar",
+          "answer": [{ "text": "Win+1 to Win+9, and Win+0 for the tenth" }],
+          "detail": [
+            { "text": "Counts the pinned and open apps from the left. If the app is open it switches to it. Add Shift to open another copy, or Ctrl+Shift to open it as an administrator. Win+T moves along the taskbar instead." },
+            { "keys": ["Win", "T"] }
+          ]
+        },
+        {
+          "id": "widgets",
+          "label": "Widgets: weather, news and more",
+          "answer": [{ "keys": ["Win", "W"] }]
+        },
+        {
+          "id": "copilot",
+          "label": "Copilot",
+          "answer": [{ "keys": ["Copilot key"] }, { "keys": ["Win", "C"] }],
+          "detail": [
+            { "text": "Opens Copilot where it's installed and available, or search where it isn't. You can choose what the key opens in Settings > Personalisation > Text input. Not every keyboard has a Copilot key." }
+          ]
+        },
+        {
+          "id": "game-bar",
+          "label": "Xbox Game Bar",
+          "answer": [{ "keys": ["Win", "G"] }],
+          "detail": [{ "text": "Overlays for recording, audio, performance and chat, mainly while playing a game." }]
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "title": "Switching and snapping windows",
+      "entries": [
+        {
+          "id": "switch-windows",
+          "label": "Switch between open windows",
+          "alt": ["Command-Tab"],
+          "answer": [{ "keys": ["Alt", "Tab"] }],
+          "detail": [
+            { "text": "Keep holding Alt and press Tab again to go further back. Add Shift to go the other way. Ctrl+Alt+Tab keeps the switcher open, so you can pick with the arrow keys and press Enter." },
+            { "keys": ["Ctrl", "Alt", "Tab"] }
+          ]
+        },
+        {
+          "id": "task-view",
+          "label": "See every window and desktop",
+          "alt": ["Task View", "Mission Control"],
+          "answer": [{ "keys": ["Win", "Tab"] }],
+          "detail": [{ "text": "Click a window to go to it. Drag a window onto another desktop at the bottom to move it there." }]
+        },
+        {
+          "id": "snap-left",
+          "label": "Snap the window to the left half",
+          "answer": [{ "keys": ["Win", "←"] }],
+          "detail": [
+            { "text": "Windows then offers to fill the other half with another window. Follow with Win+Up Arrow or Win+Down Arrow to make it a quarter." }
+          ]
+        },
+        {
+          "id": "snap-right",
+          "label": "Snap the window to the right half",
+          "answer": [{ "keys": ["Win", "→"] }]
+        },
+        {
+          "id": "snap-top-bottom",
+          "label": "Snap the window to the top or bottom half",
+          "answer": [{ "keys": ["Win", "Alt", "↑"] }, { "keys": ["Win", "Alt", "↓"] }],
+          "detail": [{ "text": "Handy on a monitor turned on its side." }]
+        },
+        {
+          "id": "snap-layouts",
+          "label": "Choose a snap layout",
+          "alt": ["Snap layouts"],
+          "answer": [{ "keys": ["Win", "Z"] }],
+          "detail": [
+            { "text": "Each layout and each space in it is numbered: press the layout's number, then the number of the space for this window. Hovering over a window's maximise button shows the same layouts." }
+          ]
+        },
+        {
+          "id": "maximise",
+          "label": "Maximise the window",
+          "answer": [{ "keys": ["Win", "↑"] }],
+          "detail": [
+            { "text": "Win+Shift+Up Arrow stretches it from the top of the screen to the bottom, keeping its width." },
+            { "keys": ["Win", "Shift", "↑"] }
+          ]
+        },
+        {
+          "id": "restore-minimise",
+          "label": "Restore a maximised window, or minimise it",
+          "answer": [{ "keys": ["Win", "↓"] }],
+          "detail": [{ "text": "A maximised or snapped window goes back to its earlier size first. Press again to minimise it." }]
+        },
+        {
+          "id": "minimise-others",
+          "label": "Minimise every window except this one",
+          "answer": [{ "keys": ["Win", "Home"] }],
+          "detail": [{ "text": "Press again to bring them back." }]
+        },
+        {
+          "id": "move-monitor",
+          "label": "Move the window to another monitor",
+          "answer": [{ "keys": ["Win", "Shift", "←"] }, { "keys": ["Win", "Shift", "→"] }]
+        },
+        {
+          "id": "close-window",
+          "label": "Close the window or app",
+          "answer": [{ "keys": ["Alt", "F4"] }],
+          "detail": [
+            { "text": "In an app with tabs or documents, Ctrl+W or Ctrl+F4 closes just the one you're in. On the desktop, with no window chosen, Alt+F4 asks whether to shut down." },
+            { "keys": ["Ctrl", "W"] }
+          ]
+        },
+        {
+          "id": "window-menu",
+          "label": "The window's own menu: restore, move, size, close",
+          "answer": [{ "keys": ["Alt", "Space"] }],
+          "detail": [{ "text": "Choose Move or Size, then use the arrow keys. Useful for a window stuck off the screen." }]
+        },
+        {
+          "id": "full-screen",
+          "label": "Full screen on or off",
+          "answer": [{ "keys": ["F11"] }],
+          "detail": [{ "text": "In browsers, File Explorer and many other apps." }]
+        }
+      ]
+    },
+    {
+      "id": "desktops",
+      "title": "Virtual desktops",
+      "entries": [
+        {
+          "id": "new-desktop",
+          "label": "Add a desktop",
+          "alt": ["Spaces"],
+          "answer": [{ "keys": ["Win", "Ctrl", "D"] }],
+          "detail": [{ "text": "It opens straight away, empty. Win+Tab shows them all along the bottom, where you can rename them." }]
+        },
+        {
+          "id": "switch-desktop",
+          "label": "Switch to the desktop on the left or right",
+          "answer": [{ "keys": ["Win", "Ctrl", "←"] }, { "keys": ["Win", "Ctrl", "→"] }]
+        },
+        {
+          "id": "close-desktop",
+          "label": "Close the desktop you're on",
+          "answer": [{ "keys": ["Win", "Ctrl", "F4"] }],
+          "detail": [{ "text": "Its windows aren't closed. They move to a neighbouring desktop." }]
+        }
+      ]
+    },
+    {
+      "id": "screenshots",
+      "title": "Screenshots and recording",
+      "entries": [
+        {
+          "id": "snip",
+          "label": "Screenshot of part of the screen",
+          "alt": ["Snipping Tool", "Snip"],
+          "answer": [{ "keys": ["Win", "Shift", "S"] }],
+          "detail": [
+            { "text": "Choose a rectangle, a window, the whole screen or a freehand shape from the bar at the top. The picture goes to the clipboard, ready to paste. Click the notification that appears to mark it up or save it." },
+            { "tags": ["screengrab", "capture"] }
+          ]
+        },
+        {
+          "id": "print-screen",
+          "label": "Print Screen key",
+          "answer": [{ "keys": ["PrtScn"] }],
+          "detail": [
+            { "text": "Depends on a setting. Normally it does the same as Win+Shift+S. If that's turned off, in Settings > Accessibility > Keyboard, it copies the whole screen to the clipboard instead. On some laptops it needs the Fn key too." }
+          ]
+        },
+        {
+          "id": "screenshot-to-file",
+          "label": "Screenshot of the whole screen, saved as a file",
+          "answer": [{ "keys": ["Win", "PrtScn"] }],
+          "detail": [{ "text": "The screen dims for a moment. The file goes in Pictures > Screenshots." }]
+        },
+        {
+          "id": "screenshot-window",
+          "label": "Screenshot of the window you're using, to the clipboard",
+          "answer": [{ "keys": ["Alt", "PrtScn"] }]
+        },
+        {
+          "id": "record-screen",
+          "label": "Record part of the screen as a video",
+          "answer": [{ "keys": ["Win", "Shift", "R"] }],
+          "detail": [
+            { "text": "Opens Snipping Tool's recorder: drag out the area, then press Start. The recording is saved as an MP4 in Videos > Screen Recordings." }
+          ]
+        },
+        {
+          "id": "record-game",
+          "label": "Start or stop recording a game or app with Game Bar",
+          "answer": [{ "keys": ["Win", "Alt", "R"] }],
+          "detail": [
+            { "text": "Records the app you're in, not the desktop or File Explorer. Videos go in Videos > Captures. If background recording is on in Game Bar's settings, Win+Alt+G saves the last 30 seconds." },
+            { "keys": ["Win", "Alt", "G"] }
+          ]
+        },
+        {
+          "id": "copy-text-from-screen",
+          "label": "Copy the text in part of the screen",
+          "alt": ["Text Extractor", "OCR"],
+          "answer": [{ "keys": ["Win", "Shift", "T"] }],
+          "detail": [
+            { "text": "Drag a box around any text, even in a picture or video, and the words are copied to the clipboard. Needs a recent Snipping Tool, from 2025 on. Without it, Win+Shift+T moves backwards along the taskbar." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typing",
+      "title": "Typing and the clipboard",
+      "entries": [
+        {
+          "id": "clipboard-history",
+          "label": "Paste something you copied earlier",
+          "alt": ["Clipboard history"],
+          "answer": [{ "keys": ["Win", "V"] }],
+          "detail": [
+            { "text": "Clipboard history is off until you turn it on: the first time, press Win+V and choose Turn on. Pin anything you paste often so it's kept after a restart." }
+          ]
+        },
+        {
+          "id": "emoji",
+          "label": "Emoji, symbols, GIFs and kaomoji",
+          "answer": [{ "keys": ["Win", "."] }],
+          "detail": [
+            { "text": "Win+; does the same. Keep typing to search for an emoji by name." },
+            { "keys": ["Win", ";"] }
+          ]
+        },
+        {
+          "id": "voice-typing",
+          "label": "Type by speaking",
+          "alt": ["Dictation", "Voice typing"],
+          "answer": [{ "keys": ["Win", "H"] }],
+          "detail": [{ "text": "Click into a text box first. Press Win+H again to stop." }]
+        },
+        {
+          "id": "input-language",
+          "label": "Switch keyboard layout or input language",
+          "answer": [{ "keys": ["Win", "Space"] }],
+          "detail": [
+            { "text": "Only does anything when more than one is set up, in Settings > Time & language. Add Shift to go back the other way." },
+            { "keys": ["Win", "Shift", "Space"] }
+          ]
+        },
+        {
+          "id": "dashes",
+          "label": "Type an en dash or em dash",
+          "answer": [{ "keys": ["Win", "-"] }, { "keys": ["Win", "Shift", "-"] }],
+          "detail": [
+            { "text": "Win+Minus types –, and Win+Shift+Minus types —. Added in late 2025, so not on every PC yet, and while Magnifier is on, Win+Minus zooms out instead. On any PC, Alt+0150 and Alt+0151 typed on the number pad do the same." }
+          ]
+        },
+        {
+          "id": "paste-plain",
+          "label": "Paste as plain text, without the formatting",
+          "answer": [{ "keys": ["Ctrl", "Shift", "V"] }],
+          "detail": [{ "text": "Works in browsers and many other apps, but not all." }]
+        },
+        {
+          "id": "mute-microphone",
+          "label": "Mute or unmute your microphone in a call",
+          "answer": [{ "keys": ["Win", "Alt", "K"] }],
+          "detail": [{ "text": "In calling apps that support it, such as Teams." }]
+        }
+      ]
+    },
+    {
+      "id": "text-navigation",
+      "title": "Moving around text",
+      "entries": [
+        {
+          "id": "line-start",
+          "label": "Start of the line",
+          "answer": [{ "keys": ["Home"] }]
+        },
+        {
+          "id": "line-end",
+          "label": "End of the line",
+          "answer": [{ "keys": ["End"] }]
+        },
+        {
+          "id": "word-left",
+          "label": "Previous word",
+          "answer": [{ "keys": ["Ctrl", "←"] }]
+        },
+        {
+          "id": "word-right",
+          "label": "Next word",
+          "answer": [{ "keys": ["Ctrl", "→"] }]
+        },
+        {
+          "id": "paragraph",
+          "label": "Previous or next paragraph",
+          "answer": [{ "keys": ["Ctrl", "↑"] }, { "keys": ["Ctrl", "↓"] }],
+          "detail": [{ "text": "In Word and many other editors. In some apps it scrolls instead." }]
+        },
+        {
+          "id": "document-start",
+          "label": "Start of the document",
+          "answer": [{ "keys": ["Ctrl", "Home"] }]
+        },
+        {
+          "id": "document-end",
+          "label": "End of the document",
+          "answer": [{ "keys": ["Ctrl", "End"] }]
+        },
+        {
+          "id": "page-up-down",
+          "label": "Page up or down",
+          "answer": [{ "keys": ["PgUp"] }, { "keys": ["PgDn"] }],
+          "detail": [{ "text": "On a laptop without these keys, try Fn with Up Arrow or Down Arrow." }]
+        }
+      ]
+    },
+    {
+      "id": "selecting-text",
+      "title": "Selecting text",
+      "entries": [
+        {
+          "id": "select-all",
+          "label": "Select everything",
+          "answer": [{ "keys": ["Ctrl", "A"] }]
+        },
+        {
+          "id": "select-by-character",
+          "label": "Extend the selection a character or line at a time",
+          "answer": [{ "keys": ["Shift", "←"] }, { "keys": ["Shift", "→"] }],
+          "detail": [
+            { "text": "Shift with Up Arrow or Down Arrow extends it a line at a time." },
+            { "keys": ["Shift", "↑"] },
+            { "keys": ["Shift", "↓"] }
+          ]
+        },
+        {
+          "id": "select-word",
+          "label": "Select a word at a time",
+          "answer": [{ "keys": ["Ctrl", "Shift", "←"] }, { "keys": ["Ctrl", "Shift", "→"] }],
+          "detail": [{ "text": "Press again to take in one more word. Double-clicking a word selects it." }]
+        },
+        {
+          "id": "select-to-line-start",
+          "label": "Select to the start of the line",
+          "answer": [{ "keys": ["Shift", "Home"] }]
+        },
+        {
+          "id": "select-to-line-end",
+          "label": "Select to the end of the line",
+          "answer": [{ "keys": ["Shift", "End"] }]
+        },
+        {
+          "id": "select-to-document-start",
+          "label": "Select to the start of the document",
+          "answer": [{ "keys": ["Ctrl", "Shift", "Home"] }]
+        },
+        {
+          "id": "select-to-document-end",
+          "label": "Select to the end of the document",
+          "answer": [{ "keys": ["Ctrl", "Shift", "End"] }]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "Editing (most apps)",
+      "entries": [
+        {
+          "id": "copy",
+          "label": "Copy",
+          "answer": [{ "keys": ["Ctrl", "C"] }],
+          "detail": [{ "text": "Coming from a Mac? Ctrl does most of the jobs Command does there." }]
+        },
+        {
+          "id": "cut",
+          "label": "Cut",
+          "answer": [{ "keys": ["Ctrl", "X"] }]
+        },
+        {
+          "id": "paste",
+          "label": "Paste",
+          "answer": [{ "keys": ["Ctrl", "V"] }],
+          "detail": [
+            { "text": "Shift+Insert also pastes, and Ctrl+Insert copies, which some terminals prefer." },
+            { "keys": ["Shift", "Insert"] }
+          ]
+        },
+        {
+          "id": "undo",
+          "label": "Undo",
+          "answer": [{ "keys": ["Ctrl", "Z"] }]
+        },
+        {
+          "id": "redo",
+          "label": "Redo",
+          "answer": [{ "keys": ["Ctrl", "Y"] }],
+          "detail": [
+            { "text": "Many apps take Ctrl+Shift+Z too." },
+            { "keys": ["Ctrl", "Shift", "Z"] }
+          ]
+        },
+        {
+          "id": "delete-word-left",
+          "label": "Delete the previous word",
+          "answer": [{ "keys": ["Ctrl", "Backspace"] }]
+        },
+        {
+          "id": "delete-word-right",
+          "label": "Delete the next word",
+          "answer": [{ "keys": ["Ctrl", "Delete"] }],
+          "detail": [{ "text": "Delete on its own removes the character to the right." }]
+        },
+        {
+          "id": "find",
+          "label": "Find",
+          "answer": [{ "keys": ["Ctrl", "F"] }],
+          "detail": [
+            { "text": "F3 finds the next match in many apps. Ctrl+H opens find and replace." },
+            { "keys": ["F3"] },
+            { "keys": ["Ctrl", "H"] }
+          ]
+        },
+        {
+          "id": "bold",
+          "label": "Bold",
+          "answer": [{ "keys": ["Ctrl", "B"] }]
+        },
+        {
+          "id": "italic",
+          "label": "Italic",
+          "answer": [{ "keys": ["Ctrl", "I"] }]
+        },
+        {
+          "id": "underline",
+          "label": "Underline",
+          "answer": [{ "keys": ["Ctrl", "U"] }]
+        },
+        {
+          "id": "add-link",
+          "label": "Add a web link",
+          "answer": [{ "keys": ["Ctrl", "K"] }],
+          "detail": [{ "text": "In Word, Outlook, Teams and many other apps." }]
+        },
+        {
+          "id": "save",
+          "label": "Save",
+          "answer": [{ "keys": ["Ctrl", "S"] }],
+          "detail": [
+            { "text": "In Word, Excel and PowerPoint, F12 is Save As." },
+            { "keys": ["F12"] }
+          ]
+        },
+        {
+          "id": "open",
+          "label": "Open a file",
+          "answer": [{ "keys": ["Ctrl", "O"] }]
+        },
+        {
+          "id": "new",
+          "label": "New document or window",
+          "answer": [{ "keys": ["Ctrl", "N"] }]
+        },
+        {
+          "id": "print",
+          "label": "Print",
+          "answer": [{ "keys": ["Ctrl", "P"] }]
+        },
+        {
+          "id": "context-menu",
+          "label": "Right-click menu, from the keyboard",
+          "answer": [{ "keys": ["Shift", "F10"] }],
+          "detail": [{ "text": "Some keyboards have a Menu key, next to the right-hand Ctrl, that does the same." }]
+        },
+        {
+          "id": "menu-letters",
+          "label": "Use a menu or button by its underlined letter",
+          "answer": [{ "keys": ["Alt"] }, { "text": "then the letter" }],
+          "detail": [{ "text": "In Office and other apps with a ribbon, pressing Alt shows a letter on each tab and button. F10 also moves to an app's menu bar." }]
+        }
+      ]
+    },
+    {
+      "id": "file-explorer",
+      "title": "File Explorer",
+      "entries": [
+        {
+          "id": "rename",
+          "label": "Rename the selected file or folder",
+          "answer": [{ "keys": ["F2"] }],
+          "detail": [{ "text": "Select several files first to give them all the same name, numbered (1), (2) and so on." }]
+        },
+        {
+          "id": "new-folder",
+          "label": "New folder",
+          "answer": [{ "keys": ["Ctrl", "Shift", "N"] }]
+        },
+        {
+          "id": "up-folder",
+          "label": "Go up to the folder this one is in",
+          "answer": [{ "keys": ["Alt", "↑"] }]
+        },
+        {
+          "id": "back-forward",
+          "label": "Previous or next folder",
+          "answer": [{ "keys": ["Alt", "←"] }, { "keys": ["Alt", "→"] }],
+          "detail": [{ "text": "Backspace also goes back." }]
+        },
+        {
+          "id": "address-bar",
+          "label": "Type a folder's path",
+          "alt": ["Address bar", "Go to folder"],
+          "answer": [{ "keys": ["Ctrl", "L"] }],
+          "detail": [
+            { "text": "Alt+D and F4 do the same. Type a path, such as C:\\Users or %appdata%, then press Enter." },
+            { "keys": ["Alt", "D"] }
+          ]
+        },
+        {
+          "id": "explorer-search",
+          "label": "Search this folder",
+          "answer": [{ "keys": ["Ctrl", "E"] }],
+          "detail": [{ "text": "Ctrl+F and F3 do the same." }]
+        },
+        {
+          "id": "properties",
+          "label": "Properties of the selected item",
+          "alt": ["Get Info"],
+          "answer": [{ "keys": ["Alt", "Enter"] }]
+        },
+        {
+          "id": "copy-as-path",
+          "label": "Copy the full path of the selected files",
+          "alt": ["Copy as path"],
+          "answer": [{ "keys": ["Ctrl", "Shift", "C"] }],
+          "detail": [{ "text": "Each path comes in double quotes, one per line, ready to paste into a command or a file box." }]
+        },
+        {
+          "id": "recycle",
+          "label": "Move to the Recycle Bin",
+          "alt": ["Trash", "Bin"],
+          "answer": [{ "keys": ["Delete"] }],
+          "detail": [{ "text": "Ctrl+D does the same." }]
+        },
+        {
+          "id": "delete-permanently",
+          "label": "Delete for good, skipping the Recycle Bin",
+          "answer": [{ "keys": ["Shift", "Delete"] }],
+          "detail": [{ "text": "Windows asks first, but the file can't be got back from the Recycle Bin afterwards." }]
+        },
+        {
+          "id": "explorer-tabs",
+          "label": "New tab, close tab, or switch tabs",
+          "answer": [{ "keys": ["Ctrl", "T"] }, { "keys": ["Ctrl", "W"] }, { "keys": ["Ctrl", "Tab"] }],
+          "detail": [{ "text": "Ctrl+Shift+Tab goes to the previous tab. Ctrl+N opens a new window." }]
+        },
+        {
+          "id": "preview-pane",
+          "label": "Show or hide the preview pane",
+          "alt": ["Quick Look"],
+          "answer": [{ "keys": ["Alt", "P"] }],
+          "detail": [
+            { "text": "Alt+Shift+P shows the details pane instead." },
+            { "keys": ["Alt", "Shift", "P"] }
+          ]
+        },
+        {
+          "id": "explorer-views",
+          "label": "Change the view: icons, list or details",
+          "answer": [{ "text": "Ctrl+Shift+1 to Ctrl+Shift+8" }],
+          "detail": [
+            { "text": "1 extra large icons, 2 large icons, 3 medium icons, 4 small icons, 5 list, 6 details, 7 tiles, 8 content. Ctrl and the mouse wheel changes the icon size gradually." }
+          ]
+        },
+        {
+          "id": "refresh-folder",
+          "label": "Refresh the folder",
+          "answer": [{ "keys": ["F5"] }]
+        },
+        {
+          "id": "drag-modifiers",
+          "label": "Copy, move or make a shortcut when dragging",
+          "answer": [{ "text": "Hold Ctrl to copy, Shift to move, Alt to make a shortcut" }],
+          "detail": [{ "text": "Hold the key as you let go. Without one, dragging moves a file on the same drive and copies it to a different one." }]
+        },
+        {
+          "id": "more-options",
+          "label": "The old right-click menu, with every option",
+          "alt": ["Show more options"],
+          "answer": [{ "text": "Shift+right-click" }]
+        }
+      ]
+    },
+    {
+      "id": "browsers",
+      "title": "Browsers: Edge, Chrome and Firefox",
+      "entries": [
+        {
+          "id": "browser-address",
+          "label": "Go to the address and search bar",
+          "answer": [{ "keys": ["Ctrl", "L"] }],
+          "detail": [
+            { "text": "Alt+D and F6 do the same." },
+            { "keys": ["Alt", "D"] },
+            { "keys": ["F6"] }
+          ]
+        },
+        {
+          "id": "new-tab",
+          "label": "New tab",
+          "answer": [{ "keys": ["Ctrl", "T"] }]
+        },
+        {
+          "id": "close-tab",
+          "label": "Close the tab",
+          "answer": [{ "keys": ["Ctrl", "W"] }]
+        },
+        {
+          "id": "reopen-tab",
+          "label": "Reopen the last tab you closed",
+          "answer": [{ "keys": ["Ctrl", "Shift", "T"] }],
+          "detail": [{ "text": "Press again to bring back the one before." }]
+        },
+        {
+          "id": "next-tab",
+          "label": "Next or previous tab",
+          "answer": [{ "keys": ["Ctrl", "Tab"] }, { "keys": ["Ctrl", "Shift", "Tab"] }],
+          "detail": [
+            { "text": "Ctrl+Page Down and Ctrl+Page Up do the same." },
+            { "keys": ["Ctrl", "PgDn"] },
+            { "keys": ["Ctrl", "PgUp"] }
+          ]
+        },
+        {
+          "id": "tab-number",
+          "label": "Go to one of the first eight tabs",
+          "answer": [{ "text": "Ctrl+1 to Ctrl+8" }],
+          "detail": [{ "text": "Ctrl+9 goes to the last tab." }]
+        },
+        {
+          "id": "private-window",
+          "label": "Private window",
+          "alt": ["InPrivate", "Incognito"],
+          "answer": [{ "keys": ["Ctrl", "Shift", "N"] }],
+          "detail": [
+            { "text": "In Edge (InPrivate) and Chrome (Incognito). Firefox uses Ctrl+Shift+P." },
+            { "keys": ["Ctrl", "Shift", "P"] }
+          ]
+        },
+        {
+          "id": "back",
+          "label": "Back or forward",
+          "answer": [{ "keys": ["Alt", "←"] }, { "keys": ["Alt", "→"] }]
+        },
+        {
+          "id": "reload",
+          "label": "Reload the page",
+          "answer": [{ "keys": ["F5"] }],
+          "detail": [
+            { "text": "Ctrl+R does the same. Ctrl+F5 or Ctrl+Shift+R reloads it without using saved copies, which can fix a page that looks wrong." },
+            { "keys": ["Ctrl", "F5"] }
+          ]
+        },
+        {
+          "id": "zoom",
+          "label": "Zoom in, out, or back to normal",
+          "answer": [{ "keys": ["Ctrl", "+"] }, { "keys": ["Ctrl", "-"] }, { "keys": ["Ctrl", "0"] }],
+          "detail": [{ "text": "Ctrl and the mouse wheel zooms too." }]
+        },
+        {
+          "id": "new-tab-link",
+          "label": "Open a link in a new tab",
+          "answer": [{ "text": "Ctrl+click the link" }],
+          "detail": [{ "text": "Add Shift to switch to the new tab straight away. Clicking with the mouse wheel also opens a new tab." }]
+        },
+        {
+          "id": "bookmark",
+          "label": "Bookmark the page",
+          "alt": ["Add to favourites"],
+          "answer": [{ "keys": ["Ctrl", "D"] }],
+          "detail": [
+            { "text": "Ctrl+Shift+B shows or hides the bookmarks or favourites bar in Edge and Chrome." },
+            { "keys": ["Ctrl", "Shift", "B"] }
+          ]
+        },
+        {
+          "id": "history",
+          "label": "History",
+          "answer": [{ "keys": ["Ctrl", "H"] }]
+        },
+        {
+          "id": "downloads",
+          "label": "Downloads",
+          "answer": [{ "keys": ["Ctrl", "J"] }]
+        },
+        {
+          "id": "clear-browsing-data",
+          "label": "Clear browsing history, cookies and cache",
+          "answer": [{ "keys": ["Ctrl", "Shift", "Delete"] }]
+        }
+      ]
+    },
+    {
+      "id": "touchpad",
+      "title": "Touchpad",
+      "entries": [
+        {
+          "id": "touchpad-right-click",
+          "label": "Right-click",
+          "answer": [{ "text": "Two-finger tap, or press the bottom-right corner" }]
+        },
+        {
+          "id": "touchpad-scroll",
+          "label": "Scroll",
+          "answer": [{ "text": "Drag two fingers up, down or sideways" }]
+        },
+        {
+          "id": "touchpad-zoom",
+          "label": "Zoom in or out",
+          "answer": [{ "text": "Two fingers, pinched in or spread out" }]
+        },
+        {
+          "id": "touchpad-task-view",
+          "label": "See every open window",
+          "answer": [{ "text": "Three-finger swipe up" }],
+          "detail": [{ "text": "Some of these need a precision touchpad, as most laptops have. Three- and four-finger gestures can be changed in Settings > Bluetooth & devices > Touchpad." }]
+        },
+        {
+          "id": "touchpad-desktop",
+          "label": "Show the desktop",
+          "answer": [{ "text": "Three-finger swipe down" }]
+        },
+        {
+          "id": "touchpad-switch-apps",
+          "label": "Switch between open windows",
+          "answer": [{ "text": "Three-finger swipe, left or right" }]
+        },
+        {
+          "id": "touchpad-desktops",
+          "label": "Switch desktop",
+          "answer": [{ "text": "Four-finger swipe, left or right" }]
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "System and troubleshooting",
+      "entries": [
+        {
+          "id": "task-manager",
+          "label": "Task Manager, to close an app that won't respond",
+          "alt": ["Force quit", "End task"],
+          "answer": [{ "keys": ["Ctrl", "Shift", "Esc"] }],
+          "detail": [{ "text": "Select the app under Processes, then End task." }]
+        },
+        {
+          "id": "ctrl-alt-delete",
+          "label": "Security screen: lock, switch user, sign out, change password",
+          "answer": [{ "keys": ["Ctrl", "Alt", "Delete"] }],
+          "detail": [{ "text": "Also has Task Manager, and a power button in the bottom corner. It still works when the rest of Windows seems stuck." }]
+        },
+        {
+          "id": "restart-graphics",
+          "label": "Restart the graphics driver after a black or frozen screen",
+          "answer": [{ "keys": ["Win", "Ctrl", "Shift", "B"] }],
+          "detail": [{ "text": "The screen goes black for a second or two and you may hear a beep. Open apps stay open. It may do nothing in a virtual machine or remote session." }]
+        },
+        {
+          "id": "about-pc",
+          "label": "About this PC: name, processor, memory, Windows version",
+          "alt": ["System information"],
+          "answer": [{ "keys": ["Win", "Pause"] }],
+          "detail": [{ "text": "Opens Settings > System > About. Many laptops have no Pause key: type winver in Win+R to see the Windows version and build instead." }]
+        },
+        {
+          "id": "second-screen",
+          "label": "Choose how to use a second screen or projector",
+          "answer": [{ "keys": ["Win", "P"] }],
+          "detail": [
+            { "text": "PC screen only, duplicate, extend or second screen only. Win+K casts to a wireless display." },
+            { "keys": ["Win", "K"] }
+          ]
+        },
+        {
+          "id": "sound-output",
+          "label": "Choose the speakers or headphones, and the volume mixer",
+          "answer": [{ "keys": ["Win", "Ctrl", "V"] }]
+        },
+        {
+          "id": "quick-assist",
+          "label": "Quick Assist, to give or get help remotely",
+          "answer": [{ "keys": ["Win", "Ctrl", "Q"] }],
+          "detail": [{ "text": "Only let someone you know and trust connect to your PC." }]
+        },
+        {
+          "id": "shut-down",
+          "label": "Shut down or restart from the keyboard",
+          "answer": [{ "keys": ["Win", "D"] }, { "text": "then" }, { "keys": ["Alt", "F4"] }],
+          "detail": [{ "text": "Alt+F4 on the desktop asks whether to shut down, restart, sign out or sleep. Choose with the arrow keys, then press Enter." }]
+        },
+        {
+          "id": "force-off",
+          "label": "Turn off a PC that won't respond",
+          "answer": [{ "text": "Press and hold the power button until it switches off" }],
+          "detail": [{ "text": "Usually about 5 to 10 seconds. Anything unsaved is lost, so try Ctrl+Alt+Delete first." }]
+        },
+        {
+          "id": "show-password",
+          "label": "Show the password you're typing on the sign-in screen",
+          "answer": [{ "keys": ["Alt", "F8"] }]
+        }
+      ]
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility",
+      "entries": [
+        {
+          "id": "accessibility-settings",
+          "label": "Accessibility settings",
+          "alt": ["Ease of Access"],
+          "answer": [{ "keys": ["Win", "U"] }]
+        },
+        {
+          "id": "magnifier",
+          "label": "Magnifier: turn on and zoom in, or zoom out",
+          "answer": [{ "keys": ["Win", "+"] }, { "keys": ["Win", "-"] }],
+          "detail": [
+            { "text": "Win+Esc turns Magnifier off. While it's on, Ctrl+Alt and the mouse wheel zooms, and Ctrl+Alt with the arrow keys moves around." },
+            { "keys": ["Win", "Esc"] }
+          ]
+        },
+        {
+          "id": "magnifier-views",
+          "label": "Magnifier: full screen, docked or lens view",
+          "answer": [{ "keys": ["Ctrl", "Alt", "F"] }, { "keys": ["Ctrl", "Alt", "D"] }, { "keys": ["Ctrl", "Alt", "L"] }],
+          "detail": [
+            { "text": "Ctrl+Alt+M moves through the three in turn. Ctrl+Alt+I inverts the colours while Magnifier is on." },
+            { "keys": ["Ctrl", "Alt", "I"] }
+          ]
+        },
+        {
+          "id": "narrator",
+          "label": "Narrator screen reader, on or off",
+          "answer": [{ "keys": ["Win", "Ctrl", "Enter"] }],
+          "detail": [
+            { "text": "Win+Ctrl+N opens Narrator's settings. Ctrl on its own stops it reading." },
+            { "keys": ["Win", "Ctrl", "N"] }
+          ]
+        },
+        {
+          "id": "contrast-themes",
+          "label": "High-contrast colours on or off",
+          "alt": ["Contrast themes", "High contrast"],
+          "answer": [{ "keys": ["Left Alt", "Left Shift", "PrtScn"] }]
+        },
+        {
+          "id": "colour-filters",
+          "label": "Colour filters on or off, such as greyscale or for colour blindness",
+          "answer": [{ "keys": ["Win", "Ctrl", "C"] }],
+          "detail": [{ "text": "Works only once the shortcut is turned on, in Settings > Accessibility > Colour filters." }]
+        },
+        {
+          "id": "sticky-keys",
+          "label": "Sticky Keys: press Ctrl, Alt, Shift or Win one at a time",
+          "answer": [{ "text": "Press Shift five times" }],
+          "detail": [{ "text": "Windows asks before turning it on. Do the same again to turn it off." }]
+        },
+        {
+          "id": "filter-keys",
+          "label": "Filter Keys: ignore brief or repeated key presses",
+          "answer": [{ "text": "Hold the right Shift for eight seconds" }]
+        },
+        {
+          "id": "toggle-keys",
+          "label": "Toggle Keys: beep when Caps Lock, Num Lock or Scroll Lock is pressed",
+          "answer": [{ "text": "Hold Num Lock for five seconds" }]
+        },
+        {
+          "id": "mouse-keys",
+          "label": "Mouse Keys: move the pointer with the number pad",
+          "answer": [{ "keys": ["Left Alt", "Left Shift", "Num Lock"] }]
+        },
+        {
+          "id": "on-screen-keyboard",
+          "label": "On-screen keyboard",
+          "answer": [{ "keys": ["Win", "Ctrl", "O"] }]
+        }
+      ]
+    }
+  ]
+}

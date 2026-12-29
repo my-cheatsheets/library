@@ -1,0 +1,27 @@
+{
+  "group": "Computing",
+  "licence": "CC-BY-4.0",
+  "credits": [],
+  "preview": [
+    "search",
+    "file-explorer",
+    "lock",
+    "switch-windows",
+    "snap-layouts",
+    "new-desktop",
+    "snip",
+    "screenshot-window",
+    "copy-text-from-screen",
+    "clipboard-history",
+    "emoji",
+    "word-left",
+    "select-word",
+    "undo",
+    "find",
+    "rename",
+    "copy-as-path",
+    "reopen-tab",
+    "touchpad-task-view",
+    "task-manager"
+  ]
+}

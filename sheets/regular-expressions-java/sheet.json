@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "c8da0623-6ef0-4017-8c9e-53971924f4d0",
   "title": "Regular Expressions: Java",
   "description": "Regex syntax in Java's java.util.regex, as used by Kotlin, Scala, Groovy and JetBrains IDEs. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Java lacks are listed as not supported.",
   "tags": [

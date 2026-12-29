@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "0bf6bbfa-6f32-44eb-9311-8fc5fdeff79c",
   "title": "Markdown: GitHub",
   "description": "Formatting in GitHub Flavored Markdown, for READMEs, issues, pull requests, wikis and gists. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features GitHub lacks are listed as not supported.",
   "tags": [

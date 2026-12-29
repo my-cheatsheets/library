@@ -100,7 +100,7 @@ When the festival announces more acts, or the days and stages:
 node <skill>/scripts/build.mjs --festival download-2027 --out "<folder>/<sheet.file>" --previous "<the previous sheet>"
 ```
 
-- `--out <file>` is the sheet to write. Use the file name in `lineup.json`'s `sheet.file`.
+- `--out <file>` is the sheet to write. Use the file name in `lineup.json`'s `sheet.file`. A build keeps the ID of the sheet it writes over, so importing the new sheet on the website or in the app offers to replace the old one. Write over the last sheet, not to somewhere new, or it's a sheet of its own.
 - `--previous <sheet>` lists what changed since then: acts added, removed or moved section, and entries changed.
 - `--validator <file>` uses a copy of `validate.mjs` already fetched. Otherwise it fetches <https://my-cheatsheets.com/validate.mjs> and checks the sheet with it before writing, so it always follows the format's current rules.
 

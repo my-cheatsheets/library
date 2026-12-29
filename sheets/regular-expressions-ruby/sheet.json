@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "87ab9dab-02fa-4303-aef5-c02616ad2030",
   "title": "Regular Expressions: Ruby",
   "description": "Regex syntax in Ruby, whose engine is Onigmo. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Ruby lacks are listed as not supported.",
   "tags": [

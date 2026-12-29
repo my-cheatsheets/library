@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "4675b401-42ee-4222-ab6b-e00c4f6fc897",
   "title": "Regular Expressions: POSIX BRE",
   "description": "Regex syntax in POSIX basic regular expressions (BRE), as used by grep and sed without -E. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features POSIX BRE lacks are listed as not supported.",
   "tags": [

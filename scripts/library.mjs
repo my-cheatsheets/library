@@ -51,6 +51,8 @@ export function checkLibrary(root, validator) {
     problems.push(`${GROUPS_FILE} is missing. It lists the library's groups.`);
   }
   const folder = join(root, "sheets");
+  // Each sheet's ID, by the folder of the first sheet to have it, as each needs one of its own (spec 75).
+  const owners = new Map();
   let names;
   try {
     names = readdirSync(folder).filter((name) => !name.startsWith("."));
@@ -83,6 +85,14 @@ export function checkLibrary(root, validator) {
       const result = validator.validate(text);
       if (result.valid) {
         sheet = result.sheet;
+        // The validator checks an ID's form. The library needs one in every sheet, and each its own.
+        if (sheet.id === undefined) {
+          problems.push(`${place}/${SHEET_FILE}: the ID is missing. Add an "id" straight after the "schemaVersion", with a UUID made with: node -p "crypto.randomUUID()"`);
+        } else if (owners.has(sheet.id)) {
+          problems.push(`${place}/${SHEET_FILE}: the ID is the same as in sheets/${owners.get(sheet.id)}/${SHEET_FILE}. Each sheet needs an ID of its own, so give whichever of the two isn't in the library yet a new one, made with: node -p "crypto.randomUUID()"`);
+        } else {
+          owners.set(sheet.id, id);
+        }
       } else {
         let parsed = null;
         try {
@@ -113,6 +123,18 @@ export function checkLibrary(root, validator) {
   }
   if (names.length === 0) problems.push("There are no sheets.");
   return { problems, sheets };
+}
+
+/**
+ * What's wrong with the sheets' IDs, compared with the IDs they had at `ref`, such as
+ * origin/main, as a sheet's ID never changes (spec 75). `sheets` are the sheets that
+ * passed checkLibrary, and `before` holds their IDs then, by folder. A sheet new since
+ * then, or one with no ID then, isn't in it, so has nothing to differ from.
+ */
+export function changedIdProblems(sheets, before, ref) {
+  return sheets
+    .filter(({ id, sheet }) => before.has(id) && before.get(id) !== sheet.id)
+    .map(({ id, sheet }) => `sheets/${id}/${SHEET_FILE}: the ID was ${before.get(id)} at ${ref}, and is now ${sheet.id}. A sheet's ID never changes, as the website and the app know the sheet by it, so put ${before.get(id)} back.`);
 }
 
 /**

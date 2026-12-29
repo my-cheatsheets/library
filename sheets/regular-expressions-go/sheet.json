@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "510f4d49-5d6f-46a2-b84b-5f0c09c6a86c",
   "title": "Regular Expressions: Go",
   "description": "Regex syntax in Go's regexp package, with the same syntax as RE2, Google Sheets and BigQuery. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Go lacks are listed as not supported.",
   "tags": [

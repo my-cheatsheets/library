@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "a3acf489-e01b-4636-abb5-7dc171fbdbfa",
   "title": "Regular Expressions: Rust",
   "description": "Regex syntax in Rust's regex crate, as used by ripgrep. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Rust lacks are listed as not supported.",
   "tags": [

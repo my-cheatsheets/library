@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "316d4e27-08b4-40ce-b11a-38d45a47c0e1",
   "title": "Regular Expressions: JavaScript",
   "description": "Regex syntax in JavaScript (ECMAScript), as used by TypeScript, Node.js, Deno, Bun and browsers. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features JavaScript lacks are listed as not supported.",
   "tags": [

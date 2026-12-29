@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "e8100f9a-4d76-4229-9b95-a422495f775e",
   "title": "Regular Expressions: Python",
   "description": "Regex syntax in Python's re module. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features Python lacks are listed as not supported.",
   "tags": [

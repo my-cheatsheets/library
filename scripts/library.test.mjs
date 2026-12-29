@@ -2,12 +2,13 @@
 // They use a small stand-in for validate.mjs, so they test the check itself,
 // not the sheet format. CI also runs the check on the real sheets, with the
 // real validator.
+import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { checkAbout, checkGroups, checkLibrary, LICENCES, previewFile, previewProblems } from "./library.mjs";
+import { changedIdProblems, checkAbout, checkGroups, checkLibrary, LICENCES, previewFile, previewProblems } from "./library.mjs";
 
 /** Accepts any JSON object with a title. Refuses others, with a described error. */
 const validator = {
@@ -48,19 +49,22 @@ function library(files) {
 
 const knots = { title: "Knots", sections: ["a", "b", "c"].map((id) => ({ title: id, entries: [1, 2, 3, 4].map((n) => ({ id: `${id}${n}`, answer: [] })) })) };
 const preview = ["a1", "b1", "c1"];
-const goodSheet = JSON.stringify(knots);
+/** Each folder's sheet has an ID of its own, as every sheet needs (spec 75), made here from the folder's name. */
+const idOf = (name) => `00000000-0000-4000-8000-${createHash("sha256").update(name).digest("hex").slice(0, 12)}`;
+const sheetFor = (name) => JSON.stringify({ ...knots, id: idOf(name) });
+const goodSheet = sheetFor("knots");
 const goodGroups = JSON.stringify(["Hobbies", "Geography"]);
 const goodAbout = JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
 const aboutIn = (group) => JSON.stringify({ group, licence: "CC-BY-4.0", credits: [], preview });
-const good = (id) => ({ [`sheets/${id}/sheet.json`]: goodSheet, [`sheets/${id}/about.json`]: goodAbout });
+const good = (id) => ({ [`sheets/${id}/sheet.json`]: sheetFor(id), [`sheets/${id}/about.json`]: goodAbout });
 
 describe("checkLibrary", () => {
   it("passes good sheets, sorted by ID, with their bytes, sheet and about", () => {
     const { problems, sheets } = checkLibrary(library({ ...good("knots"), ...good("bends") }), validator);
     assert.deepEqual(problems, []);
     assert.deepEqual(sheets.map((s) => s.id), ["bends", "knots"]);
-    assert.equal(sheets[0].raw.toString("utf8"), goodSheet);
-    assert.deepEqual(sheets[0].sheet, knots);
+    assert.equal(sheets[0].raw.toString("utf8"), sheetFor("bends"));
+    assert.deepEqual(sheets[0].sheet, { ...knots, id: idOf("bends") });
     assert.deepEqual(sheets[0].about, { group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview });
   });
 
@@ -122,6 +126,18 @@ describe("checkLibrary", () => {
     assert.deepEqual(problems, ["sheets/knots/sheet.json: The sheet: the title is missing."]);
     const broken = checkLibrary(library({ ...good("knots"), "sheets/knots/sheet.json": "{ nope" }), validator);
     assert.deepEqual(broken.problems, ["sheets/knots/sheet.json: this isn't valid JSON."]);
+  });
+
+  it("refuses a sheet with no ID, saying how to make one (spec 75)", () => {
+    const { problems, sheets } = checkLibrary(library({ ...good("knots"), "sheets/knots/sheet.json": JSON.stringify(knots) }), validator);
+    assert.deepEqual(problems, ['sheets/knots/sheet.json: the ID is missing. Add an "id" straight after the "schemaVersion", with a UUID made with: node -p "crypto.randomUUID()"']);
+    assert.equal(sheets.length, 0);
+  });
+
+  it("refuses a sheet with the same ID as one before it, naming that one, which passes (spec 75)", () => {
+    const { problems, sheets } = checkLibrary(library({ ...good("bends"), ...good("flags"), ...good("knots"), "sheets/knots/sheet.json": sheetFor("bends") }), validator);
+    assert.deepEqual(problems, ['sheets/knots/sheet.json: the ID is the same as in sheets/bends/sheet.json. Each sheet needs an ID of its own, so give whichever of the two isn\'t in the library yet a new one, made with: node -p "crypto.randomUUID()"']);
+    assert.deepEqual(sheets.map((s) => s.id), ["bends", "flags"]);
   });
 
   it("names the about.json with a problem", () => {
@@ -199,7 +215,7 @@ describe("previewProblems", () => {
   });
 
   it("is named with its file by checkLibrary", () => {
-    const sheet = JSON.stringify({ title: "Knots", ...sheetOf(8, 8, 8) });
+    const sheet = JSON.stringify({ id: idOf("knots"), title: "Knots", ...sheetOf(8, 8, 8) });
     const check = (preview) => checkLibrary(library({ "sheets/knots/sheet.json": sheet, "sheets/knots/about.json": JSON.stringify({ group: "Hobbies", licence: "CC-BY-4.0", credits: [], preview }) }), validator);
     assert.deepEqual(check(["s1-1", "s2-1", "s3-1"]).problems, []);
     const bad = check(["s1-1", "s2-1", "s9-1"]);
@@ -208,6 +224,21 @@ describe("previewProblems", () => {
     const missing = check(undefined);
     assert.match(missing.problems[0], /^sheets\/knots\/about.json: the preview is missing\./);
     assert.equal(missing.sheets.length, 0);
+  });
+});
+
+describe("changedIdProblems", () => {
+  const checked = (id, uuid) => ({ id, sheet: { ...knots, id: uuid } });
+  const before = new Map([["knots", idOf("knots")]]);
+
+  it("refuses a sheet whose ID has changed since then, giving both (spec 75)", () => {
+    assert.deepEqual(changedIdProblems([checked("knots", idOf("bends"))], before, "origin/main"), [
+      `sheets/knots/sheet.json: the ID was ${idOf("knots")} at origin/main, and is now ${idOf("bends")}. A sheet's ID never changes, as the website and the app know the sheet by it, so put ${idOf("knots")} back.`
+    ]);
+  });
+
+  it("passes a sheet whose ID is the same, and one with no ID then, such as a new one", () => {
+    assert.deepEqual(changedIdProblems([checked("bends", idOf("bends")), checked("knots", idOf("knots"))], before, "origin/main"), []);
   });
 });
 

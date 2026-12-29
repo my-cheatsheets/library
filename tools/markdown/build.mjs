@@ -4,6 +4,7 @@
 // Edit the text here, not the JSON. Checks that every feature covers all ten flavours
 // once, then validates each sheet if the validator is there (it defaults to validate.mjs
 // in the library's folder).
+import { randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -701,9 +702,13 @@ const validator = existsSync(validatorPath) ? (await import(pathToFileURL(valida
 if (!validator) console.log(`Not validated: no validator at ${validatorPath}`);
 
 function write(dir, data) {
-  const text = JSON.stringify(data, null, 2) + '\n';
+  // The sheet's ID is made once, then kept, so a build never changes it (spec 75).
+  const sheetPath = join(dir, 'sheet.json');
+  const { id = randomUUID() } = existsSync(sheetPath) ? JSON.parse(readFileSync(sheetPath, 'utf8')) : {};
+  const { schemaVersion, ...rest } = data;
+  const text = JSON.stringify({ schemaVersion, id, ...rest }, null, 2) + '\n';
   mkdirSync(dir, { recursive: true });
-  writeFileSync(join(dir, 'sheet.json'), text);
+  writeFileSync(sheetPath, text);
   // The preview is picked by hand, in about.json, so a build keeps it.
   const aboutPath = join(dir, 'about.json');
   const { preview } = existsSync(aboutPath) ? JSON.parse(readFileSync(aboutPath, 'utf8')) : {};

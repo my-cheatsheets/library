@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "5fb8e6c8-a995-4a57-bff6-88160796413f",
   "title": "Regular Expressions: .NET",
   "description": "Regex syntax in .NET's System.Text.RegularExpressions, as used by C#, F#, VB.NET and PowerShell. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features .NET lacks are listed as not supported.",
   "tags": [

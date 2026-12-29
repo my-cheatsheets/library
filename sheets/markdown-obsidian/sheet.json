@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "7d2e8c28-7821-4881-a19a-e31ca1776ebd",
   "title": "Markdown: Obsidian",
   "description": "Formatting in Obsidian notes, with wikilinks, callouts, embeds and tags. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features Obsidian lacks are listed as not supported.",
   "tags": [

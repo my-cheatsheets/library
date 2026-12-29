@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "c1244f09-e83b-4e49-bcdb-abeecfb0a969",
   "title": "Regular Expressions: PCRE and Perl",
   "description": "Regex syntax in PCRE2 and Perl, as used by PHP, grep -P, Excel and R with perl = TRUE. Characters, classes, anchors, repeats, groups, flags and replacements, with ready-made patterns and code. Features PCRE and Perl lacks are listed as not supported.",
   "tags": [

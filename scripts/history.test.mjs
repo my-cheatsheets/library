@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { after, describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { historyVersions } from "./history.mjs";
+import { historyVersions, idsAt } from "./history.mjs";
 
 const hash = (data) => createHash("sha256").update(data).digest("hex");
 const folders = [];
@@ -125,5 +125,23 @@ describe("historyVersions", () => {
     const shallow = join(temporary(), "clone");
     repo.git("clone", "-q", "--depth", "1", pathToFileURL(repo.root).href, shallow);
     assert.throws(() => historyVersions(shallow), /whole history/);
+  });
+});
+
+describe("idsAt", () => {
+  it("reads each sheet's ID at a commit, leaving out one with no ID, one that isn't JSON, and one that wasn't there (spec 75)", () => {
+    const repo = repository();
+    const id = "3b241101-e2bb-4255-8caf-4136c566a962";
+    repo.write("knots", "sheet.json", JSON.stringify({ id, title: "Knots" }));
+    repo.sheet("bends", "Bends");
+    repo.write("flags", "sheet.json", "{ nope");
+    repo.commit("Add");
+    const then = repo.git("rev-parse", "HEAD").trim();
+    repo.write("knots", "sheet.json", JSON.stringify({ id: "another", title: "Knots" }));
+    repo.write("hitches", "sheet.json", JSON.stringify({ id, title: "Hitches" }));
+    repo.commit("Change");
+    assert.deepEqual(idsAt(repo.root, then), new Map([["knots", id]]));
+    assert.deepEqual(idsAt(repo.root, "main"), new Map([["hitches", id], ["knots", "another"]]));
+    assert.throws(() => idsAt(repo.root, "nope"));
   });
 });

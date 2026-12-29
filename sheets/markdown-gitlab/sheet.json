@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "c57bdcce-00f8-4b77-ab72-b59cf389748c",
   "title": "Markdown: GitLab",
   "description": "Formatting in GitLab Flavored Markdown, for READMEs, issues, merge requests and wikis. Text, headings, lists, links, images, code, quotes and tables, each with what you type. Features GitLab lacks are listed as not supported.",
   "tags": [

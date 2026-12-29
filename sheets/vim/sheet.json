@@ -1,0 +1,3585 @@
+{
+  "schemaVersion": 1,
+  "title": "Vim",
+  "description": "How to get out, then modes, moving, editing, text objects, searching and replacing, windows, registers, macros and settings. For Vim 9.2, with notes where Neovim 0.12 differs.",
+  "tags": [
+    "neovim",
+    "text editor",
+    "keyboard shortcuts",
+    "linux",
+    "developer",
+    "terminal"
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "keys-in-turn",
+          "label": "Keys pressed in turn",
+          "alt": [
+            "dw"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Press d, then w. Vim's keys are case-sensitive, and a capital letter, such as G, means Shift and that letter."
+            }
+          ]
+        },
+        {
+          "id": "keys-together",
+          "label": "Keys pressed together",
+          "alt": [
+            "Ctrl-d",
+            "control"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "d"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Hold Ctrl and press d. Case doesn't matter with Ctrl: Ctrl + d and Ctrl + D are the same."
+            }
+          ]
+        },
+        {
+          "id": "placeholders",
+          "label": "Words in braces",
+          "alt": [
+            "{char}",
+            "{motion}"
+          ],
+          "answer": [
+            {
+              "text": "{char} means a character of your choice"
+            }
+          ],
+          "detail": [
+            {
+              "text": "{motion} means any key that moves the cursor, from the Moving section, such as w or $."
+            },
+            {
+              "text": "Registers and marks are shown as a, but can be any letter from a to z."
+            }
+          ]
+        },
+        {
+          "id": "colon-commands",
+          "label": "Commands starting with a colon",
+          "alt": [
+            "ex commands",
+            "command line"
+          ],
+          "answer": [
+            {
+              "text": "Type them, then press Enter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In normal mode, : opens a command line at the bottom of the screen. Esc cancels a half-typed command, and ↑ and ↓ step through earlier ones. Tab completes command and file names."
+            }
+          ]
+        },
+        {
+          "id": "versions",
+          "label": "Versions",
+          "alt": [
+            "nvim",
+            "neovim"
+          ],
+          "answer": [
+            {
+              "text": "Vim 9.2 and Neovim 0.12"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Nearly everything here works the same in both, and in older versions. Where Neovim differs, the entry says so."
+            },
+            {
+              "text": "Everything is built in: no plugins needed."
+            }
+          ]
+        },
+        {
+          "id": "help",
+          "label": "Built-in help",
+          "alt": [
+            "vimtutor",
+            "tutorial",
+            ":Tutor"
+          ],
+          "answer": [
+            {
+              "text": ":help"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Add a topic to jump to it: a key, a command or a setting, in quotes."
+            },
+            {
+              "code": {
+                "text": ":help dd",
+                "language": "vim"
+              }
+            },
+            {
+              "code": {
+                "text": ":help :wq",
+                "language": "vim"
+              }
+            },
+            {
+              "code": {
+                "text": ":help 'number'",
+                "language": "vim"
+              }
+            },
+            {
+              "text": ":q closes the help. For a 30-minute lesson, run vimtutor in a terminal, or :Tutor in Vim 9.2 or Neovim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "getting-out",
+      "title": "Getting out (and started)",
+      "entries": [
+        {
+          "id": "quit-without-saving",
+          "label": "Quit without saving",
+          "alt": [
+            "exit",
+            "abandon",
+            "how to quit vim",
+            "stuck"
+          ],
+          "answer": [
+            {
+              "text": ":q!"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Throws away every change since the file was last saved. If the letters appear in the text instead, press Esc first."
+            },
+            {
+              "text": "With several files open, :qa! quits them all."
+            }
+          ]
+        },
+        {
+          "id": "save-and-quit",
+          "label": "Save and quit",
+          "alt": [
+            "write and quit",
+            "exit",
+            ":x"
+          ],
+          "answer": [
+            {
+              "text": ":wq"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":x does the same, but saves only if something changed, so the file's date stays the same otherwise."
+            }
+          ]
+        },
+        {
+          "id": "save-and-quit-zz",
+          "label": "Save and quit, without a colon",
+          "alt": [
+            "ZZ"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Z",
+                "then",
+                "Z"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as :x: it saves if there are changes, then quits."
+            }
+          ]
+        },
+        {
+          "id": "quit-zq",
+          "label": "Quit without saving, without a colon",
+          "alt": [
+            "ZQ"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Z",
+                "then",
+                "Q"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as :q!."
+            }
+          ]
+        },
+        {
+          "id": "escape",
+          "label": "Back to normal mode",
+          "alt": [
+            "escape",
+            "Ctrl-[",
+            "stop typing"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Esc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Press it whenever you're not sure which mode you're in. Pressing it again does no harm."
+            },
+            {
+              "text": "Ctrl + [ does the same, which helps on keyboards without an Esc key."
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "label": "Save",
+          "alt": [
+            "write",
+            ":saveas"
+          ],
+          "answer": [
+            {
+              "text": ":w"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":w and a file name saves a copy under that name and keeps editing this one, unless the file has no name yet, when it takes that one."
+            },
+            {
+              "text": ":saveas and a name saves it under the new name and carries on editing that."
+            }
+          ]
+        },
+        {
+          "id": "quit",
+          "label": "Quit",
+          "alt": [
+            "exit",
+            "close"
+          ],
+          "answer": [
+            {
+              "text": ":q"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It refuses if there are unsaved changes, with \"E37: No write since last change\". Then save with :w, or quit without saving with :q!."
+            },
+            {
+              "text": "With the window split, it closes only the current window."
+            }
+          ]
+        },
+        {
+          "id": "quit-all",
+          "label": "Save everything and quit",
+          "alt": [
+            ":qa",
+            ":xa",
+            "quit all"
+          ],
+          "answer": [
+            {
+              "text": ":wqa"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":qa quits every file and window, and refuses if any has unsaved changes."
+            }
+          ]
+        },
+        {
+          "id": "git-commit",
+          "label": "Write a Git commit message",
+          "alt": [
+            "git",
+            "commit message",
+            "COMMIT_EDITMSG"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "Press i and type the message",
+                "Press Esc",
+                "Type :wq and press Enter"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Git ignores the lines that start with #."
+            },
+            {
+              "text": "To cancel the commit, quit with :cq instead. Saving a message with no lines left in it also cancels it."
+            }
+          ]
+        },
+        {
+          "id": "quit-error",
+          "label": "Quit and cancel what opened Vim",
+          "alt": [
+            "cancel commit",
+            "abort"
+          ],
+          "answer": [
+            {
+              "text": ":cq"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Quits without saving and tells the program that opened Vim that something went wrong, so Git cancels the commit it was waiting for."
+            }
+          ]
+        },
+        {
+          "id": "mode-normal",
+          "label": "Normal mode",
+          "alt": [
+            "command mode",
+            "modes"
+          ],
+          "answer": [
+            {
+              "text": "Where Vim starts: keys are commands"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every key moves the cursor or changes the text, so typing words here does strange things. Undo them with u."
+            },
+            {
+              "text": "The bottom line is blank in normal mode. It shows -- INSERT -- or -- VISUAL -- in those modes."
+            }
+          ]
+        },
+        {
+          "id": "mode-insert",
+          "label": "Insert mode",
+          "alt": [
+            "typing",
+            "edit mode",
+            "modes"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "i"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keys type text, as in any other editor, until you press Esc. The arrow keys and Backspace work as usual."
+            }
+          ]
+        },
+        {
+          "id": "mode-visual",
+          "label": "Visual mode",
+          "alt": [
+            "select",
+            "modes"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "v"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Select text by moving the cursor, then act on it with a key such as d to delete or y to copy."
+            }
+          ]
+        },
+        {
+          "id": "mode-command-line",
+          "label": "Command-line mode",
+          "alt": [
+            "modes"
+          ],
+          "answer": [
+            {
+              "keys": [
+                ":"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Type a command at the bottom of the screen, such as :w, and press Enter. / and ? open it for a search."
+            }
+          ]
+        },
+        {
+          "id": "ctrl-c",
+          "label": "Ctrl + c doesn't quit",
+          "alt": [
+            "Ctrl-c",
+            "interrupt"
+          ],
+          "answer": [
+            {
+              "text": "Type :qa! and press Enter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "In normal mode, Ctrl + c only shows a reminder of how to quit. Elsewhere it cancels what you were doing, like Esc."
+            }
+          ]
+        },
+        {
+          "id": "ctrl-z",
+          "label": "Vim vanished after Ctrl + z",
+          "alt": [
+            "Ctrl-z",
+            "suspend",
+            "background"
+          ],
+          "answer": [
+            {
+              "text": "Type fg in the terminal"
+            }
+          ],
+          "detail": [
+            {
+              "text": "On Linux and macOS, Ctrl + z puts Vim in the background, with your changes safe. fg brings it back."
+            }
+          ]
+        },
+        {
+          "id": "recording",
+          "label": "\"recording @a\" at the bottom",
+          "alt": [
+            "macro",
+            "recording"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "q"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "You pressed q and a letter, which records a macro. Press q again to stop. Nothing is lost."
+            }
+          ]
+        },
+        {
+          "id": "command-window",
+          "label": "A window of old commands",
+          "alt": [
+            "q:",
+            "cmdwin",
+            "command-line window"
+          ],
+          "answer": [
+            {
+              "text": ":q"
+            }
+          ],
+          "detail": [
+            {
+              "text": "That's the command-line window, which q: opens, often when :q was meant. :q closes it."
+            }
+          ]
+        },
+        {
+          "id": "ex-mode",
+          "label": "\"Entering Ex mode\"",
+          "alt": [
+            "Q",
+            "gQ",
+            "ex mode"
+          ],
+          "answer": [
+            {
+              "text": "Type visual and press Enter"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Q, or gQ, opens Ex mode, which runs one command after another with no screen of text. visual goes back to normal mode."
+            },
+            {
+              "text": "Vim's defaults and Neovim's change Q to do something else, so this is rare."
+            }
+          ]
+        },
+        {
+          "id": "swap-file",
+          "label": "\"Found a swap file\"",
+          "alt": [
+            ".swp",
+            "ATTENTION",
+            "recover",
+            "E325"
+          ],
+          "answer": [
+            {
+              "text": "Press o to open it read-only, or q to quit"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Vim keeps unsaved changes in a .swp file beside the file. Finding one means the file is open somewhere else, or Vim closed without saving."
+            },
+            {
+              "text": "If it's open in another terminal, go back to that one. After a crash, r recovers the unsaved changes: check them and save, then reopen the file and press d to delete the old .swp file."
+            },
+            {
+              "text": "Neovim skips the question, and edits the file anyway, when the swap file belongs to a Neovim that's still running."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moving",
+      "title": "Moving",
+      "entries": [
+        {
+          "id": "left",
+          "label": "Left",
+          "alt": [
+            "arrow",
+            "cursor"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "h"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The arrow keys work too. h, j, k and l keep your fingers on the home row. 5h moves five characters."
+            }
+          ]
+        },
+        {
+          "id": "down",
+          "label": "Down",
+          "alt": [
+            "arrow",
+            "cursor"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "j"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "5j moves down five lines."
+            }
+          ]
+        },
+        {
+          "id": "up",
+          "label": "Up",
+          "alt": [
+            "arrow",
+            "cursor"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "k"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "5k moves up five lines."
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "label": "Right",
+          "alt": [
+            "arrow",
+            "cursor"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "l"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "5l moves five characters."
+            }
+          ]
+        },
+        {
+          "id": "word-forward",
+          "label": "Next word",
+          "alt": [
+            "W",
+            "WORD"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Punctuation counts as a word of its own. W moves to the next WORD instead: anything between spaces, so W skips foo.bar(x) in one go."
+            }
+          ]
+        },
+        {
+          "id": "word-back",
+          "label": "Back a word",
+          "alt": [
+            "B",
+            "previous word"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "b"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "B goes back a WORD, between spaces."
+            }
+          ]
+        },
+        {
+          "id": "word-end",
+          "label": "End of the word",
+          "alt": [
+            "E",
+            "ge"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "e"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "E goes to the end of the WORD, between spaces. ge goes back to the end of the previous word."
+            }
+          ]
+        },
+        {
+          "id": "line-start",
+          "label": "Start of the line",
+          "alt": [
+            "zero",
+            "home",
+            "beginning of line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "0"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The very first column, spaces and all."
+            }
+          ]
+        },
+        {
+          "id": "line-first-char",
+          "label": "First character on the line",
+          "alt": [
+            "caret",
+            "indent"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "^"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Skips the spaces or tabs at the start of the line."
+            }
+          ]
+        },
+        {
+          "id": "line-end",
+          "label": "End of the line",
+          "alt": [
+            "dollar",
+            "end"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "$"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "2$ goes to the end of the next line."
+            }
+          ]
+        },
+        {
+          "id": "first-line",
+          "label": "First line",
+          "alt": [
+            "gg",
+            "top",
+            "start of file",
+            "beginning of file"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "g",
+                "then",
+                "g"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "With a count, it goes to that line: 42gg goes to line 42."
+            }
+          ]
+        },
+        {
+          "id": "last-line",
+          "label": "Last line",
+          "alt": [
+            "bottom",
+            "end of file"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "G"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "With a count, it goes to that line: 42G goes to line 42."
+            }
+          ]
+        },
+        {
+          "id": "go-to-line",
+          "label": "Go to a line",
+          "alt": [
+            "line number",
+            "goto",
+            "Ctrl-g"
+          ],
+          "answer": [
+            {
+              "text": ":42"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Goes to line 42. Ctrl + g shows the file's name, how many lines it has and how far through it the cursor is."
+            }
+          ]
+        },
+        {
+          "id": "matching-bracket",
+          "label": "Matching bracket",
+          "alt": [
+            "brace",
+            "parenthesis",
+            "matchit"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "%"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "On a (, [ or {, jumps to its partner, and back again. Elsewhere on a line, it jumps from the next bracket to the right."
+            },
+            {
+              "text": "Neovim's % also jumps between pairs of words such as if and end in many languages. Vim does this after packadd! matchit in the vimrc."
+            },
+            {
+              "text": "With a count, it goes that far through the file: 50% goes halfway."
+            }
+          ]
+        },
+        {
+          "id": "find-char",
+          "label": "Next {char} on the line",
+          "alt": [
+            "f{char}",
+            "F",
+            "find",
+            ";",
+            ","
+          ],
+          "answer": [
+            {
+              "keys": [
+                "f",
+                "then",
+                "{char}"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "fx moves onto the next x on the line. F looks to the left instead."
+            },
+            {
+              "text": "; repeats the last f, F, t or T, and , repeats it in the other direction."
+            }
+          ]
+        },
+        {
+          "id": "till-char",
+          "label": "Up to {char} on the line",
+          "alt": [
+            "t{char}",
+            "T",
+            "till"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "t",
+                "then",
+                "{char}"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Stops just before the character, so dt) deletes up to a closing bracket but keeps it. T looks to the left."
+            }
+          ]
+        },
+        {
+          "id": "half-page-down",
+          "label": "Down half a screen",
+          "alt": [
+            "Ctrl-d",
+            "scroll",
+            "page down"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "d"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "half-page-up",
+          "label": "Up half a screen",
+          "alt": [
+            "Ctrl-u",
+            "scroll",
+            "page up"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "u"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "page-down",
+          "label": "Down a whole screen",
+          "alt": [
+            "Ctrl-f",
+            "page down",
+            "Ctrl-b",
+            "scroll"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "f"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ctrl + b goes up a whole screen."
+            }
+          ]
+        },
+        {
+          "id": "centre-line",
+          "label": "Scroll this line to the middle",
+          "alt": [
+            "zz",
+            "center",
+            "zt",
+            "zb"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "z",
+                "then",
+                "z"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "zt scrolls it to the top of the window, and zb to the bottom. The cursor stays on the same text."
+            }
+          ]
+        },
+        {
+          "id": "screen-top",
+          "label": "Top of the screen",
+          "alt": [
+            "M",
+            "L",
+            "high",
+            "middle",
+            "low"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "H"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "M goes to the middle line of the window and L to the bottom."
+            }
+          ]
+        },
+        {
+          "id": "paragraph",
+          "label": "Next paragraph",
+          "alt": [
+            "{",
+            "blank line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "}"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Jumps to the next blank line. { jumps back."
+            }
+          ]
+        },
+        {
+          "id": "set-mark",
+          "label": "Set a mark",
+          "alt": [
+            "ma",
+            "bookmark",
+            "marks"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "m",
+                "then",
+                "a"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ma marks the cursor's place as a. Each file has its own a to z. Capital marks, such as mA, are shared, so 'A jumps back to that file from anywhere."
+            }
+          ]
+        },
+        {
+          "id": "go-to-mark",
+          "label": "Jump to a mark",
+          "alt": [
+            "`a",
+            "backtick",
+            "marks",
+            ":marks"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "`",
+                "then",
+                "a"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "`a goes to the exact place, and 'a to the start of that line. :marks lists them."
+            }
+          ]
+        },
+        {
+          "id": "jump-back",
+          "label": "Back to before the jump",
+          "alt": [
+            "``",
+            "previous position"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "`",
+                "then",
+                "`"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "After a jump, such as G, % or a search, goes back to where you were. '' goes back to that line."
+            }
+          ]
+        },
+        {
+          "id": "jump-list-back",
+          "label": "Back through earlier jumps",
+          "alt": [
+            "Ctrl-o",
+            "jumplist",
+            "Ctrl-i"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "o"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Steps back through the places you jumped from, even in other files. Ctrl + i steps forward again."
+            }
+          ]
+        },
+        {
+          "id": "last-change",
+          "label": "Where you last changed the text",
+          "alt": [
+            "`.",
+            "g;",
+            "changelist"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "`",
+                "then",
+                "."
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "g; steps back through earlier changes, and g, forward again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inserting",
+      "title": "Inserting",
+      "entries": [
+        {
+          "id": "insert",
+          "label": "Insert before the cursor",
+          "alt": [
+            "insert mode"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "i"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Esc goes back to normal mode."
+            }
+          ]
+        },
+        {
+          "id": "append",
+          "label": "Insert after the cursor",
+          "alt": [
+            "append"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "a"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Handy at the end of a line, where i would land before the last character."
+            }
+          ]
+        },
+        {
+          "id": "insert-line-start",
+          "label": "Insert at the start of the line",
+          "alt": [
+            "gI"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "I"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Starts before the first character that isn't a space. gI starts in the very first column."
+            }
+          ]
+        },
+        {
+          "id": "append-line-end",
+          "label": "Insert at the end of the line",
+          "alt": [
+            "append"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "open-below",
+          "label": "New line below",
+          "alt": [
+            "open line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "o"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Opens a line below the cursor's and starts insert mode there."
+            }
+          ]
+        },
+        {
+          "id": "open-above",
+          "label": "New line above",
+          "alt": [
+            "open line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "O"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "insert-last-place",
+          "label": "Insert where you last stopped",
+          "alt": [
+            "gi"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "g",
+                "then",
+                "i"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Goes back to where insert mode last ended, and starts it again."
+            }
+          ]
+        },
+        {
+          "id": "replace-mode",
+          "label": "Type over the text",
+          "alt": [
+            "overwrite",
+            "replace mode"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "R"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each character typed replaces the one under the cursor, until Esc. Backspace brings the old ones back."
+            }
+          ]
+        },
+        {
+          "id": "insert-delete-word",
+          "label": "Delete the word before the cursor while typing",
+          "alt": [
+            "Ctrl-w",
+            "Ctrl-u",
+            "backspace word"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In insert mode. Ctrl + u deletes back to the start of the line."
+            }
+          ]
+        },
+        {
+          "id": "insert-one-command",
+          "label": "One normal command while typing",
+          "alt": [
+            "Ctrl-o"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "o"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Runs one command, such as Ctrl + o then zz to scroll, then goes back to insert mode."
+            }
+          ]
+        },
+        {
+          "id": "complete-word",
+          "label": "Complete a word",
+          "alt": [
+            "Ctrl-n",
+            "autocomplete",
+            "Ctrl-p",
+            "completion"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "n"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In insert mode, offers words from this file and other open ones that start with what you've typed. Ctrl + n and Ctrl + p move down and up the list."
+            }
+          ]
+        },
+        {
+          "id": "insert-register",
+          "label": "Paste while typing",
+          "alt": [
+            "Ctrl-r \"",
+            "paste",
+            "register"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "r",
+                "then",
+                "\""
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In insert mode, Ctrl + r and a register name pastes it: \" is the last copy or delete, + the system clipboard, and a to z your own registers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "title": "Editing",
+      "entries": [
+        {
+          "id": "delete-char",
+          "label": "Delete a character",
+          "alt": [
+            "X",
+            "delete"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "x"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "X deletes the character before the cursor. 5x deletes five."
+            }
+          ]
+        },
+        {
+          "id": "replace-char",
+          "label": "Replace a character",
+          "alt": [
+            "r{char}"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "r",
+                "then",
+                "{char}"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "rx turns the character under the cursor into an x, without leaving normal mode."
+            }
+          ]
+        },
+        {
+          "id": "delete-line",
+          "label": "Delete a line",
+          "alt": [
+            "dd",
+            "cut line",
+            "ddp"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "d"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The line goes into a register, so p puts it back somewhere else. dd then p swaps it with the line below."
+            }
+          ]
+        },
+        {
+          "id": "delete-to-end",
+          "label": "Delete to the end of the line",
+          "alt": [
+            "d$"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "D"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as d$."
+            }
+          ]
+        },
+        {
+          "id": "copy-line",
+          "label": "Copy a line",
+          "alt": [
+            "yy",
+            "yank",
+            "Y",
+            "copy"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "y",
+                "then",
+                "y"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Vim calls copying \"yanking\". In Vim, Y does the same. In Neovim, Y copies to the end of the line instead, as y$ does."
+            }
+          ]
+        },
+        {
+          "id": "paste-after",
+          "label": "Paste after the cursor",
+          "alt": [
+            "put",
+            "paste"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "p"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A whole line goes below the current line, and part of a line goes after the cursor. 3p pastes three times."
+            }
+          ]
+        },
+        {
+          "id": "paste-before",
+          "label": "Paste before the cursor",
+          "alt": [
+            "put",
+            "paste"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "P"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A whole line goes above the current line."
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "label": "Undo",
+          "alt": [
+            "U"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "u"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Keep pressing to go further back. U undoes all the latest changes to one line at once."
+            }
+          ]
+        },
+        {
+          "id": "redo",
+          "label": "Redo",
+          "alt": [
+            "Ctrl-r"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "r"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts back what u undid."
+            }
+          ]
+        },
+        {
+          "id": "repeat",
+          "label": "Repeat the last change",
+          "alt": [
+            "dot",
+            "period"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "."
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Does the last edit again where the cursor is now. After ciw and typing a word, move to another word and press . to change that one too."
+            }
+          ]
+        },
+        {
+          "id": "join-lines",
+          "label": "Join the next line onto this one",
+          "alt": [
+            "gJ",
+            "join"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "J"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts a space between them and removes the next line's indent. gJ joins them exactly as they are."
+            }
+          ]
+        },
+        {
+          "id": "switch-case",
+          "label": "Switch the case of a character",
+          "alt": [
+            "tilde",
+            "uppercase",
+            "lowercase",
+            "gU",
+            "gu"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "~"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Then moves on, so ~~~ switches three. g~w switches a word, gUw makes it upper case and guw lower case."
+            }
+          ]
+        },
+        {
+          "id": "change-line",
+          "label": "Change a whole line",
+          "alt": [
+            "cc",
+            "S",
+            "substitute line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "c"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes the line's text and starts insert mode. Neovim keeps the indent, and so does Vim after :set autoindent. S does the same."
+            }
+          ]
+        },
+        {
+          "id": "change-to-end",
+          "label": "Change to the end of the line",
+          "alt": [
+            "c$"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "C"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The same as c$."
+            }
+          ]
+        },
+        {
+          "id": "substitute-char",
+          "label": "Change a character",
+          "answer": [
+            {
+              "keys": [
+                "s"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes the character under the cursor and starts insert mode."
+            }
+          ]
+        },
+        {
+          "id": "swap-chars",
+          "label": "Swap two characters",
+          "alt": [
+            "xp",
+            "transpose"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "x",
+                "then",
+                "p"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Swaps the character under the cursor with the next one, to fix a typo like \"teh\"."
+            }
+          ]
+        },
+        {
+          "id": "indent-line",
+          "label": "Indent a line",
+          "alt": [
+            ">>",
+            "<<",
+            "shift",
+            "outdent"
+          ],
+          "answer": [
+            {
+              "keys": [
+                ">",
+                "then",
+                ">"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "<< takes it out again. 3>> indents three lines. Each step is shiftwidth: see Settings."
+            }
+          ]
+        },
+        {
+          "id": "reindent",
+          "label": "Fix the indent",
+          "alt": [
+            "==",
+            "format",
+            "gg=G",
+            "auto indent"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "=",
+                "then",
+                "="
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Re-indents the line using the rules for the file's type. gg=G re-indents the whole file."
+            }
+          ]
+        },
+        {
+          "id": "operator-motion",
+          "label": "Operator, then motion",
+          "alt": [
+            "operator",
+            "grammar",
+            "{motion}"
+          ],
+          "answer": [
+            {
+              "text": "An action key, then a key that moves"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The action works on the text the move would cross: d deletes, c changes (deletes then starts insert mode), y copies, > and < indent, gu and gU change the case, and = re-indents."
+            },
+            {
+              "text": "So dw deletes to the next word, c$ changes to the end of the line, and y} copies to the end of the paragraph. Typing the action twice, as in dd or >>, works on the whole line."
+            }
+          ]
+        },
+        {
+          "id": "delete-word",
+          "label": "Delete to the next word",
+          "alt": [
+            "dw"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Deletes from the cursor up to the start of the next word. To delete all of the word the cursor is in, use daw."
+            }
+          ]
+        },
+        {
+          "id": "copy-paragraph",
+          "label": "Copy to the end of the paragraph",
+          "alt": [
+            "y}"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "y",
+                "then",
+                "}"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delete-till",
+          "label": "Delete up to a character",
+          "alt": [
+            "dt{char}",
+            "df"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "t",
+                "then",
+                "{char}"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "dt, deletes up to the next comma, and keeps it. df, deletes the comma too."
+            }
+          ]
+        },
+        {
+          "id": "delete-to-file-end",
+          "label": "Delete to the end of the file",
+          "alt": [
+            "dG",
+            "dgg"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "G"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "dgg deletes to the start of the file."
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "label": "Do it more than once",
+          "alt": [
+            "3dd",
+            "count",
+            "repeat",
+            "number"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "3",
+                "then",
+                "d",
+                "then",
+                "d"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A number before a command repeats it: 3dd deletes three lines, 5j moves down five, and d3w and 3dw both delete three words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-objects",
+      "title": "Text objects",
+      "entries": [
+        {
+          "id": "text-objects",
+          "label": "How text objects work",
+          "alt": [
+            "inner",
+            "around",
+            "text object"
+          ],
+          "answer": [
+            {
+              "text": "An action, then i or a, then the object"
+            }
+          ],
+          "detail": [
+            {
+              "text": "i is inside, and a is around: a takes the space after a word, or the quotes or brackets too."
+            },
+            {
+              "text": "They follow an action such as d, c or y, or select in visual mode. The cursor can be anywhere in the object."
+            }
+          ]
+        },
+        {
+          "id": "inner-word",
+          "label": "A word",
+          "alt": [
+            "ciw",
+            "iw"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "i",
+                "then",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ciw changes the whole word the cursor is in, wherever it is in the word. diw deletes it, and yiw copies it."
+            }
+          ]
+        },
+        {
+          "id": "a-word",
+          "label": "A word and its space",
+          "alt": [
+            "daw",
+            "aw",
+            "iW",
+            "aW"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "a",
+                "then",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "daw deletes the word and the space after it, so the sentence closes up. iW and aW work on a WORD, between spaces."
+            }
+          ]
+        },
+        {
+          "id": "a-paragraph",
+          "label": "A paragraph",
+          "alt": [
+            "dap",
+            "ap",
+            "ip"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "a",
+                "then",
+                "p"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "dap deletes the paragraph and the blank line after it. yip copies the paragraph without it."
+            }
+          ]
+        },
+        {
+          "id": "inner-quotes",
+          "label": "Inside quotes",
+          "alt": [
+            "ci\"",
+            "i\"",
+            "quotes",
+            "string"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "i",
+                "then",
+                "\""
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ci\" changes the text between double quotes. If the cursor is before them, it uses the first pair on the line. i' and i` work with single quotes and backticks."
+            }
+          ]
+        },
+        {
+          "id": "a-quotes",
+          "label": "Quotes and all",
+          "alt": [
+            "da\"",
+            "a\""
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "a",
+                "then",
+                "\""
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "da\" deletes the quotes, the text between them, and the spaces after them."
+            }
+          ]
+        },
+        {
+          "id": "inner-brackets",
+          "label": "Inside round brackets",
+          "alt": [
+            "ci(",
+            "i(",
+            "parentheses",
+            "ib",
+            "i)"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "i",
+                "then",
+                "("
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ci( changes what's between ( and ). The cursor can be anywhere inside, and inside nested brackets it picks the nearest pair around it. ib does the same."
+            }
+          ]
+        },
+        {
+          "id": "a-brackets",
+          "label": "Round brackets and all",
+          "alt": [
+            "da(",
+            "a(",
+            "ab"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "d",
+                "then",
+                "a",
+                "then",
+                "("
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "da( deletes the brackets and everything between them. ab does the same."
+            }
+          ]
+        },
+        {
+          "id": "inner-braces",
+          "label": "Inside curly brackets",
+          "alt": [
+            "ci{",
+            "i{",
+            "braces",
+            "iB",
+            "i[",
+            "i<",
+            "square brackets"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "i",
+                "then",
+                "{"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "i[ works inside square brackets, and i< inside angle brackets. iB is the same as i{."
+            }
+          ]
+        },
+        {
+          "id": "inner-tag",
+          "label": "Inside an HTML or XML tag",
+          "alt": [
+            "cit",
+            "it",
+            "at",
+            "html",
+            "xml"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "c",
+                "then",
+                "i",
+                "then",
+                "t"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "cit changes the text between a tag such as <b> and its </b>. at takes the tags too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Searching and replacing",
+      "entries": [
+        {
+          "id": "search-forward",
+          "label": "Search forward",
+          "alt": [
+            "find"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "/"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Type what to find and press Enter. Neovim, and Vim with its defaults, show the match as you type. The pattern is a regular expression, so . and * are special: \\. finds a real full stop."
+            }
+          ]
+        },
+        {
+          "id": "search-backward",
+          "label": "Search backward",
+          "alt": [
+            "find"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "next-match",
+          "label": "Next match",
+          "alt": [
+            "N",
+            "previous match"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "n"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "N goes to the one before. At the end of the file, the search carries on from the top."
+            }
+          ]
+        },
+        {
+          "id": "search-word",
+          "label": "Search for the word under the cursor",
+          "alt": [
+            "#",
+            "star",
+            "g*"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "*"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "# searches backward. They find the whole word only: g* and g# find it inside longer words too."
+            }
+          ]
+        },
+        {
+          "id": "whole-word",
+          "label": "Search for a whole word",
+          "alt": [
+            "word boundary"
+          ],
+          "answer": [
+            {
+              "text": "/\\<word\\>"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\\< matches the start of a word and \\> its end."
+            }
+          ]
+        },
+        {
+          "id": "search-case",
+          "label": "Ignore case in one search",
+          "alt": [
+            "case insensitive",
+            "\\c"
+          ],
+          "answer": [
+            {
+              "text": "/word\\c"
+            }
+          ],
+          "detail": [
+            {
+              "text": "\\c anywhere in the pattern ignores case for that search, and \\C makes it match case. To always ignore case, see ignorecase in Settings."
+            }
+          ]
+        },
+        {
+          "id": "replace-line",
+          "label": "Replace on this line",
+          "alt": [
+            "substitute",
+            "find and replace"
+          ],
+          "answer": [
+            {
+              "text": ":s/old/new/"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":s/old/new/",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "Replaces the first old on the line. Add g to replace every one on the line:"
+            },
+            {
+              "code": {
+                "text": ":s/old/new/g",
+                "language": "vim"
+              }
+            }
+          ]
+        },
+        {
+          "id": "replace-file",
+          "label": "Replace in the whole file",
+          "alt": [
+            "substitute",
+            "find and replace",
+            "replace all"
+          ],
+          "answer": [
+            {
+              "text": ":%s/old/new/g"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":%s/old/new/g",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "% means every line. Without g, it replaces only the first on each line."
+            }
+          ]
+        },
+        {
+          "id": "replace-confirm",
+          "label": "Replace, asking each time",
+          "alt": [
+            "confirm",
+            "substitute"
+          ],
+          "answer": [
+            {
+              "text": ":%s/old/new/gc"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":%s/old/new/gc",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "Answer y to replace this one, n to skip it, a to replace this and all the rest, l to replace this one and stop, or q to stop."
+            }
+          ]
+        },
+        {
+          "id": "replace-range",
+          "label": "Replace in some lines",
+          "alt": [
+            "range",
+            "substitute"
+          ],
+          "answer": [
+            {
+              "text": ":10,20s/old/new/g"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":10,20s/old/new/g",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "Replaces on lines 10 to 20. Or select the lines in visual mode, then type : and Vim fills in '<,'>, which means the selection."
+            }
+          ]
+        },
+        {
+          "id": "replace-last-search",
+          "label": "Replace what you last searched for",
+          "alt": [
+            "substitute"
+          ],
+          "answer": [
+            {
+              "text": ":%s//new/g"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":%s//new/g",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "An empty pattern uses the last search, so you can check the matches with / first."
+            }
+          ]
+        },
+        {
+          "id": "replace-match",
+          "label": "Use the match in the replacement",
+          "alt": [
+            "&",
+            "backreference",
+            "group"
+          ],
+          "answer": [
+            {
+              "text": ":%s/cat/&s/g"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":%s/cat/&s/g",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "& is the whole match, so this turns every cat into cats. \\1 is the text matched by the first \\( \\) group."
+            }
+          ]
+        },
+        {
+          "id": "replace-slashes",
+          "label": "Replace text with slashes in it",
+          "alt": [
+            "delimiter",
+            "path"
+          ],
+          "answer": [
+            {
+              "text": ":%s#/usr/local#/opt#g"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":%s#/usr/local#/opt#g",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "Any punctuation mark can stand in for the /, apart from \\, \" and |."
+            }
+          ]
+        },
+        {
+          "id": "repeat-replace",
+          "label": "Repeat the last replace",
+          "alt": [
+            "g&",
+            ":&&"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "&"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Repeats the last :s on the current line. In Vim, it forgets flags such as g, and :&& keeps them. Neovim's & keeps them. g& repeats it on every line."
+            }
+          ]
+        },
+        {
+          "id": "no-highlight",
+          "label": "Hide the search highlighting",
+          "alt": [
+            ":nohlsearch",
+            "highlight",
+            "hlsearch"
+          ],
+          "answer": [
+            {
+              "text": ":noh"
+            }
+          ],
+          "detail": [
+            {
+              "text": "It comes back with the next search. Vim highlights matches only after :set hlsearch, which Neovim turns on. In Neovim, Ctrl + l also hides it."
+            }
+          ]
+        },
+        {
+          "id": "delete-matching-lines",
+          "label": "Delete every line that matches",
+          "alt": [
+            ":g",
+            "global",
+            ":v"
+          ],
+          "answer": [
+            {
+              "text": ":g/pattern/d"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": ":g/pattern/d",
+                "language": "vim"
+              }
+            },
+            {
+              "text": ":v/pattern/d deletes every line that doesn't match. :g works with other commands too, such as :g/TODO/p to list the matching lines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "title": "Visual mode",
+      "entries": [
+        {
+          "id": "visual-chars",
+          "label": "Select characters",
+          "alt": [
+            "select",
+            "highlight"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "v"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Move the cursor to stretch the selection, then press an action such as d, y or c. Esc cancels it."
+            }
+          ]
+        },
+        {
+          "id": "visual-lines",
+          "label": "Select whole lines",
+          "alt": [
+            "select",
+            "line"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "V"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "visual-block",
+          "label": "Select a block",
+          "alt": [
+            "Ctrl-v",
+            "column",
+            "rectangle",
+            "Ctrl-q"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "v"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Selects a rectangle, for working on columns. Where Ctrl + v pastes, as in some Windows terminals, Ctrl + q does the same."
+            }
+          ]
+        },
+        {
+          "id": "visual-other-end",
+          "label": "Move the other end of the selection",
+          "answer": [
+            {
+              "keys": [
+                "o"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "visual-reselect",
+          "label": "Select the last selection again",
+          "alt": [
+            "gv"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "g",
+                "then",
+                "v"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "visual-indent",
+          "label": "Indent the selection",
+          "alt": [
+            "<",
+            "shift"
+          ],
+          "answer": [
+            {
+              "keys": [
+                ">"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "< takes it out again. . indents it once more."
+            }
+          ]
+        },
+        {
+          "id": "visual-case",
+          "label": "Upper case the selection",
+          "alt": [
+            "uppercase",
+            "lowercase"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "U"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "u makes it lower case, and ~ switches each letter's case."
+            }
+          ]
+        },
+        {
+          "id": "visual-comment",
+          "label": "Comment out lines",
+          "alt": [
+            "comment",
+            "uncomment",
+            "gc",
+            "gcc",
+            "block insert"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "Ctrl + v, and move down to select the lines",
+                "I, then type the comment, such as //",
+                "Esc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The text appears on every line when you press Esc. To uncomment, select the // and the space after it with Ctrl + v, and press d."
+            },
+            {
+              "text": "Neovim has gcc to comment or uncomment a line, and gc on a selection, using the right comment for the file's type. Vim 9.2 has them after packadd! comment in the vimrc."
+            }
+          ]
+        },
+        {
+          "id": "visual-append-block",
+          "label": "Add to the end of several lines",
+          "alt": [
+            "append",
+            "block"
+          ],
+          "answer": [
+            {
+              "steps": [
+                "Ctrl + v, and move down to select the lines",
+                "$, then A, and type the text",
+                "Esc"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "The $ stretches the block to the end of each line, however long."
+            }
+          ]
+        },
+        {
+          "id": "visual-command",
+          "label": "Run a command on the selection",
+          "answer": [
+            {
+              "keys": [
+                ":"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Vim fills in :'<,'>, so a command such as s/old/new/g works only on the selected lines."
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "label": "Sort lines",
+          "alt": [
+            "order",
+            "unique"
+          ],
+          "answer": [
+            {
+              "text": ":sort"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Sorts the whole file, or just the lines selected with V. :sort u also removes repeated lines, and :sort n sorts by number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "files-windows",
+      "title": "Files, buffers, windows and tabs",
+      "entries": [
+        {
+          "id": "open-file",
+          "label": "Open a file",
+          "alt": [
+            ":edit",
+            "buffer"
+          ],
+          "answer": [
+            {
+              "text": ":e file"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Tab completes the name. Each open file is a buffer, and stays open when you switch to another."
+            }
+          ]
+        },
+        {
+          "id": "revert",
+          "label": "Go back to the saved file",
+          "alt": [
+            "revert",
+            "reload",
+            "discard"
+          ],
+          "answer": [
+            {
+              "text": ":e!"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Throws away the changes since the last save."
+            }
+          ]
+        },
+        {
+          "id": "list-buffers",
+          "label": "List open files",
+          "alt": [
+            ":buffers",
+            "buffers"
+          ],
+          "answer": [
+            {
+              "text": ":ls"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each has a number. % marks the one in this window, and # the one before. + means unsaved changes."
+            }
+          ]
+        },
+        {
+          "id": "next-buffer",
+          "label": "Next open file",
+          "alt": [
+            ":bp",
+            ":bnext",
+            "hidden"
+          ],
+          "answer": [
+            {
+              "text": ":bn"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":bp goes to the previous one. In Vim, a file with unsaved changes stops you leaving it, unless you :set hidden first. Neovim has hidden on."
+            }
+          ]
+        },
+        {
+          "id": "switch-buffer",
+          "label": "Switch to an open file",
+          "alt": [
+            ":buffer",
+            "Ctrl-^",
+            "Ctrl-6"
+          ],
+          "answer": [
+            {
+              "text": ":b 2"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Use its number from :ls, or part of its name, with Tab to complete it. Ctrl + 6 (Ctrl + ^) swaps back to the file you were on."
+            }
+          ]
+        },
+        {
+          "id": "close-buffer",
+          "label": "Close a file",
+          "alt": [
+            ":bdelete"
+          ],
+          "answer": [
+            {
+              "text": ":bd"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Closes the buffer, and its window if there are others."
+            }
+          ]
+        },
+        {
+          "id": "insert-file",
+          "label": "Insert another file",
+          "alt": [
+            ":read"
+          ],
+          "answer": [
+            {
+              "text": ":r file"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Puts the file's text below the cursor. :r !date inserts a command's output."
+            }
+          ]
+        },
+        {
+          "id": "shell-command",
+          "label": "Run a shell command",
+          "alt": [
+            "shell",
+            "terminal",
+            "filter"
+          ],
+          "answer": [
+            {
+              "text": ":!ls"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Shows its output; Enter goes back to Vim. :%!sort sends the whole file through a command and replaces it with the output."
+            }
+          ]
+        },
+        {
+          "id": "split",
+          "label": "Split the window, one above the other",
+          "alt": [
+            ":split",
+            "horizontal split",
+            "Ctrl-w s"
+          ],
+          "answer": [
+            {
+              "text": ":sp"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":sp and a file name opens that file in the new window. Ctrl + w then s splits too."
+            }
+          ]
+        },
+        {
+          "id": "vsplit",
+          "label": "Split the window side by side",
+          "alt": [
+            ":vsplit",
+            "vertical split",
+            "Ctrl-w v"
+          ],
+          "answer": [
+            {
+              "text": ":vsp"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":vsp and a file name opens that file in the new window. Ctrl + w then v splits too."
+            }
+          ]
+        },
+        {
+          "id": "window-next",
+          "label": "Next window",
+          "alt": [
+            "Ctrl-w w",
+            "Ctrl-w h",
+            "Ctrl-w j",
+            "Ctrl-w k",
+            "Ctrl-w l",
+            "switch window"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "w",
+                "then",
+                "w"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Ctrl + w, then h, j, k or l, moves to the window on the left, below, above or on the right."
+            }
+          ]
+        },
+        {
+          "id": "window-close",
+          "label": "Close the window",
+          "alt": [
+            "Ctrl-w q",
+            "Ctrl-w o",
+            ":only",
+            ":close"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "w",
+                "then",
+                "q"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": ":q does the same. Ctrl + w then o, or :only, closes all the others."
+            }
+          ]
+        },
+        {
+          "id": "window-equal",
+          "label": "Make the windows the same size",
+          "alt": [
+            "Ctrl-w =",
+            "resize"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "Ctrl",
+                "w",
+                "then",
+                "="
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-new",
+          "label": "New tab",
+          "alt": [
+            ":tabe",
+            "tab page"
+          ],
+          "answer": [
+            {
+              "text": ":tabnew"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":tabnew and a file name opens that file in it. Each tab can hold its own split windows."
+            }
+          ]
+        },
+        {
+          "id": "tab-next",
+          "label": "Next tab",
+          "alt": [
+            "gt",
+            "gT",
+            ":tabn"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "g",
+                "then",
+                "t"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "gT goes to the previous tab, and 3gt to the third."
+            }
+          ]
+        },
+        {
+          "id": "tab-close",
+          "label": "Close the tab",
+          "alt": [
+            ":tabclose",
+            ":tabonly"
+          ],
+          "answer": [
+            {
+              "text": ":tabc"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":tabo closes all the other tabs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "registers-macros",
+      "title": "Registers and macros",
+      "entries": [
+        {
+          "id": "register-copy",
+          "label": "Copy a line into a register",
+          "alt": [
+            "\"ayy",
+            "register",
+            "named register"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "\"",
+                "then",
+                "a",
+                "then",
+                "y",
+                "then",
+                "y"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "\" and a letter name a register for the next delete, copy or paste, so you can keep 26 things. \"ap pastes it. A capital, as in \"Ayy, adds to the register instead of replacing it."
+            }
+          ]
+        },
+        {
+          "id": "clipboard-copy",
+          "label": "Copy a line to the system clipboard",
+          "alt": [
+            "\"+yy",
+            "clipboard",
+            "\"*",
+            "copy paste",
+            "system"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "\"",
+                "then",
+                "+",
+                "then",
+                "y",
+                "then",
+                "y"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Then paste it into another app. \"+p pastes from the clipboard. On Linux, \"* is the text you last selected, which the middle button pastes. Elsewhere it's the clipboard too."
+            },
+            {
+              "text": "Vim needs to be built with clipboard support: :echo has('clipboard') shows 1 if it is. Neovim uses a tool such as pbcopy on macOS, or wl-copy or xclip on Linux, and :checkhealth shows if it found one."
+            }
+          ]
+        },
+        {
+          "id": "show-registers",
+          "label": "See the registers",
+          "alt": [
+            ":registers",
+            ":display"
+          ],
+          "answer": [
+            {
+              "text": ":reg"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Lists what each one holds. :reg a shows just a."
+            }
+          ]
+        },
+        {
+          "id": "paste-last-copy",
+          "label": "Paste the last copy, not the last delete",
+          "alt": [
+            "\"0p",
+            "yank register",
+            "register 0"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "\"",
+                "then",
+                "0",
+                "then",
+                "p"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "A delete replaces what p pastes, but \"0 keeps the last thing you copied with y."
+            }
+          ]
+        },
+        {
+          "id": "black-hole",
+          "label": "Delete without keeping it",
+          "alt": [
+            "\"_dd",
+            "black hole",
+            "\"_"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "\"",
+                "then",
+                "_",
+                "then",
+                "d",
+                "then",
+                "d"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "\"_ is the black hole register: whatever goes in is gone, and what p pastes stays the same."
+            }
+          ]
+        },
+        {
+          "id": "record-macro",
+          "label": "Record a macro",
+          "alt": [
+            "qa",
+            "macro",
+            "record"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "q",
+                "then",
+                "a"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "qa records your keys into register a. Do the edits, then press q to stop. End where the next run should start, such as at the start of the next line."
+            }
+          ]
+        },
+        {
+          "id": "play-macro",
+          "label": "Play a macro",
+          "alt": [
+            "@a",
+            "macro",
+            "run",
+            "replay"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "@",
+                "then",
+                "a"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "5@a plays it five times."
+            }
+          ]
+        },
+        {
+          "id": "replay-macro",
+          "label": "Play the last macro again",
+          "alt": [
+            "@@",
+            "macro",
+            "Q"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "@",
+                "then",
+                "@"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "In Neovim, Q plays the last macro you recorded."
+            }
+          ]
+        },
+        {
+          "id": "repeat-colon",
+          "label": "Repeat the last colon command",
+          "alt": [
+            "@:",
+            "repeat command"
+          ],
+          "answer": [
+            {
+              "keys": [
+                "@",
+                "then",
+                ":"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Then @@ repeats it again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "entries": [
+        {
+          "id": "number",
+          "label": "Line numbers",
+          "alt": [
+            "nu",
+            "line numbers"
+          ],
+          "answer": [
+            {
+              "text": ":set number"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":set nonumber turns them off, and :set number! switches. Every on-or-off setting works this way. :set nu is short for it."
+            }
+          ]
+        },
+        {
+          "id": "relative-number",
+          "label": "Line numbers counted from the cursor",
+          "alt": [
+            "rnu",
+            "relative"
+          ],
+          "answer": [
+            {
+              "text": ":set relativenumber"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Numbers each line by how far it is from the cursor, to show the count for 5j or 3dd at a glance. With number on too, the cursor's line shows its real number."
+            }
+          ]
+        },
+        {
+          "id": "ignore-case",
+          "label": "Ignore case when searching",
+          "alt": [
+            "ic",
+            "case insensitive"
+          ],
+          "answer": [
+            {
+              "text": ":set ignorecase"
+            }
+          ]
+        },
+        {
+          "id": "smart-case",
+          "label": "Match case only for capitals",
+          "alt": [
+            "scs",
+            "smartcase"
+          ],
+          "answer": [
+            {
+              "text": ":set smartcase"
+            }
+          ],
+          "detail": [
+            {
+              "text": "With ignorecase on, a search with a capital letter in it matches case: /word finds Word, but /Word finds only Word. It isn't used by * and #."
+            }
+          ]
+        },
+        {
+          "id": "highlight-search",
+          "label": "Highlight every match",
+          "alt": [
+            "hls",
+            "highlight"
+          ],
+          "answer": [
+            {
+              "text": ":set hlsearch"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Neovim does this already. :noh hides the highlighting until the next search."
+            }
+          ]
+        },
+        {
+          "id": "paste",
+          "label": "Paste without auto-indenting",
+          "alt": [
+            "nopaste",
+            "indent staircase"
+          ],
+          "answer": [
+            {
+              "text": ":set paste"
+            }
+          ],
+          "detail": [
+            {
+              "text": "For pasting into Vim in a terminal that doesn't tell Vim it's a paste, so each line gets indented further. Most terminals now tell Vim, so it's rarely needed. :set nopaste turns it off again."
+            },
+            {
+              "text": "Neovim always knows a paste, and doesn't need it."
+            }
+          ]
+        },
+        {
+          "id": "spaces-for-tabs",
+          "label": "Spaces instead of tabs",
+          "alt": [
+            "et",
+            "tabs",
+            "shiftwidth",
+            "tabstop",
+            "indent"
+          ],
+          "answer": [
+            {
+              "text": ":set expandtab"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Tab then types spaces. To make each indent four spaces:"
+            },
+            {
+              "code": {
+                "text": ":set expandtab tabstop=4 shiftwidth=4",
+                "language": "vim"
+              }
+            },
+            {
+              "text": ":retab changes the tabs already in the file."
+            }
+          ]
+        },
+        {
+          "id": "no-wrap",
+          "label": "Stop long lines wrapping",
+          "alt": [
+            "wrap"
+          ],
+          "answer": [
+            {
+              "text": ":set nowrap"
+            }
+          ],
+          "detail": [
+            {
+              "text": ":set wrap wraps them again."
+            }
+          ]
+        },
+        {
+          "id": "show-whitespace",
+          "label": "Show tabs and trailing spaces",
+          "alt": [
+            "whitespace",
+            "invisible"
+          ],
+          "answer": [
+            {
+              "text": ":set list"
+            }
+          ]
+        },
+        {
+          "id": "show-setting",
+          "label": "See a setting",
+          "answer": [
+            {
+              "text": ":set shiftwidth?"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A ? shows the setting's value. :set on its own lists the ones that aren't at their default."
+            }
+          ]
+        },
+        {
+          "id": "vimrc",
+          "label": "Where Vim's settings live",
+          "alt": [
+            ".vimrc",
+            "_vimrc",
+            "config",
+            "configuration",
+            "$MYVIMRC"
+          ],
+          "answer": [
+            {
+              "text": "~/.vimrc"
+            }
+          ],
+          "detail": [
+            {
+              "text": "On Windows, _vimrc in your user folder. Vim 9.2 also reads ~/.config/vim/vimrc on Linux and macOS, if there's no ~/.vimrc or ~/.vim/vimrc."
+            },
+            {
+              "text": "Write each setting on a line of its own, without the colon. :e $MYVIMRC opens the file in use."
+            }
+          ]
+        },
+        {
+          "id": "vimrc-defaults",
+          "label": "Keep Vim's defaults in a vimrc",
+          "alt": [
+            "defaults.vim"
+          ],
+          "answer": [
+            {
+              "text": "Start the vimrc with two lines"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Without a vimrc, Vim loads defaults.vim, which turns on syntax colours, shows matches while searching and more. Once you have a vimrc, it doesn't, unless the vimrc starts with:"
+            },
+            {
+              "code": {
+                "text": "unlet! skip_defaults_vim\nsource $VIMRUNTIME/defaults.vim",
+                "language": "vim"
+              }
+            },
+            {
+              "text": "Neovim has those defaults built in."
+            }
+          ]
+        },
+        {
+          "id": "neovim-config",
+          "label": "Where Neovim's settings live",
+          "alt": [
+            "init.vim",
+            "init.lua",
+            "nvim",
+            "config"
+          ],
+          "answer": [
+            {
+              "text": "~/.config/nvim/init.vim"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Or init.lua, written in Lua. On Windows, ~/AppData/Local/nvim/init.vim. :e $MYVIMRC opens it."
+            }
+          ]
+        },
+        {
+          "id": "starter-vimrc",
+          "label": "A starter vimrc",
+          "alt": [
+            "vimrc",
+            "init.vim",
+            ":source"
+          ],
+          "answer": [
+            {
+              "text": "A few lines worth having"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "set number\nset ignorecase smartcase\nset hlsearch\nset expandtab tabstop=4 shiftwidth=4",
+                "language": "vim",
+                "title": "~/.vimrc"
+              }
+            },
+            {
+              "text": "Works as an init.vim for Neovim too. :source $MYVIMRC loads it again after a change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

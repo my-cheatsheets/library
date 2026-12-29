@@ -1,0 +1,3295 @@
+{
+  "schemaVersion": 1,
+  "title": "SQL",
+  "description": "Writing SQL: selecting, filtering, sorting, joins, grouping, subqueries, window functions, set operations, changing data and making tables. Every example uses one small sample database, and notes where the main databases differ.",
+  "tags": [
+    "database",
+    "queries",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "sql server",
+    "oracle",
+    "data",
+    "developer"
+  ],
+  "images": [
+    {
+      "id": "join-inner",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: rows that match in both tables",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-left",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: every row of the first table, with matches from the second",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-right",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: every row of the second table, with matches from the first",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-full",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: every row of both tables, matched where possible",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-cross",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='13.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='13.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='13.0' x2='78' y2='55.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='27.0' x2='78' y2='55.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='41.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='41.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='41.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='41.0' x2='78' y2='55.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2'/><line x1='42' y1='55.0' x2='78' y2='55.0' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='#e08a3c' fill-opacity='0.85' stroke='#e08a3c' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: every row of one table paired with every row of the other",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-self",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><rect x='45' y='8' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='45' y='22' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='45' y='36' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='45' y='50' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><path d='M75,27.0 C89,27.0 89,13.0 75,13.0' fill='none' stroke='#8a8a8a' stroke-width='1.2'/><path d='M75,13.0 l4,-2.5 v5 Z' fill='#8a8a8a'/><path d='M75,41.0 C95,41.0 95,13.0 75,13.0' fill='none' stroke='#8a8a8a' stroke-width='1.2'/><path d='M75,13.0 l4,-2.5 v5 Z' fill='#8a8a8a'/><path d='M75,55.0 C89,55.0 89,41.0 75,41.0' fill='none' stroke='#8a8a8a' stroke-width='1.2'/><path d='M75,41.0 l4,-2.5 v5 Z' fill='#8a8a8a'/></svg>",
+      "description": "Join diagram: rows of one table linked to other rows of the same table",
+      "size": "8em",
+      "position": "centre"
+    },
+    {
+      "id": "join-anti",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 68' width='120' height='68'><line x1='42' y1='13.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='2 2'/><line x1='42' y1='27.0' x2='78' y2='27.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='2 2'/><line x1='42' y1='27.0' x2='78' y2='41.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='2 2'/><line x1='42' y1='55.0' x2='78' y2='13.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='2 2'/><rect x='12' y='8' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='22' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='12' y='36' width='30' height='10' rx='2' fill='#4a90d9' fill-opacity='0.85' stroke='#4a90d9' stroke-width='1.2'/><rect x='12' y='50' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='78' y='8' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='78' y='22' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='78' y='36' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/><rect x='78' y='50' width='30' height='10' rx='2' fill='none' fill-opacity='0.85' stroke='#8a8a8a' stroke-width='1.2'/></svg>",
+      "description": "Join diagram: rows of the first table with no match in the second",
+      "size": "8em",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "start",
+      "title": "Reading this sheet",
+      "entries": [
+        {
+          "id": "sample-customers",
+          "label": "Sample table: customers",
+          "alt": [
+            "Sample database",
+            "Example schema"
+          ],
+          "answer": [
+            {
+              "text": "id, name, city, email, referred_by"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Every example on this sheet uses the same three small tables. referred_by is the id of the customer who recommended them. Bob has no email, Eve has no city, and Eve has never ordered."
+            },
+            {
+              "code": {
+                "text": "id | name | city  | email            | referred_by\n 1 | Ann  | Leeds | ann@example.com  | NULL\n 2 | Bob  | York  | NULL             | 1\n 3 | Cara | Leeds | cara@example.com | 1\n 4 | Dev  | Bath  | dev@example.com  | 3\n 5 | Eve  | NULL  | eve@example.com  | NULL"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sample-products",
+          "label": "Sample table: products",
+          "answer": [
+            {
+              "text": "id, name, category, price"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Nobody has ordered the rug."
+            },
+            {
+              "code": {
+                "text": "id | name   | category | price\n 1 | Teapot | Kitchen  | 24.00\n 2 | Mug    | Kitchen  |  6.50\n 3 | Lamp   | Home     | 35.00\n 4 | Rug    | Home     | 80.00"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sample-orders",
+          "label": "Sample table: orders",
+          "answer": [
+            {
+              "text": "id, customer_id, product_id, quantity, ordered_on"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each order is one product. Order 7 was a guest checkout, so it has no customer."
+            },
+            {
+              "code": {
+                "text": "id | customer_id | product_id | quantity | ordered_on\n 1 | 1           | 1          | 1        | 2026-01-05\n 2 | 1           | 2          | 4        | 2026-01-05\n 3 | 2           | 3          | 1        | 2026-02-11\n 4 | 3           | 2          | 2        | 2026-02-20\n 5 | 3           | 1          | 1        | 2026-03-02\n 6 | 4           | 2          | 6        | 2026-03-15\n 7 | NULL        | 3          | 1        | 2026-03-20"
+              }
+            },
+            {
+              "text": "The Create a table entry, under Tables, shows how these tables are made."
+            }
+          ]
+        },
+        {
+          "id": "standard-sql",
+          "label": "Standard SQL, then the differences",
+          "answer": [
+            {
+              "text": "Examples are standard SQL. Each detail says where PostgreSQL, MySQL, SQL Server, SQLite or Oracle differ"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The notes are for recent versions. Where an older version lacks something, they say which version added it, such as \"MySQL 8.0 or later\"."
+            },
+            {
+              "text": "Examples that only some databases accept, such as SQL Server's TOP, say so."
+            }
+          ]
+        },
+        {
+          "id": "keywords-case",
+          "label": "Capitals, quotes and semicolons",
+          "alt": [
+            "Quoting names",
+            "Comments",
+            "Case sensitivity of keywords"
+          ],
+          "answer": [
+            {
+              "text": "Keywords aren't case-sensitive. Text goes in 'single quotes'. End each statement with ;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "SELECT, select and Select all work. Capitals for keywords are just a habit that makes queries easier to read."
+            },
+            {
+              "text": "Single quotes are for text. Double quotes are for names, such as a column called \"order date\" with a space in it. MySQL uses `backticks` for names, and accepts double quotes only in its ANSI_QUOTES mode. SQL Server also accepts [square brackets]."
+            },
+            {
+              "text": "A comment runs from -- to the end of the line, or sits between /* and */. MySQL needs a space after --."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selecting",
+      "title": "Selecting",
+      "entries": [
+        {
+          "id": "select-columns",
+          "label": "Choose columns",
+          "alt": [
+            "SELECT",
+            "Pick columns"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, city FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Returns every row, with just the columns you list, in that order."
+            },
+            {
+              "text": "Without ORDER BY, the database can return rows in any order, and the order can change from one run to the next."
+            }
+          ]
+        },
+        {
+          "id": "select-star",
+          "label": "Every column",
+          "alt": [
+            "SELECT *",
+            "All columns"
+          ],
+          "answer": [
+            {
+              "text": "SELECT * FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Handy for a quick look. In code and saved queries, name the columns, so adding a column to the table later doesn't change what comes back."
+            }
+          ]
+        },
+        {
+          "id": "alias",
+          "label": "Rename a column in the result",
+          "alt": [
+            "Column alias",
+            "AS"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name AS customer, city AS town FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name AS customer, city AS town\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "AS gives a result column a new name, called an alias. AS is optional: name customer works too."
+            },
+            {
+              "text": "Put an alias with a space in double quotes: AS \"home town\"."
+            },
+            {
+              "text": "Tables get aliases too, as in FROM customers c, to make joins shorter. Oracle doesn't allow AS before a table's alias, so leave it out there."
+            },
+            {
+              "text": "WHERE can't use a column alias, because it runs before SELECT. See The order a query runs in."
+            }
+          ]
+        },
+        {
+          "id": "distinct",
+          "label": "Leave out repeated rows",
+          "alt": [
+            "DISTINCT",
+            "Unique values",
+            "Remove duplicates"
+          ],
+          "answer": [
+            {
+              "text": "SELECT DISTINCT city FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Returns Leeds, York, Bath and NULL: Leeds once, though two customers live there. All NULLs count as one value."
+            },
+            {
+              "text": "DISTINCT applies to the whole row: SELECT DISTINCT city, name compares both columns together."
+            },
+            {
+              "text": "PostgreSQL also has DISTINCT ON (column), to keep the first row for each value."
+            }
+          ]
+        },
+        {
+          "id": "calculated",
+          "label": "Calculated column",
+          "alt": [
+            "Expression",
+            "Arithmetic",
+            "Computed column",
+            "Integer division"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price, ROUND(price * 1.2, 2) AS with_vat FROM products;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price,\n       ROUND(price * 1.2, 2) AS with_vat\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Any expression can be a column: + - * / and functions such as ROUND."
+            },
+            {
+              "text": "Dividing two whole numbers gives a whole number in PostgreSQL, SQL Server and SQLite: 7 / 2 is 3. MySQL and Oracle give 3.5. Write 7 / 2.0, or multiply by 1.0 first, to get 3.5 everywhere."
+            },
+            {
+              "text": "% gives the remainder: 7 % 2 is 1. Oracle uses MOD(7, 2) instead. PostgreSQL and MySQL accept both."
+            }
+          ]
+        },
+        {
+          "id": "case",
+          "label": "If-then-else: CASE",
+          "alt": [
+            "CASE WHEN",
+            "IF",
+            "Conditional"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, CASE WHEN price < 10 THEN 'cheap' WHEN price < 50 THEN 'mid' ELSE 'dear' END AS band FROM products;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name,\n       CASE\n         WHEN price < 10 THEN 'cheap'\n         WHEN price < 50 THEN 'mid'\n         ELSE 'dear'\n       END AS band\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The first WHEN that's true wins, so order them with care. With no ELSE, a row no WHEN matches gets NULL."
+            },
+            {
+              "text": "To compare one value with a list of others, there's a shorter form:"
+            },
+            {
+              "code": {
+                "text": "SELECT name,\n       CASE category\n         WHEN 'Kitchen' THEN 'K'\n         WHEN 'Home' THEN 'H'\n       END AS code\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "CASE works anywhere a value can go, including ORDER BY, GROUP BY and inside SUM or COUNT."
+            }
+          ]
+        },
+        {
+          "id": "concatenate",
+          "label": "Join text together",
+          "alt": [
+            "Concatenation",
+            "||",
+            "CONCAT",
+            "String concatenation"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name || ' (' || city || ')' AS label FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name || ' (' || city || ')' AS label\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "|| is standard, and works in PostgreSQL, SQLite, Oracle and SQL Server 2025."
+            },
+            {
+              "text": "MySQL: use CONCAT(name, ' (', city, ')'). There, || means OR unless the PIPES_AS_CONCAT mode is on. Older SQL Server: use + or CONCAT."
+            },
+            {
+              "text": "NULL makes the whole result NULL with ||, so Eve's label is NULL. Oracle is the exception: it treats NULL as empty text there. CONCAT skips NULLs in PostgreSQL and SQL Server, but returns NULL in MySQL."
+            }
+          ]
+        },
+        {
+          "id": "coalesce",
+          "label": "Replace NULL with a value",
+          "alt": [
+            "COALESCE",
+            "IFNULL",
+            "ISNULL",
+            "NVL",
+            "NULLIF",
+            "Default for NULL"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, COALESCE(email, 'no email') AS email FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name,\n       COALESCE(email, 'no email') AS email\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "COALESCE returns the first of its values that isn't NULL. It's standard and works everywhere."
+            },
+            {
+              "text": "Each database has a two-value version too: IFNULL in MySQL and SQLite, ISNULL in SQL Server, NVL in Oracle."
+            },
+            {
+              "text": "NULLIF(a, b) does the opposite: NULL if a equals b, otherwise a. NULLIF(quantity, 0) avoids dividing by zero."
+            }
+          ]
+        },
+        {
+          "id": "cast",
+          "label": "Change a value's type",
+          "alt": [
+            "CAST",
+            "Convert type",
+            "::"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, CAST(quantity AS DECIMAL(10, 2)) AS qty FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id,\n       CAST(quantity AS DECIMAL(10, 2)) AS qty\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "CAST(value AS type) is standard. PostgreSQL also has the shorthand value::type."
+            },
+            {
+              "text": "MySQL can only CAST to some types: SIGNED rather than INTEGER, and CHAR rather than VARCHAR."
+            },
+            {
+              "text": "Turning 6.5 into a whole number rounds it to 7 in some databases and cuts it to 6 in others. Use ROUND, FLOOR or CEILING to be sure which you get."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "title": "Filtering",
+      "entries": [
+        {
+          "id": "where",
+          "label": "Rows that match: WHERE",
+          "alt": [
+            "WHERE",
+            "Filter",
+            "Equals"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers WHERE city = 'Leeds';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE city = 'Leeds';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Keeps only the rows where the condition is true."
+            },
+            {
+              "text": "Whether 'leeds' matches 'Leeds' depends on the database: MySQL and SQL Server usually ignore case, as their default settings do. PostgreSQL, SQLite and Oracle don't. To ignore case anywhere, compare LOWER(city) = 'leeds'."
+            }
+          ]
+        },
+        {
+          "id": "not-equal",
+          "label": "Not equal, greater, less",
+          "alt": [
+            "<>",
+            "!=",
+            "Comparison operators",
+            "Greater than"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM products WHERE category <> 'Kitchen';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM products\nWHERE category <> 'Kitchen';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "<> is standard. != also works in all five databases."
+            },
+            {
+              "text": "The others: < > <= >=. They compare numbers, text (alphabetically) and dates."
+            },
+            {
+              "text": "A row whose value is NULL matches neither = nor <>. See Why = NULL never matches."
+            }
+          ]
+        },
+        {
+          "id": "and-or",
+          "label": "AND, OR and NOT",
+          "alt": [
+            "AND",
+            "OR",
+            "NOT",
+            "Precedence",
+            "Brackets"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id FROM orders WHERE quantity > 1 AND (product_id = 1 OR product_id = 2);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE quantity > 1\n  AND (product_id = 1 OR product_id = 2);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "AND is worked out before OR, just as × comes before +. Without the brackets, this would find big orders of teapots, and every order of mugs."
+            },
+            {
+              "text": "When AND and OR are mixed, use brackets, even where they aren't needed, so the meaning is clear."
+            },
+            {
+              "text": "NOT reverses a condition: WHERE NOT (city = 'Leeds')."
+            }
+          ]
+        },
+        {
+          "id": "in",
+          "label": "One of a list: IN",
+          "alt": [
+            "IN",
+            "NOT IN",
+            "List of values"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers WHERE city IN ('Leeds', 'York');"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE city IN ('Leeds', 'York');",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The same as city = 'Leeds' OR city = 'York'. NOT IN finds the rest, but beware of NULLs. See NOT IN and NULL, under Subqueries."
+            }
+          ]
+        },
+        {
+          "id": "between",
+          "label": "In a range: BETWEEN",
+          "alt": [
+            "BETWEEN",
+            "Range",
+            "Date range"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id FROM orders WHERE ordered_on BETWEEN '2026-02-01' AND '2026-02-28';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE ordered_on BETWEEN '2026-02-01'\n                     AND '2026-02-28';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Includes both ends, so it's the same as >= '2026-02-01' AND <= '2026-02-28'."
+            },
+            {
+              "text": "With date-and-time values, '2026-02-28' means midnight at the start of that day, so almost all of the 28th is left out. Use a half-open range instead:"
+            },
+            {
+              "code": {
+                "text": "SELECT id\nFROM orders\nWHERE ordered_on >= '2026-02-01'\n  AND ordered_on < '2026-03-01';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Standard SQL writes a date as DATE '2026-02-01'. PostgreSQL, MySQL and Oracle accept that. SQL Server and SQLite take the text '2026-02-01', which PostgreSQL and MySQL also accept. In Oracle, the text only works if it matches the session's date format, so use DATE '…' there."
+            }
+          ]
+        },
+        {
+          "id": "like",
+          "label": "Text patterns: LIKE",
+          "alt": [
+            "LIKE",
+            "Wildcards",
+            "%",
+            "_",
+            "ILIKE",
+            "Pattern matching",
+            "Starts with",
+            "Contains"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers WHERE name LIKE 'A%';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE name LIKE 'A%';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "% matches any run of characters, or none. _ matches exactly one. So '%a' is text ending in a, and 'B_b' matches Bob."
+            },
+            {
+              "text": "PostgreSQL and Oracle care about case: 'a%' doesn't match Ann. PostgreSQL has ILIKE to ignore case. MySQL and SQL Server usually ignore case, as their default settings do. SQLite ignores case for the letters A to Z."
+            },
+            {
+              "text": "To look for a real % or _, mark it with an escape character:"
+            },
+            {
+              "code": {
+                "text": "SELECT name\nFROM products\nWHERE name LIKE '%50!%%' ESCAPE '!';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "For full regular expressions: ~ in PostgreSQL, REGEXP in MySQL, and REGEXP_LIKE in Oracle and SQL Server 2025."
+            }
+          ]
+        },
+        {
+          "id": "is-null",
+          "label": "Empty values: IS NULL",
+          "alt": [
+            "IS NULL",
+            "IS NOT NULL",
+            "Missing values",
+            "Blank"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers WHERE email IS NULL;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE email IS NULL;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "NULL means a value is missing or unknown. It isn't zero, and it isn't empty text."
+            },
+            {
+              "text": "IS NOT NULL finds the rows that have a value."
+            },
+            {
+              "text": "Oracle is the odd one out: it stores empty text '' as NULL, so WHERE email = '' never matches there."
+            }
+          ]
+        },
+        {
+          "id": "equals-null",
+          "label": "Why = NULL never matches",
+          "alt": [
+            "NULL comparison",
+            "Three-valued logic",
+            "IS DISTINCT FROM",
+            "<=>"
+          ],
+          "answer": [
+            {
+              "text": "NULL is unknown, so = NULL is unknown too, never true. Use IS NULL"
+            }
+          ],
+          "detail": [
+            {
+              "text": "WHERE keeps only rows where the condition is true. Comparing anything with NULL, even NULL itself, gives unknown, so this finds nobody, not even Bob:"
+            },
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE email = NULL;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The same goes for <> NULL, and for any comparison with a column that's NULL in that row."
+            },
+            {
+              "text": "To treat two NULLs as equal, use a IS NOT DISTINCT FROM b in PostgreSQL, SQL Server 2022 or later, and SQLite. MySQL writes it a <=> b."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "title": "Sorting and limiting",
+      "entries": [
+        {
+          "id": "order-by",
+          "label": "Sort: ORDER BY",
+          "alt": [
+            "ORDER BY",
+            "Sort",
+            "ASC",
+            "DESC",
+            "Descending"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price FROM products ORDER BY price DESC;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "ASC, smallest first, is the default. DESC is largest first."
+            },
+            {
+              "text": "Without ORDER BY, rows can come back in any order, even if they seem to come out in id order."
+            }
+          ]
+        },
+        {
+          "id": "order-by-several",
+          "label": "Sort by more than one column",
+          "alt": [
+            "Multiple columns",
+            "Tie-break"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, city FROM customers ORDER BY city, name;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY city, name;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The second column breaks ties in the first: Ann and Cara both live in Leeds, so they're sorted by name."
+            },
+            {
+              "text": "Each column has its own direction: ORDER BY city DESC, name."
+            },
+            {
+              "text": "You can sort by a column you don't select, or by a column alias."
+            }
+          ]
+        },
+        {
+          "id": "nulls-order",
+          "label": "Where NULLs sort",
+          "alt": [
+            "NULLS FIRST",
+            "NULLS LAST",
+            "NULL ordering"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, city FROM customers ORDER BY city NULLS LAST;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY city NULLS LAST;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "By default, PostgreSQL and Oracle sort NULL as if it were the largest value: last when ascending, first when descending. MySQL, SQL Server and SQLite sort it as the smallest."
+            },
+            {
+              "text": "NULLS FIRST and NULLS LAST work in PostgreSQL, Oracle and SQLite 3.30 or later. In MySQL and SQL Server, sort by whether it's NULL first:"
+            },
+            {
+              "code": {
+                "text": "SELECT name, city\nFROM customers\nORDER BY\n  CASE WHEN city IS NULL THEN 1 ELSE 0 END,\n  city;",
+                "language": "sql"
+              }
+            }
+          ]
+        },
+        {
+          "id": "limit",
+          "label": "First few rows: LIMIT",
+          "alt": [
+            "LIMIT",
+            "Top N",
+            "First rows"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price FROM products ORDER BY price DESC LIMIT 3;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC\nLIMIT 3;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "PostgreSQL, MySQL and SQLite. SQL Server uses TOP, and Oracle uses FETCH FIRST."
+            },
+            {
+              "text": "Always sort first, or you get 3 rows, but not necessarily the 3 you want."
+            }
+          ]
+        },
+        {
+          "id": "top",
+          "label": "First few rows: TOP (SQL Server)",
+          "alt": [
+            "TOP",
+            "SELECT TOP"
+          ],
+          "answer": [
+            {
+              "text": "SELECT TOP (3) name, price FROM products ORDER BY price DESC;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT TOP (3) name, price\nFROM products\nORDER BY price DESC;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "SQL Server only. TOP (3) WITH TIES also includes rows that tie with the last one."
+            },
+            {
+              "text": "SQL Server 2012 or later also accepts the standard OFFSET … FETCH. See Skip rows, for pages."
+            }
+          ]
+        },
+        {
+          "id": "fetch-first",
+          "label": "First few rows: FETCH FIRST",
+          "alt": [
+            "FETCH FIRST",
+            "ROWNUM",
+            "Standard limit"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price FROM products ORDER BY price DESC FETCH FIRST 3 ROWS ONLY;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nORDER BY price DESC\nFETCH FIRST 3 ROWS ONLY;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The standard way. PostgreSQL and Oracle 12c or later accept it."
+            },
+            {
+              "text": "SQL Server needs OFFSET 0 ROWS before it. MySQL and SQLite don't have it: use LIMIT."
+            },
+            {
+              "text": "Older Oracle: WHERE ROWNUM <= 3 on a query that's already sorted in a subquery."
+            }
+          ]
+        },
+        {
+          "id": "offset",
+          "label": "Skip rows, for pages",
+          "alt": [
+            "OFFSET",
+            "Paging",
+            "Pagination"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers ORDER BY name LIMIT 2 OFFSET 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nORDER BY name\nLIMIT 2 OFFSET 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Skips 2 rows, then returns 2: the second page of two. PostgreSQL, MySQL and SQLite."
+            },
+            {
+              "text": "The standard form, for PostgreSQL, SQL Server and Oracle:"
+            },
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nORDER BY name\nOFFSET 2 ROWS FETCH NEXT 2 ROWS ONLY;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Sort by something unique, such as the id, or rows can repeat or go missing between pages."
+            },
+            {
+              "text": "Large offsets are slow, as the database still reads every row it skips. For deep pages, remember the last id shown and ask for WHERE id > that id instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joins",
+      "title": "Joins",
+      "entries": [
+        {
+          "id": "join-how",
+          "label": "How a join works",
+          "alt": [
+            "JOIN",
+            "ON",
+            "USING"
+          ],
+          "answer": [
+            {
+              "text": "Each row of one table is paired with each row of the other for which ON is true"
+            }
+          ],
+          "detail": [
+            {
+              "text": "ON says which rows belong together, usually a foreign key matching a primary key: ON o.customer_id = c.id."
+            },
+            {
+              "text": "The join types differ in what they do with rows that have no partner: leave them out, or keep them with NULLs in the other table's columns."
+            },
+            {
+              "text": "In the diagrams, the blue rows are the first table and the orange rows the second. Lines join rows that match, and the filled rows are the ones that come back."
+            },
+            {
+              "text": "When both tables name the column the same, USING (column) can replace ON. SQL Server doesn't have it."
+            }
+          ]
+        },
+        {
+          "id": "inner-join",
+          "label": "INNER JOIN: only rows that match",
+          "alt": [
+            "JOIN",
+            "INNER JOIN",
+            "Inner join"
+          ],
+          "answer": [
+            {
+              "image": "join-inner"
+            },
+            {
+              "text": "SELECT c.name, o.id FROM customers c JOIN orders o ON o.customer_id = c.id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nJOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Returns a row for each customer and order that belong together. Ann appears twice, with each of her orders."
+            },
+            {
+              "text": "Eve, who has no orders, and order 7, which has no customer, are both left out."
+            },
+            {
+              "text": "JOIN on its own means INNER JOIN."
+            }
+          ]
+        },
+        {
+          "id": "left-join",
+          "label": "LEFT JOIN: every row of the first table",
+          "alt": [
+            "LEFT JOIN",
+            "LEFT OUTER JOIN",
+            "Left join",
+            "Outer join"
+          ],
+          "answer": [
+            {
+              "image": "join-left"
+            },
+            {
+              "text": "SELECT c.name, o.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Every customer, with their orders. Eve has none, so she gets one row, with NULL for o.id."
+            },
+            {
+              "text": "LEFT OUTER JOIN means the same."
+            }
+          ]
+        },
+        {
+          "id": "right-join",
+          "label": "RIGHT JOIN: every row of the second table",
+          "alt": [
+            "RIGHT JOIN",
+            "RIGHT OUTER JOIN",
+            "Right join"
+          ],
+          "answer": [
+            {
+              "image": "join-right"
+            },
+            {
+              "text": "SELECT c.name, o.id FROM customers c RIGHT JOIN orders o ON o.customer_id = c.id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nRIGHT JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Every order, with its customer. Order 7 has no customer, so its name is NULL."
+            },
+            {
+              "text": "It's a LEFT JOIN with the tables the other way round, which most people find easier to read."
+            },
+            {
+              "text": "SQLite 3.39 or later."
+            }
+          ]
+        },
+        {
+          "id": "full-join",
+          "label": "FULL JOIN: every row of both",
+          "alt": [
+            "FULL JOIN",
+            "FULL OUTER JOIN",
+            "Full outer join"
+          ],
+          "answer": [
+            {
+              "image": "join-full"
+            },
+            {
+              "text": "SELECT c.name, o.id FROM customers c FULL JOIN orders o ON o.customer_id = c.id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nFULL JOIN orders o ON o.customer_id = c.id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Matched pairs, plus Eve with a NULL order, plus order 7 with a NULL name."
+            },
+            {
+              "text": "SQLite 3.39 or later. MySQL doesn't have it: put a LEFT JOIN and the unmatched rows of a RIGHT JOIN together:"
+            },
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nUNION ALL\nSELECT c.name, o.id\nFROM customers c\nRIGHT JOIN orders o ON o.customer_id = c.id\nWHERE c.id IS NULL;",
+                "language": "sql"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cross-join",
+          "label": "CROSS JOIN: every pair",
+          "alt": [
+            "CROSS JOIN",
+            "Cartesian product",
+            "Every combination"
+          ],
+          "answer": [
+            {
+              "image": "join-cross"
+            },
+            {
+              "text": "SELECT c.name, p.name FROM customers c CROSS JOIN products p;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, p.name\nFROM customers c\nCROSS JOIN products p;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Every customer with every product: 5 × 4 = 20 rows. There's no ON."
+            },
+            {
+              "text": "Useful for making every combination, such as each product in each size. Writing FROM customers, products with no WHERE does the same thing, which is why a forgotten join condition gives far too many rows."
+            }
+          ]
+        },
+        {
+          "id": "self-join",
+          "label": "Self join: a table with itself",
+          "alt": [
+            "Self join",
+            "Join a table to itself",
+            "Hierarchy"
+          ],
+          "answer": [
+            {
+              "image": "join-self"
+            },
+            {
+              "text": "SELECT c.name, r.name AS referred_by FROM customers c JOIN customers r ON r.id = c.referred_by;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, r.name AS referred_by\nFROM customers c\nJOIN customers r ON r.id = c.referred_by;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The same table appears twice, with a different alias each time. Here r is the customer who did the referring: Bob and Cara were referred by Ann, and Dev by Cara."
+            },
+            {
+              "text": "Use LEFT JOIN to keep the customers nobody referred."
+            }
+          ]
+        },
+        {
+          "id": "join-three",
+          "label": "Join three tables",
+          "alt": [
+            "Multiple joins",
+            "Several tables"
+          ],
+          "answer": [
+            {
+              "text": "SELECT c.name, p.name FROM orders o JOIN customers c ON c.id = o.customer_id JOIN products p ON p.id = o.product_id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, p.name\nFROM orders o\nJOIN customers c ON c.id = o.customer_id\nJOIN products p ON p.id = o.product_id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Each JOIN adds one more table, with its own ON."
+            },
+            {
+              "text": "Order 7 drops out, as the join to customers is an inner join. Make that one a LEFT JOIN to keep it."
+            }
+          ]
+        },
+        {
+          "id": "join-on-or-where",
+          "label": "LEFT JOIN: condition in ON or in WHERE",
+          "alt": [
+            "ON vs WHERE",
+            "Outer join filter"
+          ],
+          "answer": [
+            {
+              "text": "SELECT c.name, o.id FROM customers c LEFT JOIN orders o ON o.customer_id = c.id AND o.quantity > 1;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o\n  ON o.customer_id = c.id\n  AND o.quantity > 1;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "A condition on the second table changes its meaning depending on where it goes."
+            },
+            {
+              "text": "In ON, as above, it chooses which orders to match. Every customer still appears, with NULL if they have no big order."
+            },
+            {
+              "text": "In WHERE, it runs after the join, and throws away the rows with NULLs, so the LEFT JOIN acts like an inner join. This returns only Ann, Cara and Dev:"
+            },
+            {
+              "code": {
+                "text": "SELECT c.name, o.id\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nWHERE o.quantity > 1;",
+                "language": "sql"
+              }
+            }
+          ]
+        },
+        {
+          "id": "anti-join",
+          "label": "Rows with no match",
+          "alt": [
+            "Anti-join",
+            "Unmatched rows",
+            "Missing",
+            "Never ordered",
+            "LEFT JOIN IS NULL"
+          ],
+          "answer": [
+            {
+              "image": "join-anti"
+            },
+            {
+              "text": "SELECT c.name FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT c.name\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nWHERE o.id IS NULL;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Finds customers who have never ordered: Eve. The LEFT JOIN keeps her, with NULLs for the order, and WHERE keeps only those."
+            },
+            {
+              "text": "Test a column that's never NULL in a real match, such as the primary key."
+            },
+            {
+              "text": "NOT EXISTS does the same job. See EXISTS, under Subqueries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grouping",
+      "title": "Grouping",
+      "entries": [
+        {
+          "id": "count-star",
+          "label": "Count rows: COUNT(*)",
+          "alt": [
+            "COUNT",
+            "How many",
+            "Number of rows"
+          ],
+          "answer": [
+            {
+              "text": "SELECT COUNT(*) FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Counts every row, NULLs and all."
+            }
+          ]
+        },
+        {
+          "id": "count-column",
+          "label": "COUNT(column) vs COUNT(*)",
+          "alt": [
+            "COUNT DISTINCT",
+            "Count non-null"
+          ],
+          "answer": [
+            {
+              "text": "SELECT COUNT(*), COUNT(email), COUNT(DISTINCT city) FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT COUNT(*),\n       COUNT(email),\n       COUNT(DISTINCT city)\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Returns 5, 4 and 3."
+            },
+            {
+              "text": "COUNT(*) counts rows. COUNT(email) counts only the rows where email isn't NULL, so Bob isn't counted. COUNT(DISTINCT city) counts the different cities, leaving out NULL."
+            }
+          ]
+        },
+        {
+          "id": "sum-avg",
+          "label": "SUM, AVG, MIN and MAX",
+          "alt": [
+            "SUM",
+            "AVG",
+            "Average",
+            "MIN",
+            "MAX",
+            "Total",
+            "Aggregate functions"
+          ],
+          "answer": [
+            {
+              "text": "SELECT SUM(quantity), AVG(quantity), MIN(quantity), MAX(quantity) FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT SUM(quantity), AVG(quantity),\n       MIN(quantity), MAX(quantity)\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Returns 16, about 2.29, 1 and 6. All four ignore NULLs."
+            },
+            {
+              "text": "SQL Server averages whole numbers as a whole number, so AVG(quantity) gives 2 there. Use AVG(quantity * 1.0)."
+            },
+            {
+              "text": "With no rows, SUM gives NULL, not 0. Use COALESCE(SUM(quantity), 0)."
+            },
+            {
+              "text": "MIN and MAX also work on text and dates."
+            }
+          ]
+        },
+        {
+          "id": "group-by",
+          "label": "One row per group: GROUP BY",
+          "alt": [
+            "GROUP BY",
+            "Totals per",
+            "Subtotals"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id, COUNT(*) AS orders, SUM(quantity) AS items FROM orders GROUP BY customer_id;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id,\n       COUNT(*) AS orders,\n       SUM(quantity) AS items\nFROM orders\nGROUP BY customer_id;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Rows with the same customer_id are squashed into one, and COUNT and SUM work on each group separately."
+            },
+            {
+              "text": "All the NULLs form one group, so the guest order gets a row of its own."
+            },
+            {
+              "text": "GROUP BY can take several columns, giving a group for each combination."
+            }
+          ]
+        },
+        {
+          "id": "group-by-rule",
+          "label": "Selected columns must be grouped",
+          "alt": [
+            "must appear in the GROUP BY clause",
+            "not in GROUP BY error",
+            "ONLY_FULL_GROUP_BY"
+          ],
+          "answer": [
+            {
+              "text": "Each column in SELECT is either in GROUP BY, or inside COUNT, SUM or another aggregate"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Otherwise there could be several values for the group, and no way to choose. This counts each customer's orders:"
+            },
+            {
+              "code": {
+                "text": "SELECT c.id, c.name, COUNT(o.id) AS orders\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id, c.name;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "COUNT(o.id) gives Eve 0. COUNT(*) would give her 1, counting her row with NULLs."
+            },
+            {
+              "text": "SQLite doesn't enforce the rule, and picks a value from one of the group's rows. MySQL enforces it by default. PostgreSQL lets you leave out columns that depend on a grouped primary key."
+            }
+          ]
+        },
+        {
+          "id": "having",
+          "label": "Filter groups: HAVING",
+          "alt": [
+            "HAVING"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id, SUM(quantity) AS items FROM orders GROUP BY customer_id HAVING SUM(quantity) > 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id, SUM(quantity) AS items\nFROM orders\nGROUP BY customer_id\nHAVING SUM(quantity) > 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Keeps only the groups where the condition is true: customers 1, 3 and 4."
+            },
+            {
+              "text": "Write the aggregate out again in HAVING. MySQL and SQLite also accept its alias (HAVING items > 2), but PostgreSQL and SQL Server don't."
+            }
+          ]
+        },
+        {
+          "id": "having-vs-where",
+          "label": "HAVING vs WHERE",
+          "alt": [
+            "WHERE or HAVING"
+          ],
+          "answer": [
+            {
+              "text": "WHERE filters rows before they're grouped. HAVING filters the groups afterwards"
+            }
+          ],
+          "detail": [
+            {
+              "text": "This counts each customer's orders from February on, and keeps customers with two or more. Only Cara (3) qualifies."
+            },
+            {
+              "code": {
+                "text": "SELECT customer_id, COUNT(*) AS orders\nFROM orders\nWHERE ordered_on >= '2026-02-01'\nGROUP BY customer_id\nHAVING COUNT(*) >= 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "COUNT and SUM can't go in WHERE, as the groups don't exist yet. A condition that doesn't need them belongs in WHERE, where it also makes the query faster."
+            }
+          ]
+        },
+        {
+          "id": "conditional-count",
+          "label": "Count only some rows",
+          "alt": [
+            "Conditional aggregation",
+            "FILTER",
+            "Pivot",
+            "COUNT IF",
+            "SUM IF"
+          ],
+          "answer": [
+            {
+              "text": "SELECT COUNT(CASE WHEN quantity > 1 THEN 1 END) AS multi, COUNT(*) AS all_orders FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT COUNT(CASE WHEN quantity > 1\n                  THEN 1 END) AS multi,\n       COUNT(*) AS all_orders\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "CASE gives NULL for the rows it doesn't match, and COUNT skips NULLs. SUM(CASE … THEN quantity ELSE 0 END) adds up only some rows in the same way."
+            },
+            {
+              "text": "PostgreSQL and SQLite also accept COUNT(*) FILTER (WHERE quantity > 1)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subqueries",
+      "title": "Subqueries and CTEs",
+      "entries": [
+        {
+          "id": "subquery-in",
+          "label": "Subquery in WHERE",
+          "alt": [
+            "Subquery",
+            "Nested query",
+            "IN (SELECT"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers WHERE id IN (SELECT customer_id FROM orders WHERE product_id = 1);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE id IN (\n  SELECT customer_id\n  FROM orders\n  WHERE product_id = 1\n);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The inner query runs first, giving a list of ids: the customers who ordered a teapot."
+            }
+          ]
+        },
+        {
+          "id": "subquery-scalar",
+          "label": "Compare with one value from a subquery",
+          "alt": [
+            "Scalar subquery",
+            "Above average"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price FROM products WHERE price > (SELECT AVG(price) FROM products);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price\nFROM products\nWHERE price > (\n  SELECT AVG(price) FROM products\n);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The subquery returns a single value, here the average price, 36.375."
+            },
+            {
+              "text": "If it returns more than one row, most databases give an error. SQLite uses the first row."
+            }
+          ]
+        },
+        {
+          "id": "subquery-from",
+          "label": "Subquery in FROM",
+          "alt": [
+            "Derived table",
+            "Inline view"
+          ],
+          "answer": [
+            {
+              "text": "SELECT AVG(items) FROM (SELECT customer_id, SUM(quantity) AS items FROM orders GROUP BY customer_id) t;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT AVG(items)\nFROM (\n  SELECT customer_id, SUM(quantity) AS items\n  FROM orders\n  GROUP BY customer_id\n) t;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The inner query's result is used as a table. Here it gives each customer's items, and the outer query averages them: 3.2."
+            },
+            {
+              "text": "It needs a name (t here) in MySQL, SQL Server and PostgreSQL before 16. Don't put AS before it, as Oracle won't accept that."
+            },
+            {
+              "text": "A WITH query does the same job, and is often easier to read."
+            }
+          ]
+        },
+        {
+          "id": "subquery-correlated",
+          "label": "Subquery for each row",
+          "alt": [
+            "Correlated subquery"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, (SELECT COUNT(*) FROM orders o WHERE o.customer_id = c.id) AS orders FROM customers c;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name,\n       (\n         SELECT COUNT(*)\n         FROM orders o\n         WHERE o.customer_id = c.id\n       ) AS orders\nFROM customers c;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The subquery refers to the outer row (c.id), so it's worked out again for each customer. This is called a correlated subquery."
+            },
+            {
+              "text": "Eve gets 0 here. A join with GROUP BY gives the same result, and is often quicker on big tables."
+            }
+          ]
+        },
+        {
+          "id": "exists",
+          "label": "EXISTS and NOT EXISTS",
+          "alt": [
+            "EXISTS",
+            "NOT EXISTS",
+            "Semi-join"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name FROM customers c WHERE EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers c\nWHERE EXISTS (\n  SELECT 1\n  FROM orders o\n  WHERE o.customer_id = c.id\n);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "True if the subquery finds at least one row. What it selects doesn't matter, so SELECT 1 is the habit."
+            },
+            {
+              "text": "NOT EXISTS finds the customers with no orders, Eve, and is safe with NULLs:"
+            },
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers c\nWHERE NOT EXISTS (\n  SELECT 1\n  FROM orders o\n  WHERE o.customer_id = c.id\n);",
+                "language": "sql"
+              }
+            }
+          ]
+        },
+        {
+          "id": "not-in-null",
+          "label": "NOT IN and NULL",
+          "alt": [
+            "NOT IN",
+            "NOT IN returns nothing"
+          ],
+          "answer": [
+            {
+              "text": "NOT IN returns no rows at all if the list has a NULL in it. Use NOT EXISTS instead"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Order 7 has a NULL customer_id, so this finds nobody, not even Eve:"
+            },
+            {
+              "code": {
+                "text": "SELECT name\nFROM customers\nWHERE id NOT IN (\n  SELECT customer_id FROM orders\n);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "For Eve, the database can't tell whether 5 equals the unknown customer of order 7, so it can't say 5 is not in the list. Adding WHERE customer_id IS NOT NULL to the subquery fixes it too."
+            }
+          ]
+        },
+        {
+          "id": "cte",
+          "label": "Name a subquery: WITH",
+          "alt": [
+            "WITH",
+            "CTE",
+            "Common table expression"
+          ],
+          "answer": [
+            {
+              "text": "WITH name AS (SELECT …) SELECT … FROM name;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A common table expression (CTE) names a query, so the main query can use it like a table. Several can follow one WITH, separated by commas."
+            },
+            {
+              "code": {
+                "text": "WITH totals AS (\n  SELECT customer_id, SUM(quantity) AS items\n  FROM orders\n  GROUP BY customer_id\n)\nSELECT c.name, t.items\nFROM totals t\nJOIN customers c ON c.id = t.customer_id\nWHERE t.items > 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "MySQL 8.0 or later."
+            }
+          ]
+        },
+        {
+          "id": "cte-recursive",
+          "label": "Recursive CTE",
+          "alt": [
+            "WITH RECURSIVE",
+            "Hierarchy",
+            "Tree",
+            "CONNECT BY"
+          ],
+          "answer": [
+            {
+              "text": "WITH RECURSIVE: a starting row, then UNION ALL with a query that finds the next rows from the last ones"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Useful for trees and chains. This follows Dev's chain of referrals back: Dev, then Cara who referred him, then Ann."
+            },
+            {
+              "code": {
+                "text": "WITH RECURSIVE chain (\n  id, name, referred_by, depth\n) AS (\n  SELECT id, name, referred_by, 0\n  FROM customers\n  WHERE id = 4\n  UNION ALL\n  SELECT c.id, c.name, c.referred_by,\n         chain.depth + 1\n  FROM customers c\n  JOIN chain ON c.id = chain.referred_by\n)\nSELECT name, depth FROM chain;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "It stops when a round finds no new rows. If the data can loop, add a limit, such as WHERE chain.depth < 10."
+            },
+            {
+              "text": "SQL Server and Oracle leave out the word RECURSIVE. Oracle needs the list of column names after the CTE's name. MySQL 8.0 or later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "title": "Window functions",
+      "entries": [
+        {
+          "id": "over",
+          "label": "A total beside every row: OVER",
+          "alt": [
+            "Window function",
+            "OVER",
+            "Analytic function"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, quantity, SUM(quantity) OVER () AS all_items FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id, quantity,\n       SUM(quantity) OVER () AS all_items\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "A window function works across rows like an aggregate, but keeps every row instead of squashing them into groups. Here each order shows 16, the total of all orders."
+            },
+            {
+              "text": "MySQL 8.0 or later, SQLite 3.25 or later."
+            }
+          ]
+        },
+        {
+          "id": "partition-by",
+          "label": "Per group: PARTITION BY",
+          "alt": [
+            "PARTITION BY"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, customer_id, quantity, SUM(quantity) OVER (PARTITION BY customer_id) AS customer_items FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id, customer_id, quantity,\n       SUM(quantity) OVER (\n         PARTITION BY customer_id\n       ) AS customer_items\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Works out the sum separately for each customer, and shows it on each of their orders: 5 on both of Ann's."
+            },
+            {
+              "text": "It's like GROUP BY, but without squashing the rows. Useful for a share of the total: quantity * 1.0 / SUM(quantity) OVER (PARTITION BY customer_id)."
+            }
+          ]
+        },
+        {
+          "id": "row-number",
+          "label": "Number the rows: ROW_NUMBER",
+          "alt": [
+            "ROW_NUMBER"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price, ROW_NUMBER() OVER (ORDER BY price DESC) AS n FROM products;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price,\n       ROW_NUMBER() OVER (\n         ORDER BY price DESC\n       ) AS n\nFROM products;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Numbers rows 1, 2, 3 in the order given in OVER. Ties get different numbers, picked in no particular order."
+            },
+            {
+              "text": "Add PARTITION BY to start again at 1 for each group."
+            }
+          ]
+        },
+        {
+          "id": "rank",
+          "label": "RANK and DENSE_RANK",
+          "alt": [
+            "RANK",
+            "DENSE_RANK",
+            "Ranking",
+            "Ties"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, quantity, RANK() OVER (ORDER BY quantity) AS r, DENSE_RANK() OVER (ORDER BY quantity) AS d FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id, quantity,\n       RANK() OVER (ORDER BY quantity) AS r,\n       DENSE_RANK() OVER (ORDER BY quantity) AS d\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Ties share a rank. Four orders have quantity 1, so they're all ranked 1."
+            },
+            {
+              "text": "RANK then skips to 5, like a sports table: 1, 1, 1, 1, 5, 6, 7. DENSE_RANK doesn't skip: 1, 1, 1, 1, 2, 3, 4."
+            }
+          ]
+        },
+        {
+          "id": "top-per-group",
+          "label": "Top row in each group",
+          "alt": [
+            "Greatest per group",
+            "Latest per group",
+            "Top N per group",
+            "First row per group"
+          ],
+          "answer": [
+            {
+              "text": "Number the rows in each group in a subquery, then keep number 1"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each customer's biggest order:"
+            },
+            {
+              "code": {
+                "text": "SELECT customer_id, id, quantity\nFROM (\n  SELECT o.*,\n         ROW_NUMBER() OVER (\n           PARTITION BY customer_id\n           ORDER BY quantity DESC, id\n         ) AS n\n  FROM orders o\n) t\nWHERE n = 1;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Window functions can't go in WHERE, as they're worked out after it. That's why the numbering happens in a subquery. Use RANK instead to keep ties."
+            }
+          ]
+        },
+        {
+          "id": "running-total",
+          "label": "Running total",
+          "alt": [
+            "Cumulative sum",
+            "Running sum",
+            "Moving average",
+            "ROWS BETWEEN"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, ordered_on, quantity, SUM(quantity) OVER (ORDER BY ordered_on, id) AS running FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id, ordered_on, quantity,\n       SUM(quantity) OVER (\n         ORDER BY ordered_on, id\n       ) AS running\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "With ORDER BY inside OVER, SUM adds up from the first row to this one: 1, 5, 6, 8, 9, 15, 16."
+            },
+            {
+              "text": "By default, rows that tie on the ORDER BY are added together. Ordered by date alone, orders 1 and 2, both on 5 January, would both show 5. Adding id breaks the tie, or say exactly which rows to add up:"
+            },
+            {
+              "code": {
+                "text": "SELECT id, quantity,\n       SUM(quantity) OVER (\n         ORDER BY ordered_on\n         ROWS BETWEEN UNBOUNDED PRECEDING\n                  AND CURRENT ROW\n       ) AS running\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "ROWS BETWEEN 2 PRECEDING AND CURRENT ROW, with AVG, gives a moving average of three rows."
+            }
+          ]
+        },
+        {
+          "id": "lag-lead",
+          "label": "Previous and next row: LAG and LEAD",
+          "alt": [
+            "LAG",
+            "LEAD",
+            "Previous row",
+            "Next row"
+          ],
+          "answer": [
+            {
+              "text": "SELECT id, ordered_on, LAG(ordered_on) OVER (ORDER BY ordered_on, id) AS previous FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT id, ordered_on,\n       LAG(ordered_on) OVER (\n         ORDER BY ordered_on, id\n       ) AS previous\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "LAG gives a value from the row before, in the order given. LEAD gives one from the row after. The first row has no previous one, so it gets NULL."
+            },
+            {
+              "text": "LAG(quantity, 2, 0) looks 2 rows back, and gives 0 instead of NULL when there's no such row."
+            },
+            {
+              "text": "Handy for the change since last time: quantity - LAG(quantity) OVER (ORDER BY ordered_on, id)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sets",
+      "title": "Set operations",
+      "entries": [
+        {
+          "id": "union",
+          "label": "UNION: rows from either query",
+          "alt": [
+            "UNION",
+            "Combine results"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id FROM orders WHERE product_id = 1 UNION SELECT customer_id FROM orders WHERE product_id = 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nUNION\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Customers who bought a teapot or a mug: 1, 3 and 4. UNION removes repeated rows, so 1 and 3 appear once."
+            }
+          ]
+        },
+        {
+          "id": "union-all",
+          "label": "UNION ALL: keep repeats",
+          "alt": [
+            "UNION ALL"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id FROM orders WHERE product_id = 1 UNION ALL SELECT customer_id FROM orders WHERE product_id = 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nUNION ALL\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Returns 1, 3, 1, 3, 4: all five rows."
+            },
+            {
+              "text": "Use UNION ALL unless you need repeats removed. It's faster, as the database doesn't have to look for them."
+            }
+          ]
+        },
+        {
+          "id": "intersect",
+          "label": "INTERSECT: rows in both",
+          "alt": [
+            "INTERSECT"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id FROM orders WHERE product_id = 1 INTERSECT SELECT customer_id FROM orders WHERE product_id = 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 1\nINTERSECT\nSELECT customer_id FROM orders\nWHERE product_id = 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Customers who bought both a teapot and a mug: 1 and 3."
+            },
+            {
+              "text": "MySQL 8.0.31 or later."
+            }
+          ]
+        },
+        {
+          "id": "except",
+          "label": "EXCEPT: in the first but not the second",
+          "alt": [
+            "EXCEPT",
+            "MINUS",
+            "Difference"
+          ],
+          "answer": [
+            {
+              "text": "SELECT customer_id FROM orders WHERE product_id = 2 EXCEPT SELECT customer_id FROM orders WHERE product_id = 1;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT customer_id FROM orders\nWHERE product_id = 2\nEXCEPT\nSELECT customer_id FROM orders\nWHERE product_id = 1;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Customers who bought a mug but never a teapot: 4."
+            },
+            {
+              "text": "Oracle calls it MINUS, and accepts EXCEPT too from 21c. MySQL 8.0.31 or later."
+            }
+          ]
+        },
+        {
+          "id": "set-rules",
+          "label": "Rules for set operations",
+          "alt": [
+            "Column count must match"
+          ],
+          "answer": [
+            {
+              "text": "Each query gives the same number of columns, in the same order, with matching types"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The result takes its column names from the first query."
+            },
+            {
+              "text": "ORDER BY goes once, at the very end, and sorts the combined result."
+            },
+            {
+              "text": "In standard SQL, INTERSECT is worked out before UNION and EXCEPT. SQLite doesn't follow that: it works left to right. When mixing them, use a WITH query for each part to make the order clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "changing",
+      "title": "Changing data",
+      "entries": [
+        {
+          "id": "insert",
+          "label": "Add a row: INSERT",
+          "alt": [
+            "INSERT",
+            "INSERT INTO",
+            "Add row"
+          ],
+          "answer": [
+            {
+              "text": "INSERT INTO customers (id, name, city) VALUES (6, 'Finn', 'Hull');"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "INSERT INTO customers (id, name, city)\nVALUES (6, 'Finn', 'Hull');",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Columns you leave out get their default, or NULL if they have none."
+            },
+            {
+              "text": "Always list the columns. Without the list, the values must cover every column, in the table's order, and the insert breaks when a column is added."
+            }
+          ]
+        },
+        {
+          "id": "insert-several",
+          "label": "Add several rows at once",
+          "alt": [
+            "Multi-row insert",
+            "Bulk insert"
+          ],
+          "answer": [
+            {
+              "text": "INSERT INTO products (id, name, category, price) VALUES (5, 'Vase', 'Home', 18.00), (6, 'Jug', 'Kitchen', 12.00);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (5, 'Vase', 'Home', 18.00),\n       (6, 'Jug', 'Kitchen', 12.00);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Every database here accepts several rows after VALUES, except Oracle before 23ai. There, use one INSERT per row, or INSERT ALL."
+            }
+          ]
+        },
+        {
+          "id": "insert-select",
+          "label": "Copy rows from a query",
+          "alt": [
+            "INSERT SELECT",
+            "INSERT INTO SELECT",
+            "Copy rows",
+            "CREATE TABLE AS",
+            "SELECT INTO"
+          ],
+          "answer": [
+            {
+              "text": "INSERT INTO archived_orders SELECT * FROM orders WHERE ordered_on < '2026-02-01';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "INSERT INTO archived_orders\nSELECT *\nFROM orders\nWHERE ordered_on < '2026-02-01';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Adds the result of the SELECT. There's no VALUES. Here archived_orders has the same columns as orders. List the columns when they don't match."
+            },
+            {
+              "text": "To make a new table from a query instead: CREATE TABLE new_table AS SELECT … works in PostgreSQL, MySQL, SQLite and Oracle. SQL Server uses SELECT … INTO new_table FROM …."
+            }
+          ]
+        },
+        {
+          "id": "update",
+          "label": "Change rows: UPDATE",
+          "alt": [
+            "UPDATE",
+            "Change values",
+            "Edit rows"
+          ],
+          "answer": [
+            {
+              "text": "UPDATE products SET price = price * 1.1 WHERE category = 'Kitchen';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "UPDATE products\nSET price = price * 1.1\nWHERE category = 'Kitchen';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Changes every row the WHERE matches. Separate several changes with commas: SET price = 7, name = 'Big mug'."
+            },
+            {
+              "text": "The right-hand side sees the old values, so SET a = b, b = a swaps two columns, except in MySQL, which works through them in turn."
+            }
+          ]
+        },
+        {
+          "id": "delete",
+          "label": "Remove rows: DELETE",
+          "alt": [
+            "DELETE",
+            "Remove rows",
+            "TRUNCATE"
+          ],
+          "answer": [
+            {
+              "text": "DELETE FROM orders WHERE ordered_on < '2026-02-01';"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "DELETE FROM orders\nWHERE ordered_on < '2026-02-01';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Deletes the rows the WHERE matches."
+            },
+            {
+              "text": "A foreign key can stop it. Deleting Ann fails while her orders refer to her, unless the key says ON DELETE CASCADE."
+            },
+            {
+              "text": "TRUNCATE TABLE orders empties a table quickly. SQLite doesn't have it: use DELETE FROM orders."
+            }
+          ]
+        },
+        {
+          "id": "no-where-warning",
+          "label": "Warning: UPDATE or DELETE without WHERE",
+          "alt": [
+            "Forgot WHERE",
+            "Deleted everything",
+            "Safe updates"
+          ],
+          "answer": [
+            {
+              "text": "It changes or deletes every row in the table, with no question asked"
+            }
+          ],
+          "detail": [
+            {
+              "text": "UPDATE products SET price = 0; sets every price to 0. DELETE FROM orders; empties the table."
+            },
+            {
+              "text": "Before running one, run a SELECT with the same WHERE to see which rows it will hit. Or start a transaction first, check, then COMMIT or ROLLBACK."
+            },
+            {
+              "text": "The MySQL command line's --safe-updates option refuses an UPDATE or DELETE whose WHERE doesn't use a key."
+            }
+          ]
+        },
+        {
+          "id": "transaction",
+          "label": "All or nothing: transactions",
+          "alt": [
+            "BEGIN",
+            "COMMIT",
+            "START TRANSACTION",
+            "BEGIN TRANSACTION",
+            "Transaction"
+          ],
+          "answer": [
+            {
+              "text": "BEGIN, make the changes, then COMMIT to keep them or ROLLBACK to undo them"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Either every change in the transaction is saved, or none is. Other users don't see the changes until COMMIT."
+            },
+            {
+              "code": {
+                "text": "BEGIN;\nUPDATE products\nSET price = price - 5\nWHERE id = 4;\nINSERT INTO orders (\n  id, customer_id, product_id,\n  quantity, ordered_on\n)\nVALUES (8, 5, 4, 1, '2026-04-01');\nCOMMIT;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The standard START TRANSACTION works in PostgreSQL and MySQL. SQL Server: BEGIN TRANSACTION. Oracle has no start command: a transaction begins with your first change."
+            },
+            {
+              "text": "Without a transaction, most tools commit each statement as soon as it runs."
+            },
+            {
+              "text": "MySQL and Oracle commit straight away when you CREATE, ALTER or DROP a table, so those can't be rolled back. PostgreSQL, SQL Server and SQLite can roll them back."
+            }
+          ]
+        },
+        {
+          "id": "rollback",
+          "label": "Undo: ROLLBACK",
+          "alt": [
+            "ROLLBACK",
+            "SAVEPOINT",
+            "Undo"
+          ],
+          "answer": [
+            {
+              "text": "ROLLBACK;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Undoes every change since BEGIN, and ends the transaction."
+            },
+            {
+              "text": "SAVEPOINT before_rug; marks a point, and ROLLBACK TO SAVEPOINT before_rug; undoes back to it. SQL Server: SAVE TRANSACTION before_rug and ROLLBACK TRANSACTION before_rug."
+            }
+          ]
+        },
+        {
+          "id": "upsert-on-conflict",
+          "label": "Upsert: PostgreSQL and SQLite",
+          "alt": [
+            "Upsert",
+            "ON CONFLICT",
+            "Insert or update",
+            "DO NOTHING"
+          ],
+          "answer": [
+            {
+              "text": "INSERT … ON CONFLICT (key) DO UPDATE SET …"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Inserts the row, or updates it if one with the same key is already there. EXCLUDED is the row you tried to insert:"
+            },
+            {
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00)\nON CONFLICT (id)\nDO UPDATE SET price = excluded.price;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "The key must have a primary key or UNIQUE constraint. ON CONFLICT DO NOTHING skips the row instead."
+            },
+            {
+              "text": "PostgreSQL 9.5 or later, SQLite 3.24 or later."
+            }
+          ]
+        },
+        {
+          "id": "upsert-mysql",
+          "label": "Upsert: MySQL",
+          "alt": [
+            "ON DUPLICATE KEY UPDATE",
+            "INSERT IGNORE",
+            "MySQL upsert"
+          ],
+          "answer": [
+            {
+              "text": "INSERT … ON DUPLICATE KEY UPDATE …"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Updates instead when the new row clashes with a primary key or UNIQUE column. new names the row you tried to insert:"
+            },
+            {
+              "code": {
+                "text": "INSERT INTO products (id, name, category, price)\nVALUES (2, 'Mug', 'Kitchen', 7.00) AS new\nON DUPLICATE KEY UPDATE price = new.price;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Naming the row (AS new) needs MySQL 8.0.19 or later. Before that, write price = VALUES(price)."
+            },
+            {
+              "text": "INSERT IGNORE skips clashing rows instead, but it also hides other errors."
+            }
+          ]
+        },
+        {
+          "id": "merge",
+          "label": "Upsert: MERGE",
+          "alt": [
+            "MERGE",
+            "SQL Server upsert",
+            "Oracle upsert"
+          ],
+          "answer": [
+            {
+              "text": "MERGE INTO table USING source ON (match) WHEN MATCHED THEN UPDATE … WHEN NOT MATCHED THEN INSERT …"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The standard way, in SQL Server, Oracle and PostgreSQL 15 or later. Not in MySQL or SQLite."
+            },
+            {
+              "code": {
+                "text": "MERGE INTO products p\nUSING (\n  SELECT 2 AS id, 'Mug' AS name,\n         'Kitchen' AS category,\n         7.00 AS price\n) s\nON (p.id = s.id)\nWHEN MATCHED THEN\n  UPDATE SET price = s.price\nWHEN NOT MATCHED THEN\n  INSERT (id, name, category, price)\n  VALUES (s.id, s.name, s.category, s.price);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Oracle before 23ai needs FROM DUAL after the SELECT in USING. SQL Server needs the semicolon at the end."
+            }
+          ]
+        },
+        {
+          "id": "returning",
+          "label": "See what changed: RETURNING",
+          "alt": [
+            "RETURNING",
+            "OUTPUT",
+            "Get new id"
+          ],
+          "answer": [
+            {
+              "text": "UPDATE products SET price = price * 1.1 WHERE id = 1 RETURNING id, price;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "UPDATE products\nSET price = price * 1.1\nWHERE id = 1\nRETURNING id, price;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Returns the rows as they are after the change. It works on INSERT, UPDATE and DELETE, and is handy for getting the id a new row was given."
+            },
+            {
+              "text": "PostgreSQL, and SQLite 3.35 or later. SQL Server uses OUTPUT inserted.id, inserted.price, placed before WHERE. MySQL doesn't have it. Oracle's RETURNING … INTO puts the values into variables, in PL/SQL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "entries": [
+        {
+          "id": "create-table",
+          "label": "Create a table",
+          "alt": [
+            "CREATE TABLE",
+            "New table",
+            "Schema"
+          ],
+          "answer": [
+            {
+              "text": "CREATE TABLE name (column type constraints, …);"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The sample orders table:"
+            },
+            {
+              "code": {
+                "text": "CREATE TABLE orders (\n  id          INTEGER PRIMARY KEY,\n  customer_id INTEGER,\n  product_id  INTEGER NOT NULL,\n  quantity    INTEGER NOT NULL DEFAULT 1,\n  ordered_on  DATE NOT NULL,\n  FOREIGN KEY (customer_id)\n    REFERENCES customers (id),\n  FOREIGN KEY (product_id)\n    REFERENCES products (id)\n);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Each column has a name, a type, and any rules it must follow, called constraints. Rules about several columns, such as a foreign key, can go at the end."
+            },
+            {
+              "text": "CREATE TABLE IF NOT EXISTS doesn't fail when the table is already there: PostgreSQL, MySQL, SQLite and Oracle 23ai. SQL Server doesn't have it."
+            }
+          ]
+        },
+        {
+          "id": "types",
+          "label": "Common column types",
+          "alt": [
+            "Data types",
+            "VARCHAR",
+            "INTEGER",
+            "DECIMAL",
+            "BOOLEAN",
+            "Date types"
+          ],
+          "answer": [
+            {
+              "text": "INTEGER, DECIMAL(10, 2), VARCHAR(100), DATE, TIMESTAMP, BOOLEAN"
+            }
+          ],
+          "detail": [
+            {
+              "text": "DECIMAL(10, 2) holds exact numbers with 2 decimal places, right for money. FLOAT and REAL are approximate."
+            },
+            {
+              "text": "Long text: TEXT in PostgreSQL, MySQL and SQLite, VARCHAR(MAX) in SQL Server, CLOB in Oracle. Oracle calls VARCHAR VARCHAR2, and its numbers are NUMBER."
+            },
+            {
+              "text": "Dates: Oracle's DATE includes a time of day. In SQL Server, TIMESTAMP isn't a date at all: use DATETIME2."
+            },
+            {
+              "text": "BOOLEAN: SQL Server uses BIT, and Oracle has it only from 23ai. In MySQL it's another name for a small number, TINYINT(1)."
+            },
+            {
+              "text": "SQLite treats types as a hint, and lets any column hold any value, unless the table is created STRICT (3.37 or later)."
+            }
+          ]
+        },
+        {
+          "id": "primary-key",
+          "label": "Primary key",
+          "alt": [
+            "PRIMARY KEY",
+            "Composite key"
+          ],
+          "answer": [
+            {
+              "text": "id INTEGER PRIMARY KEY"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The column that identifies each row. It must be unique and can't be NULL. A table has one."
+            },
+            {
+              "text": "A key made of two columns goes at the end, as a table constraint: PRIMARY KEY (order_id, line_no)."
+            }
+          ]
+        },
+        {
+          "id": "identity",
+          "label": "Number new rows automatically",
+          "alt": [
+            "Auto increment",
+            "AUTO_INCREMENT",
+            "IDENTITY",
+            "SERIAL",
+            "Sequence"
+          ],
+          "answer": [
+            {
+              "text": "id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The database gives each new row the next number. This is the standard form, for PostgreSQL 10 or later and Oracle 12c or later. Older PostgreSQL uses SERIAL."
+            },
+            {
+              "text": "MySQL: id INT AUTO_INCREMENT PRIMARY KEY. SQL Server: id INT IDENTITY(1, 1) PRIMARY KEY. SQLite: id INTEGER PRIMARY KEY is numbered automatically."
+            },
+            {
+              "text": "GENERATED ALWAYS refuses an id you supply. GENERATED BY DEFAULT lets you supply one."
+            }
+          ]
+        },
+        {
+          "id": "foreign-key",
+          "label": "Foreign key",
+          "alt": [
+            "FOREIGN KEY",
+            "REFERENCES",
+            "ON DELETE CASCADE",
+            "Relationship"
+          ],
+          "answer": [
+            {
+              "text": "FOREIGN KEY (customer_id) REFERENCES customers (id)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Makes sure each order's customer_id is a real customer's id, or NULL."
+            },
+            {
+              "text": "By default, deleting a customer who has orders fails. Add ON DELETE CASCADE to delete their orders too, or ON DELETE SET NULL to keep them with no customer."
+            },
+            {
+              "text": "SQLite only checks foreign keys after PRAGMA foreign_keys = ON;, which each connection must run."
+            },
+            {
+              "text": "Use this separate FOREIGN KEY form in MySQL. Before 9.0, MySQL ignores a REFERENCES written after a column, without saying so."
+            }
+          ]
+        },
+        {
+          "id": "not-null",
+          "label": "Must have a value: NOT NULL",
+          "alt": [
+            "NOT NULL",
+            "Required column"
+          ],
+          "answer": [
+            {
+              "text": "name VARCHAR(100) NOT NULL"
+            }
+          ],
+          "detail": [
+            {
+              "text": "An INSERT or UPDATE that leaves it NULL fails."
+            }
+          ]
+        },
+        {
+          "id": "unique",
+          "label": "No repeats: UNIQUE",
+          "alt": [
+            "UNIQUE",
+            "Unique constraint"
+          ],
+          "answer": [
+            {
+              "text": "email VARCHAR(200) UNIQUE"
+            }
+          ],
+          "detail": [
+            {
+              "text": "No two rows can have the same value."
+            },
+            {
+              "text": "Most databases allow many NULLs in a UNIQUE column, as no NULL equals another. SQL Server allows only one. UNIQUE (a, b) makes the pair unique."
+            }
+          ]
+        },
+        {
+          "id": "default",
+          "label": "Value when none is given: DEFAULT",
+          "alt": [
+            "DEFAULT",
+            "Default value"
+          ],
+          "answer": [
+            {
+              "text": "quantity INTEGER NOT NULL DEFAULT 1"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Used when an INSERT leaves the column out."
+            },
+            {
+              "text": "For today's date: DEFAULT CURRENT_DATE in PostgreSQL and SQLite. MySQL 8.0.13 or later needs brackets: DEFAULT (CURRENT_DATE). SQL Server: DEFAULT GETDATE(). Oracle: DEFAULT SYSDATE."
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "label": "Rule for a value: CHECK",
+          "alt": [
+            "CHECK",
+            "Constraint",
+            "Validation"
+          ],
+          "answer": [
+            {
+              "text": "price DECIMAL(10, 2) CHECK (price >= 0)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Refuses any row where the condition is false. A NULL makes the condition unknown, not false, so NULL gets through."
+            },
+            {
+              "text": "MySQL ignored CHECK before 8.0.16."
+            }
+          ]
+        },
+        {
+          "id": "add-column",
+          "label": "Add a column",
+          "alt": [
+            "ALTER TABLE ADD",
+            "New column"
+          ],
+          "answer": [
+            {
+              "text": "ALTER TABLE customers ADD COLUMN phone VARCHAR(20);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "ALTER TABLE customers\nADD COLUMN phone VARCHAR(20);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "SQL Server and Oracle leave out the word COLUMN:"
+            },
+            {
+              "code": {
+                "text": "ALTER TABLE customers\nADD phone VARCHAR(20);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Existing rows get NULL, or the column's DEFAULT."
+            }
+          ]
+        },
+        {
+          "id": "rename-column",
+          "label": "Rename or remove a column",
+          "alt": [
+            "ALTER TABLE",
+            "RENAME COLUMN",
+            "DROP COLUMN",
+            "Remove column"
+          ],
+          "answer": [
+            {
+              "text": "ALTER TABLE customers RENAME COLUMN city TO town;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "ALTER TABLE customers\nRENAME COLUMN city TO town;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "MySQL 8.0 or later, SQLite 3.25 or later. SQL Server uses:"
+            },
+            {
+              "code": {
+                "text": "EXEC sp_rename\n  'customers.city', 'town', 'COLUMN';",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "To remove one:"
+            },
+            {
+              "code": {
+                "text": "ALTER TABLE customers\nDROP COLUMN city;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "SQLite 3.35 or later, and not for a column that's a key, UNIQUE or indexed."
+            }
+          ]
+        },
+        {
+          "id": "drop-table",
+          "label": "Delete a table",
+          "alt": [
+            "DROP TABLE"
+          ],
+          "answer": [
+            {
+              "text": "DROP TABLE IF EXISTS archived_orders;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Removes the table and all its rows. IF EXISTS stops it failing if there's no such table: not in SQL Server before 2016 or Oracle before 23ai."
+            },
+            {
+              "text": "A table another table's foreign key refers to can't be dropped until that key is gone."
+            }
+          ]
+        },
+        {
+          "id": "index",
+          "label": "Speed up searches: CREATE INDEX",
+          "alt": [
+            "Index",
+            "CREATE INDEX",
+            "Performance",
+            "Slow query"
+          ],
+          "answer": [
+            {
+              "text": "CREATE INDEX idx_orders_customer ON orders (customer_id);"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "CREATE INDEX idx_orders_customer\nON orders (customer_id);",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Lets the database find rows by that column without reading the whole table. Worth it on columns used often in WHERE, JOIN or ORDER BY."
+            },
+            {
+              "text": "Each index slows down INSERT, UPDATE and DELETE a little, and takes space."
+            },
+            {
+              "text": "Primary keys and UNIQUE columns already have one. Foreign keys don't, except in MySQL, so index them yourself."
+            },
+            {
+              "text": "CREATE UNIQUE INDEX also stops repeats."
+            }
+          ]
+        },
+        {
+          "id": "view",
+          "label": "Save a query: CREATE VIEW",
+          "alt": [
+            "VIEW",
+            "CREATE VIEW"
+          ],
+          "answer": [
+            {
+              "text": "CREATE VIEW big_orders AS SELECT * FROM orders WHERE quantity > 2;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "CREATE VIEW big_orders AS\nSELECT *\nFROM orders\nWHERE quantity > 2;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "A view is a saved query you can use like a table: SELECT * FROM big_orders. It holds no data of its own, so it's always up to date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "title": "The order a query runs in",
+      "entries": [
+        {
+          "id": "run-order",
+          "label": "The order the parts of a query run in",
+          "alt": [
+            "Logical query processing",
+            "Order of execution",
+            "Query order"
+          ],
+          "answer": [
+            {
+              "text": "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT"
+            }
+          ],
+          "detail": [
+            {
+              "steps": [
+                "FROM and JOIN: put together the rows from the tables.",
+                "WHERE: keep the rows that match.",
+                "GROUP BY: squash the rows into groups.",
+                "HAVING: keep the groups that match.",
+                "SELECT: work out the columns, including window functions, then DISTINCT.",
+                "ORDER BY: sort.",
+                "LIMIT, OFFSET or FETCH: keep only some of the rows."
+              ]
+            },
+            {
+              "text": "It isn't the order you write them in. The database can do the work in any order it likes, as long as the result is the same as this."
+            },
+            {
+              "text": "Most confusing errors come from using something before it exists. The entries below are the common ones."
+            }
+          ]
+        },
+        {
+          "id": "alias-in-where",
+          "label": "Why WHERE can't use a column alias",
+          "alt": [
+            "column does not exist",
+            "Invalid column name",
+            "Unknown column in where clause"
+          ],
+          "answer": [
+            {
+              "text": "WHERE runs before SELECT, so the alias doesn't exist yet. Repeat the expression"
+            }
+          ],
+          "detail": [
+            {
+              "text": "This fails in most databases:"
+            },
+            {
+              "code": {
+                "text": "SELECT name, price * 1.2 AS with_vat\nFROM products\nWHERE with_vat > 30;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Write WHERE price * 1.2 > 30, or put the calculation in a subquery or WITH query and filter outside it."
+            },
+            {
+              "text": "SQLite accepts the alias, but PostgreSQL, MySQL, SQL Server and Oracle don't."
+            }
+          ]
+        },
+        {
+          "id": "aggregate-in-where",
+          "label": "Why WHERE can't use COUNT or SUM",
+          "alt": [
+            "aggregate functions are not allowed in WHERE",
+            "Invalid use of group function"
+          ],
+          "answer": [
+            {
+              "text": "Rows aren't grouped yet when WHERE runs. Use HAVING"
+            }
+          ],
+          "detail": [
+            {
+              "text": "WHERE COUNT(*) > 1 fails. See HAVING vs WHERE."
+            }
+          ]
+        },
+        {
+          "id": "window-in-where",
+          "label": "Why WHERE can't use ROW_NUMBER",
+          "alt": [
+            "QUALIFY",
+            "window functions are not allowed in WHERE"
+          ],
+          "answer": [
+            {
+              "text": "Window functions are worked out with SELECT, after WHERE. Filter in an outer query"
+            }
+          ],
+          "detail": [
+            {
+              "text": "See Top row in each group, under Window functions."
+            },
+            {
+              "text": "Some databases, such as Snowflake and DuckDB, add a QUALIFY clause for this. None of the five here has it."
+            }
+          ]
+        },
+        {
+          "id": "alias-in-order-by",
+          "label": "ORDER BY can use aliases",
+          "alt": [
+            "Sort by alias"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, price * 1.2 AS with_vat FROM products ORDER BY with_vat;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, price * 1.2 AS with_vat\nFROM products\nORDER BY with_vat;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "ORDER BY runs after SELECT, so the alias exists by then."
+            },
+            {
+              "text": "In PostgreSQL and SQL Server, the alias must stand on its own: ORDER BY with_vat works, but ORDER BY with_vat + 1 doesn't."
+            }
+          ]
+        },
+        {
+          "id": "alias-in-group-by",
+          "label": "GROUP BY with an alias",
+          "alt": [
+            "Group by alias"
+          ],
+          "answer": [
+            {
+              "text": "SELECT UPPER(category) AS cat, COUNT(*) FROM products GROUP BY cat;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT UPPER(category) AS cat, COUNT(*)\nFROM products\nGROUP BY cat;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "PostgreSQL, MySQL and SQLite accept it, though GROUP BY runs before SELECT. SQL Server doesn't, and Oracle does only from 23ai. Repeat the expression there: GROUP BY UPPER(category)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialects",
+      "title": "Dates, text and other differences",
+      "entries": [
+        {
+          "id": "today",
+          "label": "Today's date and time",
+          "alt": [
+            "Now",
+            "Current date",
+            "GETDATE",
+            "SYSDATE",
+            "NOW()"
+          ],
+          "answer": [
+            {
+              "text": "SELECT CURRENT_DATE, CURRENT_TIMESTAMP;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Standard, and works in PostgreSQL, MySQL and SQLite. SQLite gives text in UTC."
+            },
+            {
+              "text": "SQL Server: CAST(GETDATE() AS date), and CURRENT_TIMESTAMP or GETDATE() for the time now."
+            },
+            {
+              "text": "Oracle: SYSDATE is the database server's date and time. CURRENT_DATE uses your session's time zone. Both include the time of day: TRUNC(SYSDATE) gives midnight. Before 23ai, add FROM DUAL to a SELECT with no table."
+            }
+          ]
+        },
+        {
+          "id": "add-days",
+          "label": "Add days to a date",
+          "alt": [
+            "DATEADD",
+            "DATE_ADD",
+            "Date arithmetic",
+            "Add months"
+          ],
+          "answer": [
+            {
+              "text": "Different in each database: see the detail"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A week after each order:"
+            },
+            {
+              "code": {
+                "text": "ordered_on + 7",
+                "title": "PostgreSQL and Oracle",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATE_ADD(ordered_on, INTERVAL 7 DAY)",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEADD(day, 7, ordered_on)",
+                "title": "SQL Server",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "date(ordered_on, '+7 days')",
+                "title": "SQLite",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "PostgreSQL also takes ordered_on + INTERVAL '7 days', and Oracle ordered_on + INTERVAL '7' DAY. Use month or year instead of day for those."
+            }
+          ]
+        },
+        {
+          "id": "days-between",
+          "label": "Days between two dates",
+          "alt": [
+            "DATEDIFF",
+            "Date difference",
+            "Age"
+          ],
+          "answer": [
+            {
+              "text": "Different in each database: see the detail"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Days from each order to 1 April 2026:"
+            },
+            {
+              "code": {
+                "text": "DATE '2026-04-01' - ordered_on",
+                "title": "PostgreSQL and Oracle",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEDIFF('2026-04-01', ordered_on)",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATEDIFF(day, ordered_on, '2026-04-01')",
+                "title": "SQL Server",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "julianday('2026-04-01') - julianday(ordered_on)",
+                "title": "SQLite",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Watch the order: MySQL puts the later date first, SQL Server the earlier one. In Oracle, a DATE has a time of day, so the answer can have a fraction."
+            }
+          ]
+        },
+        {
+          "id": "date-parts",
+          "label": "Year or month of a date",
+          "alt": [
+            "EXTRACT",
+            "YEAR",
+            "DATEPART",
+            "Group by month",
+            "date_trunc",
+            "strftime"
+          ],
+          "answer": [
+            {
+              "text": "SELECT EXTRACT(YEAR FROM ordered_on) FROM orders;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT EXTRACT(YEAR FROM ordered_on)\nFROM orders;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "Standard, and works in PostgreSQL, MySQL and Oracle. SQL Server: YEAR(ordered_on) or DATEPART(year, ordered_on). SQLite: strftime('%Y', ordered_on), which gives text."
+            },
+            {
+              "text": "To group by month:"
+            },
+            {
+              "code": {
+                "text": "date_trunc('month', ordered_on)",
+                "title": "PostgreSQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATE_FORMAT(ordered_on, '%Y-%m')",
+                "title": "MySQL",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "DATETRUNC(month, ordered_on)",
+                "title": "SQL Server 2022 or later",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "strftime('%Y-%m', ordered_on)",
+                "title": "SQLite",
+                "language": "sql"
+              }
+            },
+            {
+              "code": {
+                "text": "TRUNC(ordered_on, 'MM')",
+                "title": "Oracle",
+                "language": "sql"
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-length",
+          "label": "Length of text",
+          "alt": [
+            "LENGTH",
+            "LEN",
+            "CHAR_LENGTH",
+            "String length"
+          ],
+          "answer": [
+            {
+              "text": "SELECT name, LENGTH(name) FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT name, LENGTH(name)\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "PostgreSQL, SQLite and Oracle. SQL Server: LEN(name), which ignores spaces at the end."
+            },
+            {
+              "text": "In MySQL, LENGTH counts bytes, so é counts as 2. Use CHAR_LENGTH(name) to count characters."
+            }
+          ]
+        },
+        {
+          "id": "substring",
+          "label": "Part of the text",
+          "alt": [
+            "SUBSTRING",
+            "SUBSTR",
+            "Left",
+            "First characters"
+          ],
+          "answer": [
+            {
+              "text": "SELECT SUBSTR(name, 1, 3) FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT SUBSTR(name, 1, 3)\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "From character 1, 3 characters long. Counting starts at 1."
+            },
+            {
+              "text": "SUBSTR works in PostgreSQL, MySQL, SQLite and Oracle. SQL Server has only SUBSTRING(name, 1, 3), which all but Oracle accept."
+            }
+          ]
+        },
+        {
+          "id": "text-functions",
+          "label": "Text functions that match everywhere",
+          "alt": [
+            "UPPER",
+            "LOWER",
+            "TRIM",
+            "REPLACE",
+            "INSTR",
+            "CHARINDEX",
+            "POSITION"
+          ],
+          "answer": [
+            {
+              "text": "SELECT UPPER(name), LOWER(name), TRIM('  x  '), REPLACE(email, '@example.com', '') FROM customers;"
+            }
+          ],
+          "detail": [
+            {
+              "code": {
+                "text": "SELECT UPPER(name),\n       LOWER(name),\n       TRIM('  x  '),\n       REPLACE(email, '@example.com', '')\nFROM customers;",
+                "language": "sql"
+              }
+            },
+            {
+              "text": "UPPER, LOWER, TRIM and REPLACE work the same in all five. TRIM needs SQL Server 2017 or later."
+            },
+            {
+              "text": "Finding text inside text differs: POSITION('a' IN name) in PostgreSQL and MySQL, INSTR(name, 'a') in MySQL, SQLite and Oracle, CHARINDEX('a', name) in SQL Server."
+            }
+          ]
+        },
+        {
+          "id": "select-without-table",
+          "label": "SELECT with no table",
+          "alt": [
+            "DUAL",
+            "FROM DUAL"
+          ],
+          "answer": [
+            {
+              "text": "SELECT 1 + 1;"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Handy to try out an expression. Oracle before 23ai needs a table, so it has a one-row table called DUAL: SELECT 1 + 1 FROM DUAL."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

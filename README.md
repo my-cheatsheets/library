@@ -34,6 +34,7 @@ Every sheet is checked by a person before the website shows it.
 | [Markdown: Slack](sheets/markdown-slack/sheet.json) | The Markdown sheet for Slack messages only. Features it lacks are listed as not supported. |
 | [Markdown: Microsoft Teams](sheets/markdown-teams/sheet.json) | The Markdown sheet for Microsoft Teams messages only. Features it lacks are listed as not supported. |
 | [Markdown: Jira](sheets/markdown-jira/sheet.json) | The Markdown sheet for Jira, whose wiki markup stands in for Markdown only. Features it lacks are listed as not supported. |
+| [SQL](sheets/sql/sheet.json) | Selecting, filtering, sorting, joins (with a diagram for each), grouping, subqueries and CTEs, window functions, set operations, changing data, transactions and upserts, and making tables, all on one small sample database, with where PostgreSQL, MySQL, SQL Server, SQLite and Oracle differ. |
 
 Sheets about a company's products aren't made or endorsed by that company.
 

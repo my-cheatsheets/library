@@ -1,6 +1,6 @@
 # Library sheet PRs to review
 
-All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Markdown is done: 14 are left. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
+All 15 suggestion issues were built as **draft** PRs on 2026-12-09. Markdown and Kings and queens are done: 13 are left. Each PR's description has the full list of open questions, sources and anything unverified. This is the short version.
 
 Every PR adds a README row. Three add **Maths** to `groups.json` (#37, #38, #40) and two add **History** (#49, #50), so expect small conflict fixes as earlier ones merge.
 
@@ -169,13 +169,10 @@ Merged 2026-12-10, with these checks still to do. Fix anything wrong in `tools/m
 - [ ] Is the wording on recent presidents balanced?
 - [ ] Sheet is about 1.8 MB with the portraits: OK?
 
-### [ ] #50 Kings and queens of England and Britain (closes #26)
-- [ ] **Artifact:** [portraits, coats of arms or no images](https://claude.ai/artifact/6bkc9tvwUjBdTTGbPCESPm); the royal arms SVGs checked are all share-alike, which would force CC BY-SA
-- [ ] Portrait size; sheet is about 2.5 MB: OK?
-- [ ] **Licences:** Charles III's photo may be the Open Parliament Licence rather than OGL; George VI's and Edward VIII's photos aren't confirmed public domain in the UK
-- [ ] Saxon and Danish kings share one section: OK?
-- [ ] Who counts: Jane and Sweyn in; Matilda, Edgar Ætheling and the Cromwells out
-- [ ] Dates that vary between sources (e.g. James II's reign ending 23 vs 11 December 1688)
+### [x] #50 Kings and queens of England and Britain (closed #26)
+Merged 2026-12-29, keeping what the PR had: the portraits at 8em, the Saxon and Danish kings in one section, who counts, and the dates chosen where sources differ, all said on the sheet. To change one, edit `tools/kings-and-queens-of-england/`, then rebuild. The photos of Edward VIII, George VI and Charles III were replaced: George VI's was still in copyright in the UK, and the others' photographers and licences weren't certain.
+- [ ] View the portraits in the app
+- [ ] Find clearer pictures of Eadred, Eadwig and Henry I, whose traces are the weakest
 
 ## Housekeeping
 - Pushing to main gives "Bypassed rule violations", as it should go through a PR. That's fine for TODO edits.

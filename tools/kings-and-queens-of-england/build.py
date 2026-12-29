@@ -6,7 +6,7 @@ Edit the text and dates here, then run it. The reign lengths, the longest and sh
 reigns and the counts are worked out from the dates, so they can't drift apart. The
 portraits come from traced/ (see trace.py), and their credits from pictures.json.
 """
-import json, os, sys
+import json, os, sys, uuid
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +15,7 @@ TRACED_DIR = os.path.join(HERE, "traced")
 PICTURES = os.path.join(HERE, "pictures.json")
 IMAGE_SIZE = "8em"        # portraits grow with the reader's text
 IMAGE_POSITION = "centre"
-TODAY = date(2026, 12, 9)  # Charles III's reign is counted to here. Update when rebuilding.
+TODAY = date(2026, 12, 29)  # Charles III's reign is counted to here. Update when rebuilding.
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
@@ -678,6 +678,17 @@ PREVIEW = [
 ]
 
 
+def sheet_id():
+    """The sheet's own ID, which never changes: kept from the file, or a new one if there's no file yet."""
+    path = os.path.join(SHEET_DIR, "sheet.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            kept = json.load(f).get("id")
+        if kept:
+            return kept
+    return str(uuid.uuid4())
+
+
 def build():
     sections = []
     for sid, title, ms in SECTIONS:
@@ -698,6 +709,7 @@ def build():
 
     sheet = {
         "schemaVersion": 1,
+        "id": sheet_id(),
         "title": "Kings and Queens of England and Britain",
         "description": "Every monarch from Æthelstan, the first king of all England in 927, to Charles III, house by house: when each reigned, for how long, how they were related to the one before, and a fact or two. Then the claimants and gaps, how England became Britain, and the records.",
         "tags": ["history", "monarchy", "royal family", "uk", "britain", "tudors", "quiz"],
@@ -707,11 +719,11 @@ def build():
     sheet["sections"] = sections
 
     os.makedirs(SHEET_DIR, exist_ok=True)
-    with open(os.path.join(SHEET_DIR, "sheet.json"), "w") as f:
+    with open(os.path.join(SHEET_DIR, "sheet.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(sheet, f, ensure_ascii=False, indent=2)
         f.write("\n")
     about = {"group": "History", "licence": "CC-BY-4.0", "credits": credits, "preview": PREVIEW}
-    with open(os.path.join(SHEET_DIR, "about.json"), "w") as f:
+    with open(os.path.join(SHEET_DIR, "about.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(about, f, ensure_ascii=False, indent=2)
         f.write("\n")
     n = sum(len(s["entries"]) for s in sections)

@@ -92,10 +92,10 @@ SOURCES = {
     "victoria": ("Queen Victoria - Winterhalter 1859.jpg", (0.32, 0.17, 0.3), "painting"),
     "edward-vii": ("King Edward VII by Sir (Samuel) Luke Fildes.jpg", (0.42, 0.18, 0.24), "painting"),
     "george-v": ("Frederick Howard Michael (1865–1936) - George V (1865–1936) (copy after Samuel Luke Fildes) - 0-775 - Government Art Collection.jpg", (0.345, 0.2, 0.22), "painting"),
-    "edward-viii": ("Prince Edward of Wales LCCN2014683615.jpg", (0.32, 0.14, 0.35), "painting"),
-    "george-vi": ("King George VI LOC matpc.14736 (cleaned).jpg", (0.35, 0.03, 0.4), "painting"),
+    "edward-viii": ("Prince-Edward-Duke-of-Windsor-King-Edward-VIII (cropped).jpg", (0.06, 0.03, 0.84), "painting"),
+    "george-vi": ("HM King George VI in MRAF uniform.jpg", (0.18, 0.02, 0.72), "painting"),
     "elizabeth-ii": ("Elizabeth II greets NASA GSFC employees, May 8, 2007 edit-cropped.jpg", (0.3, 0.12, 0.55), "painting"),
-    "charles-iii": ("Charles III parliamentary procession 2024 (cropped).jpg", (0.22, 0.07, 0.55), "painting"),
+    "charles-iii": ("Charles III 2025-09-17-11-16-47 (full height) 01.jpg", (0.255, 0.045, 0.5), "painting"),
 }
 
 

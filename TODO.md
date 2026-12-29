@@ -170,9 +170,7 @@ Merged 2026-12-10, with these checks still to do. Fix anything wrong in `tools/m
 - [ ] Sheet is about 1.8 MB with the portraits: OK?
 
 ### [x] #50 Kings and queens of England and Britain (closed #26)
-Merged 2026-12-29, keeping what the PR had: the portraits at 8em, the Saxon and Danish kings in one section, who counts, and the dates chosen where sources differ, all said on the sheet. To change one, edit `tools/kings-and-queens-of-england/`, then rebuild. The photos of Edward VIII, George VI and Charles III were replaced: George VI's was still in copyright in the UK, and the others' photographers and licences weren't certain.
-- [ ] View the portraits in the app
-- [ ] Find clearer pictures of Eadred, Eadwig and Henry I, whose traces are the weakest
+Merged 2026-12-29, with no images. It keeps what the PR had for the rest: the Saxon and Danish kings in one section, who counts, and the dates chosen where sources differ, all said on the sheet. To change one, edit `tools/kings-and-queens-of-england/build.py`, then rebuild.
 
 ## Housekeeping
 - Pushing to main gives "Bypassed rule violations", as it should go through a PR. That's fine for TODO edits.

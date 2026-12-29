@@ -3,18 +3,13 @@
     python3 tools/kings-and-queens-of-england/build.py
 
 Edit the text and dates here, then run it. The reign lengths, the longest and shortest
-reigns and the counts are worked out from the dates, so they can't drift apart. The
-portraits come from traced/ (see trace.py), and their credits from pictures.json.
+reigns and the counts are worked out from the dates, so they can't drift apart.
 """
 import json, os, sys, uuid
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHEET_DIR = os.path.join(HERE, "..", "..", "sheets", "kings-and-queens-of-england")
-TRACED_DIR = os.path.join(HERE, "traced")
-PICTURES = os.path.join(HERE, "pictures.json")
-IMAGE_SIZE = "8em"        # portraits grow with the reader's text
-IMAGE_POSITION = "centre"
 TODAY = date(2026, 12, 29)  # Charles III's reign is counted to here. Update when rebuilding.
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -496,37 +491,11 @@ def length_of(m):
     return ("So far " + text[0].lower() + text[1:]) if m["reigns"][0][1] is None else text
 
 
-# ---------------------------------------------------------------------------
-# Pictures
-# ---------------------------------------------------------------------------
-PICS = {}
-if os.path.exists(PICTURES):
-    PICS = {p["id"]: p for p in json.load(open(PICTURES))}
-
-
-def has_picture(mid):
-    return mid in PICS and os.path.exists(os.path.join(TRACED_DIR, f"{mid}.svg"))
-
-
-def picture(mid):
-    return open(os.path.join(TRACED_DIR, f"{mid}.svg")).read().strip()
-
-
-def describe(m, p):
-    """The picture's description: its credit, without "Portrait of", cut to the limit."""
-    text = p.get("description") or p["credit_text"].removeprefix("Portrait of ")
-    text = text.split(" (")[0] if len(text) > 120 else text
-    return text if len(text) <= 120 else text[:117].rsplit(" ", 1)[0] + "…"
-
-
 def monarch_entry(m):
     e = {"id": m["id"], "label": m["label"]}
     if m["alt"]:
         e["alt"] = m["alt"]
-    answer = [{"image": f"portrait-{m['id']}"}] if has_picture(m["id"]) else []
-    when = when_text(m)
-    answer += [{"text": when}, {"text": length_of(m)}, {"text": m["relation"]}]
-    e["answer"] = answer
+    e["answer"] = [{"text": when_text(m)}, {"text": length_of(m)}, {"text": m["relation"]}]
     e["detail"] = [{"text": t} for t in m["detail"]]
     return e
 
@@ -697,19 +666,6 @@ def build():
     sections.append({"id": "england-to-britain", "title": "From England to Britain", "entries": BRITAIN})
     sections.append({"id": "records-and-numbers", "title": "Records, numbers and a rhyme", "entries": extras()})
 
-    images = []
-    # One credit for the public domain pictures, as one each would fill the sheet's page. Each picture's
-    # description names its source too. Any other licence needs a credit of its own.
-    credits = DATA_CREDITS + [PICTURES_CREDIT]
-    for m in ALL:
-        if has_picture(m["id"]):
-            p = PICS[m["id"]]
-            images.append({"id": f"portrait-{m['id']}", "svg": picture(m["id"]),
-                           "description": describe(m, p),
-                           "size": IMAGE_SIZE, "position": IMAGE_POSITION})
-            if p["licence"] != "Public domain":
-                credits.append({"text": p["credit_text"], "url": p["page_url"]})
-
     sheet = {
         "schemaVersion": 1,
         "id": sheet_id(),
@@ -717,24 +673,22 @@ def build():
         "description": "Every monarch from Æthelstan, the first king of all England in 927, to Charles III, house by house: when each reigned, for how long, how they were related to the one before, and a fact or two. Then the claimants and gaps, how England became Britain, and the records.",
         "tags": ["history", "monarchy", "royal family", "uk", "britain", "tudors", "quiz"],
     }
-    if images:
-        sheet["images"] = images
     sheet["sections"] = sections
 
     os.makedirs(SHEET_DIR, exist_ok=True)
     with open(os.path.join(SHEET_DIR, "sheet.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(sheet, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    about = {"group": "History", "licence": "CC-BY-4.0", "credits": credits, "preview": PREVIEW}
+    about = {"group": "History", "licence": "CC-BY-4.0", "credits": CREDITS, "preview": PREVIEW}
     with open(os.path.join(SHEET_DIR, "about.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(about, f, ensure_ascii=False, indent=2)
         f.write("\n")
     n = sum(len(s["entries"]) for s in sections)
     size = os.path.getsize(os.path.join(SHEET_DIR, "sheet.json"))
-    print(f"{n} entries in {len(sections)} sections, {len(images)} portraits, {size / 1024:.0f} KB")
+    print(f"{n} entries in {len(sections)} sections, {size / 1024:.0f} KB")
 
 
-DATA_CREDITS = [
+CREDITS = [
     {"text": "Reign dates: Wikipedia, List of English monarchs (following the Handbook of British Chronology)",
      "url": "https://en.wikipedia.org/wiki/List_of_English_monarchs"},
     {"text": "Reign dates after 1707: Wikipedia, List of British monarchs",
@@ -743,28 +697,9 @@ DATA_CREDITS = [
      "url": "https://www.royal.uk/english-monarchs-ad-400-1603"},
 ]
 
-PICTURES_CREDIT = {
-    "text": "Portraits: traced from public domain pictures on Wikimedia Commons, each listed with its source",
-    "url": "https://github.com/my-cheatsheets/library/blob/main/tools/kings-and-queens-of-england/PICTURES.md"}
-
-
-def write_picture_list():
-    """PICTURES.md, which the sheet's credit links to: every portrait, its source and its licence."""
-    rows = [PICS[m["id"]] for m in ALL if has_picture(m["id"])]
-    lines = ["# Kings and Queens of England and Britain: the portraits' sources", "",
-             "Each portrait in the sheet is traced from a picture on Wikimedia Commons. `build.py` writes this list from `pictures.json`.", "",
-             "| Portrait | Traced from | Licence |", "|---|---|---|"]
-    for p in rows:
-        source = p["credit_text"].split(", traced from ", 1)[1]
-        lines.append(f"| {p['name']} | [{source[0].upper() + source[1:]}]({p['page_url']}) | {p['licence']} |")
-    with open(os.path.join(HERE, "PICTURES.md"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(lines) + "\n")
-
-
 if __name__ == "__main__":
     if "--figures" in sys.argv:
         for m in sorted(ALL, key=reign_days, reverse=True):
             print(f"{m['label']:24} {reign_days(m):6}  {when_text(m)}  |  {length_of(m)}")
         sys.exit()
     build()
-    write_picture_list()

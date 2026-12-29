@@ -1,0 +1,317 @@
+[
+ {
+  "name": "George Washington",
+  "what": "a painting by Gilbert Stuart (1803)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/960px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+ },
+ {
+  "name": "John Adams",
+  "what": "a painting by Gilbert Stuart (about 1800–1815), National Gallery of Art",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Gilbert_Stuart%2C_John_Adams%2C_c._1800-1815%2C_NGA_42933.jpg/960px-Gilbert_Stuart%2C_John_Adams%2C_c._1800-1815%2C_NGA_42933.jpg"
+ },
+ {
+  "name": "Thomas Jefferson",
+  "what": "a painting by Rembrandt Peale (1800)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg/960px-Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg"
+ },
+ {
+  "name": "James Madison",
+  "what": "a painting by John Vanderlyn (1816)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_Madison.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Madison.jpg/960px-James_Madison.jpg"
+ },
+ {
+  "name": "James Monroe",
+  "what": "a painting by Samuel F. B. Morse (about 1819)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_Monroe_White_House_portrait_1819_(cropped)(2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/960px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg"
+ },
+ {
+  "name": "John Quincy Adams",
+  "what": "a daguerreotype by Mathew Brady (about 1843–1848)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:JQA_Photo_Crop_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/JQA_Photo_Crop_%28cropped%29.jpg/960px-JQA_Photo_Crop_%28cropped%29.jpg"
+ },
+ {
+  "name": "Andrew Jackson",
+  "what": "a painting by Ralph E. W. Earl",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Andrew_jackson_head_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrew_jackson_head_%28cropped%29.jpg/960px-Andrew_jackson_head_%28cropped%29.jpg"
+ },
+ {
+  "name": "Martin Van Buren",
+  "what": "a photo by Mathew Brady (about 1855–1858)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_by_Mathew_Brady_c1855-58-(4).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Martin_Van_Buren_by_Mathew_Brady_c1855-58-%284%29.jpg/960px-Martin_Van_Buren_by_Mathew_Brady_c1855-58-%284%29.jpg"
+ },
+ {
+  "name": "William Henry Harrison",
+  "what": "a painting by Albert Gallatin Hoit (1840)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_crop.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/William_Henry_Harrison_crop.jpg/960px-William_Henry_Harrison_crop.jpg"
+ },
+ {
+  "name": "John Tyler",
+  "what": "a painting by George P. A. Healy (1842), National Portrait Gallery",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Tyler,_John,_by_Healy_(1842,_NPG_2019_13)_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Tyler%2C_John%2C_by_Healy_%281842%2C_NPG_2019_13%29_%28cropped%29.jpg/960px-Tyler%2C_John%2C_by_Healy_%281842%2C_NPG_2019_13%29_%28cropped%29.jpg"
+ },
+ {
+  "name": "James K. Polk",
+  "what": "a daguerreotype by Mathew Brady (1849)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_K._Polk_restored_(3x4_cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/James_K._Polk_restored_%283x4_cropped%29.jpg/960px-James_K._Polk_restored_%283x4_cropped%29.jpg"
+ },
+ {
+  "name": "Zachary Taylor",
+  "what": "a daguerreotype, maker unknown (about 1843–1845)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Zachary_Taylor_restored_and_cropped_(3.5x4.5_cropped)_(2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/3/35/Zachary_Taylor_restored_and_cropped_%283.5x4.5_cropped%29_%282%29.jpg"
+ },
+ {
+  "name": "Millard Fillmore",
+  "what": "a photo by Mathew Brady (about 1855–1865)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Millard_Fillmore_Better_Crop_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Millard_Fillmore_Better_Crop_%28cropped%29.jpg/960px-Millard_Fillmore_Better_Crop_%28cropped%29.jpg"
+ },
+ {
+  "name": "Franklin Pierce",
+  "what": "a photo, maker unknown (1858)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Franklin_Pierce_(1858).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Franklin_Pierce_%281858%29.jpg/960px-Franklin_Pierce_%281858%29.jpg"
+ },
+ {
+  "name": "James Buchanan",
+  "what": "a photo from Mathew Brady's studio",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_Buchanan_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/James_Buchanan_%28cropped%29.jpg/960px-James_Buchanan_%28cropped%29.jpg"
+ },
+ {
+  "name": "Abraham Lincoln",
+  "what": "a photo by Alexander Gardner (1863)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+ },
+ {
+  "name": "Andrew Johnson",
+  "what": "a photo by Mathew Brady (about 1870)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Andrew_Johnson_photo_portrait_head_and_shoulders,_c1870-1880-Edit1.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg/960px-Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg"
+ },
+ {
+  "name": "Ulysses S. Grant",
+  "what": "a photo from the Brady-Handy collection, Library of Congress (1870s)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ulysses_S._Grant_1870-1880_%28cropped%29.jpg/960px-Ulysses_S._Grant_1870-1880_%28cropped%29.jpg"
+ },
+ {
+  "name": "Rutherford B. Hayes",
+  "what": "a photo by Mathew Brady (1870s)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/President_Rutherford_Hayes_1870_-_1880_Restored.jpg/960px-President_Rutherford_Hayes_1870_-_1880_Restored.jpg"
+ },
+ {
+  "name": "James A. Garfield",
+  "what": "a photo from the Brady-Handy collection, Library of Congress (1881)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:James_Abram_Garfield,_photo_portrait_seated.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/James_Abram_Garfield%2C_photo_portrait_seated.jpg/960px-James_Abram_Garfield%2C_photo_portrait_seated.jpg"
+ },
+ {
+  "name": "Chester A. Arthur",
+  "what": "a photo by Abraham Bogardus (1880s), restored by Adam Cuerden",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Chester_A._Arthur_by_Abraham_Bogardus_(cropped)_(2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chester_A._Arthur_by_Abraham_Bogardus_%28cropped%29_%282%29.jpg/960px-Chester_A._Arthur_by_Abraham_Bogardus_%28cropped%29_%282%29.jpg"
+ },
+ {
+  "name": "Grover Cleveland",
+  "what": "a photo by Napoleon Sarony (1892)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/3/36/StephenGroverCleveland.jpg"
+ },
+ {
+  "name": "Benjamin Harrison",
+  "what": "a photo by the Pach Brothers (1896), restored by Adam Cuerden",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pach_Brothers_-_Benjamin_Harrison_(cropped)_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Pach_Brothers_-_Benjamin_Harrison_%28cropped%29_%28cropped%29.jpg/960px-Pach_Brothers_-_Benjamin_Harrison_%28cropped%29_%28cropped%29.jpg"
+ },
+ {
+  "name": "William McKinley",
+  "what": "a photo, maker unknown (about 1900)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:McKinley_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/McKinley_%28cropped%29.jpg/960px-McKinley_%28cropped%29.jpg"
+ },
+ {
+  "name": "Theodore Roosevelt",
+  "what": "a photo by the Pach Brothers (1904), restored by Adam Cuerden",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29_%283%29.jpg/960px-Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29_%283%29.jpg"
+ },
+ {
+  "name": "William Howard Taft",
+  "what": "a photo by the Pach Brothers (1908), restored by Adam Cuerden",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:William_Howard_Taft_by_Pach_Brothers_(3x4_ropped)_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/William_Howard_Taft_by_Pach_Brothers_%283x4_ropped%29_%28cropped%29.jpg/960px-William_Howard_Taft_by_Pach_Brothers_%283x4_ropped%29_%28cropped%29.jpg"
+ },
+ {
+  "name": "Woodrow Wilson",
+  "what": "a photo by Harris & Ewing (1914)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg/960px-President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg"
+ },
+ {
+  "name": "Warren G. Harding",
+  "what": "a photo by Harris & Ewing",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Warren_G._Harding_1920s_portrait_(3x4_cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Warren_G._Harding_1920s_portrait_%283x4_cropped%29.jpg/960px-Warren_G._Harding_1920s_portrait_%283x4_cropped%29.jpg"
+ },
+ {
+  "name": "Calvin Coolidge",
+  "what": "a photo by Harris & Ewing (about 1924)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:President_Calvin_Coolidge,_1924_portrait_photograph_(3x4_cropped_2).jpeg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/President_Calvin_Coolidge%2C_1924_portrait_photograph_%283x4_cropped_2%29.jpeg/960px-President_Calvin_Coolidge%2C_1924_portrait_photograph_%283x4_cropped_2%29.jpeg"
+ },
+ {
+  "name": "Herbert Hoover",
+  "what": "a photo by Underwood & Underwood (1928)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/President_Hoover_portrait.jpg/960px-President_Hoover_portrait.jpg"
+ },
+ {
+  "name": "Franklin D. Roosevelt",
+  "what": "a photo by Leon Perskie (1944), FDR Presidential Library & Museum",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/960px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg"
+ },
+ {
+  "name": "Harry S. Truman",
+  "what": "a photo from the Harry S. Truman Library, National Archives (about 1947)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg"
+ },
+ {
+  "name": "Dwight D. Eisenhower",
+  "what": "an official White House photo (1959)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg/960px-Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg"
+ },
+ {
+  "name": "John F. Kennedy",
+  "what": "an official White House photo by Cecil Stoughton (1963)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/960px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg"
+ },
+ {
+  "name": "Lyndon B. Johnson",
+  "what": "a photo by Arnold Newman for the White House (1964)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg/960px-Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg"
+ },
+ {
+  "name": "Richard Nixon",
+  "what": "an official portrait photo (1972)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Richard_Nixon_presidential_portrait_%282%29.jpg/960px-Richard_Nixon_presidential_portrait_%282%29.jpg"
+ },
+ {
+  "name": "Gerald Ford",
+  "what": "an official White House photo by David Hume Kennerly (1974)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Gerald_Ford_presidential_portrait_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Gerald_Ford_presidential_portrait_%28cropped%29.jpg/960px-Gerald_Ford_presidential_portrait_%28cropped%29.jpg"
+ },
+ {
+  "name": "Jimmy Carter",
+  "what": "an official White House photo (1977)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jimmy_Carter_%28cropped%29.jpg/960px-Jimmy_Carter_%28cropped%29.jpg"
+ },
+ {
+  "name": "Ronald Reagan",
+  "what": "an official White House photo by Michael Evans (1981)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/960px-Official_Portrait_of_President_Reagan_1981.jpg"
+ },
+ {
+  "name": "George H. W. Bush",
+  "what": "an official White House photo by David Valdez (1989)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/George_H._W._Bush_presidential_portrait_%28cropped_5%29.jpg/960px-George_H._W._Bush_presidential_portrait_%28cropped_5%29.jpg"
+ },
+ {
+  "name": "Bill Clinton",
+  "what": "an official White House photo by Bob McNeely (1993)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/960px-Bill_Clinton.jpg"
+ },
+ {
+  "name": "George W. Bush",
+  "what": "an official White House photo by Eric Draper (2003)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/960px-George-W-Bush.jpeg"
+ },
+ {
+  "name": "Barack Obama",
+  "what": "an official White House photo by Pete Souza (2012)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/960px-President_Barack_Obama.jpg"
+ },
+ {
+  "name": "Donald Trump",
+  "what": "an official White House photo by Daniel Torok (2025)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"
+ },
+ {
+  "name": "Joe Biden",
+  "what": "an official White House photo by Adam Schultz (2021)",
+  "licence": "public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait_(3x4_cropped2).jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg/960px-Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg"
+ }
+]

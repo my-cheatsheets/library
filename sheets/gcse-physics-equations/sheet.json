@@ -1,0 +1,2039 @@
+{
+  "schemaVersion": 1,
+  "title": "GCSE Physics Equations",
+  "description": "Every equation for GCSE Physics and Combined Science (AQA, Edexcel and OCR Gateway), each with what its letters stand for, their units and an example, tagged learn or given, Higher only and Physics only, with graphs, circuits and units.",
+  "tags": [
+    "physics",
+    "gcse",
+    "revision",
+    "science",
+    "formulas",
+    "exams"
+  ],
+  "images": [
+    {
+      "id": "distance-time-graph",
+      "svg": "<svg viewBox='0 0 240 160' xmlns='http://www.w3.org/2000/svg' width='240' height='160'><rect x='0.5' y='0.5' width='239' height='159' rx='6' fill='#ffffff' stroke='#9e9e9e'/><path d='M30,135 V18 M25,25 L30,15 L35,25 M30,135 H222 M215,130 L225,135 L215,140' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M17,18 V30 M17,26.5 A3.5,3.5 0 1,0 10,26.5 A3.5,3.5 0 1,0 17,26.5' fill='none' stroke='#1c1c1c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/><path d='M216.5,143 V152 Q216.5,154 219.5,154 M214,147 H219.5' fill='none' stroke='#1c1c1c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/><path d='M50,117.2 H100 V72.8' fill='none' stroke='#6b6b6b' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 3'/><path d='M30,135 L120,55 L165,55 L205,22' fill='none' stroke='#1565c0' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "Distance–time graph: a sloping line, a flat part where it's stopped, then a steeper line",
+      "size": "300px",
+      "position": "centre"
+    },
+    {
+      "id": "velocity-time-graph",
+      "svg": "<svg viewBox='0 0 240 160' xmlns='http://www.w3.org/2000/svg' width='240' height='160'><rect x='0.5' y='0.5' width='239' height='159' rx='6' fill='#ffffff' stroke='#9e9e9e'/><path d='M30,135 L100,60 L165,60 L205,135 Z' fill='#bbdefb'/><path d='M30,135 V18 M25,25 L30,15 L35,25 M30,135 H222 M215,130 L225,135 L215,140' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M10,23 L13.5,30 L17,23' fill='none' stroke='#1c1c1c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/><path d='M216.5,143 V152 Q216.5,154 219.5,154 M214,147 H219.5' fill='none' stroke='#1c1c1c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/><path d='M45,118.9 H85 V76.1' fill='none' stroke='#6b6b6b' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 3'/><path d='M30,135 L100,60 L165,60 L205,135' fill='none' stroke='#1565c0' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "Velocity–time graph: speeding up, steady, then slowing to a stop, with the area under it shaded",
+      "size": "300px",
+      "position": "centre"
+    },
+    {
+      "id": "series-circuit",
+      "svg": "<svg viewBox='0 0 200 135' xmlns='http://www.w3.org/2000/svg' width='200' height='135'><rect x='0.5' y='0.5' width='199' height='134' rx='6' fill='#ffffff' stroke='#9e9e9e'/><path d='M30,30 H170 V105 H30 Z' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><rect x='54' y='24' width='32' height='12' fill='#ffffff' stroke='#1c1c1c' stroke-width='2'/><rect x='114' y='24' width='32' height='12' fill='#ffffff' stroke='#1c1c1c' stroke-width='2'/><rect x='92' y='91' width='16' height='28' fill='#ffffff'/><path d='M96,92 V118' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M104,98 V112' fill='none' stroke='#1c1c1c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "A cell and two resistors in series, in one loop",
+      "size": "250px",
+      "position": "centre"
+    },
+    {
+      "id": "parallel-circuit",
+      "svg": "<svg viewBox='0 0 200 135' xmlns='http://www.w3.org/2000/svg' width='200' height='135'><rect x='0.5' y='0.5' width='199' height='134' rx='6' fill='#ffffff' stroke='#9e9e9e'/><path d='M30,25 H170 M30,62 H170 M30,25 V105 H170 V25' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><rect x='84' y='19' width='32' height='12' fill='#ffffff' stroke='#1c1c1c' stroke-width='2'/><rect x='84' y='56' width='32' height='12' fill='#ffffff' stroke='#1c1c1c' stroke-width='2'/><circle cx='30' cy='62' r='3.2' fill='#1c1c1c'/><circle cx='170' cy='62' r='3.2' fill='#1c1c1c'/><rect x='92' y='91' width='16' height='28' fill='#ffffff'/><path d='M96,92 V118' fill='none' stroke='#1c1c1c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M104,98 V112' fill='none' stroke='#1c1c1c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "description": "A cell and two resistors in parallel, each on its own branch",
+      "size": "250px",
+      "position": "centre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-this-sheet",
+      "title": "Using this sheet",
+      "entries": [
+        {
+          "id": "learn-or-given",
+          "label": "Learn or given?",
+          "alt": [
+            "Equations to recall",
+            "Equation sheet"
+          ],
+          "answer": [
+            {
+              "text": "Learn: on the exam boards' lists of equations to recall"
+            },
+            {
+              "text": "Given: on the equation sheet in the exam"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each exam board's specification splits its equations into two lists: ones to recall and use, and ones to pick from a sheet and use. Each equation here is tagged Learn or Given to match."
+            },
+            {
+              "text": "For now, every equation is given. Since the June 2025 exams, AQA, Edexcel and OCR have printed all their physics equations on a sheet in the exam, the Learn ones too. In 2026, Ofqual decided this carries on from 2028 for as long as the current specifications last."
+            },
+            {
+              "text": "The Learn ones are still worth learning. You'll work faster, and you need to know which equation fits a question before the sheet can help."
+            },
+            {
+              "text": "This sheet covers the AQA, Edexcel and OCR Gateway (Physics A) GCSEs in England, for both GCSE Physics and Combined Science. OCR Twenty First Century (Physics B), WJEC and CCEA have their own lists."
+            }
+          ]
+        },
+        {
+          "id": "tag-higher-only",
+          "label": "Higher only",
+          "alt": [
+            "HT",
+            "Higher tier"
+          ],
+          "answer": [
+            {
+              "text": "Only on Higher tier papers"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Foundation tier papers don't use these equations. A note says where boards disagree."
+            }
+          ]
+        },
+        {
+          "id": "tag-physics-only",
+          "label": "Physics only",
+          "alt": [
+            "Separate science",
+            "Triple science"
+          ],
+          "answer": [
+            {
+              "text": "Only in GCSE Physics, not Combined Science"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Students taking GCSE Physics (separate or triple science) need these. Combined Science (double award or trilogy) students don't."
+            },
+            {
+              "text": "Tags such as AQA only or Not OCR mean the equation is on some boards' lists but not all."
+            }
+          ]
+        },
+        {
+          "id": "letters-differ",
+          "label": "Letters that differ between boards",
+          "alt": [
+            "Symbols",
+            "Notation"
+          ],
+          "answer": [
+            {
+              "text": "Extension: e (AQA) or x (Edexcel, OCR)"
+            },
+            {
+              "text": "Distance: s, or x and d (Edexcel)"
+            },
+            {
+              "text": "Latent heat: L, or l (OCR)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "The physics is the same whichever letters are used. This sheet uses AQA's letters, and notes the others where they differ."
+            },
+            {
+              "text": "Edexcel writes thermal energy as Q (ΔQ = mcΔθ and Q = mL), gravitational potential energy as ΔGPE = mgΔh, and work done as E = F × d."
+            },
+            {
+              "text": "Kinetic, gravitational and elastic energy are Eₖ, Eₚ and Eₑ in AQA, and just E in OCR."
+            }
+          ]
+        },
+        {
+          "id": "value-of-g",
+          "label": "Gravitational field strength, g",
+          "alt": [
+            "Value of g",
+            "9.8 or 10"
+          ],
+          "answer": [
+            {
+              "text": "About 9.8 N/kg on Earth's surface"
+            },
+            {
+              "text": "Edexcel and OCR use 10 N/kg"
+            }
+          ],
+          "detail": [
+            {
+              "text": "AQA gives the value of g in any question that needs it. Edexcel and OCR expect you to know it's 10 N/kg."
+            },
+            {
+              "text": "g is also the acceleration of anything falling freely, with no air resistance: 9.8 m/s², or 10 m/s²."
+            },
+            {
+              "text": "On the Moon, g is about 1.6 N/kg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "Motion",
+      "entries": [
+        {
+          "id": "speed",
+          "label": "Speed, distance and time",
+          "alt": [
+            "Distance travelled",
+            "s = vt",
+            "Average speed"
+          ],
+          "answer": [
+            {
+              "text": "s = v t"
+            },
+            {
+              "text": "distance travelled = speed × time"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "s: distance travelled, in metres (m)\nv: speed, in metres per second (m/s)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: v = s ÷ t, t = s ÷ v"
+            },
+            {
+              "text": "Example: a cyclist who covers 300 m in 60 s is going at 5 m/s."
+            },
+            {
+              "text": "For a journey whose speed changes, this gives the average speed."
+            },
+            {
+              "text": "Edexcel also lists wave speed = distance ÷ time (v = x ÷ t), which is the same equation."
+            }
+          ]
+        },
+        {
+          "id": "acceleration",
+          "label": "Acceleration",
+          "alt": [
+            "a = Δv / t",
+            "Change in velocity"
+          ],
+          "answer": [
+            {
+              "text": "a = Δv ÷ t, or a = (v − u) ÷ t"
+            },
+            {
+              "text": "acceleration = change in velocity ÷ time taken"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "a: acceleration, in metres per second squared (m/s²)\nΔv: change in velocity, final velocity v minus initial velocity u, in metres per second (m/s)\nt: time taken, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: Δv = a t, t = Δv ÷ a"
+            },
+            {
+              "text": "Example: a car that speeds up from 10 m/s to 25 m/s in 5 s accelerates at 3 m/s²."
+            },
+            {
+              "text": "A negative answer means it's slowing down, or decelerating."
+            }
+          ]
+        },
+        {
+          "id": "uniform-acceleration",
+          "label": "Uniform acceleration",
+          "alt": [
+            "v² − u² = 2as",
+            "Final velocity",
+            "SUVAT"
+          ],
+          "answer": [
+            {
+              "text": "v² − u² = 2 a s"
+            },
+            {
+              "text": "final velocity² − initial velocity² = 2 × acceleration × distance"
+            },
+            {
+              "tags": [
+                "Given"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "v: final velocity, in metres per second (m/s)\nu: initial velocity, in metres per second (m/s)\na: acceleration, in metres per second squared (m/s²)\ns: distance, in metres (m)"
+            },
+            {
+              "text": "Rearranged: v² = u² + 2 a s, a = (v² − u²) ÷ (2s), s = (v² − u²) ÷ (2a)"
+            },
+            {
+              "text": "Example: a ball dropped from rest falls 5 m with a = 10 m/s². v² = 0 + 2 × 10 × 5 = 100, so v = 10 m/s."
+            },
+            {
+              "text": "Only for steady (uniform) acceleration. Edexcel writes it v² − u² = 2 × a × x."
+            }
+          ]
+        },
+        {
+          "id": "distance-time-graph",
+          "label": "Distance–time graphs",
+          "alt": [
+            "Gradient of a distance-time graph",
+            "d-t graph"
+          ],
+          "answer": [
+            {
+              "image": "distance-time-graph"
+            },
+            {
+              "text": "Gradient = speed"
+            },
+            {
+              "text": "Flat line = stopped. Steeper = faster"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Gradient is the rise divided by the run: the change in distance up the side ÷ the change in time along the bottom, as the dashed triangle shows."
+            },
+            {
+              "text": "A curve means the speed is changing. Its speed at one moment is the gradient of a tangent drawn to the curve there. AQA keeps tangents to Higher tier."
+            },
+            {
+              "text": "Example: a line that rises 100 m in 20 s shows a speed of 5 m/s."
+            }
+          ]
+        },
+        {
+          "id": "velocity-time-graph",
+          "label": "Velocity–time graphs",
+          "alt": [
+            "Area under a velocity-time graph",
+            "v-t graph",
+            "Speed-time graph"
+          ],
+          "answer": [
+            {
+              "image": "velocity-time-graph"
+            },
+            {
+              "text": "Gradient = acceleration"
+            },
+            {
+              "text": "Area under the line = distance travelled"
+            }
+          ],
+          "detail": [
+            {
+              "text": "A flat line means a steady speed, with no acceleration. A line sloping down means slowing down."
+            },
+            {
+              "text": "Split the area into rectangles and triangles, or count squares under a curve. Area of a triangle = ½ × base × height."
+            },
+            {
+              "text": "Example: speeding up steadily from rest to 12 m/s in 6 s is an acceleration of 2 m/s², and covers ½ × 6 × 12 = 36 m."
+            },
+            {
+              "text": "AQA keeps finding distance from the area to Higher tier. Edexcel asks for it where the acceleration is steady."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forces",
+      "title": "Forces",
+      "entries": [
+        {
+          "id": "force-mass-acceleration",
+          "label": "Force, mass and acceleration",
+          "alt": [
+            "F = ma",
+            "Newton's second law",
+            "Resultant force"
+          ],
+          "answer": [
+            {
+              "text": "F = m a"
+            },
+            {
+              "text": "resultant force = mass × acceleration"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "F: resultant force, in newtons (N)\nm: mass, in kilograms (kg)\na: acceleration, in metres per second squared (m/s²)"
+            },
+            {
+              "text": "Rearranged: a = F ÷ m, m = F ÷ a"
+            },
+            {
+              "text": "Example: a 2 kg trolley accelerating at 3 m/s² needs a resultant force of 6 N."
+            },
+            {
+              "text": "This is Newton's second law. Use the resultant force: all the forces on the object added up, taking direction into account."
+            }
+          ]
+        },
+        {
+          "id": "weight",
+          "label": "Weight",
+          "alt": [
+            "W = mg",
+            "Gravitational force"
+          ],
+          "answer": [
+            {
+              "text": "W = m g"
+            },
+            {
+              "text": "weight = mass × gravitational field strength"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "W: weight, in newtons (N)\nm: mass, in kilograms (kg)\ng: gravitational field strength, in newtons per kilogram (N/kg)"
+            },
+            {
+              "text": "Rearranged: m = W ÷ g, g = W ÷ m"
+            },
+            {
+              "text": "Example: a 60 kg person weighs 60 × 9.8 = 588 N on Earth."
+            },
+            {
+              "text": "Mass stays the same everywhere. Weight is a force, and changes with g. OCR calls it gravitational force."
+            }
+          ]
+        },
+        {
+          "id": "momentum",
+          "label": "Momentum",
+          "alt": [
+            "p = mv"
+          ],
+          "answer": [
+            {
+              "text": "p = m v"
+            },
+            {
+              "text": "momentum = mass × velocity"
+            },
+            {
+              "tags": [
+                "Learn",
+                "Higher only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "p: momentum, in kilogram metres per second (kg m/s)\nm: mass, in kilograms (kg)\nv: velocity, in metres per second (m/s)"
+            },
+            {
+              "text": "Rearranged: m = p ÷ v, v = p ÷ m"
+            },
+            {
+              "text": "Example: a 1,200 kg car at 15 m/s has 18,000 kg m/s of momentum."
+            },
+            {
+              "text": "In a collision or explosion, the total momentum before equals the total momentum after, as long as no outside force acts."
+            }
+          ]
+        },
+        {
+          "id": "force-change-in-momentum",
+          "label": "Force and change in momentum",
+          "alt": [
+            "F = mΔv / Δt",
+            "Rate of change of momentum"
+          ],
+          "answer": [
+            {
+              "text": "F = m Δv ÷ Δt"
+            },
+            {
+              "text": "force = change in momentum ÷ time taken"
+            },
+            {
+              "tags": [
+                "Given",
+                "Higher only",
+                "Not OCR"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "F: force, in newtons (N)\nm Δv: change in momentum: mass (kg) × change in velocity (m/s), in kilogram metres per second (kg m/s)\nΔt: time taken, in seconds (s)"
+            },
+            {
+              "text": "Example: a 0.5 kg ball kicked from rest to 20 m/s in 0.1 s feels a force of 0.5 × 20 ÷ 0.1 = 100 N."
+            },
+            {
+              "text": "Spreading the change over a longer time means a smaller force. That's how airbags, crumple zones and crash mats work."
+            },
+            {
+              "text": "AQA has it in GCSE Physics only. Edexcel has it in Combined Science too, written F = (mv − mu) ÷ t."
+            }
+          ]
+        },
+        {
+          "id": "work-done",
+          "label": "Work done",
+          "alt": [
+            "W = Fs",
+            "Energy transferred by a force"
+          ],
+          "answer": [
+            {
+              "text": "W = F s"
+            },
+            {
+              "text": "work done = force × distance moved along the line of the force"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "W: work done, in joules (J)\nF: force, in newtons (N)\ns: distance moved in the direction of the force, in metres (m)"
+            },
+            {
+              "text": "Rearranged: F = W ÷ s, s = W ÷ F"
+            },
+            {
+              "text": "Example: pushing a box 4 m with a force of 50 N does 200 J of work."
+            },
+            {
+              "text": "Work done is energy transferred, so 1 J = 1 N m. Edexcel writes it E = F × d."
+            }
+          ]
+        },
+        {
+          "id": "moment",
+          "label": "Moment of a force",
+          "alt": [
+            "M = Fd",
+            "Turning effect",
+            "Principle of moments"
+          ],
+          "answer": [
+            {
+              "text": "M = F d"
+            },
+            {
+              "text": "moment = force × perpendicular distance from the pivot"
+            },
+            {
+              "tags": [
+                "Learn",
+                "Physics only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "M: moment, in newton metres (N m)\nF: force, in newtons (N)\nd: distance from the pivot, measured at right angles to the force's line, in metres (m)"
+            },
+            {
+              "text": "Rearranged: F = M ÷ d, d = M ÷ F"
+            },
+            {
+              "text": "Example: a 20 N push 0.3 m from a door's hinge has a moment of 6 N m."
+            },
+            {
+              "text": "When something is balanced, the clockwise moments add up to the same as the anticlockwise moments about any pivot."
+            }
+          ]
+        },
+        {
+          "id": "pressure",
+          "label": "Pressure",
+          "alt": [
+            "p = F / A"
+          ],
+          "answer": [
+            {
+              "text": "p = F ÷ A"
+            },
+            {
+              "text": "pressure = force at right angles to a surface ÷ area of the surface"
+            },
+            {
+              "tags": [
+                "Learn",
+                "Physics only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "p: pressure, in pascals (Pa)\nF: force at right angles (normal) to the surface, in newtons (N)\nA: area, in square metres (m²)"
+            },
+            {
+              "text": "Rearranged: F = p A, A = F ÷ p"
+            },
+            {
+              "text": "Example: a 600 N force on 0.04 m² gives a pressure of 15,000 Pa."
+            },
+            {
+              "text": "1 Pa = 1 N/m². Watch for areas in cm²: 1 m² = 10,000 cm²."
+            }
+          ]
+        },
+        {
+          "id": "pressure-in-a-liquid",
+          "label": "Pressure in a liquid",
+          "alt": [
+            "p = hρg",
+            "Pressure due to a column of liquid"
+          ],
+          "answer": [
+            {
+              "text": "p = h ρ g"
+            },
+            {
+              "text": "pressure = depth of liquid × density of liquid × gravitational field strength"
+            },
+            {
+              "tags": [
+                "Given",
+                "Higher only",
+                "Physics only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "p: pressure from the liquid above, in pascals (Pa)\nh: height of the column of liquid, or depth, in metres (m)\nρ: density of the liquid, in kilograms per cubic metre (kg/m³)\ng: gravitational field strength, in newtons per kilogram (N/kg)"
+            },
+            {
+              "text": "Example: 10 m under water (1,000 kg/m³), the water adds 10 × 1,000 × 9.8 = 98,000 Pa."
+            },
+            {
+              "text": "That's on top of the air's pressure at the surface, about 100,000 Pa. Pressure in a liquid pushes equally in all directions."
+            }
+          ]
+        },
+        {
+          "id": "hookes-law",
+          "label": "Hooke's law",
+          "alt": [
+            "F = ke",
+            "Spring constant",
+            "Force on a spring"
+          ],
+          "answer": [
+            {
+              "text": "F = k e"
+            },
+            {
+              "text": "force on a spring = spring constant × extension"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "F: force stretching or squashing the spring, in newtons (N)\nk: spring constant, in newtons per metre (N/m)\ne: extension, or compression, in metres (m)"
+            },
+            {
+              "text": "Rearranged: k = F ÷ e, e = F ÷ k"
+            },
+            {
+              "text": "Example: stretching a 40 N/m spring by 0.05 m takes a force of 2 N."
+            },
+            {
+              "text": "Only works up to the limit of proportionality. Past it, the force–extension graph curves. Edexcel and OCR write it F = k x."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Energy",
+      "entries": [
+        {
+          "id": "kinetic-energy",
+          "label": "Kinetic energy",
+          "alt": [
+            "Ek = ½mv²",
+            "KE",
+            "Movement energy"
+          ],
+          "answer": [
+            {
+              "text": "Eₖ = ½ m v²"
+            },
+            {
+              "text": "kinetic energy = 0.5 × mass × speed²"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Eₖ: kinetic energy, in joules (J)\nm: mass, in kilograms (kg)\nv: speed, in metres per second (m/s)"
+            },
+            {
+              "text": "Rearranged: m = 2Eₖ ÷ v², v = √(2Eₖ ÷ m)"
+            },
+            {
+              "text": "Example: a 2 kg ball at 3 m/s has 0.5 × 2 × 3² = 9 J of kinetic energy."
+            },
+            {
+              "text": "Square the speed before multiplying. Doubling the speed makes four times the kinetic energy."
+            }
+          ]
+        },
+        {
+          "id": "gravitational-potential-energy",
+          "label": "Gravitational potential energy",
+          "alt": [
+            "Ep = mgh",
+            "GPE"
+          ],
+          "answer": [
+            {
+              "text": "Eₚ = m g h"
+            },
+            {
+              "text": "gravitational potential energy = mass × gravitational field strength × height"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Eₚ: gravitational potential energy gained or lost, in joules (J)\nm: mass, in kilograms (kg)\ng: gravitational field strength, in newtons per kilogram (N/kg)\nh: change in height, in metres (m)"
+            },
+            {
+              "text": "Rearranged: m = Eₚ ÷ (g h), h = Eₚ ÷ (m g)"
+            },
+            {
+              "text": "Example: lifting a 5 kg bag 2 m gives it 5 × 9.8 × 2 = 98 J."
+            },
+            {
+              "text": "Falling with no air resistance, the energy lost equals the kinetic energy gained. Edexcel writes it ΔGPE = m × g × Δh."
+            }
+          ]
+        },
+        {
+          "id": "elastic-potential-energy",
+          "label": "Elastic potential energy",
+          "alt": [
+            "Ee = ½ke²",
+            "Energy stored in a spring",
+            "Energy in stretching"
+          ],
+          "answer": [
+            {
+              "text": "Eₑ = ½ k e²"
+            },
+            {
+              "text": "elastic potential energy = 0.5 × spring constant × extension²"
+            },
+            {
+              "tags": [
+                "Given"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Eₑ: elastic potential energy, in joules (J)\nk: spring constant, in newtons per metre (N/m)\ne: extension, in metres (m)"
+            },
+            {
+              "text": "Example: a 40 N/m spring stretched 0.05 m stores 0.5 × 40 × 0.05² = 0.05 J."
+            },
+            {
+              "text": "Only up to the limit of proportionality. Edexcel and OCR write it E = ½ k x², energy transferred in stretching."
+            }
+          ]
+        },
+        {
+          "id": "power-energy",
+          "label": "Power from energy",
+          "alt": [
+            "P = E / t",
+            "Rate of energy transfer"
+          ],
+          "answer": [
+            {
+              "text": "P = E ÷ t"
+            },
+            {
+              "text": "power = energy transferred ÷ time"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "P: power, in watts (W)\nE: energy transferred, in joules (J)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: E = P t, t = E ÷ P"
+            },
+            {
+              "text": "Example: a kettle that transfers 180,000 J in 60 s has a power of 3,000 W, or 3 kW."
+            },
+            {
+              "text": "1 W is 1 J every second. OCR lists it as energy transferred = power × time, E = P t."
+            }
+          ]
+        },
+        {
+          "id": "power-work",
+          "label": "Power from work done",
+          "alt": [
+            "P = W / t"
+          ],
+          "answer": [
+            {
+              "text": "P = W ÷ t"
+            },
+            {
+              "text": "power = work done ÷ time"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "P: power, in watts (W)\nW: work done, in joules (J)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: W = P t, t = W ÷ P"
+            },
+            {
+              "text": "Example: a motor doing 400 J of work in 8 s has a power of 50 W."
+            },
+            {
+              "text": "Edexcel writes it P = E ÷ t, with E for work done."
+            }
+          ]
+        },
+        {
+          "id": "efficiency",
+          "label": "Efficiency",
+          "alt": [
+            "Useful energy out",
+            "Wasted energy"
+          ],
+          "answer": [
+            {
+              "text": "efficiency = useful energy out ÷ total energy in"
+            },
+            {
+              "text": "or efficiency = useful power out ÷ total power in"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "efficiency: a number from 0 to 1, with no unit. Multiply by 100 for a percentage\nenergy: useful output and total input energy, in joules (J)\npower: useful output and total input power, in watts (W)"
+            },
+            {
+              "text": "Example: a lamp that gives out 20 J of light for every 100 J it takes in is 0.2, or 20%, efficient."
+            },
+            {
+              "text": "Nothing is more than 100% efficient. The rest of the energy is wasted, usually as heat to the surroundings."
+            },
+            {
+              "text": "Only AQA lists the power version, but it works the same way on any board."
+            }
+          ]
+        },
+        {
+          "id": "specific-heat-capacity",
+          "label": "Specific heat capacity",
+          "alt": [
+            "ΔE = mcΔθ",
+            "Change in thermal energy",
+            "Heating"
+          ],
+          "answer": [
+            {
+              "text": "ΔE = m c Δθ"
+            },
+            {
+              "text": "change in thermal energy = mass × specific heat capacity × temperature change"
+            },
+            {
+              "tags": [
+                "Given"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ΔE: change in thermal energy, in joules (J)\nm: mass, in kilograms (kg)\nc: specific heat capacity, in joules per kilogram per degree Celsius (J/kg °C)\nΔθ: temperature change, in degrees Celsius (°C)"
+            },
+            {
+              "text": "Rearranged: c = ΔE ÷ (m Δθ), Δθ = ΔE ÷ (m c)"
+            },
+            {
+              "text": "Example: warming 0.5 kg of water (c = 4,200 J/kg °C) by 20 °C takes 0.5 × 4,200 × 20 = 42,000 J."
+            },
+            {
+              "text": "Specific heat capacity is the energy that warms 1 kg of a material by 1 °C. Edexcel writes it ΔQ = m × c × Δθ."
+            }
+          ]
+        },
+        {
+          "id": "specific-latent-heat",
+          "label": "Specific latent heat",
+          "alt": [
+            "E = mL",
+            "Change of state",
+            "Melting and boiling"
+          ],
+          "answer": [
+            {
+              "text": "E = m L"
+            },
+            {
+              "text": "energy for a change of state = mass × specific latent heat"
+            },
+            {
+              "tags": [
+                "Given"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "E: energy to melt, boil, freeze or condense it, in joules (J)\nm: mass, in kilograms (kg)\nL: specific latent heat, in joules per kilogram (J/kg)"
+            },
+            {
+              "text": "Rearranged: L = E ÷ m, m = E ÷ L"
+            },
+            {
+              "text": "Example: melting 0.2 kg of ice (L = 334,000 J/kg) takes 0.2 × 334,000 = 66,800 J."
+            },
+            {
+              "text": "The temperature stays the same while the state changes. Latent heat of fusion is for melting and freezing, and of vaporisation for boiling and condensing."
+            },
+            {
+              "text": "OCR writes it E = m l, and Edexcel Q = m × L."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electricity",
+      "title": "Electricity",
+      "entries": [
+        {
+          "id": "charge",
+          "label": "Charge, current and time",
+          "alt": [
+            "Q = It",
+            "Charge flow"
+          ],
+          "answer": [
+            {
+              "text": "Q = I t"
+            },
+            {
+              "text": "charge flow = current × time"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Q: charge, in coulombs (C)\nI: current, in amperes, or amps (A)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: I = Q ÷ t, t = Q ÷ I"
+            },
+            {
+              "text": "Example: a current of 2 A for 30 s moves 60 C of charge."
+            },
+            {
+              "text": "Current is the rate of flow of charge: 1 A is 1 C every second."
+            }
+          ]
+        },
+        {
+          "id": "ohms-law",
+          "label": "Potential difference, current and resistance",
+          "alt": [
+            "V = IR",
+            "Ohm's law",
+            "Voltage"
+          ],
+          "answer": [
+            {
+              "text": "V = I R"
+            },
+            {
+              "text": "potential difference = current × resistance"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "V: potential difference, or voltage, in volts (V)\nI: current, in amperes (A)\nR: resistance, in ohms (Ω)"
+            },
+            {
+              "text": "Rearranged: I = V ÷ R, R = V ÷ I"
+            },
+            {
+              "text": "Example: a current of 0.5 A through a 12 Ω resistor needs a potential difference of 6 V."
+            },
+            {
+              "text": "For a resistor at a steady temperature, current is proportional to potential difference: that's Ohm's law. A filament lamp's resistance rises as it heats up."
+            }
+          ]
+        },
+        {
+          "id": "power-current-voltage",
+          "label": "Power, current and potential difference",
+          "alt": [
+            "P = IV",
+            "Electrical power"
+          ],
+          "answer": [
+            {
+              "text": "P = V I"
+            },
+            {
+              "text": "power = potential difference × current"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "P: power, in watts (W)\nV: potential difference, in volts (V)\nI: current, in amperes (A)"
+            },
+            {
+              "text": "Rearranged: I = P ÷ V, V = P ÷ I"
+            },
+            {
+              "text": "Example: a heater on the 230 V mains taking 5 A has a power of 1,150 W."
+            }
+          ]
+        },
+        {
+          "id": "power-current-resistance",
+          "label": "Power, current and resistance",
+          "alt": [
+            "P = I²R",
+            "Heating in a wire"
+          ],
+          "answer": [
+            {
+              "text": "P = I² R"
+            },
+            {
+              "text": "power = current² × resistance"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "P: power, in watts (W)\nI: current, in amperes (A)\nR: resistance, in ohms (Ω)"
+            },
+            {
+              "text": "Rearranged: R = P ÷ I², I = √(P ÷ R)"
+            },
+            {
+              "text": "Example: 3 A through a 4 Ω resistor transfers 3² × 4 = 36 W."
+            },
+            {
+              "text": "It's why the National Grid sends power at a high voltage and low current: less current means much less energy wasted heating the cables."
+            }
+          ]
+        },
+        {
+          "id": "energy-power-time",
+          "label": "Energy, power and time",
+          "alt": [
+            "E = Pt",
+            "Kilowatt-hours"
+          ],
+          "answer": [
+            {
+              "text": "E = P t"
+            },
+            {
+              "text": "energy transferred = power × time"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "E: energy transferred, in joules (J)\nP: power, in watts (W)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Rearranged: P = E ÷ t, t = E ÷ P"
+            },
+            {
+              "text": "Example: a 2,000 W heater on for 10 minutes (600 s) transfers 2,000 × 600 = 1,200,000 J."
+            },
+            {
+              "text": "With power in kilowatts and time in hours, the energy comes out in kilowatt-hours (kWh), the unit on electricity bills. That heater uses 2 kW × 0.5 h = 1 kWh in half an hour."
+            }
+          ]
+        },
+        {
+          "id": "energy-charge-voltage",
+          "label": "Energy, charge and potential difference",
+          "alt": [
+            "E = QV"
+          ],
+          "answer": [
+            {
+              "text": "E = Q V"
+            },
+            {
+              "text": "energy transferred = charge flow × potential difference"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "E: energy transferred, in joules (J)\nQ: charge, in coulombs (C)\nV: potential difference, in volts (V)"
+            },
+            {
+              "text": "Rearranged: Q = E ÷ V, V = E ÷ Q"
+            },
+            {
+              "text": "Example: 10 C passing through a 12 V lamp transfers 120 J."
+            },
+            {
+              "text": "So 1 V means 1 J of energy for every coulomb of charge."
+            }
+          ]
+        },
+        {
+          "id": "energy-current-voltage-time",
+          "label": "Energy, current, potential difference and time",
+          "alt": [
+            "E = IVt"
+          ],
+          "answer": [
+            {
+              "text": "E = I V t"
+            },
+            {
+              "text": "energy transferred = current × potential difference × time"
+            },
+            {
+              "tags": [
+                "Given",
+                "Edexcel only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "E: energy transferred, in joules (J)\nI: current, in amperes (A)\nV: potential difference, in volts (V)\nt: time, in seconds (s)"
+            },
+            {
+              "text": "Example: 2 A at 6 V for 60 s transfers 2 × 6 × 60 = 720 J."
+            },
+            {
+              "text": "It's E = P t with P = I V put in, so it works on any board."
+            }
+          ]
+        },
+        {
+          "id": "series-circuits",
+          "label": "Series circuits",
+          "alt": [
+            "Components in series",
+            "Resistors in series"
+          ],
+          "answer": [
+            {
+              "image": "series-circuit"
+            },
+            {
+              "text": "Same current through every component"
+            },
+            {
+              "text": "Potential differences add up to the supply's"
+            },
+            {
+              "text": "Total resistance R = R₁ + R₂"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Everything is in one loop, so the current has only one path. Break the loop anywhere and it all stops."
+            },
+            {
+              "text": "Adding a resistor in series raises the total resistance, so the current falls."
+            },
+            {
+              "text": "Example: a 6 V battery with 4 Ω and 8 Ω in series has 12 Ω in total, so 6 ÷ 12 = 0.5 A flows. The 4 Ω resistor has 2 V across it and the 8 Ω resistor 4 V."
+            },
+            {
+              "text": "An ammeter goes in series, in the loop. A voltmeter goes in parallel, across the component."
+            }
+          ]
+        },
+        {
+          "id": "parallel-circuits",
+          "label": "Parallel circuits",
+          "alt": [
+            "Components in parallel",
+            "Resistors in parallel"
+          ],
+          "answer": [
+            {
+              "image": "parallel-circuit"
+            },
+            {
+              "text": "Same potential difference across every branch"
+            },
+            {
+              "text": "Branch currents add up to the total current"
+            },
+            {
+              "text": "Total resistance is less than the smallest one"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Each branch is its own loop through the supply, so one can be switched off without the others. House lights are wired this way."
+            },
+            {
+              "text": "Adding a branch gives the current another path, so the total resistance falls and the total current rises."
+            },
+            {
+              "text": "Example: 6 V across 3 Ω and 6 Ω in parallel drives 2 A and 1 A, so 3 A comes from the battery."
+            },
+            {
+              "text": "GCSE doesn't ask you to work out the total resistance of resistors in parallel. That formula, 1/R = 1/R₁ + 1/R₂, comes at A level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "title": "Waves and light",
+      "entries": [
+        {
+          "id": "wave-speed",
+          "label": "Wave speed",
+          "alt": [
+            "v = fλ",
+            "Wave equation"
+          ],
+          "answer": [
+            {
+              "text": "v = f λ"
+            },
+            {
+              "text": "wave speed = frequency × wavelength"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "v: wave speed, in metres per second (m/s)\nf: frequency, in hertz (Hz)\nλ: wavelength, said lambda, in metres (m)"
+            },
+            {
+              "text": "Rearranged: f = v ÷ λ, λ = v ÷ f"
+            },
+            {
+              "text": "Example: a water wave with a frequency of 2 Hz and a wavelength of 0.5 m travels at 1 m/s."
+            },
+            {
+              "text": "Every electromagnetic wave travels at 300,000,000 m/s (3 × 10⁸ m/s) in a vacuum."
+            }
+          ]
+        },
+        {
+          "id": "period",
+          "label": "Period and frequency",
+          "alt": [
+            "T = 1/f",
+            "Time period"
+          ],
+          "answer": [
+            {
+              "text": "T = 1 ÷ f"
+            },
+            {
+              "text": "period = 1 ÷ frequency"
+            },
+            {
+              "tags": [
+                "Given",
+                "AQA only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "T: period, the time for one complete wave, in seconds (s)\nf: frequency, waves each second, in hertz (Hz)"
+            },
+            {
+              "text": "Rearranged: f = 1 ÷ T"
+            },
+            {
+              "text": "Example: the UK's 50 Hz mains supply has a period of 1 ÷ 50 = 0.02 s."
+            },
+            {
+              "text": "Only AQA lists it, but it's true on any board."
+            }
+          ]
+        },
+        {
+          "id": "magnification",
+          "label": "Magnification",
+          "alt": [
+            "Lens magnification",
+            "Image height"
+          ],
+          "answer": [
+            {
+              "text": "magnification = image height ÷ object height"
+            },
+            {
+              "text": "No unit: it's a ratio"
+            },
+            {
+              "tags": [
+                "Given",
+                "Physics only",
+                "AQA only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "image height: height of the image the lens makes, in the same unit as the object height\nobject height: height of the object, in any unit, such as cm"
+            },
+            {
+              "text": "Example: a lens that makes a 6 cm image of a 2 cm object magnifies it 3 times."
+            },
+            {
+              "text": "Measure both heights in the same unit, and the units cancel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matter",
+      "title": "Matter",
+      "entries": [
+        {
+          "id": "density",
+          "label": "Density",
+          "alt": [
+            "ρ = m / V",
+            "Rho"
+          ],
+          "answer": [
+            {
+              "text": "ρ = m ÷ V"
+            },
+            {
+              "text": "density = mass ÷ volume"
+            },
+            {
+              "tags": [
+                "Learn"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "ρ: density, said rho, in kilograms per cubic metre (kg/m³)\nm: mass, in kilograms (kg)\nV: volume, in cubic metres (m³)"
+            },
+            {
+              "text": "Rearranged: m = ρ V, V = m ÷ ρ"
+            },
+            {
+              "text": "Example: a 2 kg block with a volume of 0.001 m³ (1 litre) has a density of 2,000 kg/m³."
+            },
+            {
+              "text": "Water's density is 1,000 kg/m³, or 1 g/cm³. Anything denser sinks in it."
+            }
+          ]
+        },
+        {
+          "id": "gas-pressure-volume",
+          "label": "Pressure and volume of a gas",
+          "alt": [
+            "pV = constant",
+            "Boyle's law",
+            "p₁V₁ = p₂V₂"
+          ],
+          "answer": [
+            {
+              "text": "p V = constant, or p₁ V₁ = p₂ V₂"
+            },
+            {
+              "text": "pressure × volume = constant"
+            },
+            {
+              "tags": [
+                "Given",
+                "Physics only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "p: pressure, in pascals (Pa)\nV: volume, in cubic metres (m³)"
+            },
+            {
+              "text": "Example: squashing a gas at 100,000 Pa from 0.003 m³ to 0.001 m³ raises its pressure to 300,000 Pa."
+            },
+            {
+              "text": "Only for a fixed mass of gas kept at the same temperature. Halve the volume and the pressure doubles."
+            },
+            {
+              "text": "AQA and OCR write it p V = constant, and Edexcel P₁ × V₁ = P₂ × V₂."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "Magnetism and transformers",
+      "entries": [
+        {
+          "id": "motor-effect",
+          "label": "Force on a wire in a magnetic field",
+          "alt": [
+            "F = BIL",
+            "Motor effect",
+            "Magnetic flux density"
+          ],
+          "answer": [
+            {
+              "text": "F = B I l"
+            },
+            {
+              "text": "force = magnetic flux density × current × length"
+            },
+            {
+              "tags": [
+                "Given",
+                "Higher only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "F: force on the wire, in newtons (N)\nB: magnetic flux density, in teslas (T)\nI: current, in amperes (A)\nl: length of wire in the field, in metres (m)"
+            },
+            {
+              "text": "Rearranged: B = F ÷ (I l), I = F ÷ (B l), l = F ÷ (B I)"
+            },
+            {
+              "text": "Example: 0.5 m of wire carrying 3 A at right angles to a 0.2 T field feels a force of 0.2 × 3 × 0.5 = 0.3 N."
+            },
+            {
+              "text": "Only when the wire is at right angles to the field. Along the field, there's no force. Fleming's left-hand rule gives the force's direction."
+            }
+          ]
+        },
+        {
+          "id": "transformer-turns",
+          "label": "Transformer turns",
+          "alt": [
+            "Vp / Vs = np / ns",
+            "Turns ratio",
+            "Step-up and step-down"
+          ],
+          "answer": [
+            {
+              "text": "Vₚ ÷ Vₛ = nₚ ÷ nₛ"
+            },
+            {
+              "text": "primary p.d. ÷ secondary p.d. = primary turns ÷ secondary turns"
+            },
+            {
+              "tags": [
+                "Given",
+                "Higher only",
+                "Physics only"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Vₚ, Vₛ: potential difference across the primary (input) and secondary (output) coils, in volts (V)\nnₚ, nₛ: number of turns on the primary and secondary coils, with no unit"
+            },
+            {
+              "text": "Rearranged: Vₛ = Vₚ × nₛ ÷ nₚ"
+            },
+            {
+              "text": "Example: 230 V across 1,000 turns, with 50 turns on the secondary coil, gives 230 × 50 ÷ 1,000 = 11.5 V."
+            },
+            {
+              "text": "More turns on the secondary coil steps the voltage up, and fewer steps it down. Transformers only work with alternating current. Edexcel and OCR write the turns as N."
+            }
+          ]
+        },
+        {
+          "id": "transformer-power",
+          "label": "Transformer power",
+          "alt": [
+            "VpIp = VsIs",
+            "Transformer current"
+          ],
+          "answer": [
+            {
+              "text": "Vₚ Iₚ = Vₛ Iₛ"
+            },
+            {
+              "text": "primary p.d. × primary current = secondary p.d. × secondary current"
+            },
+            {
+              "tags": [
+                "Given"
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "text": "Vₚ, Vₛ: potential difference across the primary and secondary coils, in volts (V)\nIₚ, Iₛ: current in the primary and secondary coils, in amperes (A)"
+            },
+            {
+              "text": "Rearranged: Iₛ = Vₚ Iₚ ÷ Vₛ, Iₚ = Vₛ Iₛ ÷ Vₚ"
+            },
+            {
+              "text": "Example: 230 V × 0.5 A in is 115 W, so at 11.5 V the secondary coil carries 115 ÷ 11.5 = 10 A."
+            },
+            {
+              "text": "Power in equals power out, for a transformer that's 100% efficient. Stepping the voltage up steps the current down."
+            },
+            {
+              "text": "Higher tier only for AQA. Edexcel and OCR use it in both tiers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "title": "Quantities and units",
+      "entries": [
+        {
+          "id": "unit-distance",
+          "label": "Distance, length, height",
+          "alt": [
+            "Length",
+            "Metre"
+          ],
+          "answer": [
+            {
+              "text": "metre (m)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbols s, d, h, l, x and λ, depending on the equation. 1 km = 1,000 m, 1 m = 100 cm = 1,000 mm."
+            }
+          ]
+        },
+        {
+          "id": "unit-mass",
+          "label": "Mass",
+          "alt": [
+            "Kilogram"
+          ],
+          "answer": [
+            {
+              "text": "kilogram (kg)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol m. 1 kg = 1,000 g. Convert grams to kilograms before using an equation."
+            }
+          ]
+        },
+        {
+          "id": "unit-time",
+          "label": "Time",
+          "alt": [
+            "Second"
+          ],
+          "answer": [
+            {
+              "text": "second (s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol t. 1 minute = 60 s, 1 hour = 3,600 s. Convert before using an equation, except for kilowatt-hours."
+            }
+          ]
+        },
+        {
+          "id": "unit-temperature",
+          "label": "Temperature",
+          "alt": [
+            "Kelvin",
+            "Celsius"
+          ],
+          "answer": [
+            {
+              "text": "degree Celsius (°C), or kelvin (K)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol θ for °C, T for kelvin. A change of 1 °C is the same as a change of 1 K."
+            },
+            {
+              "text": "0 K, absolute zero, is −273 °C. To turn °C into kelvin, add 273."
+            }
+          ]
+        },
+        {
+          "id": "unit-area",
+          "label": "Area",
+          "answer": [
+            {
+              "text": "square metre (m²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol A. 1 m² = 10,000 cm²."
+            }
+          ]
+        },
+        {
+          "id": "unit-volume",
+          "label": "Volume",
+          "answer": [
+            {
+              "text": "cubic metre (m³)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol V. 1 m³ = 1,000 litres = 1,000,000 cm³. 1 litre = 1,000 cm³ = 1 dm³."
+            }
+          ]
+        },
+        {
+          "id": "unit-density",
+          "label": "Density",
+          "answer": [
+            {
+              "text": "kilogram per cubic metre (kg/m³)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol ρ. 1 g/cm³ = 1,000 kg/m³."
+            }
+          ]
+        },
+        {
+          "id": "unit-speed",
+          "label": "Speed and velocity",
+          "alt": [
+            "Velocity"
+          ],
+          "answer": [
+            {
+              "text": "metre per second (m/s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbols v, and u for an initial velocity. Velocity is speed in a given direction."
+            },
+            {
+              "text": "To turn km/h into m/s, divide by 3.6."
+            }
+          ]
+        },
+        {
+          "id": "unit-acceleration",
+          "label": "Acceleration",
+          "answer": [
+            {
+              "text": "metre per second squared (m/s²)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol a. Velocity changes by that many m/s every second."
+            }
+          ]
+        },
+        {
+          "id": "unit-force",
+          "label": "Force and weight",
+          "alt": [
+            "Newton",
+            "Weight"
+          ],
+          "answer": [
+            {
+              "text": "newton (N)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbols F, and W for weight. 1 N accelerates 1 kg at 1 m/s²."
+            }
+          ]
+        },
+        {
+          "id": "unit-momentum",
+          "label": "Momentum",
+          "answer": [
+            {
+              "text": "kilogram metre per second (kg m/s)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol p."
+            }
+          ]
+        },
+        {
+          "id": "unit-energy",
+          "label": "Energy and work done",
+          "alt": [
+            "Joule",
+            "Work",
+            "Kilowatt-hour"
+          ],
+          "answer": [
+            {
+              "text": "joule (J)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbols E, and W for work done. 1 J = 1 N m. 1 kJ = 1,000 J, 1 MJ = 1,000,000 J."
+            },
+            {
+              "text": "Electricity bills use kilowatt-hours: 1 kWh = 3,600,000 J."
+            }
+          ]
+        },
+        {
+          "id": "unit-power",
+          "label": "Power",
+          "alt": [
+            "Watt"
+          ],
+          "answer": [
+            {
+              "text": "watt (W)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol P. 1 W = 1 J/s. 1 kW = 1,000 W."
+            }
+          ]
+        },
+        {
+          "id": "unit-pressure",
+          "label": "Pressure",
+          "alt": [
+            "Pascal"
+          ],
+          "answer": [
+            {
+              "text": "pascal (Pa)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol p. 1 Pa = 1 N/m². The air's pressure at sea level is about 100,000 Pa, or 100 kPa."
+            }
+          ]
+        },
+        {
+          "id": "unit-charge",
+          "label": "Charge",
+          "alt": [
+            "Coulomb"
+          ],
+          "answer": [
+            {
+              "text": "coulomb (C)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol Q. 1 C = 1 A for 1 s."
+            }
+          ]
+        },
+        {
+          "id": "unit-current",
+          "label": "Current",
+          "alt": [
+            "Ampere",
+            "Amp"
+          ],
+          "answer": [
+            {
+              "text": "ampere, or amp (A)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol I. 1 mA = 0.001 A."
+            }
+          ]
+        },
+        {
+          "id": "unit-potential-difference",
+          "label": "Potential difference",
+          "alt": [
+            "Voltage",
+            "Volt",
+            "p.d."
+          ],
+          "answer": [
+            {
+              "text": "volt (V)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol V. Often called voltage. 1 V = 1 J/C."
+            }
+          ]
+        },
+        {
+          "id": "unit-resistance",
+          "label": "Resistance",
+          "alt": [
+            "Ohm"
+          ],
+          "answer": [
+            {
+              "text": "ohm (Ω)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol R. 1 Ω = 1 V/A. 1 kΩ = 1,000 Ω."
+            }
+          ]
+        },
+        {
+          "id": "unit-frequency",
+          "label": "Frequency",
+          "alt": [
+            "Hertz"
+          ],
+          "answer": [
+            {
+              "text": "hertz (Hz)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol f. 1 Hz is one wave, or cycle, every second. 1 kHz = 1,000 Hz."
+            }
+          ]
+        },
+        {
+          "id": "unit-spring-constant",
+          "label": "Spring constant",
+          "answer": [
+            {
+              "text": "newton per metre (N/m)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol k. A stiffer spring has a bigger spring constant."
+            }
+          ]
+        },
+        {
+          "id": "unit-field-strength",
+          "label": "Gravitational field strength",
+          "answer": [
+            {
+              "text": "newton per kilogram (N/kg)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol g. The same as m/s², the acceleration of a falling object."
+            }
+          ]
+        },
+        {
+          "id": "unit-specific-heat-capacity",
+          "label": "Specific heat capacity",
+          "answer": [
+            {
+              "text": "joule per kilogram per degree Celsius (J/kg °C)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol c. Water's is about 4,200 J/kg °C, high compared with most materials."
+            }
+          ]
+        },
+        {
+          "id": "unit-specific-latent-heat",
+          "label": "Specific latent heat",
+          "answer": [
+            {
+              "text": "joule per kilogram (J/kg)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol L. No temperature in the unit, as the temperature doesn't change while the state does."
+            }
+          ]
+        },
+        {
+          "id": "unit-flux-density",
+          "label": "Magnetic flux density",
+          "alt": [
+            "Tesla"
+          ],
+          "answer": [
+            {
+              "text": "tesla (T)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol B. The strength of a magnetic field."
+            }
+          ]
+        },
+        {
+          "id": "unit-moment",
+          "label": "Moment",
+          "answer": [
+            {
+              "text": "newton metre (N m)"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Symbol M. A force times a distance."
+            }
+          ]
+        },
+        {
+          "id": "unit-prefixes",
+          "label": "Prefixes",
+          "alt": [
+            "Kilo, mega, milli",
+            "Standard form"
+          ],
+          "answer": [
+            {
+              "text": "giga (G) ×10⁹, mega (M) ×10⁶, kilo (k) ×10³"
+            },
+            {
+              "text": "centi (c) ×10⁻², milli (m) ×10⁻³, micro (μ) ×10⁻⁶, nano (n) ×10⁻⁹"
+            }
+          ],
+          "detail": [
+            {
+              "text": "Convert to the base unit before using an equation: 3 kW = 3,000 W, 5 mA = 0.005 A, 2 μs = 0.000002 s."
+            },
+            {
+              "text": "Example: 250 nm (nanometres) of wavelength is 250 × 10⁻⁹ m = 2.5 × 10⁻⁷ m."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

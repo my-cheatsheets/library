@@ -10,7 +10,6 @@ from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHEET_DIR = os.path.join(HERE, "..", "..", "sheets", "kings-and-queens-of-england")
-TODAY = date(2026, 12, 29)  # Charles III's reign is counted to here. Update when rebuilding.
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
@@ -74,14 +73,11 @@ def fmt(t):
     return f"{d} {MONTHS[m - 1]} {y}"
 
 
-def today_tuple():
-    return (TODAY.year, TODAY.month, TODAY.day)
-
-
 # ---------------------------------------------------------------------------
 # The monarchs. Each: id, label, other names, reigns, relation to the one before,
 # details, and optional overrides:
-#   reigns: list of (start, end) dates as (year, month, day); end None = reigning now
+#   reigns: list of (start, end) dates as (year, month, day); end None = reigning now, so no
+#     length is shown and the reign isn't ranked, as either would go out of date
 #   when / length: the text shown, where the dates are uncertain or need a word
 #   house: shown in the detail, where the section doesn't say it
 #   counted: False for claimants left out of the counts and records
@@ -452,14 +448,14 @@ SECTIONS = [
 ALL = [m for _, _, ms in SECTIONS for m in ms]
 
 
-def reign_end(r):
-    return r[1] if r[1] is not None else today_tuple()
+def reigning(m):
+    return m["reigns"][-1][1] is None
 
 
 def reign_days(m):
     if "counted_days" in m:
         return m["counted_days"]
-    return sum(total_days(r[0], reign_end(r)) for r in m["reigns"])
+    return sum(total_days(*r) for r in m["reigns"])
 
 
 def when_text(m):
@@ -481,21 +477,21 @@ def when_text(m):
 def length_of(m):
     if "length" in m:
         return m["length"]
-    s, e = m["reigns"][0][0], reign_end(m["reigns"][0])
+    s, e = m["reigns"][0]
     if len(m["reigns"]) > 1:
         days = reign_days(m)
         half = round(days / 365.2425 * 2) / 2
         y = f"{int(half)}½" if half % 1 else f"{int(half)}"
         return f"About {y} years in all, in two spells"
-    text = length_text(s, e)
-    return ("So far " + text[0].lower() + text[1:]) if m["reigns"][0][1] is None else text
+    return length_text(s, e)
 
 
 def monarch_entry(m):
     e = {"id": m["id"], "label": m["label"]}
     if m["alt"]:
         e["alt"] = m["alt"]
-    e["answer"] = [{"text": when_text(m)}, {"text": length_of(m)}, {"text": m["relation"]}]
+    lines = [when_text(m)] + ([] if reigning(m) else [length_of(m)]) + [m["relation"]]
+    e["answer"] = [{"text": t} for t in lines]
     e["detail"] = [{"text": t} for t in m["detail"]]
     return e
 
@@ -508,7 +504,7 @@ COUNTED = [m for m in ALL if m.get("counted", True)]
 # counted separately, as lists differ.
 SINCE_1066 = [m for m in COUNTED if m["reigns"][0][0] >= (1066, 12, 25)]
 SINCE_1066_NO_JANE = [m for m in SINCE_1066 if m["id"] != "lady-jane-grey"]
-EXACT = [m for m in COUNTED if "length" not in m or m["id"] == "lady-jane-grey"]
+EXACT = [m for m in COUNTED if not reigning(m) and ("length" not in m or m["id"] == "lady-jane-grey")]
 BY_LENGTH = sorted(EXACT, key=reign_days, reverse=True)
 
 
@@ -537,8 +533,7 @@ def extras():
 
     E.append(entry("longest-reigns", "Longest reigns", ["Longest reigning monarchs"],
                    [f"{m['label']}: {length_of(m)}" for m in longest[:3]],
-                   [f"Next come {longest[3]['label']} ({length_of(longest[3]).lower()}) and {longest[4]['label']} ({length_of(longest[4]).lower()}).",
-                    f"Charles III's reign is counted to {fmt(today_tuple())}, when this sheet was made."]))
+                   [f"Next come {longest[3]['label']} ({length_of(longest[3]).lower()}) and {longest[4]['label']} ({length_of(longest[4]).lower()})."]))
     E.append(entry("shortest-reigns", "Shortest reigns", ["Shortest reigning monarchs"],
                    [f"{m['label']}: {length_of(m)}" for m in shortest[:3]],
                    [f"Next come {shortest[3]['label']} ({length_of(shortest[3]).lower()}) and {shortest[4]['label']} ({length_of(shortest[4]).lower()}).",
@@ -699,7 +694,7 @@ CREDITS = [
 
 if __name__ == "__main__":
     if "--figures" in sys.argv:
-        for m in sorted(ALL, key=reign_days, reverse=True):
+        for m in sorted([m for m in ALL if not reigning(m)], key=reign_days, reverse=True):
             print(f"{m['label']:24} {reign_days(m):6}  {when_text(m)}  |  {length_of(m)}")
         sys.exit()
     build()
